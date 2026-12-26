@@ -105,8 +105,14 @@ try {
   tools();
   show();
   addEventListener('hashchange', show);
-  let wait;
-  addEventListener('resize', () => { clearTimeout(wait); wait = setTimeout(draw, 150); });
+  // A new size is drawn in the same frame, so that no mark moves after the page has settled.
+  let size = `${box.clientWidth} ${box.clientHeight}`;
+  new ResizeObserver(() => {
+    const now = `${box.clientWidth} ${box.clientHeight}`;
+    if (now === size) return;
+    size = now;
+    draw();
+  }).observe(box);
 } catch {
   box.replaceChildren(el('p', {}, S.failed));
   status.textContent = S.failedMore;

@@ -51,6 +51,8 @@ button, .button { min-height: 44px; min-width: 44px; padding: 4px 16px; font-siz
 /* The home page and the page of the results have the field in their own text. */
 body[data-page="home"] .site-head .find, body[data-page="search"] .site-head .find { display: none; }
 @media (min-width: 768px) { .site-head .find { margin-inline-start: auto; } .find label { flex-basis: auto; } }
+/* In the text of a page the label and the hint have a row of their own at every width: a letter that comes late changes no row. */
+main .find label, main .find .hint { flex-basis: 100%; }
 /* A phone on its side has little height: one row, and the field is a link. */
 @media (orientation: landscape) and (max-height: 480px) {
   .site-head .bar { flex-wrap: nowrap; padding-block: 0; gap: 0 16px; }
@@ -211,7 +213,7 @@ html[data-js][data-asked]:not([data-broken]) #find-results { display: block; min
 #stair-answer { min-height: 16rem; }
 html:not([data-js]) #stair-answer { display: none; }
 .map-box { aspect-ratio: 27 / 16; max-width: none; background: var(--ground2); border: 2px solid var(--rule); display: flex; flex-direction: column; justify-content: center; align-items: center; }
-.map-box svg { align-self: stretch; flex: 1 1 auto; min-height: 0; display: block; }
+.map-box svg { align-self: stretch; flex: 1 1 0; height: 0; min-height: 0; display: block; }
 .map-box .map-view { margin: 0; padding: 4px 8px; align-self: stretch; }
 .map-box .graticule { stroke: var(--rule); stroke-width: 1; fill: none; }
 .map-box .mark { fill: var(--accent); stroke: var(--ground); stroke-width: 2; }
