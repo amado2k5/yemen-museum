@@ -1,0 +1,14 @@
+# Checks that the four Neo4j secrets reach Yemen's graph database, and says how full it is.
+# Started by hand only. It runs read queries and prints no secret.
+# Written by the engine (tools/workflows/callers.mjs). Change the engine, not this file.
+name: Neo4j connection check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    uses: amado2k5/museum-engine/.github/workflows/neo4j-check.yml@main
+    with:
+      museum: yemen
+    secrets: inherit
