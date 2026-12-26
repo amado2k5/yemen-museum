@@ -1,0 +1,15 @@
+# Checks that the Cloudflare, R2 and IndexNow secrets work, without changing anything in Cloudflare.
+# Started by hand only. Every call is a read; no secret is printed.
+# Written by the engine (tools/workflows/callers.mjs). Change the engine, not this file.
+name: Cloudflare secrets check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    uses: amado2k5/museum-engine/.github/workflows/cloudflare-check.yml@main
+    with:
+      museum: yemen
+      indexnow_secret: YEMEN_INDEXNOW_KEY
+    secrets: inherit
