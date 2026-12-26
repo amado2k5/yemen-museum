@@ -1,0 +1,16 @@
+# Asks Yemen's graph database one read-only question a day, so that the free database is not paused
+# (it pauses after 72 hours without a query and is deleted after 30 days paused). It writes nothing.
+# Written by the engine (tools/workflows/callers.mjs). Change the engine, not this file.
+name: Keep the graph database awake
+on:
+  schedule:
+    - cron: "31 16 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ask:
+    uses: amado2k5/museum-engine/.github/workflows/keep-awake.yml@main
+    with:
+      museum: yemen
+    secrets: inherit
