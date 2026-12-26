@@ -11,7 +11,8 @@ closes each. Each land carries the building craft of its own land, on its own pa
 
 ## 1. Colour
 
-- Plaster white is the reading ground in the light theme, dark basalt in the dark theme.
+- Plaster white is the reading ground in the light theme, dark basalt in the dark theme. The second ground is
+  plaster over brick in the light theme and brick in shadow in the dark theme (`ground2`).
 - Brick (`accent`) is the block of a page header, with white line work and white text on it.
 - Links are the green of the terraces.
 - The four colours of a coloured-glass window (`glass…`) are small marks for four kinds of record, always beside
@@ -26,7 +27,7 @@ choice is kept on the visitor's device and sent nowhere.
 | Token | Light | Dark |
 |---|---|---|
 | `ground` | `#F8EDE4` | `#1C191F` |
-| `ground2` | `#EBE2D3` | `#2B2019` |
+| `ground2` | `#F2DFD3` | `#33201A` |
 | `ink` | `#2B1E16` | `#F1E9DC` |
 | `ink2` | `#5E4C40` | `#C2B5A4` |
 | `rule` | `#8A7767` | `#8C7868` |
@@ -60,15 +61,15 @@ in a style sheet that no surface lists.
 | light | ground | rule | `#8A7767` | `#F8EDE4` | 3.71 | 3 |
 | light | ground | focus | `#1F5FAE` | `#F8EDE4` | 5.51 | 3 |
 | light | ground | accent | `#7B4B33` | `#F8EDE4` | 6.29 | 3 |
-| light | ground2 | ink | `#2B1E16` | `#EBE2D3` | 12.58 | 4.5 |
-| light | ground2 | ink2 | `#5E4C40` | `#EBE2D3` | 6.33 | 4.5 |
-| light | ground2 | link | `#2B6731` | `#EBE2D3` | 5.30 | 4.5 |
-| light | ground2 | visited | `#5A5520` | `#EBE2D3` | 5.94 | 4.5 |
-| light | ground2 | glassAmber | `#855408` | `#EBE2D3` | 5.00 | 4.5 |
-| light | ground2 | glassBlue | `#1F5FAE` | `#EBE2D3` | 4.95 | 4.5 |
-| light | ground2 | glassRed | `#B3261E` | `#EBE2D3` | 5.09 | 4.5 |
-| light | ground2 | glassTeal | `#17705E` | `#EBE2D3` | 4.65 | 4.5 |
-| light | ground2 | focus | `#1F5FAE` | `#EBE2D3` | 4.95 | 3 |
+| light | ground2 | ink | `#2B1E16` | `#F2DFD3` | 12.52 | 4.5 |
+| light | ground2 | ink2 | `#5E4C40` | `#F2DFD3` | 6.30 | 4.5 |
+| light | ground2 | link | `#2B6731` | `#F2DFD3` | 5.27 | 4.5 |
+| light | ground2 | visited | `#5A5520` | `#F2DFD3` | 5.91 | 4.5 |
+| light | ground2 | glassAmber | `#855408` | `#F2DFD3` | 4.98 | 4.5 |
+| light | ground2 | glassBlue | `#1F5FAE` | `#F2DFD3` | 4.92 | 4.5 |
+| light | ground2 | glassRed | `#B3261E` | `#F2DFD3` | 5.06 | 4.5 |
+| light | ground2 | glassTeal | `#17705E` | `#F2DFD3` | 4.63 | 4.5 |
+| light | ground2 | focus | `#1F5FAE` | `#F2DFD3` | 4.92 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#7B4B33` | 7.25 | 4.5 |
 | light | accent | focus | `#F8EDE4` | `#7B4B33` | 6.29 | 3 |
 | dark | ground | ink | `#F1E9DC` | `#1C191F` | 14.43 | 4.5 |
@@ -82,15 +83,15 @@ in a style sheet that no surface lists.
 | dark | ground | rule | `#8C7868` | `#1C191F` | 4.14 | 3 |
 | dark | ground | focus | `#82B5F2` | `#1C191F` | 8.14 | 3 |
 | dark | ground | accent | `#94593D` | `#1C191F` | 3.11 | 3 |
-| dark | ground2 | ink | `#F1E9DC` | `#2B2019` | 13.17 | 4.5 |
-| dark | ground2 | ink2 | `#C2B5A4` | `#2B2019` | 7.89 | 4.5 |
-| dark | ground2 | link | `#A9D27C` | `#2B2019` | 9.22 | 4.5 |
-| dark | ground2 | visited | `#CFC98A` | `#2B2019` | 9.35 | 4.5 |
-| dark | ground2 | glassAmber | `#E8A93C` | `#2B2019` | 7.69 | 4.5 |
-| dark | ground2 | glassBlue | `#82B5F2` | `#2B2019` | 7.44 | 4.5 |
-| dark | ground2 | glassRed | `#F28B81` | `#2B2019` | 6.64 | 4.5 |
-| dark | ground2 | glassTeal | `#66C9B4` | `#2B2019` | 7.99 | 4.5 |
-| dark | ground2 | focus | `#82B5F2` | `#2B2019` | 7.44 | 3 |
+| dark | ground2 | ink | `#F1E9DC` | `#33201A` | 12.79 | 4.5 |
+| dark | ground2 | ink2 | `#C2B5A4` | `#33201A` | 7.66 | 4.5 |
+| dark | ground2 | link | `#A9D27C` | `#33201A` | 8.95 | 4.5 |
+| dark | ground2 | visited | `#CFC98A` | `#33201A` | 9.08 | 4.5 |
+| dark | ground2 | glassAmber | `#E8A93C` | `#33201A` | 7.47 | 4.5 |
+| dark | ground2 | glassBlue | `#82B5F2` | `#33201A` | 7.22 | 4.5 |
+| dark | ground2 | glassRed | `#F28B81` | `#33201A` | 6.45 | 4.5 |
+| dark | ground2 | glassTeal | `#66C9B4` | `#33201A` | 7.77 | 4.5 |
+| dark | ground2 | focus | `#82B5F2` | `#33201A` | 7.22 | 3 |
 | dark | accent | onAccent | `#FFFFFF` | `#94593D` | 5.59 | 4.5 |
 | dark | accent | focus | `#F1E9DC` | `#94593D` | 4.64 | 3 |
 
