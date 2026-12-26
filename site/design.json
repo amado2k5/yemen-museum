@@ -4,7 +4,8 @@
   "title": "<page> · The Terraces",
   "header": [
     "Heights",
-    "Ages",
+    "Eras",
+    "Peoples",
     "Inscriptions",
     "Builders",
     "Trade"
@@ -15,15 +16,30 @@
   ],
   "own": [
     "/height/<slug>/",
-    "/age/<slug>/"
+    "/era/<slug>/"
   ],
   "standsFor": {
-    "period": "/age/<slug>/",
+    "period": "/era/<slug>/",
     "area": "/height/<slug>/"
   },
   "lists": "/register/",
   "graph": "/stair/",
   "field": "Find a town or a village",
+  "words": {
+    "kept": "In <holder>, <city>",
+    "footer": [
+      "About The Terraces",
+      "Sources and licences",
+      "Open data"
+    ],
+    "made": [
+      "How we know",
+      "/about/method/"
+    ]
+  },
+  "map": {
+    "borders": "none until the map data is in"
+  },
   "faces": {
     "reading": "Alegreya",
     "interface": "Alegreya Sans",
@@ -37,7 +53,13 @@
     "measure": 64,
     "leading": 1.55,
     "interfaceSize": 15,
-    "headingWeight": 700
+    "headingWeight": 700,
+    "steps": {
+      "1600": 20.5,
+      "1920": 22,
+      "2560": 31,
+      "3840": 44
+    }
   },
   "radius": {
     "control": "6px 6px 0 0",
@@ -47,10 +69,14 @@
   "layout": {
     "kind": "terraces",
     "column": 44,
-    "margin": "none; each section is a terrace, closed by a white zigzag rule"
+    "margin": "none; each section is a terrace, closed by one plain line"
   },
   "texture": [
-    "a zigzag rule 6 px high, drawn in CSS, as the plaster bands of a tower house"
+    "one plain line 2 px high closes a terrace, on the home page and wherever no craft is named below",
+    "on the pages of the highlands and their towns only: a zigzag rule 6 px high closes a terrace, as the brick bands of a tower house, and the marks of coloured glass stand beside records",
+    "on the pages of Hadramawt only: a band 24 px high of three courses of mud brick, as lines of 1 px in `rule`, closes a terrace",
+    "on the pages of the Tihama only: the carved brick and plaster of Zabid closes a terrace, as a band 16 px high of squares in `accent` on `ground`",
+    "on the pages of Mahra and of the islands: the plain line and no craft"
   ],
   "motion": {
     "climb": {
@@ -107,7 +133,9 @@
           "text": [
             "#FFFFFF"
           ],
-          "ui": []
+          "ui": [
+            "#F8EDE4"
+          ]
         }
       ],
       "tokens": {
@@ -124,7 +152,8 @@
         "glassAmber": "#855408",
         "glassBlue": "#1F5FAE",
         "glassRed": "#B3261E",
-        "glassTeal": "#17705E"
+        "glassTeal": "#17705E",
+        "focus_on_accent": "#F8EDE4"
       }
     },
     "dark": {
@@ -173,7 +202,9 @@
           "text": [
             "#FFFFFF"
           ],
-          "ui": []
+          "ui": [
+            "#F1E9DC"
+          ]
         }
       ],
       "tokens": {
@@ -190,7 +221,8 @@
         "glassAmber": "#E8A93C",
         "glassBlue": "#82B5F2",
         "glassRed": "#F28B81",
-        "glassTeal": "#66C9B4"
+        "glassTeal": "#66C9B4",
+        "focus_on_accent": "#F1E9DC"
       }
     }
   }

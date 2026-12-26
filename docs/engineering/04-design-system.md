@@ -6,8 +6,8 @@ are also in `site/design.json`, which the build and the checks read; where this 
 file is wrong and is corrected. The engine's charter (`docs/engineering/07-eight-designs.md` in `museum-engine`)
 says what the eight museums share and what each must own.
 
-A land of steps: terraces on the mountain, storeys in the tower house. Blocks step in from the one above; plaster
-lines close them.
+A land of steps: terraces on the mountain, storeys in the tower house. Blocks step in from the one above, and a line
+closes each. Each land carries the building craft of its own land, on its own pages only.
 
 ## 1. Colour
 
@@ -15,7 +15,10 @@ lines close them.
 - Brick (`accent`) is the block of a page header, with white line work and white text on it.
 - Links are the green of the terraces.
 - The four colours of a coloured-glass window (`glass…`) are small marks for four kinds of record, always beside
-  the kind in words, and are used for nothing else.
+  the kind in words. They stand only on the pages of the highlands and their towns, where such windows are made. On
+  every other page the word stands alone.
+- The focus ring is blue on plaster and on basalt. On the brick block it is the colour of plaster
+  (`focus_on_accent`), because blue is too faint there.
 
 Both themes are complete. The theme follows the visitor's system setting, and a control in the footer changes it; the
 choice is kept on the visitor's device and sent nowhere.
@@ -36,6 +39,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `glassBlue` | `#1F5FAE` | `#82B5F2` |
 | `glassRed` | `#B3261E` | `#F28B81` |
 | `glassTeal` | `#17705E` | `#66C9B4` |
+| `focus_on_accent` | `#F8EDE4` | `#F1E9DC` |
 
 ### 1.1 Contrast
 
@@ -66,6 +70,7 @@ in a style sheet that no surface lists.
 | light | ground2 | glassTeal | `#17705E` | `#EBE2D3` | 4.65 | 4.5 |
 | light | ground2 | focus | `#1F5FAE` | `#EBE2D3` | 4.95 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#7B4B33` | 7.25 | 4.5 |
+| light | accent | focus | `#F8EDE4` | `#7B4B33` | 6.29 | 3 |
 | dark | ground | ink | `#F1E9DC` | `#1C191F` | 14.43 | 4.5 |
 | dark | ground | ink2 | `#C2B5A4` | `#1C191F` | 8.64 | 4.5 |
 | dark | ground | link | `#A9D27C` | `#1C191F` | 10.09 | 4.5 |
@@ -87,6 +92,7 @@ in a style sheet that no surface lists.
 | dark | ground2 | glassTeal | `#66C9B4` | `#2B2019` | 7.99 | 4.5 |
 | dark | ground2 | focus | `#82B5F2` | `#2B2019` | 7.44 | 3 |
 | dark | accent | onAccent | `#FFFFFF` | `#94593D` | 5.59 | 4.5 |
+| dark | accent | focus | `#F1E9DC` | `#94593D` | 4.64 | 3 |
 
 ## 2. Type
 
@@ -134,32 +140,73 @@ characters that the records use. No page fetches a font from another host.
 | Mehri and Soqotri | Alegreya, in the Latin letters their scholars use; Markazi Text where a writer uses Arabic letters |
 | Names of Arabia in Latin letters | Alegreya |
 
-These are the faces proposed for each script. The thin slice proves each one in a browser, with a real name from the
-records, and the check `fonts` then holds it for every built page. A script that Unicode does not hold is shown as a
-picture of the object, with its reading as text. Search finds a name with and without its marks; the folds for this
-museum are in `schema/search.json`.
+These faces are chosen from measured coverage of their character maps; joining and shaping are tested in the thin
+slice's browser check. That check uses a real name from the records for each script, and the check `fonts` then
+holds the face for every built page. A script that Unicode does not hold is shown as a picture of the object, with
+its reading as text. Search finds a name with and without its marks; the folds for this museum are in
+`schema/search.json`.
+
+### 2.2 Large screens
+
+Running text (step 0) grows with the width of the screen, and every other size grows with it. The numbers are
+`type.steps` in `site/design.json`.
+
+| Step | Up to 1599 px | From 1600 px | From 1920 px | From 2560 px | From 3840 px |
+|---|---|---|---|---|---|
+| -1 | 15 px | 16.5 px | 17.5 px | 25 px | 35 px |
+| 0 | 19 px | 20.5 px | 22 px | 31 px | 44 px |
+| 1 | 24 px | 25.5 px | 27.5 px | 39 px | 55 px |
+| 2 | 29.5 px | 32 px | 34.5 px | 48.5 px | 69 px |
+| 3 | 37 px | 40 px | 43 px | 60.5 px | 86 px |
+| 4 | 46.5 px | 50 px | 53.5 px | 75.5 px | 107.5 px |
+| 5 | 58 px | 62.5 px | 67 px | 94.5 px | 134.5 px |
+| interface, at the least | 15 px | 16 px | 17.5 px | 24.5 px | 34.5 px |
+
+- A projector that shows 1280 × 720 gets the same layout as a laptop, with the body size one step up: 20.5 px, the
+  size from 1600 px. The style sheet knows it by a page area of exactly 1280 by 720 px, so a window of exactly that
+  size gets it too.
+- The columns are set in `rem` and grow with the text, so a line keeps its number of letters.
 
 ## 3. Shape and space
 
 - Each block of a page is a terrace. From 1024 px up, each steps in 24 px from the one above, to at most four
   steps.
-- A terrace is closed by a zigzag rule 6 px high in plaster white on brick, or in `rule` on plaster.
+- On the home page, and on every page that belongs to no single land, a plain line of 2 px in `rule` closes a
+  terrace. No craft of one land frames the whole country.
+- On the pages of the highlands and their towns a zigzag rule closes a terrace, 6 px high, in plaster white on
+  brick or in `rule` on plaster.
+- On the pages of Hadramawt it is closed by three courses of mud brick, drawn as lines in `rule`. On the pages of
+  the Tihama it is closed by the carved brick and plaster of Zabid, drawn as squares in `accent` on `ground`.
+- The pages of Mahra and of the islands have the plain line and no craft. The escarpment, the desert rim and the
+  coast of Aden have the plain line until the first import shows a craft of the land.
+- The top of a way says "This is the highest step of this way". It never says that a place is the highest of the
+  country.
 - A picture stands under a half-round top. Controls have a 6 px round top and a square foot.
 - A name known in Musnad runs as one band above the heading, as text, with its reading under it.
 
 - Corners: controls 6px 6px 0 0, panels 0 px, figures a half circle on top.
 - Space is counted in steps of 4 px: 4, 8, 12, 16, 24, 32, 48, 64, 96.
-- Texture: a zigzag rule 6 px high, drawn in CSS, as the plaster bands of a tower house. Textures are drawn in CSS
-  or SVG by the build. No texture is a photograph, and none lies behind text.
-- Layout: terraces. Text column 44 rem at most. Margin: none; each section is a terrace, closed by a white zigzag
-  rule.
+- Texture: one plain line 2 px high closes a terrace, on the home page and wherever no craft is named below; on
+  the pages of the highlands and their towns only: a zigzag rule 6 px high closes a terrace, as the brick bands of a
+  tower house, and the marks of coloured glass stand beside records; on the pages of Hadramawt only: a band 24 px
+  high of three courses of mud brick, as lines of 1 px in `rule`, closes a terrace; on the pages of the Tihama only:
+  the carved brick and plaster of Zabid closes a terrace, as a band 16 px high of squares in `accent` on `ground`;
+  on the pages of Mahra and of the islands: the plain line and no craft. Textures are drawn in CSS or SVG by the
+  build. No texture is a photograph, and none lies behind text.
+- Layout: terraces. Text column 44 rem at most. Margin: none; each section is a terrace, closed by one plain line.
 
 ### 3.1 Addresses and words that are this museum's own
 
-- The museum's own structures: `/height/<slug>/`, `/age/<slug>/`.
-- A class whose page stands at an own address: `period` at `/age/<slug>/`; `area` at `/height/<slug>/`. The class address redirects to it (engine decision E16).
+- The museum's own structures: `/height/<slug>/`, `/era/<slug>/`.
+- A class whose page stands at an own address: `period` at `/era/<slug>/`; `area` at `/height/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/register/`, and the page that ties two records is `/stair/`.
-- The header: Heights, Ages, Inscriptions, Builders, Trade. The field in it says "Find a town or a village". The move words: Climb, Go down.
+- The header: Heights, Eras, Peoples, Inscriptions, Builders, Trade. The field in it says "Find a town or a
+  village". The move words: Climb, Go down.
+- The caption that says where a thing is kept: "In <holder>, <city>". It never has "From here." before it.
+- The footer has this museum's own words: "About The Terraces", "Sources and licences", "Open data".
+- The page on how this museum was made has the title "How we know" and stands at `/about/method/`.
+- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
+  shows its note.
 
 ## 4. Motion
 
@@ -176,23 +223,27 @@ museum are in `schema/search.json`.
 
 | Screen | What changes |
 |---|---|
-| Phone, upright (320 to 430 wide) | No stepping in: terraces are full width, each closed by its zigzag rule. Climb and Go down are two buttons at the foot. |
-| Phone, on its side (740 × 360, 844 × 390) | The brick header is one line of 40 px. The Musnad band scrolls sideways with the finger if it is longer than the screen, and wraps without scripts. |
+| Phone, upright (320 to 430 wide) | No stepping in: terraces are full width, each closed by its line. The six header words may wrap to a second line. Climb and Go down are two buttons at the foot. |
+| Phone, on its side (740 × 360, 844 × 390) | The brick header is one line, and every target in it is at least 44 px high. The Musnad band scrolls sideways with the finger if it is longer than the screen, and wraps without scripts. |
 | Tablet (768 to 1024) | Terraces step in 16 px. |
 | Laptop (1280 to 1440) | Terraces step in 24 px. A scale of heights stands at the right edge. |
-| Large screen (1920) | As the laptop, base size 21 px. |
-| TV and projector (2560, 3840) | Base size 30 px and 42 px. Climb and Go down answer the up and down keys of a remote when the focus is on them. |
+| Projector (1280 × 720) | The same layout as the laptop, with the body size one step up: 20.5 px. |
+| Wide screen (1600) | As the laptop, base size 20.5 px. |
+| Large screen (1920) | As the laptop, base size 22 px. |
+| TV and projector (2560, 3840) | Base size 31 px and 44 px. Climb and Go down answer the up and down keys of a remote when the focus is on them. |
 
-- Checked sizes: 320 × 568, 360 × 740, 390 × 844, 430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768,
-  1280 × 720, 1366 × 768, 1440 × 900, 1920 × 1080, 2560 × 1440, 3840 × 2160.
-- From 2560 px up the base size grows, because such a screen is read from across a room. Nothing depends on a
-  pointer: every control can be reached and used with the keys of a keyboard or a remote, in the order of the page.
+- This design is drawn for these sizes, and the thin slice tests it at them: 320 × 568, 360 × 740, 390 × 844,
+  430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768, 1280 × 720, 1366 × 768, 1440 × 900, 1600 × 900,
+  1920 × 1080, 2560 × 1440, 3840 × 2160.
+- From 1600 px up the base size grows by the steps of section 2.2, because a large screen is read from further away.
+- Nothing depends on a pointer: every control can be reached and used with the keys of a keyboard or a remote,
+  in the order of the page.
 - A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
 
 ## 6. Controls and states
 
 - The focus ring is 3 px in the `focus` colour, 2 px away from the control, on every control and link. It is never
-  removed.
+  removed. On a block of the `accent` colour it takes `focus_on_accent`. It has 3 to 1 on every ground (section 1.1).
 - A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows.
 - A part that a script fills has three designed states: an answer, an empty answer, and the service away. The words
   of each are in `03-information-architecture.md`. In the third state the page gives a plain link that does the
@@ -214,16 +265,16 @@ museum are in `schema/search.json`.
 A page about painful history carries `data-tone="quiet"`. On it:
 
 - No brick header: the heading stands on the reading ground.
-- No glass colours, no half-round picture, no Musnad band.
+- No glass colours, no craft of a land, no half-round picture, no Musnad band.
 - The accounts are terraces without stepping, of equal type.
 
 - It never has a preview card with a picture. It uses the museum's text card.
 
 ## 9. The preview card
 
-`/share.jpg`, a JPEG of 1200 by 630 px: A brick block with the name in white Alegreya, closed by a white zigzag
-rule, on plaster. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
-frame, or with a caution flag, uses `/share.jpg`.
+`/share.jpg`, a JPEG of 1200 by 630 px: A brick block with the name in white Alegreya, closed by a plain white line,
+on plaster. A record with a picture that may be shown uses that picture, cut by the engine. A record under a frame,
+or with a caution flag, uses `/share.jpg`.
 
 ## 10. What this design does not use
 

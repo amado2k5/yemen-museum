@@ -27,7 +27,7 @@ The closed list for `schema/perspectives.json`:
 - `Finding of <body>`: the UN Security Council and its Panel of Experts on Yemen; the UN Group of Eminent Experts;
   the UN human rights office; UN agencies, each named; UNESCO; the International Committee of the Red Cross
 - `<Community>'s own account`: Zaydi, Shafi'i, Ismaili (Sulaymani and Tayyibi), Jewish, Baha'i, the Muhamasheen,
-  Hadrami, Mahri, Soqotri, Tihami, the people of the south, the Hadramis abroad
+  Hadrami, Mahri, Soqotri, Tihami, the people of the north, the people of the south, the Hadramis abroad
 - `As <tradition> tells it`: Sunni, Zaydi, Ismaili, Jewish, Christian tradition
 
 There is no label for the authorities in Sana'a since 2014. Their statements are not cited. What they hold, and what
@@ -42,11 +42,11 @@ a UN body reports that they did or said, is told under that UN body's label.
 | The damage to the old cities, the museums and the sites | A and G | UNESCO reports; academic surveys from satellite pictures | Finding of UNESCO; Academic consensus; Official position of Yemen | "an air strike of the coalition", "shelling", "a bomb", "looting", each as the report states it, with the date | reasons given by any party |
 | The six rounds of war in Sa'da, 2004 to 2010 | C | Academic studies; UN reports | Academic consensus; Official position of Yemen at the time | "six rounds of war between the army and an armed movement of the northern highlands" | the movement's name; its slogan; "rebellion" |
 | 2011 and the transition | A | The agreement signed in Riyadh in November 2011; the documents of the National Dialogue | Findings of UN bodies; Academic consensus; Official position of Yemen | protested, were shot, resigned, handed over | "revolution" and "crisis", each under the label of who uses it |
-| The war of 1994 | A | Security Council resolutions 924 and 931; counts with who counted | Academic consensus; Official position of Yemen; account of the people of the south | "the war of 1994 between the forces of the north and of the south" | "war of secession"; "war of unity"; "occupation" |
+| The war of 1994 | A | Security Council resolutions 924 and 931; counts with who counted | Academic consensus; Official position of Yemen; accounts of the people of the north and of the people of the south | "the war of 1994 between the forces of the north and of the south" | "war of secession"; "war of unity"; "occupation" |
 | The union of 1990; the two republics before it; January 1986 in Aden | A | Constitutions; the agreements of union; counts with who counted | Academic consensus; Official positions of the two republics; accounts of the north and the south | united, ruled, killed, fled | "reunification" as a settled fact; "the events" as a name |
 | The end of the imamate in 1962 and the war to 1970 | A and F | Proclamations; UN mission records; Red Cross reports on the use of poison gas | Finding of the Red Cross; Academic consensus; Official positions of Egypt, Saudi Arabia and Yemen; Zaydi account | "the officers overthrew the imam on 26 September 1962"; "republicans" and "royalists" | "revolution" and "coup", each under the label of who uses it; "reactionary"; "backward" |
 | Aden and the protectorates, 1839 to 1967 | A | British and Yemeni official records; counts with who counted | Academic consensus; Official positions of the United Kingdom and Yemen; account of the people of the south | "British rule in Aden"; "the armed struggle from October 1963"; the front that became the government in 1967 is named | "Aden Emergency"; "terrorists"; "liberation" in the museum's voice |
-| The borders with Saudi Arabia and Oman; the islands of the Red Sea | B | The treaties of 1934, 1992, 1998 and 2000; the arbitration award on the Hanish islands | Finding of the tribunal; Academic consensus; Official positions of the states | "the border agreed in the treaty of <year>" | "lost provinces"; "occupied" |
+| The borders with Saudi Arabia and Oman; the islands of the Red Sea | B | The treaties of 1934 (Ta'if), 1992 (with Oman) and 2000 (Jeddah); the arbitration awards of 1998 and 1999 on the islands of the Red Sea | Finding of the tribunal; Academic consensus; Official positions of the states | "the border agreed in the treaty of <year>" | "lost provinces"; "occupied" |
 | The Jews of Yemen and their leaving | A and D | Official records; counts of the people flown out in 1949 and 1950; the reports on the last families | Jewish account; Academic consensus; Official positions of Israel and Yemen | "the airlift of 1949 and 1950", with the name Israel gave it stated as Israel's; left, were flown, stayed | "rescue"; "exodus"; "expulsion" unless a cited scholar uses it |
 | The Muhamasheen | D | the community's own published sources; UN reports | The community's own account first; Academic consensus | "the Muhamasheen", the name the community uses | the older name that means "servants" |
 | The Baha'is; the Ismailis; the people of Socotra and of al-Mahra | D | each community's own published sources; UN reports on arrests and trials | The community's own account first; Academic consensus; Findings of UN bodies | the name the community uses for itself; arrested, tried, expelled, by "the authorities in Sana'a" as a UN body reports | names given by others; "sect"; "heretic"; "dialect" for a language |
@@ -66,8 +66,8 @@ a UN body reports that they did or said, is told under that UN body's label.
 - No statement, broadcast, map or picture of those authorities is cited or shown. What they said or did is told only
   as a UN body reports it.
 - **The Zaydi school and its people are not the movement.** The Zaydis are a school of law and a community of a
-  thousand years, with a full strand in this museum. A page never uses "Zaydi", "Hashemite" or "northern" as the
-  name of a side in the war.
+  thousand years, with a full strand in this museum. A page never uses "Zaydi", "Hashemite" or "the north" as the
+  name of a side in the war since 2014. "The northern highlands" is the name of a land and nothing more.
 - Two more organisations of the list have fought in Yemen since the 1990s. Each is "an armed group": "an armed group
   held al-Mukalla from <date> to <date>".
 - Parties are named as parties. Armed wings and brigades are not named.
@@ -89,7 +89,7 @@ sources are filled in from cited UN documents.
    president. In April the Security Council adopted resolution 2216."
 4. "Since then Yemen has had two seats of authority. The authorities in Sana'a hold the north-western highlands and
    most of the Red Sea coast. The internationally recognised government sits in Aden."
-5. "In the south, forces that seek a separate south have held Aden since <year>."
+5. "In the south, forces that sought a separate south held Aden from <year> to <year, or 'today'> (<UN document>)."
 6. "The United Nations Development Programme estimated that by the end of <year> the war had caused about <number>
    deaths, about <share> of them from hunger, disease and the loss of health care (<document>)."
 7. "In <year>, <number> people did not have enough food, and <number> had left their homes (<UN agency>,

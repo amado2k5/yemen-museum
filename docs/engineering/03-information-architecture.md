@@ -11,10 +11,14 @@ filled from the data. `<n>` stands for a number that the build reads from the da
 /                                  the profile: the home page
 /height/                           Heights: all steps, from west to east
 /height/<slug>/                    a height (class area)
-/height/<slug>/<age>/              one height in one age
-/age/                              Ages: the ploughed line in full
-/age/<slug>/                       an age (class period)
+/height/<slug>/<era>/              one height in one era
+/era/                              Eras: the ploughed line in full
+/era/<slug>/                       an era (class period)
+/peoples/                          Peoples: the communities and faiths of the land
 /inscriptions/                     Inscriptions: the way into texts
+/inscriptions/script/<script>/     the texts in one script, height by height
+/inscriptions/height/<height>/     the texts from one height, script by script
+/inscriptions/era/<era>/           the texts of one era
 /builders/                         Builders: states, people and what they built
 /trade/                            Trade: what travelled, and who
 /walks/                            the walks: all stories
@@ -59,21 +63,21 @@ The class `media` has no page. A picture stands on the pages of the records that
 
 | Class | This museum's own structure | Where the page is | What the class address does |
 |---|---|---|---|
-| `period` | an age | `/age/<slug>/` | `/period/<slug>/` redirects permanently |
+| `period` | an era | `/era/<slug>/` | `/period/<slug>/` redirects permanently |
 | `area` | a height | `/height/<slug>/` | `/area/<slug>/` redirects permanently |
 | `story` | a walk | `/story/<slug>/` | it is the page |
 | the 12 other classes with pages | none | `/<class>/<slug>/` | it is the page |
 
 - Links inside the museum always use the final address. The canonical address and the sitemap use it too.
-- `/period/` and `/area/` without a slug redirect to `/age/` and `/height/`.
-- `classIndex` of `site/museum.ts` is `/age/` for `period`, `/height/` for `area`, `/walks/` for `story`, and
+- `/period/` and `/area/` without a slug redirect to `/era/` and `/height/`.
+- `classIndex` of `site/museum.ts` is `/era/` for `period`, `/height/` for `area`, `/walks/` for `story`, and
   `/register/<class>/` for every other class.
 
 ### 1.2 The museum's own words for the classes
 
 | Class | Word for one | Word for many |
 |---|---|---|
-| `period` | age | ages |
+| `period` | era | eras |
 | `area` | height | heights |
 | `place` | place | places |
 | `monument` | building or site | buildings and sites |
@@ -91,9 +95,9 @@ The other classes keep the words of `schema/classes.json`.
 | 1 | The profile (home) | `/` | `home` |
 | 2 | Heights | `/height/` | `heights` |
 | 3 | A height | `/height/<slug>/` | `height` |
-| 4 | A height in one age | `/height/<slug>/<age>/` | `height-age` |
-| 5 | Ages | `/age/` | `ages` |
-| 6 | An age | `/age/<slug>/` | `age` |
+| 4 | A height in one era | `/height/<slug>/<era>/` | `height-era` |
+| 5 | Eras | `/era/` | `eras` |
+| 6 | An era | `/era/<slug>/` | `era` |
 | 7 | Inscriptions | `/inscriptions/` | `inscriptions` |
 | 8 | Builders | `/builders/` | `builders` |
 | 9 | Trade | `/trade/` | `trade` |
@@ -116,9 +120,12 @@ The other classes keep the words of `schema/classes.json`.
 | 26 | The map | `/map/` | `map` |
 | 27 | The stair | `/stair/` | `stair` |
 | 28 | Names, A to Z | `/register/`, `/register/<class>/` | `names` |
-| 29 | A long list | a letter, a kind, or one connection of a record | `list` |
+| 29 | A long list | a letter, a kind, one connection of a record, or one list of Inscriptions | `list` |
 | 30 | A page about the museum | `/about/`, `/about/<page>/` | `about` |
 | 31 | The 404 page | `/404.html` | none: `ctx.notFound` |
+| 32 | Peoples | `/peoples/` | `peoples` |
+
+There are 32 page types.
 
 `site/check-pages.json` names one address of each family.
 
@@ -129,7 +136,8 @@ The other classes keep the words of `schema/classes.json`.
 home page's.
 
 **The named blocks.** The page types below list these blocks by name. Each is one terrace of the page, closed by a
-white zigzag rule. A block without content is left out, together with its heading, unless this table gives words.
+rule (see "The craft of each land" below). A block without content is left out, together with its heading, unless
+this table gives words.
 
 | Block | What it holds | Where its data comes from |
 |---|---|---|
@@ -141,7 +149,7 @@ white zigzag rule. A block without content is left out, together with its headin
 | Opening line | one sentence | `desc` |
 | Tie | why a record from elsewhere stands here | `tie` |
 | Home of the subject | the notice of section 3.6 | `home` |
-| Lead picture | one picture under a fanlight | `pictures.lead`, drawn with `figure()` |
+| Lead picture | one picture in a half-round frame | `pictures.lead`, drawn with `figure()` |
 | Account | the text, with its numbers | `account`, `cites()`, `honorific()` |
 | At a glance | dates, facts, position | `dates`, `facts`, `position` |
 | Names | every form, its language, its source | `names` |
@@ -160,7 +168,20 @@ The fields in the third column are fields of `RecordView`, the answer of `record
 **The order of a record page.** It is the order of the table above, from the standing line to the next step. This is
 **the common order**. A page type below says only what it adds and where.
 
-**Four marks of window glass.** A small mark stands beside a record in a list, always with its word. Teal is a place
+**The craft of each land.** A terrace is closed by a rule. The rule is drawn with the tokens of the design, and it
+follows the land that the page belongs to:
+
+| Pages of | What closes a terrace |
+|---|---|
+| the highlands and their towns | the zigzag of brick and plaster |
+| Hadramawt | courses of mud brick |
+| the Tihama | the carved brick and plaster of Zabid |
+| Mahra and the islands | a plain rule, no craft |
+| the escarpment, the desert rim, Aden and its coast | a plain rule, until the first import shows a craft of the land |
+| no land: the home page, lists, eras, the pages about the museum | a plain rule, no craft |
+
+**Four marks of window glass.** They stand only on the pages of the highlands and their towns. There a small mark
+stands beside a record in a list, always with its word. On every other page the word stands alone. Teal is a place
 or a building. Amber is an object. Blue is an inscription or a book. Red is a person, a people or a state. Events,
 roads, trades, holders and sources have no mark. The colours are used for nothing else.
 
@@ -202,8 +223,8 @@ No other page type has a part that a script fills. The subsections below say "Sc
   2. The field "Find a town or a village", the button "Find" and the hint "It also finds people, inscriptions,
      buildings and objects."
   3. The profile: an ordered list of links, one for each height, from west to east. Each gives its name, "<n> to
-     <n> m" and "<n> places". CSS draws the steps.
-  4. The ploughed line: an ordered list of links, one for each age, with its years. CSS draws the rows and bends.
+     <n> m" and "<n> places". CSS draws the steps. No building craft of one land stands on this page.
+  4. The ploughed line: an ordered list of links, one for each era, with its years. CSS draws the rows and bends.
   5. "Walks": up to three walks, each with its title and one sentence, and the link "All walks".
   6. "What the museum holds": "<n> records from <n> sources", with links to "Names, A to Z" and "The map".
 - **Data:** `store.areas` with `areaView`; `store.chapters` with `chapterYears`; `rowOf` for the walks.
@@ -233,7 +254,7 @@ No other page type has a part that a script fills. The subsections below say "Sc
 ### 2.3 A height
 
 - **Address:** `/height/<slug>/`. **Family:** `height`.
-- **For:** standing on one step: its land, its water, its crops and houses, its towns, its ages.
+- **For:** standing on one step: its land, its water, its crops and houses, its towns, its eras.
 - **Blocks, in order:**
   1. Standing line: "<n> to <n> m · <n> places".
   2. Heading and name line.
@@ -241,10 +262,10 @@ No other page type has a part that a script fills. The subsections below say "Sc
   4. Climb and Go down: the same two links as in the next step, so that a visitor can move at once.
   5. The account, with the headings "The land", "Water", "Crops and houses".
   6. "Towns on this step": the governorates and districts, then the best-known towns.
-  7. "The ages on this step": the ploughed line with a number for each age. An age with records is a link to page
-     type 4. An age without records is plain text with "no record yet".
+  7. "The eras on this step": the ploughed line with a number for each era. An era with records is a link to page
+     type 4. An era without records is plain text with "no record yet".
   8. "What stands and what was found here": buildings, inscriptions and objects, each group with its number.
-  9. "From here, kept elsewhere": objects held abroad, each with the line "From here. Kept in <holder>, <city>."
+  9. "From here, kept elsewhere": objects held abroad, each with the line "In <holder>, <city>."
   10. People, peoples, events, roads and trades.
   11. Names, elsewhere, credits, sources, citing this page.
   12. The next step: Climb, Go down.
@@ -253,63 +274,63 @@ No other page type has a part that a script fills. The subsections below say "Sc
 - **Scripts:** none.
 - **Title:** "<height>". **Description:** `record.description`. **Card:** its picture, if `card` is given.
 
-### 2.4 A height in one age
+### 2.4 A height in one era
 
-- **Address:** `/height/<slug>/<age>/`. **Family:** `height-age`.
-- **For:** the full answer to "what do we hold of this step in this age?"
+- **Address:** `/height/<slug>/<era>/`. **Family:** `height-era`.
+- **For:** the full answer to "what do we hold of this step in this era?"
 - **Blocks, in order:**
-  1. Standing line: "<height> · <age>", each a link.
-  2. Heading "<height>: <age>", and the years of the age.
+  1. Standing line: "<height> · <era>", each a link.
+  2. Heading "<height>: <era>", and the years of the era.
   3. The records by class, each group with its number.
-  4. The next step: Climb and Go down **within the same age**, then "Further along the line" and "Back along the
+  4. The next step: Climb and Go down **within the same era**, then "Further along the line" and "Back along the
      line" **on the same height**.
 - **Data:** `crossingView`; `listView` where a group is longer than one page.
 - **Fields:** the area and the period of each record.
 - **An empty page is not written.** Where a move would lead to an empty page, it leads to the page of the height or
-  of the age instead.
+  of the era instead.
 - **Scripts:** none.
-- **Title:** "<height>: <age>". **Description:** "What the museum holds of <height> in the age <age>."
+- **Title:** "<height>: <era>". **Description:** "What the museum holds of <height> in the era <era>."
 - **Card:** the text card.
 
-### 2.5 Ages
+### 2.5 Eras
 
-- **Address:** `/age/`. **Family:** `ages`.
-- **For:** the header word "Ages". It shows the ploughed line in full.
+- **Address:** `/era/`. **Family:** `eras`.
+- **For:** the header word "Eras". It shows the ploughed line in full.
 - **Blocks, in order:**
-  1. Heading "Ages" and the sentence "One line, from the first farmers onwards. It turns at the end of each row, as
+  1. Heading "Eras" and the sentence "One line, from the first farmers onwards. It turns at the end of each row, as
      the ox ploughs."
-  2. The ploughed line: one ordered list. Each age gives its name, its years and its opening line. From 1839 to 1990
+  2. The ploughed line: one ordered list. Each era gives its name, its years and its opening line. From 1839 to 1990
      an entry says "north and south".
-  3. "Events along the line": under each age, its best-known events.
-  4. The next step: "Start of the line: <first age>".
+  3. "Events along the line": under each era, its best-known events.
+  4. The next step: "Start of the line: <first era>".
 - **Data:** `timelineView` with the class `event`; `chapterYears`.
 - **Fields:** `label`, `start`, `end`, `desc` of a period; `ty` of an event.
 - **Scripts:** none. A screen reader hears a plain list in the order of time.
-- **Title:** "Ages". **Description:** the sentence under the heading. **Card:** the text card.
+- **Title:** "Eras". **Description:** the sentence under the heading. **Card:** the text card.
 
-### 2.6 An age
+### 2.6 An era
 
-- **Address:** `/age/<slug>/`. **Family:** `age`.
+- **Address:** `/era/<slug>/`. **Family:** `era`.
 - **For:** who ruled where, in one stretch of the line.
 - **Blocks, in order:**
-  1. Standing line: "On the line: <n> of <n>", a link to `/age/`.
+  1. Standing line: "On the line: <n> of <n>", a link to `/era/`.
   2. Heading with the title that `schema/periods.json` gives, and the years.
   3. Opening line and lead picture.
-  4. "Who ruled where": the heights from west to east. Beside each stand the states of this age on that height.
-  5. The account. In an age between 1839 and 1990 it stands in two columns of equal width, "The north" and "The
+  4. "Who ruled where": the heights from west to east. Beside each stand the states of this era on that height.
+  5. The account. In an era between 1839 and 1990 it stands in two columns of equal width, "The north" and "The
      south". A line under them says: "Both columns are told in full. Neither is the main one."
-  6. "What the age left, height by height": a number for each height, each a link to page type 4.
-  7. States, people, buildings, inscriptions, objects, events. In a two-column age each list says "north", "south"
+  6. "What the era left, height by height": a number for each height, each a link to page type 4.
+  7. States, people, buildings, inscriptions, objects, events. In a two-column era each list says "north", "south"
      or "both" beside a record, if the record states it.
   8. Sources and citing this page.
-  9. The next step: "Further along the line: <next age>" and "Back along the line: <age before>".
+  9. The next step: "Further along the line: <next era>" and "Back along the line: <era before>".
 - **Data:** `chapterView` (`record`, `areas`, `groups`, `earlier`, `later`); `under_state` for block 4.
 - **Fields:** `start`, `end`, `desc`; the edges `under_state` and `ruler_of`; the side of a record (section 8).
-- **An age that holds a framed subject** gives one line for it in the list of events, with the title of that page.
-- **An age whose own subject is framed** (the years since 1990, for example) keeps its account to what the frame
+- **An era that holds a framed subject** gives one line for it in the list of events, with the title of that page.
+- **An era whose own subject is framed** (the years since 1990, for example) keeps its account to what the frame
   allows, and is read by a second reader.
 - **Scripts:** none.
-- **Title:** "<age>". **Description:** `record.description`. **Card:** its picture, if `card` is given.
+- **Title:** "<era>". **Description:** `record.description`. **Card:** its picture, if `card` is given.
 
 ### 2.7 Inscriptions
 
@@ -320,8 +341,10 @@ No other page type has a part that a script fills. The subsections below say "Sc
      parchment and paper."
   2. One inscription in full: its Musnad text as a band, its reading and its English, with the link to its page.
   3. "By script": Musnad, the cursive of the palm sticks, Arabic, Hebrew and Judaeo-Arabic, Ge'ez. Each shows its
-     number.
-  4. "By height" and "by age": two lists, each entry with its number.
+     number and leads to `/inscriptions/script/<script>/`. That list stands height by height, with a link to each
+     height at its top.
+  4. "By height" and "By era": two lists, each entry with its number. They lead to `/inscriptions/height/<height>/`
+     and `/inscriptions/era/<era>/`. The list of a height stands script by script.
   5. "Books and letters": the works that are not inscriptions, by kind.
   6. The next step: "All inscriptions and books, A to Z".
 - **Data:** `store.byClass.get('work')`, grouped by script, `area`, `chapter` and `kind`; `rowOf`; `name()`.
@@ -337,7 +360,7 @@ No other page type has a part that a script fills. The subsections below say "Sc
 - **Blocks, in order:**
   1. Heading "Builders" and the sentence "Who built this country upwards, and what they built."
   2. "What was built": terraces, dams, temples, mosques, tower houses, ports. Each kind shows its number.
-  3. "Who built it, age by age": under each age, its states, its rulers and its master builders, each with up to
+  3. "Who built it, era by era": under each era, its states, its rulers and its master builders, each with up to
      three buildings.
   4. "Builders without a name": buildings whose sources name no builder.
   5. The next step: "All states" and "All people, A to Z".
@@ -368,25 +391,25 @@ No other page type has a part that a script fills. The subsections below say "Sc
 ### 2.10 A place
 
 - **Address:** `/place/<slug>/`. **Family:** `place`. This is the page that most visitors see first.
-- **For:** one town, village or port: how high it stands and what is known of it, age by age.
+- **For:** one town, village or port: how high it stands and what is known of it, era by era.
 - **Blocks, in order:** the common order, with these changes:
   1. The standing line gives the metres: "The Tihama · <n> m · <governorate> · <district>".
-  2. After the opening line: **Age by age**. The ages stand in the order of time. Under each stand up to three
-     records that are joined to this place, and one sentence where the account gives one. An age without a record is
+  2. After the opening line: **Era by era**. The eras stand in the order of time. Under each stand up to three
+     records that are joined to this place, and one sentence where the account gives one. An era without a record is
      left out.
-  3. After "Age by age": **From here, kept elsewhere**, the objects found or made here and held abroad, each with
-     the line "From here. Kept in <holder>, <city>."
+  3. After "Era by era": **From here, kept elsewhere**, the objects found or made here and held abroad, each with
+     the line "In <holder>, <city>."
   4. "What it is joined to" comes after "At a glance". Its groups are buildings, objects, people, events and the
      smaller places inside a unit.
   5. The position has the link "On the map", to `/map/#<slug>`.
-- **Data:** `recordView` with `near`; `connections`; `within`. Age by age groups the records of `groups` by their
+- **Data:** `recordView` with `near`; `connections`; `within`. Era by era groups the records of `groups` by their
   `chapter`. It does not use `through`, because `through` counts the whole height and not the place.
 - **Fields:** `elevation`, `geo`, `within`, `area`, `names`, `kind`.
 - **Words for what is missing:**
   - no height: "The museum has no measured height for this place."
   - no dated record: "The museum holds no dated record of this place yet."
   - a doubtful point: the engine's own remark. "Near here" is then left out.
-- **A place with a framed event** has one line in the age where it belongs: "What happened here has a page of its
+- **A place with a framed event** has one line in the era where it belongs: "What happened here has a page of its
   own: <title>."
 - **Scripts:** none.
 - **Title:** `fullTitle`. **Description:** `description`. **Card:** its picture, if `card` is given.
@@ -409,7 +432,7 @@ No other page type has a part that a script fills. The subsections below say "Sc
 - **Blocks, in order:** the common order, with these changes:
   1. The standing line gives the height and the place where it was found or made. If only the country is known, it
      says "Yemen; the place is not known".
-  2. Under the opening line: "From here. Kept in <holder>, <city>." Then the number that the holder gave it.
+  2. Under the opening line: "In <holder>, <city>." Then the number that the holder gave it.
   3. After the account: **How it left**, the provenance as the holder states it, with the holder's date. If the
      holder states none: "The holder states no provenance."
 - **Data:** `recordView` (`kept`, `facts`, `groups`); `figure()`.
@@ -544,7 +567,7 @@ No other page type has a part that a script fills. The subsections below say "Sc
   1. Heading, and one sentence that says what the walk is about.
   2. "The way": a list of the parts, each with its height. Each is a link to its part.
   3. The opening text.
-  4. The parts. Each has a heading; a line "<height> · <place> · <age>"; one picture; its text; "Look closer", with
+  4. The parts. Each has a heading; a line "<height> · <place> · <era>"; one picture; its text; "Look closer", with
      links to records; and a link to the next part.
   5. Who wrote it, and when.
   6. Sources and citing this page.
@@ -570,8 +593,8 @@ No other page type has a part that a script fills. The subsections below say "Sc
 
 - **Address:** the address of its record. **Family:** `quiet`.
 - **For:** a subject that the frames cover. The page carries `data-tone="quiet"`.
-- **The look:** no brick block at the top, no glass marks, no inscription band, no fanlight frame, no picture as
-  decoration, no movement. Plaster white or basalt, text, and plain rules.
+- **The look:** no brick block at the top, no glass marks, no craft of a land, no inscription band, no half-round
+  frame, no picture as decoration, no movement. Plaster white or basalt, text, and plain rules.
 - **Blocks, in order:**
   1. The standing line, if the subject has one place. No Climb and no Go down.
   2. Heading, in the museum's own words from the frame. Name line and years.
@@ -594,8 +617,15 @@ No other page type has a part that a script fills. The subsections below say "Sc
 - **Maps:** the note of section 2.26 stands under every map.
 - **Scripts:** none. **Title:** the heading. **Description:** the first sentence of block 3, never a figure alone.
 - **Card:** the text card, always.
-- **When it exists:** only after a second reader has read it (`content/reviews/<page>.json`). A frame of kind C also
-  waits until the founder has seen section 4 of the frames.
+- **The people of the north and the people of the south.** On the war of 1994 and on the union of 1990, the account of
+  the people of the north and the account of the people of the south both stand, each under its own label.
+- **The treaties.** The page on the borders gives the treaties of 1934 (Ta'if), 1992 (with Oman) and 2000 (Jeddah),
+  and the arbitration awards of 1998 and 1999 on the islands of the Red Sea.
+- **Aden since 2015** is told in the form of the frames, section 4: "In the south, forces that sought a separate south
+  held Aden from <year> to <year, or 'today'> (<UN document>)."
+- **When it exists:** only after a second reader has read it (`content/reviews/<page>.json`). The reader is an AI
+  model with no part in writing the page, and the page says so. A frame of kind C also waits until the founder has
+  seen section 4 of the frames.
 
 **The public sentence about names.** On the pages of frames 1, 4 and 15, and on "How we know", this stands after
 block 7, word for word:
@@ -615,7 +645,7 @@ keeps the ordinary look of its class, unless its own page tells of killing, ensl
 | 4 | Six rounds of war in Sa'da, 2004 to 2010 | C | quiet | `/place/<Sa'da>/` |
 | 5 | 2011 and the transition | A | quiet | `/place/<Sana'a>/` |
 | 6 | The war of 1994 | A | quiet | the height of Aden |
-| 7 | The union of 1990, and the two republics | A | quiet | the age of the two republics |
+| 7 | The union of 1990, and the two republics | A | quiet | the era of the two republics |
 | 8 | The end of the imamate, and the war to 1970 | A, F | quiet | the height of the highlands |
 | 9 | Aden and the protectorates, 1839 to 1967 | A | quiet | `/place/<Aden>/` |
 | 10 | The borders, and the islands of the Red Sea | B | quiet | the height of the islands |
@@ -653,9 +683,19 @@ titles in the museum's own voice.
 | An empty answer | "Nothing found for “<words>”. Try another spelling, or open the places from A to Z." |
 | The service away | "The index did not load. The list of places from A to Z holds every town and village." |
 
-- In the last two states, "the places from A to Z" and "The list of places from A to Z" are links to `/register/place/`.
+- In the last two states, "the places from A to Z" and "The list of places from A to Z" are links to
+  `/register/place/`.
 - **One letter only:** "Type two letters or more." **Like spellings:** a second list, "Similar spellings".
 - **Before the visitor types:** the element is empty and hidden.
+- **Spellings that count as one.** This list is the content of `schema/search.json`:
+  - Arabic with and without vowel marks; the forms of hamza and alif; ta marbuta and ha; alif maqsura and ya;
+  - a name with and without its article, in Arabic letters and as "al-", "el-" or joined;
+  - Latin letters with and without dots, macrons, ʿ and ʾ (ḏ, ḥ, ṣ, ṯ, ẓ, ś);
+  - the common English spellings of one name, such as "Sana'a", "Sanaa" and "Sanʿāʾ", or "Hadramawt", "Hadhramaut"
+    and "Hadramout".
+
+  The list grows from the names in the data. The thin slice proves it with a list of questions, each with the record
+  that must answer it.
 - **Title:** "Find a town or a village". **Description:** the hint. **Card:** the text card.
 
 ### 2.26 The map
@@ -669,7 +709,7 @@ titles in the museum's own voice.
   4. The note about borders.
   5. "The same places as a list": every height with its best-known places and the link to the rest.
   6. The next step: the profile.
-- **The note about borders,** under every map of the museum: "Borders are drawn as the treaties and the award named
+- **The note about borders,** under every map of the museum: "Borders are drawn as the treaties and the awards named
   on the page about the borders set them. The map shows no front line and says nothing about who holds a place."
 - **Data:** the `geo` of places and monuments, written by the build as a file; `areaView` for the list.
 - **Fields:** `geo`, `geop`, `area`, `elevation`. A place with a doubtful position is in the list and not on the map.
@@ -717,8 +757,8 @@ titles in the museum's own voice.
 - **For:** finding any record without a script.
 - **Blocks of `/register/`:** heading "Names, A to Z"; the classes, each with its number, places first; the next step:
   the profile.
-- **Blocks of `/register/<class>/`:** heading "<class>, A to Z"; the letters, each with its number; "Start with these",
-  the best known; the kinds, each with its number; the next step: `/register/`.
+- **Blocks of `/register/<class>/`:** heading "<class>, A to Z"; the letters, each with its number; "Start with
+  these", the best known; the kinds, each with its number; the next step: `/register/`.
 - **Data:** `azView`. **Fields:** `sort`, `imp`, `kind`.
 - **An empty class:** "The museum has no record of this kind yet." A link to `/register/` follows.
 - **Scripts:** none. **Title:** "Names, A to Z" or "<class>, A to Z".
@@ -726,12 +766,13 @@ titles in the museum's own voice.
 
 ### 2.29 A long list
 
-- **Address:** `/register/<class>/<letter>/`, `/register/<class>/kind/<kind>/` and `/<class>/<slug>/<connection>/`. Further
-  pages add `/2/`, `/3/`. **Family:** `list`.
+- **Address:** `/register/<class>/<letter>/`, `/register/<class>/kind/<kind>/`, `/<class>/<slug>/<connection>/`,
+  `/inscriptions/script/<script>/`, `/inscriptions/height/<height>/` and `/inscriptions/era/<era>/`. Further pages
+  add `/2/`, `/3/`. **Family:** `list`.
 - **For:** every row of a list that is longer than one page shows.
 - **Blocks, in order:** heading; "<n> records"; the letters, for a list by letter; the rows; the numbered pages; the
   next step: the page that the list belongs to.
-- **A row** gives the glass mark, the name, the Arabic name, the kind, the height, the years and one sentence.
+- **A row** gives the name, the Arabic name, the kind, the height, the years and one sentence.
 - **Data:** `listView`, `rowOf`, `thumb()`. **Fields:** `names`, `kind`, `within`, `area`, `start`, `end`, `desc`.
 - **A record below the floor** is a row without a link.
 - **Scripts:** none. **Title:** "<list>", and ", page <n>" from the second page on.
@@ -746,13 +787,15 @@ titles in the museum's own voice.
 | Address | Title | What it says |
 |---|---|---|
 | `/about/` | About The Terraces | the idea, north and south both in full, who made it, the typefaces |
-| `/about/method/` | How we know | sources, second readers, frames, the names not given, the graph |
+| `/about/method/` | How we know | who built the museum, sources, second readers, frames, the names not given, the graph |
 | `/about/sources/` | Sources and licences | every collection of data and its licence; texts; pictures |
 | `/about/data/` | Open data | the files, their form, their licence |
 | `/about/cite/` | Citing a page | the form of a citation; addresses do not change |
-| `/about/accessibility/` | Access for everyone | what was tested, what is known to fail, how to report |
+| `/about/accessibility/` | Access for everyone | what works, what is known to fail, how to report |
 | `/about/privacy/` | Your privacy | no cookies, no accounts, the theme kept on the device |
 
+- "How we know" is the page on how this museum was made. It begins: "AI agents built this museum under the direction
+  of the founder of islam.museum." It also says that the second reader of a page is an AI model.
 - "How we know" gives the public sentence of section 2.24 word for word. It writes no other sentence about names of
   armed groups. It also says that the museum gives no travel advice.
 - **Data:** `store.byClass.get('source')`; the licence of each source; `derived/graph-plan.json`; `repositoryUrl`.
@@ -767,6 +810,26 @@ titles in the museum's own voice.
 - **Data:** `store.areas`. **Fields:** `label`. **Scripts:** none.
 - **Title:** "No step here". `head` gets `index: false`. **Card:** the text card.
 
+### 2.32 Peoples
+
+- **Address:** `/peoples/`. **Family:** `peoples`.
+- **For:** the header word "Peoples": the communities and faiths of the land, each with a full strand.
+- **Blocks, in order:**
+  1. Heading "Peoples" and the sentence "The communities and faiths of this land, each under its own name."
+  2. The communities in the order of the alphabet, all with the same form and the same space: Baha'i, Hadrami, Ismaili
+     (Sulaymani and Tayyibi), Jewish, Mahri, the Muhamasheen, Shafi'i, Soqotri, Tihami, Zaydi, and the others that the
+     labels of the frames name. Each has the name that it uses for itself and one sentence.
+  3. "Peoples, height by height": under each height, the communities that live or lived there.
+  4. The next step: "All peoples and institutions, A to Z".
+- **Each leads to** `/group/<slug>/`, a page of its own, where the community's own account is the first of the accounts
+  (section 2.17).
+- **No community is a side in a war.** Zaydi and Shafi'i are schools of law with a history of their own.
+- **A community whose page no second reader has read** stands without a link, with "Its page is not written yet."
+- **Data:** `store.byClass` for `group`; `rowOf`; `name()`. **Fields:** `kind`, `names`, `desc`, `located_in`.
+- **Pictures:** none. One person does not stand for a people.
+- **Scripts:** none.
+- **Title:** "Peoples". **Description:** the sentence under the heading. **Card:** the text card.
+
 ## 3. Navigation
 
 ### 3.1 The header
@@ -775,19 +838,20 @@ titles in the museum's own voice.
 |---|---|---|
 | 1 | The Terraces (the museum's name) | `/` |
 | 2 | Heights | `/height/` |
-| 3 | Ages | `/age/` |
-| 4 | Inscriptions | `/inscriptions/` |
-| 5 | Builders | `/builders/` |
-| 6 | Trade | `/trade/` |
-| 7 | Find a town or a village (field), Find (button) | `/search/` |
-| 8 | Dark theme / Light theme (switch) | none |
+| 3 | Eras | `/era/` |
+| 4 | Peoples | `/peoples/` |
+| 5 | Inscriptions | `/inscriptions/` |
+| 6 | Builders | `/builders/` |
+| 7 | Trade | `/trade/` |
+| 8 | Find a town or a village (field), Find (button) | `/search/` |
 
-- **On a phone, upright:** three rows. The name and the switch; the five words; the field. The words may wrap to a
-  second line. There is no menu button, so nothing is hidden and no script is needed.
+- **On a phone, upright:** three rows. The name; the six words; the field. The words may wrap to a second line.
+  There is no menu button, so nothing is hidden and no script is needed.
 - **On a phone, on its side:** one row. The field becomes the link "Find" to `/search/`. The header scrolls away
   with the page.
-- The word of the current part has `aria-current`. On a place it is "Heights"; on a state, a person or a building
-  "Builders"; on a work "Inscriptions"; on a trade or a road "Trade"; on an event "Ages". Other pages mark none.
+- The word of the current part has `aria-current`. On a place it is "Heights"; on a people or a faith "Peoples"; on
+  a state, a person or a building "Builders"; on a work "Inscriptions"; on a trade or a road "Trade"; on an event
+  "Eras". Other pages mark none.
 - `/search/` has its own field, so the header's field is left out there. The same holds for the home page.
 
 ### 3.2 The footer
@@ -806,14 +870,14 @@ titles in the museum's own voice.
 | 10 | Walks | `/walks/` |
 | 11 | The stair | `/stair/` |
 
-Then a second list, "Other museums": islam.museum and every sister that is live. Then one line with the licences of
-the texts and the data.
+Then the theme switch (section 3.5). Then a second list, "Other museums": islam.museum and every sister that is
+live. Then one line with the licences of the texts and the data.
 
 ### 3.3 The standing line: where the visitor is
 
 The museum has no trail of links from the home page. It has the **standing line**, one line above the heading. It says
 where the thing stands on the land: the height, the metres, then the units from the widest to the smallest. Each name
-is a link. A page that has no place gives its age, or its class as a link to its list. A page about the museum has
+is a link. A page that has no place gives its era, or its class as a link to its list. A page about the museum has
 none. In the markup it is a `<nav>` with the label "Where this stands".
 
 ### 3.4 The move words
@@ -821,7 +885,7 @@ none. In the markup it is a `<nav>` with the label "Where this stands".
 | Word | Where | What it does |
 |---|---|---|
 | Climb | a height | opens the next height up |
-| Climb | a height in one age | opens the next height up, in the same age |
+| Climb | a height in one era | opens the next height up, in the same era |
 | Climb | a place, a building | opens the nearest place on the next height up |
 | Climb | a walk | goes to the next part, if it stands higher |
 | Go down | the same pages | the same, downwards |
@@ -832,28 +896,30 @@ none. In the markup it is a `<nav>` with the label "Where this stands".
 - **Which place is nearest.** The build measures with `distance` of `site/kit/views.ts`, among the places of the next
   height that have a page and a sure position. For a place with two heights below, the nearer place of the two wins.
 - **The link says where it leads:** "Climb to <place>, <n> m". Without a sure position, it leads to the height.
-- **No height above:** "This is the highest step." **No height below:** "No step lies below this one."
+- **No height above:** "This is the highest step of this way." It does not say that the step is the highest of the
+  country: an island has no step above it either. **No height below:** "No step lies below this one."
 
 **The next step** is the block that ends every page.
 
 | Page | What it offers, at most three links |
 |---|---|
-| a height, a place, a building | Climb, Go down, its age if it has one |
-| a height in one age | Climb, Go down, along the line |
-| an age | Further along the line, Back along the line |
-| an object, an inscription | the place it comes from, its age, the next of its list |
-| a person, a state, an event, a people | its place, its age, the next in time |
-| a road, a trade | its first place, its age, the next of its list |
+| a height, a place, a building | Climb, Go down, its era if it has one |
+| a height in one era | Climb, Go down, along the line |
+| an era | Further along the line, Back along the line |
+| an object, an inscription | the place it comes from, its era, the next of its list |
+| a person, a state, an event, a people | its place, its era, the next in time |
+| a road, a trade | its first place, its era, the next of its list |
 | a quiet page | the way out, alone |
 | a list or a page about the museum | the page it belongs to, or the profile |
 
-A record without a place and without an age takes `way` of `recordView`: the next name in its list.
+A record without a place and without an era takes `way` of `recordView`: the next name in its list.
 
 ### 3.5 The skip link, the theme switch, the language
 
 - **The skip link** is the first element of the page: "Go to the text". It leads to `#main`.
-- **The theme switch** says the theme that it gives: "Dark theme" or "Light theme". The script `theme.js` shows it.
-- **The language switch** will stand between the field and the theme switch. The museum is in English only now, so
+- **The theme switch** stands in the footer of every page. It says the theme that it gives: "Dark theme" or "Light
+  theme". The page follows the device until the visitor chooses. The script `theme.js` shows the switch.
+- **The language switch** will stand in the header, after the field. The museum is in English only now, so
   nothing stands there and no space is kept.
 
 ### 3.6 Sister museums
@@ -892,9 +958,9 @@ For a community, the heading and the first name of the name line are the ones th
 
 - **Before the Islamic era:** "BCE" and "CE" after the year. "about" stands before a year that is a convention.
 - **From 622 CE:** the CE date first, the Hijri year beside it through `hijri()`. The page says that it is computed.
-- **A regnal year, or a year of another era,** stands beside the CE date in the source's own words.
+- **A regnal year, or a year counted from another beginning,** stands beside the CE date in the source's own words.
 - **A doubt of the source** is printed with the date.
-- **No date depends on the day of the build.** The last age ends with "to the present".
+- **No date depends on the day of the build.** The last era ends with "to the present".
 
 ### 4.4 Slugs
 
@@ -902,7 +968,7 @@ For a community, the heading and the first name of the name line are the ones th
 - Marks above and below letters, ʿ and ʾ are dropped. The article stays: `al-<name>`.
 - Two records with one name: the district is added for a place, the holder and number for an object, the year of
   death for a person.
-- The slug of an age or a height has no year and no metres in it.
+- The slug of an era or a height has no year and no metres in it.
 - A slug never changes. If a record must move, the old address redirects.
 
 ## 5. Each screen
@@ -914,10 +980,10 @@ For a community, the heading and the first name of the name line are the ones th
 | Tablet | steps side by side; rows turn | one column, picture beside text | two columns of towns |
 | Laptop | profile across the page | terraces step in; margins free | terraces step in |
 | Large TV, 1920 × 1080, three metres | larger type; same width in letters | same | large Climb and Go down |
-| Projector, 1280 × 720, weak contrast | light theme; dark text; underlines | same | words beside every mark |
+| Projector, 1280 × 720, weak contrast | as a laptop, text one step larger; light theme; underlines | same | words beside every mark |
 
 - **The ploughed line** is one column on an upright phone, and rows that turn on every wider screen.
-- **The two columns of an age** stand one under the other on an upright phone: "The north", then "The south". The line
+- **The two columns of an era** stand one under the other on an upright phone: "The north", then "The south". The line
   "Both columns are told in full. Neither is the main one." stays. On wider screens they stand side by side.
 - **The accounts of a quiet page** always stand one under the other at full width. All have the same type and frame.
 - **No part of a page is fixed** over the text on any screen.
@@ -933,8 +999,8 @@ No number is typed. Each stands in an element with `data-claim`.
 | "<n> places" on a height | home, Heights, a height | `store.inArea`, the class `place` |
 | "<n> to <n> m" of a height | home, Heights, a height | lowest and highest `elevation` of its places |
 | "<n> m" of a place | place, lists, results | the fact `elevation`, with its source |
-| records of a height in an age | a height, an age | `areaView().chapters`, `chapterView().areas` |
-| "On the line: <n> of <n>" | an age | `store.chapters` |
+| records of a height in an era | a height, an era | `areaView().chapters`, `chapterView().areas` |
+| "On the line: <n> of <n>" | an era | `store.chapters` |
 | "<n> records from <n> sources" | home, About The Terraces | `store.byClass`, without `media` |
 | records of a class, letter or kind | Names, long lists | `azView`, `listView` |
 | inscriptions of a script | Inscriptions | the script of each `work` |
@@ -944,19 +1010,22 @@ No number is typed. Each stands in an element with `data-claim`.
 | "The graph holds <n> of <n> records" | The stair, How we know | `derived/graph-plan.json` |
 | "<n> found", "<n> places in view", "<n> ties" | results, map, stair | counted by the script |
 
-The number of heights and the number of ages are never written in a sentence. Each list shows them.
+The number of heights and the number of eras are never written in a sentence. Each list shows them.
 
 ## 7. What waits for the material
 
 | Open choice of the concept | Page types that it changes |
 |---|---|
 | The exact steps, their names, and which governorate belongs to which | 1, 2, 3, 4, 10, 26 |
-| The exact ages, above all for the local dynasties | 1, 4, 5, 6 |
+| The exact eras, above all for the local dynasties | 1, 4, 5, 6 |
 | Which trades get a page at the start | 9, 19 |
+| Which craft the escarpment, the desert rim and the coast of Aden carry | 3, 4, 10, 11 |
+| Which border lines there are, each with its source; until then the map draws none and shows its note | 26 |
+| Which scripts have inscriptions to show | 7, 13, 29 |
 | Pictures: the thin slice has no harvested picture | 1, 2, 3, 10 to 22; they are built without pictures first |
 | The founder's answers on section 4 of the frames | 24 (frames 1, 4 and 15), 6 |
 
-The thin slice needs page types 1 to 10, 13, 14, 15, 21, 23 and 25 to 31, because the header and the footer lead to
+The thin slice needs page types 1 to 10, 13, 14, 15, 21, 23 and 25 to 32, because the header and the footer lead to
 them. Its content is Zabid, the Tihama, the Rasulid sultans, one ruler and one work. The page on the Rasulid
 sultans and the schools of Zabid is under frame 16, so it has the order of section 2.24 and the ordinary look.
 
@@ -967,31 +1036,29 @@ sultans and the schools of Zabid is under frame 16, so it has the order of secti
 - The home page's line is "The history of Yemen, entered by height."
 - The lists from A to Z stand under `/register/`. The page of the graph is "The stair", at `/stair/`.
 - Stories are called walks. The address stays `/story/<slug>/`, and their list is `/walks/`.
-- The landing pages of three header words are `/inscriptions/`, `/builders/` and `/trade/`.
-- One height in one age has a page of its own, `/height/<slug>/<age>/`, so that every number on a height leads on.
+- The landing pages of four header words are `/peoples/`, `/inscriptions/`, `/builders/` and `/trade/`.
+- The lists of inscriptions by script, by height and by era have addresses under `/inscriptions/`.
+- One height in one era has a page of its own, `/height/<slug>/<era>/`, so that every number on a height leads on.
 - The results page has the heading "Find a town or a village". The hint says that the field finds more.
-- The way along the ages says "Further along the line" and "Back along the line".
+- The way along the eras says "Further along the line" and "Back along the line".
 - `climb` and `down` are set for each height in the data, because the highlands go down on two sides.
-- The glass marks: teal for places and buildings, amber for objects, blue for texts, red for people and states.
+- The glass marks, on highland pages only: teal for places and buildings, amber for objects, blue for texts, red for
+  people and states.
 - "Sources and licences" is one page, at `/about/sources/`. There is no `/about/licences/`.
 - Every framed page has the quiet page's order. The quiet look is only for painful history (section 2.24).
 - The ways out in section 2.24 are chosen here, because the frames do not name them.
 - The accounts of a quiet page stand one under the other, so that none is narrower than another.
-- In an age with two columns, the north stands first on a phone, because the list goes from north to south.
+- In an era with two columns, the north stands first on a phone, because the list goes from north to south.
 - A picture of human remains opens at its own address, so no script fills that part.
 
 **Contradictions between the inputs, and the side taken**
 
-- The concept says seven steps (section 2) and lists eight parts of the land (section 5, with Aden). This document
-  follows section 5 and never writes the number.
 - The concept's colours are red, amber, green and blue. `design.json` has teal and not green, because green is the
   link colour. This document follows `design.json`.
 - The frames name the front that became the government of the south in 1967. The naming test of the method
   (section 6) allows it, because the front became a state's government. Pages follow the frames.
 - The public sentence speaks of groups "that an official list holds". The sentence is kept word for word, as the
   brief says.
-- The frames use a word in the title of their row on 2011 that the method leaves to those who use it. The page title
-  is "2011 and the transition".
 - The frames put the official position of Yemen before those of the other states. The method puts all states in
   alphabetical order. The frames' order is followed, as the brief says.
 - For a community, the method and the frames put its own account first. The brief puts the agreed facts first on every
@@ -999,9 +1066,9 @@ sultans and the schools of Zabid is under frame 16, so it has the order of secti
 
 **Known gaps of the engine that these pages need closed**
 
-- Redirects from a class address to an own address (`standsFor`), for the ages and the heights.
+- Redirects from a class address to an own address (`standsFor`), for the eras and the heights.
 - `tensionView`, `schema/perspectives.json` and the check `reviewed`, for the quiet page.
-- Overlapping ages: a record states its age itself, because a year in two ages goes to the shorter one.
+- Overlapping eras: a record states its era itself, because a year in two eras goes to the shorter one.
 - `cardOf` gives a `contested` record a card with a picture.
 
 **Data that the engine does not have yet**
