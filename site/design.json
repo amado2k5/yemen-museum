@@ -14,13 +14,16 @@
     "Go down"
   ],
   "own": [
-    "/height/<zone>/",
-    "/age/<age>/"
+    "/height/<slug>/",
+    "/age/<slug>/"
   ],
   "standsFor": {
     "period": "/age/<slug>/",
-    "area": "/height/<zone>/"
+    "area": "/height/<slug>/"
   },
+  "lists": "/register/",
+  "graph": "/stair/",
+  "field": "Find a town or a village",
   "faces": {
     "reading": "Alegreya",
     "interface": "Alegreya Sans",
