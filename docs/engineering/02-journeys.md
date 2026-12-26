@@ -5,10 +5,10 @@ which page comes next, which control they use, and what they leave with. It foll
 (`01-concept.md`) and the editorial frames (`05-editorial-frames.md`). The pages themselves are described in
 `03-information-architecture.md`. Words in angle brackets, such as `<a village>`, are filled from the data.
 
-**The words used here.** The header words are **Heights**, **Ages**, **Inscriptions**, **Builders** and **Trade**,
-with the field **Find a town or a village**. The move words are **Climb** and **Go down**. The block that ends a page
-is called **The next step**. A story in this museum is a **walk**. The page that shows how two records are joined is
-**the stair**. The lists from A to Z stand under **Names**.
+**The words used here.** The header words are **Heights**, **Eras**, **Peoples**, **Inscriptions**, **Builders** and
+**Trade**, with the field **Find a town or a village**. The move words are **Climb** and **Go down**. The block that
+ends a page is called **The next step**. A story in this museum is a **walk**. The page that shows how two records
+are joined is **the stair**. The lists from A to Z stand under **Names**.
 
 ## 1. Where visitors arrive
 
@@ -21,7 +21,7 @@ The first screen gives three things, in this order:
 3. The profile: the heights from west to east, drawn as steps. Each step is one link with its name, its range of
    metres and "<n> places".
 
-On a phone the first steps of the profile show and the rest follow in the same list. The ploughed line of the ages
+On a phone the first steps of the profile show and the rest follow in the same list. The ploughed line of the eras
 stands under the profile.
 
 ### 1.2 A record page, reached from a search engine
@@ -29,12 +29,12 @@ stands under the profile.
 Most visitors land here. They have not seen the home page, so the record page explains itself. The first screen of
 `/place/zabid/` gives:
 
-1. The header with the museum's name and the five header words.
+1. The header with the museum's name and the six header words.
 2. The standing line: "The Tihama · <n> m · <governorate>". Each name is a link.
 3. The inscription band, only if a source gives the name in Musnad.
 4. The heading "Zabid", with the Arabic name under it.
 5. One sentence that says what the thing is.
-6. The start of what is known of it, age by age.
+6. The start of what is known of it, era by era.
 
 A visitor who reads no more than this knows where the place lies, how high it stands and what it was.
 
@@ -42,7 +42,7 @@ A visitor who reads no more than this knows where the place lies, how high it st
 
 - **In the chat,** the link shows a title, one sentence and a card. A record with an open picture shows that
   picture. A record under a frame, or with a caution flag, shows the museum's own text card and no picture.
-- **On the page,** the first screen is the one of section 1.2. A shared link to a part of a page (`#age-by-age`)
+- **On the page,** the first screen is the one of section 1.2. A shared link to a part of a page (`#era-by-era`)
   opens at that part, and the skip link still leads to the top of the content.
 - **An old or wrong address** opens the 404 page. It says "No step here" and gives the field, the profile as a list
   and the link "Names, A to Z".
@@ -51,8 +51,8 @@ A visitor who reads no more than this knows where the place lies, how high it st
 
 ### 2.1 A child of about ten
 
-**Who.** A child who has heard that people in Yemen built tall houses of mud, and wants to see them.
-**Arrives at** the home page.
+**Who.** A child who has heard that people in Yemen built tall houses of mud, and wants to see them. **Arrives at**
+the home page.
 
 1. `/` The child sees the steps and presses the one named **the valley and coast of Hadramawt**.
 2. `/height/<slug>/` One picture and one sentence open the page. The child reads the block "Houses and crops".
@@ -72,12 +72,12 @@ A visitor who reads no more than this knows where the place lies, how high it st
 
 ### 2.2 A school student with homework
 
-**Who.** A student who must write one page on the Rasulid sultans and name the sources.
-**Arrives at** `/state/<the Rasulids>/` from a search engine.
+**Who.** A student who must write one page on the Rasulid sultans and name the sources. **Arrives at** `/state/<the
+Rasulids>/` from a search engine.
 
 1. `/state/<slug>/` The student reads the opening sentence, the years and the seat of the state.
-2. The student presses the age in the standing line.
-3. `/age/<Ayyubids and Rasulids>/` The student reads who ruled which heights.
+2. The student presses the era in the standing line.
+3. `/era/<Ayyubids and Rasulids>/` The student reads who ruled which heights.
 4. The student presses **Zabid** in the block "Who ruled where".
 5. `/place/zabid/` The student opens the group of buildings and reads one of them.
 6. The student presses the small number behind a sentence. The page moves to that row in "Sources".
@@ -98,11 +98,11 @@ A visitor who reads no more than this knows where the place lies, how high it st
 
 1. `/` The teacher presses **Trade** in the header.
 2. `/trade/` The teacher chooses the walk listed under the trade that the lesson is about.
-3. `/story/<slug>/` The walk opens. Each part stands at one height and names its place and its age.
+3. `/story/<slug>/` The walk opens. Each part stands at one height and names its place and its era.
 4. The teacher reads a part with the class and presses **Climb to <next part>** or **Go down to <next part>**.
 5. The teacher presses the place named in a part, to show its page.
 6. The teacher uses the browser's own Back control and is at the same part again.
-7. At the end the teacher presses **Ages** and shows on the ploughed line where the walk belongs.
+7. At the end the teacher presses **Eras** and shows on the ploughed line where the walk belongs.
 
 **Leaves with** a lesson that follows the land, and an address that the class can open at home.
 
@@ -114,11 +114,11 @@ A visitor who reads no more than this knows where the place lies, how high it st
 
 ### 2.4 A scholar
 
-**Who.** An epigrapher who wants one inscription, its reading, its edition and its holder.
-**Arrives at** `/inscriptions/` from a colleague's link.
+**Who.** An epigrapher who wants one inscription, its reading, its edition and its holder. **Arrives at**
+`/inscriptions/` from a colleague's link.
 
-1. `/inscriptions/` The scholar chooses a script, then a height.
-2. The scholar presses a title in the list.
+1. `/inscriptions/` The scholar chooses a script under "By script".
+2. `/inscriptions/script/<script>/` The list stands height by height. The scholar chooses a height, and then a title.
 3. `/work/<slug>/` The inscription band gives the Musnad text as text, with its reading in Latin letters under it.
 4. The scholar selects the text and copies it. It is text, not a picture.
 5. The scholar reads the edition, the number, the holder and the licence in "At a glance".
@@ -137,8 +137,7 @@ A visitor who reads no more than this knows where the place lies, how high it st
 ### 2.5 A traveller
 
 **Who.** A person who hopes to go one day, or who is there now with a weak signal. Few can travel there now, so the
-museum gives no travel advice.
-**Arrives at** `/place/<slug>/` from a search engine, on a phone.
+museum gives no travel advice. **Arrives at** `/place/<slug>/` from a search engine, on a phone.
 
 1. `/place/<slug>/` The traveller reads the height in metres and the opening sentence.
 2. The traveller reads the houses, the mosque and the market, each a link in the groups of the page.
@@ -163,7 +162,7 @@ museum gives no travel advice.
 
 1. `/` The person types the name of the family's town in **Find a town or a village** and presses "Find".
 2. `/search/` The list of results shows the town with its height and its governorate. The person presses it.
-3. `/place/<slug>/` The person reads the town age by age.
+3. `/place/<slug>/` The person reads the town era by era.
 4. The person presses **Trade** in the header.
 5. `/trade/` The person presses the page of the families who travelled the sea roads.
 6. `/topic/<slug>/` The page tells where families went from this land, with the sources of each statement.
@@ -179,18 +178,20 @@ museum gives no travel advice.
 
 ### 2.7 A member of a community who looks for their own people's strand
 
-**Who.** A person of the Muhamasheen who wants to know how the museum speaks of them.
-**Arrives at** the home page on a phone.
+**Who.** A person of the Muhamasheen who wants to know how the museum speaks of them. **Arrives at** the home page
+on a phone.
 
-1. `/` The person types "Muhamasheen" in the field and presses "Find". The hint says that it also finds peoples.
-2. `/search/` The person presses the result.
+1. `/` The person presses **Peoples** in the header.
+2. `/peoples/` The communities and faiths stand in the order of the alphabet, each with the same space. The person
+   presses "The Muhamasheen".
 3. `/group/<slug>/` The heading is the name that the community uses.
 4. The person reads what the sources agree on, each statement with its number.
 5. The person reads the community's own account. It is the first of the accounts and carries its label.
 6. The person reads the academic account, and under each account its sources.
 7. The person presses a place where the community lives, and reads that place's page.
 
-The Jews of Yemen, the Ismailis, the Baha'is and the peoples of Mahra and Socotra have the same journey.
+The Zaydis, the Shafi'is, the Ismailis, the Jews of Yemen, the Baha'is and the peoples of Hadramawt, Mahra, Socotra
+and the Tihama have the same journey.
 
 **Leaves with** their own people's history under their own name, with a label that says who is speaking.
 
@@ -202,8 +203,8 @@ The Jews of Yemen, the Ismailis, the Baha'is and the peoples of Mahra and Socotr
 
 ### 2.8 A person who looks for their own town or village
 
-**Who.** A person who wants to see whether the museum knows `<a village>`.
-**Arrives at** the home page, or at any page, since the field stands in the header.
+**Who.** A person who wants to see whether the museum knows `<a village>`. **Arrives at** the home page, or at any
+page, since the field stands in the header.
 
 1. The person types the name in **Find a town or a village**, in Latin or in Arabic letters, and presses "Find".
 2. `/search/` The person sees every place with that name, each with its height and its district.
@@ -236,7 +237,7 @@ The Jews of Yemen, the Ismailis, the Baha'is and the peoples of Mahra and Socotr
 ### 3.2 On a slow phone connection, with late pictures
 
 - **Stays:** the text of the page comes first and can be read at once. The space of each picture is kept, with its
-  fanlight frame, so no line moves when the picture comes.
+  half-round frame, so no line moves when the picture comes.
 - Each picture has its caption and its credit as text before the file arrives.
 - Only the first picture of a page is asked for early. The others wait until the visitor comes near them.
 - **Absent:** nothing. If a picture never comes, its alt text stands in the frame.
@@ -250,8 +251,10 @@ The Jews of Yemen, the Ismailis, the Baha'is and the peoples of Mahra and Socotr
 
 ### 3.4 On a classroom projector
 
-- **Stays:** the light theme with dark text, the zigzag rules, the numbers of the sources.
-- The four window-glass marks always stand beside a word, so a washed-out colour loses nothing.
+- **Stays:** the light theme with dark text, the rules between the terraces, the numbers of the sources. The layout
+  is that of a laptop, with the running text one step larger.
+- On the pages of the highland towns the four window-glass marks always stand beside a word, so a washed-out colour
+  loses nothing.
 - Links are underlined in running text. A class can see what is a link when the green is weak.
 - **Absent:** there is no separate show mode. A walk is read part by part on its own page.
 
@@ -267,9 +270,9 @@ The Jews of Yemen, the Ismailis, the Baha'is and the peoples of Mahra and Socotr
 - **Stays:** everything. The profile is one list, read from west to east. The ploughed line is one list, read in the
   order of time. The turns are drawing only and are not read.
 - A name in another script is marked with its language, and its reading in Latin letters follows it.
-- The two columns of an age are two sections with the headings "The north" and "The south".
+- The two columns of an era are two sections with the headings "The north" and "The south".
 - When the results of the field arrive, a status line says how many there are.
-- **Absent:** the zigzag rules, the fanlight frames and the steps of the layout are not announced.
+- **Absent:** the rules and crafts of the lands, the half-round frames and the steps of the layout are not announced.
 
 ### 3.7 With the keyboard only
 
@@ -290,12 +293,12 @@ The Jews of Yemen, the Ismailis, the Baha'is and the peoples of Mahra and Socotr
 A quiet page is never a surprise. No move by Climb or Go down, no picture and no line on the home page leads there.
 There are three ways in, and each is a plain link that names the subject:
 
-1. From an age page, in the list of events.
+1. From an era page, in the list of events.
 2. From the page of a place, by one line: "What happened here has a page of its own: <title>."
 3. From the results of the field, or from the names from A to Z.
 
-Example: a visitor stands on `/place/<Sana'a>/` and reads its towers and its mosque. In "Age by age", under the last
-age, one line leads to the page on the old city since 2015. The visitor chooses whether to press it.
+Example: a visitor stands on `/place/<Sana'a>/` and reads its towers and its mosque. In "Era by era", under the last
+era, one line leads to the page on the old city since 2015. The visitor chooses whether to press it.
 
 ### 4.2 What the visitor sees, in order
 
@@ -340,7 +343,7 @@ A shared subject has one home museum. The registry of the museum family says whi
 
 ### 5.1 Out: to the home of a subject
 
-1. A visitor reads `/age/<Tahirids, the first Ottoman rule, the Kathiri sultans>/`.
+1. A visitor reads `/era/<Tahirids, the first Ottoman rule, the Kathiri sultans>/`.
 2. The visitor presses "Ottoman Empire".
 3. `/state/ottoman-empire/` This museum has a short record: the name, the years and one paragraph on what the empire
    did on this land.
@@ -363,8 +366,9 @@ A shared subject has one home museum. The registry of the museum family says whi
 - **No cookie banner,** because the museum sets no cookies. The choice of the theme stays on the device.
 - **No tracking.** The museum's own pages hold no tracker and no advertising.
 - **No AI at run time.** Every text was written before the visit, names who wrote it and names its sources.
+  "How we know" says that AI agents built the museum under the direction of the founder of islam.museum.
 - **No guess.** A missing height, date or picture is said to be missing.
-- **No dead end.** Every page ends with "The next step": Climb, Go down, or the age. A quiet page ends with its way
+- **No dead end.** Every page ends with "The next step": Climb, Go down, or the era. A quiet page ends with its way
   out. An empty list, an empty answer and the 404 page each give a link that leads on.
 
 ## 7. Choices made in this document

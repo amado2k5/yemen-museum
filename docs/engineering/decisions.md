@@ -9,8 +9,8 @@ All decisions below are of 26 December 2026.
 ## D1 · The idea: The Terraces
 
 **Decided.** A land of steps: terraces on the mountain, storeys in the tower house. Blocks step in from the one
-above; plaster lines close them. The header says Heights, Ages, Inscriptions, Builders, Trade. The move words are
-Climb, Go down.
+above, and a line closes each. Each land carries the building craft of its own land, on its own pages only. The
+header says Heights, Eras, Peoples, Inscriptions, Builders, Trade. The move words are Climb, Go down.
 
 **Why.** Yemen rises from a hot coast to terraced mountains and falls to the desert, and each height has its own
 crops, houses and history. The museum is entered by height. Egypt's museum is entered through a timeline and a room,
@@ -21,7 +21,7 @@ first.
 
 ## D2 · One page for each thing
 
-**Decided.** The classes that stand at this museum's own addresses: `period` at `/age/<slug>/`; `area` at
+**Decided.** The classes that stand at this museum's own addresses: `period` at `/era/<slug>/`; `area` at
 `/height/<slug>/`. The class address answers with a permanent redirect. Every other class keeps `/<class>/<slug>/`.
 
 **Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
@@ -33,8 +33,10 @@ writes the redirects the other way.
 ## D3 · Words and addresses that are this museum's own
 
 **Decided.** Lists by name stand under `/register/`, the page that ties two records is `/stair/`, and the field in
-the header says "Find a town or a village". After the comparison the lists moved from `/names/` to `/register/`,
-because two sisters chose `/names/`. The page that ties two records is `/stair/`.
+the header says "Find a town or a village". The caption that says where a thing is kept: "In <holder>, <city>".
+After the comparison the lists moved from `/names/` to `/register/`, because two sisters chose `/names/`. The page
+that ties two records is `/stair/`. After the review the ages became "Eras" at `/era/<slug>/`, because Pakistan has
+"Ages" and `/age/`.
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
 two museums share makes them one site.
@@ -78,9 +80,9 @@ visitors on slow devices.
 
 ## D7 · The quiet page
 
-**Decided.** No brick header: the heading stands on the reading ground. No glass colours, no half-round picture, no
-Musnad band. The accounts are terraces without stepping, of equal type. What the sources agree on comes first, then
-the accounts in the order of the frames.
+**Decided.** No brick header: the heading stands on the reading ground. No glass colours, no craft of a land, no
+half-round picture, no Musnad band. The accounts are terraces without stepping, of equal type. What the sources
+agree on comes first, then the accounts in the order of the frames.
 
 **Why.** Painful history is not a place for the museum's ornament. The order with the agreed facts first is the
 editorial method's (section 4).
@@ -118,3 +120,16 @@ is never a preview card.
 **Why.** The founder's rule for all museums.
 
 **To reverse.** Not to be reversed without the founder.
+
+## D11 · What the review of 26 December 2026 changed
+
+**Decided.** The header has a door "Peoples" for the communities and faiths of the land. Each land carries the
+building craft of its own land: the zigzag brick and the coloured glass stand on the pages of the highlands only,
+and the home page carries no craft. The focus ring on the brick block has the colour of plaster, because blue had
+less than 3 to 1 there. The top of a way is "the highest step of this way".
+
+**Why.** Two readers with no stake read the eight designs, and the lead ruled on each finding. The changes that
+touch what two museums shared are in `09-eight-designs-compared.md` in the engine.
+
+**To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
+comparison to pass again.
