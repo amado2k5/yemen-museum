@@ -12,8 +12,8 @@ name the documents once they are in the manifests.
 
 **The commission names Yemen since 2014 as the history that is hardest to tell under the hard block.** One of the
 two seats of authority in the country is an organisation on islam.museum's list, and the founder's ban on it is
-complete: no material about it, supporting it or from it. Section 4 gives the exact forms of the sentences, for the
-founder to see before phase B writes any page on those years.
+complete: no material about it, supporting it or from it. Section 4 gives the exact forms of the sentences. The
+founder saw them on 26 December 2026 and decided as section 4 says.
 
 ## 1. The labels of this museum
 
@@ -76,7 +76,7 @@ a UN body reports that they did or said, is told under that UN body's label.
 - A source whose title or address names a listed organisation is not cited. Many news reports and some academic
   titles fail this test. The writer takes the fact from a UN document, or leaves it out.
 
-## 4. Sentences that the founder sees before phase B writes
+## 4. The sentences that phase B writes, as the founder decided them
 
 These are the forms of every sentence that phase B may write about the parties to the war. The figures and their
 sources are filled in from cited UN documents.
@@ -103,14 +103,15 @@ sources are filled in from cited UN documents.
 11. "A truce that the United Nations arranged began on 2 April 2022. <What followed, from a UN document.>"
 12. "From November 2023 the authorities in Sana'a attacked ships in the Red Sea. The United States, the United
     Kingdom and Israel struck targets in Yemen (<documents>)."
-13. "This museum does not name armed groups of the modern period that an official list holds. It tells what was
-    done, where, when and to whom."
+13. "This museum names an armed group of the modern period only if it became a government, an army or a
+    legal party, or signed a published agreement with a state, and no official list of terrorist organisations
+    holds it. For every other group it tells what was done, where, when and to whom."
 
-Questions for the founder, asked once:
+**Decided by the founder on 26 December 2026:**
 
-- Are "an armed movement from the northern highlands" and "the authorities in Sana'a" the words you want?
-- Sentence 12 concerns the authorities in Sana'a and nothing in Yemen's older history. Should the museum tell it, or
-  end its account of the war with the truce of 2022?
+- "An armed movement from the northern highlands" and "the authorities in Sana'a" are the museum's words.
+- Sentence 12 is told, as one neutral sentence with UN sources. The account of the war does not end with the
+  truce of 2022.
 
 ## 5. Tension cards
 
@@ -147,7 +148,7 @@ One finished page for each kind, each read by a second reader before it is merge
 |---|---|
 | A | The airlift of the Jews of Yemen, 1949 and 1950 |
 | B | The border treaty of 2000 |
-| C | The old city of Sana'a since 2015, after the founder has seen the sentences of section 4 |
+| C | The old city of Sana'a since 2015, in the sentences of section 4 |
 | D | The Muhamasheen |
 | E | The Queen of Saba |
 | F | The Rasulid sultans and the schools of Zabid, which the thin slice needs |
