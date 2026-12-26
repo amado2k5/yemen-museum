@@ -26,12 +26,12 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#F8EDE4` | `#1C191F` |
+| `ground` | `#F7E8E0` | `#1C191F` |
 | `ground2` | `#F2DFD3` | `#33201A` |
 | `ink` | `#2B1E16` | `#F1E9DC` |
 | `ink2` | `#5E4C40` | `#C2B5A4` |
 | `rule` | `#8A7767` | `#8C7868` |
-| `link` | `#2B6731` | `#A9D27C` |
+| `link` | `#32671F` | `#A9D27C` |
 | `visited` | `#5A5520` | `#CFC98A` |
 | `accent` | `#7B4B33` | `#94593D` |
 | `onAccent` | `#FFFFFF` | `#FFFFFF` |
@@ -40,7 +40,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `glassBlue` | `#1F5FAE` | `#82B5F2` |
 | `glassRed` | `#B3261E` | `#F28B81` |
 | `glassTeal` | `#17705E` | `#66C9B4` |
-| `focus_on_accent` | `#F8EDE4` | `#F1E9DC` |
+| `focus_on_accent` | `#F7E8E0` | `#F1E9DC` |
 
 ### 1.1 Contrast
 
@@ -50,20 +50,20 @@ in a style sheet that no surface lists.
 
 | Theme | Surface | Colour | Value | On | Ratio | Needs |
 |---|---|---|---|---|---|---|
-| light | ground | ink | `#2B1E16` | `#F8EDE4` | 14.02 | 4.5 |
-| light | ground | ink2 | `#5E4C40` | `#F8EDE4` | 7.05 | 4.5 |
-| light | ground | link | `#2B6731` | `#F8EDE4` | 5.90 | 4.5 |
-| light | ground | visited | `#5A5520` | `#F8EDE4` | 6.62 | 4.5 |
-| light | ground | glassAmber | `#855408` | `#F8EDE4` | 5.58 | 4.5 |
-| light | ground | glassBlue | `#1F5FAE` | `#F8EDE4` | 5.51 | 4.5 |
-| light | ground | glassRed | `#B3261E` | `#F8EDE4` | 5.67 | 4.5 |
-| light | ground | glassTeal | `#17705E` | `#F8EDE4` | 5.18 | 4.5 |
-| light | ground | rule | `#8A7767` | `#F8EDE4` | 3.71 | 3 |
-| light | ground | focus | `#1F5FAE` | `#F8EDE4` | 5.51 | 3 |
-| light | ground | accent | `#7B4B33` | `#F8EDE4` | 6.29 | 3 |
+| light | ground | ink | `#2B1E16` | `#F7E8E0` | 13.52 | 4.5 |
+| light | ground | ink2 | `#5E4C40` | `#F7E8E0` | 6.80 | 4.5 |
+| light | ground | link | `#32671F` | `#F7E8E0` | 5.68 | 4.5 |
+| light | ground | visited | `#5A5520` | `#F7E8E0` | 6.38 | 4.5 |
+| light | ground | glassAmber | `#855408` | `#F7E8E0` | 5.38 | 4.5 |
+| light | ground | glassBlue | `#1F5FAE` | `#F7E8E0` | 5.32 | 4.5 |
+| light | ground | glassRed | `#B3261E` | `#F7E8E0` | 5.47 | 4.5 |
+| light | ground | glassTeal | `#17705E` | `#F7E8E0` | 5.00 | 4.5 |
+| light | ground | rule | `#8A7767` | `#F7E8E0` | 3.58 | 3 |
+| light | ground | focus | `#1F5FAE` | `#F7E8E0` | 5.32 | 3 |
+| light | ground | accent | `#7B4B33` | `#F7E8E0` | 6.07 | 3 |
 | light | ground2 | ink | `#2B1E16` | `#F2DFD3` | 12.52 | 4.5 |
 | light | ground2 | ink2 | `#5E4C40` | `#F2DFD3` | 6.30 | 4.5 |
-| light | ground2 | link | `#2B6731` | `#F2DFD3` | 5.27 | 4.5 |
+| light | ground2 | link | `#32671F` | `#F2DFD3` | 5.26 | 4.5 |
 | light | ground2 | visited | `#5A5520` | `#F2DFD3` | 5.91 | 4.5 |
 | light | ground2 | glassAmber | `#855408` | `#F2DFD3` | 4.98 | 4.5 |
 | light | ground2 | glassBlue | `#1F5FAE` | `#F2DFD3` | 4.92 | 4.5 |
@@ -71,7 +71,7 @@ in a style sheet that no surface lists.
 | light | ground2 | glassTeal | `#17705E` | `#F2DFD3` | 4.63 | 4.5 |
 | light | ground2 | focus | `#1F5FAE` | `#F2DFD3` | 4.92 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#7B4B33` | 7.25 | 4.5 |
-| light | accent | focus | `#F8EDE4` | `#7B4B33` | 6.29 | 3 |
+| light | accent | focus | `#F7E8E0` | `#7B4B33` | 6.07 | 3 |
 | dark | ground | ink | `#F1E9DC` | `#1C191F` | 14.43 | 4.5 |
 | dark | ground | ink2 | `#C2B5A4` | `#1C191F` | 8.64 | 4.5 |
 | dark | ground | link | `#A9D27C` | `#1C191F` | 10.09 | 4.5 |
