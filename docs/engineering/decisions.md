@@ -93,14 +93,15 @@ editorial method's (section 4).
 
 **Decided.** For the war since 2014 the museum says "an armed movement from the northern highlands", "the
 authorities in Sana'a", "the internationally recognised government", "a coalition of states led by Saudi Arabia" and
-"forces that seek a separate south". The movement is never named and no statement of its own is cited. These
-sentences go to the founder once before any such page is written. The front that became the government of the south
-in 1967 is named.
+"forces that seek a separate south". The movement is never named and no statement of its own is cited. The founder
+saw the sentences on 26 December 2026 and kept these words; the attacks on ships in the Red Sea from November 2023
+are told in one neutral sentence with UN sources. The front that became the government of the south in 1967 is
+named.
 
-**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
-put to the founder stays out until he answers.
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). The founder decided the
+open names on 26 December 2026; `05-editorial-frames.md` records each one.
 
-**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+**To reverse.** A decision of the founder; then one line in `05-editorial-frames.md`.
 
 ## D9 · Plain words in titles
 
