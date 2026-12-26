@@ -26,7 +26,7 @@ right, "as the ox ploughs".
 | Visitor | First minute |
 |---|---|
 | Someone looking for their own town or village | Types its name. Its page opens with its height in metres, its step, and what is known of it age by age. |
-| A child | The profile: seven steps, one picture and one sentence on each. |
+| A child | The profile: its steps, one picture and one sentence on each. |
 | A student or a teacher | An age on the ploughed line: who ruled which heights, with sources numbered for citing. |
 | A scholar | An inscription with its Musnad text as text, its reading, its edition, its holder and its licence. |
 | A traveller in mind, since few can travel there now | A town: its houses, its mosque, its market, described and, where an open picture exists, shown. |
@@ -104,7 +104,7 @@ each appear only on the pages that concern them. A page never carries a script a
   half-round fanlight: its frame has a round top. Controls have a small round top as well.
 - **Colour.** Fired brick and white plaster. Page headers are blocks of brick brown with white line work; the reading
   ground is plaster white in the light theme and dark basalt in the dark theme. Links are the green of the terraces.
-  The four colours of a window of coloured glass (red, amber, green, blue) are small marks for four kinds of record,
+  The four colours of a window of coloured glass (red, amber, sea green, blue) are small marks for four kinds of record,
   and are used for nothing else.
 - **Type.** One calm reading face that holds the letters of Arabic and Old South Arabian names in Latin letters (ḏ,
   ḥ, ṣ, ṯ, ẓ, ʿ, ʾ, ś). One plain face for the interface. Musnad for the inscription band. The measured choice is in

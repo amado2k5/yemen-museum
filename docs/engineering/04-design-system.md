@@ -154,6 +154,13 @@ museum are in `schema/search.json`.
 - Layout: terraces. Text column 44 rem at most. Margin: none; each section is a terrace, closed by a white zigzag
   rule.
 
+### 3.1 Addresses and words that are this museum's own
+
+- The museum's own structures: `/height/<slug>/`, `/age/<slug>/`.
+- A class whose page stands at an own address: `period` at `/age/<slug>/`; `area` at `/height/<slug>/`. The class address redirects to it (engine decision E16).
+- Lists by name stand under `/register/`, and the page that ties two records is `/stair/`.
+- The header: Heights, Ages, Inscriptions, Builders, Trade. The field in it says "Find a town or a village". The move words: Climb, Go down.
+
 ## 4. Motion
 
 | Move | Time | Curve | What moves |
