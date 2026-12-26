@@ -160,6 +160,8 @@ export function recordPage(ctx: Ctx, r: R): void {
     r.cls === 'source' ? { text: t('source.all'), href: '/register/source/' } : undefined,
   ];
 
+  // A page under a frame has the blocks of its own order alone (section 2.24): no table, no list of ties, no stair.
+  const framed = Boolean(v.frame && v.quiet);
   const body = h`${v.home ? h`<aside class="terrace m-notice"><h2>${t('rec.home', v.home.name)}</h2><p>${t('rec.home.text', v.home.name, country().name)}${v.home.url ? h` <a href="${v.home.url}" rel="external">${t('rec.home.link', v.home.name)}</a>.` : ''}</p></aside>` : ''}
 ${r.cls === 'place' ? terrace('eras', t('place.eras'), eraByEra(store, v)) : ''}
 ${r.cls === 'state' ? terrace('held', t('state.heights'), heightsHeld(store, r)) : ''}
@@ -170,14 +172,14 @@ ${v.frame && v.quiet ? h`<section class="terrace m-account" aria-labelledby="h-a
 ${r.cls === 'object' ? terrace('left', t('object.left'), provenance ? h`<p>${provenance}</p>` : credit ? h`<p>${t('object.left.credit')}</p><p>${credit}</p>` : h`<p>${t('object.left.none')}</p>`) : ''}
 ${r.cls === 'state' ? terrace('rulers', t('state.rulers'), rulers(store, r)) : ''}
 ${r.cls === 'holder' ? h`${terrace('holds', t('holder.holds'), holdings(store, r))}${terrace('says', t('holder.says'), h`<p>${t('holder.says.none')}</p>`)}` : ''}
-${terrace('facts', t('rec.atAGlance'), h`${facts(glance, r.cls === 'place' && v.position && mapList(store).some((x) => x.list.includes(r)) ? `/map/#${r.slug}` : '')}${r.cls === 'place' && metresOf(r) === undefined ? h`<p>${t('place.noHeight')}</p>` : ''}${v.remarks.map((x) => h`<p class="m-derived">${x}</p>`)}${r.page ? h`<p><a href="${r.page}" rel="external">${r.cls === 'source' ? t('source.open') : t('rec.website')}</a></p>` : ''}`)}
+${framed ? '' : h`${terrace('facts', t('rec.atAGlance'), h`${facts(glance, r.cls === 'place' && v.position && mapList(store).some((x) => x.list.includes(r)) ? `/map/#${r.slug}` : '')}${r.cls === 'place' && metresOf(r) === undefined ? h`<p>${t('place.noHeight')}</p>` : ''}${v.remarks.map((x) => h`<p class="m-derived">${x}</p>`)}${r.page ? h`<p><a href="${r.page}" rel="external">${r.cls === 'source' ? t('source.open') : t('rec.website')}</a></p>` : ''}`)}
 ${terrace('names', t('rec.names'), names(v))}
 ${r.cls === 'source' ? terrace('taken', t('source.taken'), taken(store, r)) : ''}
 ${v.stops.length ? terrace('stops', t('rec.stops'), h`<ol>${v.stops.map((s) => h`<li>${s.rec ? linked(store, s.rec) : s.text}${cites(s.note)}</li>`)}</ol>`) : ''}
 ${r.cls === 'holder' ? '' : terrace('conn', r.cls === 'person' ? t('person.joined') : t('rec.connections'), joined(ctx, v))}
 ${v.near.length ? terrace('near', t('rec.near'), h`<ul class="rows">${v.near.map((x) => h`<li>${linked(store, x.rec)} <span class="meta">${t('rec.near.km', x.km < 10 ? x.km.toFixed(1) : String(Math.round(x.km)))}</span></li>`)}</ul>`) : ''}
 ${v.pictures.more.length ? h`<section class="terrace">${v.pictures.more.map((id) => figure(store, id, { of: r }))}</section>` : ''}
-${v.books.length ? terrace('library', t('rec.library'), h`<p class="hint">${t('rec.library.note')}</p><ul>${v.books.map((b) => h`<li><a href="${b.book.url}">${b.book.label}</a> ${b.by} <a href="${b.href}" rel="external">${b.where}</a></li>`)}</ul>`) : ''}
+${v.books.length ? terrace('library', t('rec.library'), h`<p class="hint">${t('rec.library.note')}</p><ul>${v.books.map((b) => h`<li><a href="${b.book.url}">${b.book.label}</a> ${b.by} <a href="${b.href}" rel="external">${b.where}</a></li>`)}</ul>`) : ''}`}
 ${v.ids.length ? terrace('ids', t('rec.ids'), h`<ul>${v.ids.map((x) => h`<li>${x.label}: <a href="${x.href}" rel="external">${x.lang ? name(x.text, x.lang) : x.text}</a></li>`)}</ul>`) : ''}
 ${v.credits.length ? h`<section class="terrace">${v.credits.map((c) => h`<p class="m-credit">${c.text}${c.source ? h` <a href="${c.source.url}">${c.source.label}</a>` : ''}</p>`)}</section>` : ''}
 ${sourcesTerrace(sources, v.citeName, r.url)}

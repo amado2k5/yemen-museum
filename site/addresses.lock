@@ -48,6 +48,7 @@
 /register/place/z/
 /register/route/
 /register/source/
+/register/source/a/
 /register/source/kind/article/
 /register/source/kind/book/
 /register/source/kind/dataset/
@@ -62,6 +63,7 @@
 /register/state/
 /register/state/r/
 /register/topic/
+/register/topic/r/
 /register/work/
 /register/work/p/
 /search/

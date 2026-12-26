@@ -80,6 +80,19 @@
     ["author", "Yasuyuki Kuriyama"],
     ["year", 1999]
    ]
+  },
+  {
+   "id": "source/seifeddin-waqf-zabid-2016",
+   "kind": "article",
+   "label": "Abdelhakim Seifeddin, “Scholarly Endowments (Waqf) for Rasulid Women in Zabid” (2016)",
+   "desc": "An article in Arabic in Ostour for Historical Studies, volume 2, number 4, pages 57 to 73; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://doi.org/10.12816/0029944",
+   "publisher": "Arab Center for Research and Policy Studies",
+   "facts": [
+    ["author", "Abdelhakim Seifeddin"],
+    ["year", 2016]
+   ]
   }
  ]
 }

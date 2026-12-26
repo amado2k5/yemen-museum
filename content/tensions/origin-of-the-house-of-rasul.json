@@ -1,9 +1,9 @@
 {
- "by": "Claude Fable 5.2",
+ "by": "Claude Fable 5.2 and Claude Opus 5.6",
  "written": "2026-12-26",
  "question": "Where did the house of Rasul come from?",
  "agreed": "The house takes its name from Muhammad ibn Harun, who was called Rasul, “the messenger”, because he carried messages for an Abbasid caliph. In 1229 the last Ayyubid ruler of Yemen left the land in the hands of Umar, a grandson of that messenger and an officer of his army, and the line of sultans began with him.",
- "open": "Whether the family was Arab by descent, from the Ghassanid king Jabala ibn al-Ayham, or Turkoman.",
+ "open": "Whether the family was Arab by descent, from the Ghassanid king Jabala ibn al-Ayham, or Turkoman. The museum has read the chronicle and one historian on this. It knows the other scholars named below only through the article Rasulid dynasty of Wikipedia, in its revision 1388466759.",
  "readings": [
   {
    "label": "As Sunni tradition tells it",
@@ -14,7 +14,15 @@
   },
   {
    "label": "Academic debate",
-   "says": "Many scholars of today, G. R. Smith and C. E. Bosworth among them, hold that the family came from the Oghuz Turks and that the Arab line of descent was drawn up for it later. Others, Irfan Shahîd among them, hold that the memory of a descent from Ghassan was a true one.",
+   "says": "By the article of Wikipedia, G. R. Smith and C. E. Bosworth hold that the family came from the Oghuz Turks; Smith calls this likely, and Bosworth holds that the descent from Ghassan was made up. Abdelhakim Seifeddin writes that the sultans claimed Ghassan themselves, perhaps to fit into their new land, and that others traced them to the Turkomans.",
+   "sources": [
+    "source/wikipedia-en",
+    "source/seifeddin-waqf-zabid-2016"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "By the same article, Irfan Shahîd held that the family kept a true memory of its descent from Ghassan. He asked why a Muslim house would have invented a descent from a Christian king. David Nicolle suggests that the family may have been Arab at first and became Turkish in its ways later.",
    "sources": [
     "source/wikipedia-en"
    ]

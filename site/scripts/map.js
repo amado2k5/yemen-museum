@@ -30,27 +30,50 @@ function asked() {
   return place ? [place.lon - 1, place.lat - 0.6, place.lon + 1, place.lat + 0.6] : whole;
 }
 
+// The drawing stays one element, and the mark of a place stays the same link while the place is in view: a redraw
+// moves it and never takes it away from under the keyboard.
+const svg = el('svg', { role: 'group' });
+const lines = el('g');
+const marks = el('g');
+const line = el('p', { class: 'hint map-view' });
+const shown = new Map();
+svg.append(lines, marks);
+
 function draw() {
   const [w, s, e, n] = view;
+  if (!svg.isConnected) { svg.setAttribute('aria-label', S.label); box.replaceChildren(svg, line); }
   const width = Math.max(box.clientWidth, 200);
-  const height = Math.max(box.clientHeight, 120);
+  const height = Math.max(svg.clientHeight || box.clientHeight, 120);
   // One degree is as wide as it is high: the view is fitted into the room that the page keeps.
   const scale = Math.min(width / (e - w), height / (n - s));
   const [ox, oy] = [(width - (e - w) * scale) / 2, (height - (n - s) * scale) / 2];
   const x = (lon) => ox + (lon - w) * scale;
   const y = (lat) => oy + (n - lat) * scale;
-  const svg = el('svg', { viewBox: `0 0 ${width} ${height}`, role: 'group', 'aria-label': S.label });
+  svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
   const span = Math.max(e - w, n - s);
   const every = span > 8 ? 2 : span > 3 ? 1 : 0.5;
-  for (let lon = Math.ceil(w / every) * every; lon <= e; lon += every) svg.append(el('line', { class: 'graticule', x1: x(lon), x2: x(lon), y1: y(n), y2: y(s) }));
-  for (let lat = Math.ceil(s / every) * every; lat <= n; lat += every) svg.append(el('line', { class: 'graticule', x1: x(w), x2: x(e), y1: y(lat), y2: y(lat) }));
+  const grid = [];
+  for (let lon = Math.ceil(w / every) * every; lon <= e; lon += every) grid.push(el('line', { class: 'graticule', x1: x(lon), x2: x(lon), y1: y(n), y2: y(s) }));
+  for (let lat = Math.ceil(s / every) * every; lat <= n; lat += every) grid.push(el('line', { class: 'graticule', x1: x(w), x2: x(e), y1: y(lat), y2: y(lat) }));
+  lines.replaceChildren(...grid);
   const seen = data.places.filter((p) => p.lon >= w && p.lon <= e && p.lat >= s && p.lat <= n);
+  for (const [slug, mark] of shown) if (!seen.some((p) => p.slug === slug)) { mark.remove(); shown.delete(slug); }
   for (const p of seen) {
-    const words = p.m === undefined ? p.label : say(S.metres, p.label, p.m);
+    let mark = shown.get(p.slug);
+    if (!mark) {
+      mark = el('a:svg', { href: p.url }, el('circle', { class: 'mark', r: 7 }), el('text', {}, p.m === undefined ? p.label : say(S.metres, p.label, p.m)));
+      shown.set(p.slug, mark);
+      marks.append(mark);
+    }
     const left = x(p.lon) > width - 140;
-    svg.append(el('a:svg', { href: p.url }, el('circle', { class: 'mark', cx: x(p.lon), cy: y(p.lat), r: 7 }), el('text', { x: x(p.lon) + (left ? -12 : 12), y: y(p.lat) + 5, 'text-anchor': left ? 'end' : 'start' }, words)));
+    const [dot, words] = mark.children;
+    dot.setAttribute('cx', x(p.lon));
+    dot.setAttribute('cy', y(p.lat));
+    words.setAttribute('x', x(p.lon) + (left ? -12 : 12));
+    words.setAttribute('y', y(p.lat) + 5);
+    words.setAttribute('text-anchor', left ? 'end' : 'start');
   }
-  box.replaceChildren(svg, el('p', { class: 'hint map-view' }, say(S.view, degrees(w), degrees(e), degrees(s), degrees(n))));
+  line.textContent = say(S.view, degrees(w), degrees(e), degrees(s), degrees(n));
   status.textContent = seen.length ? say(seen.length === 1 ? S.one : S.many, seen.length) : `${S.none} ${S.noneMore}`;
   root.toggleAttribute('data-empty', !seen.length);
 }
