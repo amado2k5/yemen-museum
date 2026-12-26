@@ -1,0 +1,233 @@
+# The Terraces: the design system
+
+26 December 2026. This document fixes how the museum of Yemen looks and moves: colour, type, shape, motion, and
+each screen. It follows `01-concept.md` (the idea) and `03-information-architecture.md` (the pages). The numbers
+are also in `site/design.json`, which the build and the checks read; where this document and that file differ, the
+file is wrong and is corrected. The engine's charter (`docs/engineering/07-eight-designs.md` in `museum-engine`)
+says what the eight museums share and what each must own.
+
+A land of steps: terraces on the mountain, storeys in the tower house. Blocks step in from the one above; plaster
+lines close them.
+
+## 1. Colour
+
+- Plaster white is the reading ground in the light theme, dark basalt in the dark theme.
+- Brick (`accent`) is the block of a page header, with white line work and white text on it.
+- Links are the green of the terraces.
+- The four colours of a coloured-glass window (`glass…`) are small marks for four kinds of record, always beside
+  the kind in words, and are used for nothing else.
+
+Both themes are complete. The theme follows the visitor's system setting, and a control in the footer changes it; the
+choice is kept on the visitor's device and sent nowhere.
+
+| Token | Light | Dark |
+|---|---|---|
+| `ground` | `#F6F1E8` | `#1E1612` |
+| `ground2` | `#EBE2D3` | `#2B2019` |
+| `ink` | `#2B1E16` | `#F1E9DC` |
+| `ink2` | `#5E4C40` | `#C2B5A4` |
+| `rule` | `#8A7767` | `#8C7868` |
+| `link` | `#2B6731` | `#8BCB90` |
+| `visited` | `#5A5520` | `#CFC98A` |
+| `accent` | `#7B4B33` | `#94593D` |
+| `onAccent` | `#FFFFFF` | `#FFFFFF` |
+| `focus` | `#1F5FAE` | `#82B5F2` |
+| `glassAmber` | `#855408` | `#E8A93C` |
+| `glassBlue` | `#1F5FAE` | `#82B5F2` |
+| `glassRed` | `#B3261E` | `#F28B81` |
+| `glassTeal` | `#17705E` | `#66C9B4` |
+
+### 1.1 Contrast
+
+Every colour is measured on the surface it stands on. Text needs 4.5 to 1 and a control or a mark needs 3 to 1
+(WCAG 2.2, level AA). The engine's contrast check reads the surfaces from `site/design.json` and fails for a colour
+in a style sheet that no surface lists.
+
+| Theme | Surface | Colour | Value | On | Ratio | Needs |
+|---|---|---|---|---|---|---|
+| light | ground | ink | `#2B1E16` | `#F6F1E8` | 14.36 | 4.5 |
+| light | ground | ink2 | `#5E4C40` | `#F6F1E8` | 7.22 | 4.5 |
+| light | ground | link | `#2B6731` | `#F6F1E8` | 6.05 | 4.5 |
+| light | ground | visited | `#5A5520` | `#F6F1E8` | 6.78 | 4.5 |
+| light | ground | glassAmber | `#855408` | `#F6F1E8` | 5.71 | 4.5 |
+| light | ground | glassBlue | `#1F5FAE` | `#F6F1E8` | 5.65 | 4.5 |
+| light | ground | glassRed | `#B3261E` | `#F6F1E8` | 5.81 | 4.5 |
+| light | ground | glassTeal | `#17705E` | `#F6F1E8` | 5.31 | 4.5 |
+| light | ground | rule | `#8A7767` | `#F6F1E8` | 3.80 | 3 |
+| light | ground | focus | `#1F5FAE` | `#F6F1E8` | 5.65 | 3 |
+| light | ground | accent | `#7B4B33` | `#F6F1E8` | 6.44 | 3 |
+| light | ground2 | ink | `#2B1E16` | `#EBE2D3` | 12.58 | 4.5 |
+| light | ground2 | ink2 | `#5E4C40` | `#EBE2D3` | 6.33 | 4.5 |
+| light | ground2 | link | `#2B6731` | `#EBE2D3` | 5.30 | 4.5 |
+| light | ground2 | visited | `#5A5520` | `#EBE2D3` | 5.94 | 4.5 |
+| light | ground2 | glassAmber | `#855408` | `#EBE2D3` | 5.00 | 4.5 |
+| light | ground2 | glassBlue | `#1F5FAE` | `#EBE2D3` | 4.95 | 4.5 |
+| light | ground2 | glassRed | `#B3261E` | `#EBE2D3` | 5.09 | 4.5 |
+| light | ground2 | glassTeal | `#17705E` | `#EBE2D3` | 4.65 | 4.5 |
+| light | ground2 | focus | `#1F5FAE` | `#EBE2D3` | 4.95 | 3 |
+| light | accent | onAccent | `#FFFFFF` | `#7B4B33` | 7.25 | 4.5 |
+| dark | ground | ink | `#F1E9DC` | `#1E1612` | 14.79 | 4.5 |
+| dark | ground | ink2 | `#C2B5A4` | `#1E1612` | 8.86 | 4.5 |
+| dark | ground | link | `#8BCB90` | `#1E1612` | 9.37 | 4.5 |
+| dark | ground | visited | `#CFC98A` | `#1E1612` | 10.50 | 4.5 |
+| dark | ground | glassAmber | `#E8A93C` | `#1E1612` | 8.63 | 4.5 |
+| dark | ground | glassBlue | `#82B5F2` | `#1E1612` | 8.35 | 4.5 |
+| dark | ground | glassRed | `#F28B81` | `#1E1612` | 7.45 | 4.5 |
+| dark | ground | glassTeal | `#66C9B4` | `#1E1612` | 8.97 | 4.5 |
+| dark | ground | rule | `#8C7868` | `#1E1612` | 4.24 | 3 |
+| dark | ground | focus | `#82B5F2` | `#1E1612` | 8.35 | 3 |
+| dark | ground | accent | `#94593D` | `#1E1612` | 3.19 | 3 |
+| dark | ground2 | ink | `#F1E9DC` | `#2B2019` | 13.17 | 4.5 |
+| dark | ground2 | ink2 | `#C2B5A4` | `#2B2019` | 7.89 | 4.5 |
+| dark | ground2 | link | `#8BCB90` | `#2B2019` | 8.34 | 4.5 |
+| dark | ground2 | visited | `#CFC98A` | `#2B2019` | 9.35 | 4.5 |
+| dark | ground2 | glassAmber | `#E8A93C` | `#2B2019` | 7.69 | 4.5 |
+| dark | ground2 | glassBlue | `#82B5F2` | `#2B2019` | 7.44 | 4.5 |
+| dark | ground2 | glassRed | `#F28B81` | `#2B2019` | 6.64 | 4.5 |
+| dark | ground2 | glassTeal | `#66C9B4` | `#2B2019` | 7.99 | 4.5 |
+| dark | ground2 | focus | `#82B5F2` | `#2B2019` | 7.44 | 3 |
+| dark | accent | onAccent | `#FFFFFF` | `#94593D` | 5.59 | 4.5 |
+
+## 2. Type
+
+| Role | Face | Use |
+|---|---|---|
+| Reading | Alegreya | All running text, and every name of a person, a place or a thing, wherever it stands |
+| Interface | Alegreya Sans | The museum's own words, labels and figures |
+| Arabic script | Markazi Text | As the table of scripts says |
+
+All faces are under the SIL Open Font License. The measured coverage is in the engine's
+`docs/engineering/notes/font-lab.md`. Font files are files of this repository, split by Unicode range and cut to the
+characters that the records use. No page fetches a font from another host.
+
+| Step | Size at 19 px base | Use |
+|---|---|---|
+| -1 | 15 px | notes, captions, the colophon or foot |
+| 0 | 19 px | running text |
+| 1 | 24 px | lead sentence, headings inside a block |
+| 2 | 29.5 px | heading of a block |
+| 3 | 37 px | heading of a page on a phone |
+| 4 | 46.5 px | heading of a page |
+| 5 | 58 px | the name of the museum on the home page |
+
+- Scale 1.25. Line height 1.55 for running text, 1.2 for headings. Measure 64 characters at most.
+- Interface text is 15 px at the least. Headings have weight 700; running text 400.
+- Sizes are set in `rem`, so a visitor's own text size is kept. Text can be enlarged to 200 % without loss, and the
+  page reflows at 320 px width without sideways scrolling.
+- Figures in tables and counts have equal width (`font-variant-numeric: tabular-nums`).
+- A string in another script is one element with `lang` and `dir`. Inside a line of another direction it is
+  isolated (`<bdi>` or `dir` on its own element). Arabic text in parentheses inside a Latin line is wrapped in the
+  isolates U+2066 and U+2069 by the engine, so that the parentheses do not turn.
+- The first screen preloads two font files at most: the reading face in weight 400 and the interface face, each
+  for the basic Latin range. Every other range loads when a page uses it, with `font-display: swap` and a fallback
+  of matched width so that lines do not jump.
+
+### 2.1 Scripts
+
+| Script or language | Face |
+|---|---|
+| Musnad | Noto Sans Old South Arabian |
+| The cursive of the palm-stick letters | no Unicode block: shown as a picture with its reading |
+| Arabic | Markazi Text |
+| Hebrew and Judaeo-Arabic | Noto Serif Hebrew |
+| Ge'ez | Noto Serif Ethiopic |
+| Mehri and Soqotri | Alegreya, in the Latin letters their scholars use; Markazi Text where a writer uses Arabic letters |
+| Names of Arabia in Latin letters | Alegreya |
+
+These are the faces proposed for each script. The thin slice proves each one in a browser, with a real name from the
+records, and the check `fonts` then holds it for every built page. A script that Unicode does not hold is shown as a
+picture of the object, with its reading as text. Search finds a name with and without its marks; the folds for this
+museum are in `schema/search.json`.
+
+## 3. Shape and space
+
+- Each block of a page is a terrace. From 1024 px up, each steps in 24 px from the one above, to at most four
+  steps.
+- A terrace is closed by a zigzag rule 6 px high in plaster white on brick, or in `rule` on plaster.
+- A picture stands under a half-round top. Controls have a 6 px round top and a square foot.
+- A name known in Musnad runs as one band above the heading, as text, with its reading under it.
+
+- Corners: controls 6px 6px 0 0, panels 0 px, figures a half circle on top.
+- Space is counted in steps of 4 px: 4, 8, 12, 16, 24, 32, 48, 64, 96.
+- Texture: a zigzag rule 6 px high, drawn in CSS, as the plaster bands of a tower house. Textures are drawn in CSS
+  or SVG by the build. No texture is a photograph, and none lies behind text.
+- Layout: terraces. Text column 44 rem at most. Margin: none; each section is a terrace, closed by a white zigzag
+  rule.
+
+## 4. Motion
+
+| Move | Time | Curve | What moves |
+|---|---|---|---|
+| climb | 280 ms | `steps(4, end)` | the page moves to the next height in four steps |
+
+- These are the only movements of the museum. Nothing moves by itself: no carousel, no parallax, no film that starts
+  alone.
+- With `prefers-reduced-motion: reduce`, every movement is replaced by an immediate change.
+- A movement never carries meaning alone: the page that it leads to has its own address and its own heading.
+
+## 5. Each screen
+
+| Screen | What changes |
+|---|---|
+| Phone, upright (320 to 430 wide) | No stepping in: terraces are full width, each closed by its zigzag rule. Climb and Go down are two buttons at the foot. |
+| Phone, on its side (740 × 360, 844 × 390) | The brick header is one line of 40 px. The Musnad band scrolls sideways with the finger if it is longer than the screen, and wraps without scripts. |
+| Tablet (768 to 1024) | Terraces step in 16 px. |
+| Laptop (1280 to 1440) | Terraces step in 24 px. A scale of heights stands at the right edge. |
+| Large screen (1920) | As the laptop, base size 21 px. |
+| TV and projector (2560, 3840) | Base size 30 px and 42 px. Climb and Go down answer the up and down keys of a remote when the focus is on them. |
+
+- Checked sizes: 320 × 568, 360 × 740, 390 × 844, 430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768,
+  1280 × 720, 1366 × 768, 1440 × 900, 1920 × 1080, 2560 × 1440, 3840 × 2160.
+- From 2560 px up the base size grows, because such a screen is read from across a room. Nothing depends on a
+  pointer: every control can be reached and used with the keys of a keyboard or a remote, in the order of the page.
+- A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
+
+## 6. Controls and states
+
+- The focus ring is 3 px in the `focus` colour, 2 px away from the control, on every control and link. It is never
+  removed.
+- A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows.
+- A part that a script fills has three designed states: an answer, an empty answer, and the service away. The words
+  of each are in `03-information-architecture.md`. In the third state the page gives a plain link that does the
+  same work without the service.
+- Every page is complete without scripts. A script may add a movement or a filter; it never adds content.
+- No state is shown by colour alone: the current place has words ("you are here") or `aria-current`, and a mark.
+
+## 7. A slow connection
+
+- The text of a page is in its HTML. Style sheets, fonts and pictures come after it and never hold it back.
+- Every picture has its width and height in the HTML, loads lazily below the first screen, and has a text
+  alternative. A page is useful before any picture has arrived.
+- The budgets for style sheets and scripts are in `museum.json`, and the built check holds them.
+- The browser check loads pages over a slow connection (150 ms for each request, pictures half a second late) and
+  fails when the page jumps while it arrives.
+
+## 8. The quiet page
+
+A page about painful history carries `data-tone="quiet"`. On it:
+
+- No brick header: the heading stands on the reading ground.
+- No glass colours, no half-round picture, no Musnad band.
+- The accounts are terraces without stepping, of equal type.
+
+- It never has a preview card with a picture. It uses the museum's text card.
+
+## 9. The preview card
+
+`/share.jpg`, a JPEG of 1200 by 630 px: A brick block with the name in white Alegreya, closed by a white zigzag
+rule, on plaster. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
+frame, or with a caution flag, uses `/share.jpg`.
+
+## 10. What this design does not use
+
+- Nothing that Egypt's or Morocco's museum uses as its voice: their faces, their grounds, their header words, their
+  motion.
+- No ruin at sunset, no war picture as decoration, no pattern taken from a people as wallpaper.
+- No picture of a prophet or a Companion, in any tradition's art. Human remains stand behind a notice with a blurred
+  preview.
+
+## 11. What the thin slice proves
+
+- Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
+- Each movement of section 4, with and without reduced motion.
+- The contrast table against the rendered page, not only against the tokens.
