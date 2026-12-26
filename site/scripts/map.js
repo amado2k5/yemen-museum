@@ -9,7 +9,7 @@ const NS = 'http://www.w3.org/2000/svg';
 
 const say = (text, ...args) => text.replace(/\{(\d)\}/g, (_, i) => String(args[Number(i)]));
 const el = (tag, attrs = {}, ...kids) => {
-  const node = tag === 'svg' || tag === 'g' || tag === 'line' || tag === 'circle' || tag === 'text' ? document.createElementNS(NS, tag) : tag === 'a:svg' ? document.createElementNS(NS, 'a') : document.createElement(tag);
+  const node = tag === 'svg' || tag === 'g' || tag === 'line' || tag === 'circle' || tag === 'rect' || tag === 'text' ? document.createElementNS(NS, tag) : tag === 'a:svg' ? document.createElementNS(NS, 'a') : document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) if (v !== undefined && v !== false) node.setAttribute(k, v);
   node.append(...kids);
   return node;
@@ -37,7 +37,19 @@ const lines = el('g');
 const marks = el('g');
 const line = el('p', { class: 'hint map-view' });
 const shown = new Map();
-svg.append(lines, marks);
+// A drawing has no z-index: the place with the focus is drawn once more over its neighbours, with its ring, so that no
+// other name covers it. The order of the links stays the order of the list.
+const over = el('g', { class: 'over', 'aria-hidden': 'true' });
+svg.append(lines, marks, over);
+function lift() {
+  const mark = marks.contains(document.activeElement) ? document.activeElement.closest('a') : null;
+  if (!mark?.matches(':focus-visible')) { over.replaceChildren(); return; }
+  const [r, o] = [mark.getBoundingClientRect(), svg.getBoundingClientRect()];
+  const ring = el('rect', { x: r.x - o.x - 3.5, y: r.y - o.y - 3.5, width: r.width + 7, height: r.height + 7 });
+  over.replaceChildren(ring, ...[...mark.children].map((kid) => kid.cloneNode(true)));
+}
+marks.addEventListener('focusin', lift);
+marks.addEventListener('focusout', () => over.replaceChildren());
 
 function draw() {
   const [w, s, e, n] = view;
@@ -73,6 +85,7 @@ function draw() {
     words.setAttribute('y', y(p.lat) + 5);
     words.setAttribute('text-anchor', left ? 'end' : 'start');
   }
+  lift();
   line.textContent = say(S.view, degrees(w), degrees(e), degrees(s), degrees(n));
   status.textContent = seen.length ? say(seen.length === 1 ? S.one : S.many, seen.length) : `${S.none} ${S.noneMore}`;
   root.toggleAttribute('data-empty', !seen.length);

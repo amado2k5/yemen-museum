@@ -218,7 +218,9 @@ html:not([data-js]) #stair-answer { display: none; }
 .map-box .graticule { stroke: var(--rule); stroke-width: 1; fill: none; }
 .map-box .mark { fill: var(--accent); stroke: var(--ground); stroke-width: 2; }
 .map-box text { fill: var(--ink); font-family: var(--interface); font-size: 14px; }
-.map-box a:focus-visible .mark { stroke: var(--focus); stroke-width: 4; }
+.map-box a:focus-visible .mark, .map-box .over .mark { stroke: var(--focus); stroke-width: 4; }
+.map-box .over { pointer-events: none; }
+.map-box .over rect { fill: var(--ground2); stroke: var(--focus); stroke-width: 3; }
 .map-tools { display: flex; flex-wrap: wrap; gap: 8px; }
 html:not([data-js]) .map-box, html:not([data-js]) .map-tools, html:not([data-js]) .needs-script, html[data-broken] .map-tools { display: none; }
 .stair-form { display: grid; gap: 8px 16px; }
