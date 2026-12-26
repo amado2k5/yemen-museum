@@ -58,8 +58,8 @@ built pages.
 
 ## D5 · Colour
 
-**Decided.** Light ground `#F8EDE4`, dark ground `#1C191F`; links `#2B6731` and `#A9D27C`. After the comparison the
-plaster ground took a warmth of brick dust (`#F8EDE4`) and the dark ground became a violet basalt (`#1C191F`), away
+**Decided.** Light ground `#F7E8E0`, dark ground `#1C191F`; links `#32671F` and `#A9D27C`. After the comparison the
+plaster ground took a warmth of brick dust (`#F7E8E0`) and the dark ground became a violet basalt (`#1C191F`), away
 from Syria, Indonesia, Iraq and Algeria. The fourth glass colour is a sea green, because plain green is the link.
 
 **Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
@@ -134,14 +134,17 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
 
-## D12 · The second ground
+## D12 · Grounds that are this museum's own
 
-**Decided.** The second ground is plaster over brick in the light theme, `#F2DFD3`, and brick in shadow in the dark
-theme, `#33201A`. They were `#EBE2D3` and `#2B2019`.
+**Decided.** The plaster ground is `#F7E8E0`; the second ground is plaster over brick in the light theme, `#F2DFD3`,
+and brick in shadow in the dark theme, `#33201A`. They were `#F8EDE4`, `#EBE2D3` and `#2B2019`: the plaster stood
+near the ground of Morocco's museum. The green of the terraces is a leaf green, `#32671F`; it was `#2B6731`, near
+the green of Syria's mosaics.
 
-**Why.** The check of the eight designs against each other (`fingerprint`) measured the second grounds for the first
-time. Three museums had nearly the same one in the light theme, and two pairs in the dark theme. Each second ground
-now comes from a material of its own museum, and every colour on it still meets AA.
+**Why.** The check of the designs against each other (`fingerprint`) now measures grounds and second grounds of the
+eight museums and of Egypt and Morocco with one measure (CIEDE2000), and no two of the same role may stand nearer
+than 3.5. The values that stood nearer were moved, each inside its own material. Every colour on them still meets
+AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
