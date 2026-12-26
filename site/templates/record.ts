@@ -4,7 +4,7 @@
 import { country } from '#engine/tools/lib/config.mjs';
 import { tensionView, type FrameView } from '#engine/site/kit/frames.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
-import { cites, figure, name } from '#engine/site/kit/parts.ts';
+import { cites, figure, honorific, name } from '#engine/site/kit/parts.ts';
 import { recordView, sourceRows, type Part, type RecordView } from '#engine/site/kit/views.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
 import { frameOf, openTensions } from '#engine/site/lib/frames.ts';
@@ -22,7 +22,7 @@ export const RECORD_CLASSES = ['place', 'monument', 'object', 'work', 'person', 
 export const CLASS_INDEX: Readonly<Record<string, string>> = { ...Object.fromEntries(RECORD_CLASSES.map((c) => [c, `/register/${c}/`])), period: '/era/', area: '/height/', story: '/walks/' };
 
 const linked = (store: Store, r: R): Raw => (hasPage(store, r) ? link(r) : h`${r.label}`);
-const part = (p: Part): Raw => h`${p.href ? h`<a href="${p.href}"${p.external ? raw(' rel="external"') : ''}>${p.text}</a>` : p.text}${cites(p.note)}`;
+const part = (p: Part): Raw => h`${p.href ? h`<a href="${p.href}"${p.external ? raw(' rel="external"') : ''}>${p.text}</a>` : honorific(p.text)}${cites(p.note)}`;
 const first = (r: R, predicate: string): string | undefined => r.rel?.find((e) => e[0] === predicate)?.[1];
 const classWord = (store: Store, cls: string): string => capital(store.schema.classes[cls]!.plural);
 

@@ -1,5 +1,5 @@
 // Writes site/fonts/fonts.json, site/fonts/sources.json and site/styles/fonts.css from the ready subsets of the
-// fontsource packages that stand in site/fonts/src/. No file is cut here: the machine of the first build had no
+// fontsource packages that stand in site/fonts/src/. One sign is cut from Scheherazade New by tools/cut-sign.py. No file is cut here: the machine of the first build had no
 // fonttools, so each served file is the same bytes as its source, and the manifest states the characters that the
 // file really holds (the engine's `readCmap`). With fonttools, `museum fonts:subset` takes the place of this script.
 //   node tools/fonts-manifest.ts
@@ -24,6 +24,10 @@ for (const dir of Object.keys(FAMILIES)) for (const f of readdirSync(join(fonts,
   faces.push({ family: FAMILIES[dir]!, file: `${dir}/${f}`, weight: m[2]!, style: m[3]!, subsets: [CUT[m[1]!]!], licence: `${dir}/LICENSE` });
 }
 
+/** The sign after the Prophet's name: Markazi Text lacks it, so one file holds it alone (tools/cut-sign.py). */
+const SIGN = { family: 'Scheherazade New', file: 'scheherazade-new/scheherazade-new-arabic-400-normal.woff2', weight: '400', style: 'normal', subsets: ['arab'], licence: 'scheherazade-new/LICENSE' } satisfies SourceFace;
+const SIGN_FILE = 'scheherazade-new-sign-400-normal.woff2';
+
 const ranges = (codes: Set<number>): string => {
   const list = [...codes].sort((a, b) => a - b);
   const out: string[] = [];
@@ -46,7 +50,11 @@ const rows = faces.map((face) => {
   return { family: face.family, weight: face.weight, style: face.style!, subset, file, ...(subset === 'arab' ? { script: 'arab' } : {}), range: ranges(readCmap(bytes)), scripts, source: sourceMark(face, bytes, scripts) };
 });
 
-writeFileSync(join(fonts, 'sources.json'), JSON.stringify({ about: 'The faces of The Terraces, as the packages @fontsource/alegreya, @fontsource/alegreya-sans and @fontsource/markazi-text (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. The licence of each face stands beside its files in site/fonts/src/.', faces }, null, 1) + '\n');
+faces.push(SIGN);
+const signScripts = scriptsOf(SIGN.family, roles, faces, config.scripts);
+rows.push({ family: SIGN.family, weight: SIGN.weight, style: SIGN.style, subset: 'sign', file: SIGN_FILE, script: 'arab', range: ranges(readCmap(readFileSync(join(fonts, SIGN_FILE)))), scripts: signScripts, source: sourceMark(SIGN, readFileSync(join(fonts, 'src', SIGN.file)), signScripts) });
+
+writeFileSync(join(fonts, 'sources.json'), JSON.stringify({ about: 'The faces of The Terraces, as the packages @fontsource/alegreya, @fontsource/alegreya-sans, @fontsource/markazi-text and @fontsource/scheherazade-new (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. Of Scheherazade New the museum serves one sign alone, U+FDFA, cut by tools/cut-sign.py. The licence of each face stands beside its files in site/fonts/src/.', faces }, null, 1) + '\n');
 writeFileSync(join(fonts, 'fonts.json'), JSON.stringify(rows, null, 1) + '\n');
 
 const css = ['/* The typefaces of The Terraces. tools/fonts-manifest.ts writes this file from site/fonts/fonts.json: do not edit it by hand. */'];

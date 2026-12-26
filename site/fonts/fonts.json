@@ -144,5 +144,18 @@
    "arab"
   ],
   "source": "fbeec3329ee01d0b"
+ },
+ {
+  "family": "Scheherazade New",
+  "weight": "400",
+  "style": "normal",
+  "subset": "sign",
+  "file": "scheherazade-new-sign-400-normal.woff2",
+  "script": "arab",
+  "range": "U+FDFA",
+  "scripts": [
+   "arab"
+  ],
+  "source": "f1610d6d856b1fff"
  }
 ]
