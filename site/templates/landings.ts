@@ -18,7 +18,7 @@ import type { R, Store } from '#engine/site/lib/store.ts';
 import type { Story } from '#engine/site/lib/story.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { ploughed, profile } from './axes.ts';
-import { areaOf, eraUrl, heightUrl, metresOf, movesOfHeight, rowsOf, slugOf } from './land.ts';
+import { areaOf, eraUrl, heightUrl, inText, metresOf, movesOfHeight, rowsOf, slugOf } from './land.ts';
 import { writeList } from './lists.ts';
 import { counted, frame, link, nextStep, pageHead, sourcesTerrace, terrace, type Step } from './shell.ts';
 
@@ -143,15 +143,15 @@ function walkPage(ctx: Ctx, story: Story, r: R): void {
     const then = after ? standOf(after).m : undefined;
     const word = after === undefined ? '' : m !== undefined && then !== undefined && then > m ? 'walk.climb' : m !== undefined && then !== undefined && then < m ? 'walk.down' : 'walk.next';
     const where = join([area ? h`<a href="${heightUrl(area)}">${area.label}</a>` : '', place ? linked(store, place) : '', era ? linked(store, era) : ''].filter((x) => x !== ''), ' · ');
-    return h`<section class="terrace" id="s-${p.n}" aria-labelledby="h-s-${p.n}"><h2 id="h-s-${p.n}">${p.title}</h2>${where.s ? h`<p class="meta">${where}</p>` : ''}${p.picture ? figure(store, p.picture) : ''}${text}${see.length ? h`<p><strong>${t('walk.closer')}:</strong> ${join(see.map((x) => linked(store, x)), ' · ')}</p>` : ''}${after ? h`<p class="moves"><a href="#s-${after.n}">${t(word, after.title)}</a></p>` : ''}</section>`;
+    return h`<section class="terrace" id="s-${p.n}" aria-labelledby="h-s-${p.n}"><h2 id="h-s-${p.n}">${p.title}</h2>${where.s ? h`<p class="meta">${where}</p>` : ''}${p.picture ? figure(store, p.picture) : ''}${text}${see.length ? h`<p><strong>${t('walk.closer')}:</strong> ${join(see.map((x) => linked(store, x)), ' · ')}</p>` : ''}${after ? h`<p class="moves"><a href="#s-${after.n}">${t(word, word === 'walk.next' ? after.title : inText(after.title))}</a></p>` : ''}</section>`;
   });
   const last = story.parts.map(standOf).filter((x) => x.area).at(-1)?.area;
   const card = cardOf(store, r);
   const way = h`<ol class="rows">${story.parts.map((p) => { const { area } = standOf(p); return h`<li><a href="#s-${p.n}">${p.title}</a>${area ? h` <span class="meta">${area.label}</span>` : ''}</li>`; })}</ol>`;
   ctx.page(r.url, frame(store, { url: r.url, title: story.title, desc: story.line, ...(card ? { card } : {}), ...(quiet ? { tone: quiet.tone } : {}) },
     pageHead({ standing: [[t('walks.title'), '/walks/']], title: story.title, lines: [h`<p class="lede">${story.line}</p>`] }),
-    h`${terrace('way', t('walk.way'), way)}<section class="terrace">${intro}</section>${parts}<section class="terrace"><p class="m-written">${t('story.written', story.front.by, date(story.front.written))} <a href="/about/method/">${t('rec.written.how')}</a>.</p></section>
-${sourcesTerrace(sourceRows(store, notes), story.title, r.url)}${quiet ? h`<p class="terrace next wayout">${quiet.wayOut.text} <a href="${quiet.wayOut.href}">${quiet.wayOut.label}</a></p>` : nextStep(last ? [{ text: t('next.height', last.label), href: heightUrl(last) }, ...movesOfHeight(store, last)].slice(0, 3) : [{ text: t('walks.all'), href: '/walks/' }])}`),
+    h`${terrace('way', t('walk.way'), way)}<section class="terrace">${intro}</section>${parts}<section class="terrace"><p class="m-written">${[t('story.written', story.front.by, date(story.front.written)), ...(story.front.revised ?? []).map((x) => t('rec.revised', x.by, date(x.on)))].join(' ')} <a href="/about/method/">${t('rec.written.how')}</a>.</p></section>
+${sourcesTerrace(sourceRows(store, notes), story.title, r.url)}${quiet ? h`<p class="terrace next wayout">${quiet.wayOut.text} <a href="${quiet.wayOut.href}">${quiet.wayOut.label}</a></p>` : nextStep(last ? [{ text: t('next.height', inText(last.label)), href: heightUrl(last) }, ...movesOfHeight(store, last)].slice(0, 3) : [{ text: t('walks.all'), href: '/walks/' }])}`),
   { family: 'walk', text: { title: story.title, kind: capital(kindLabel(store, r)), parts: texts } });
 }
 

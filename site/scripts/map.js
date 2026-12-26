@@ -44,9 +44,14 @@ svg.append(lines, marks, over);
 function lift() {
   const mark = marks.contains(document.activeElement) ? document.activeElement.closest('a') : null;
   if (!mark?.matches(':focus-visible')) { over.replaceChildren(); return; }
-  const [r, o] = [mark.getBoundingClientRect(), svg.getBoundingClientRect()];
-  const ring = el('rect', { x: r.x - o.x - 3.5, y: r.y - o.y - 3.5, width: r.width + 7, height: r.height + 7 });
-  over.replaceChildren(ring, ...[...mark.children].map((kid) => kid.cloneNode(true)));
+  const [ring, dot, words] = mark.children;
+  const [d, w] = [dot.getBBox(), words.getBBox()];
+  const [x, y] = [Math.floor(Math.min(d.x, w.x)) - 5.5, Math.floor(Math.min(d.y, w.y)) - 5.5];
+  ring.setAttribute('x', x);
+  ring.setAttribute('y', y);
+  ring.setAttribute('width', Math.ceil(Math.max(d.x + d.width, w.x + w.width) - x) + 5);
+  ring.setAttribute('height', Math.ceil(Math.max(d.y + d.height, w.y + w.height) - y) + 5);
+  over.replaceChildren(...[...mark.children].map((kid) => kid.cloneNode(true)));
 }
 marks.addEventListener('focusin', lift);
 marks.addEventListener('focusout', () => over.replaceChildren());
@@ -73,12 +78,12 @@ function draw() {
   for (const p of seen) {
     let mark = shown.get(p.slug);
     if (!mark) {
-      mark = el('a:svg', { href: p.url }, el('circle', { class: 'mark', r: 7 }), el('text', {}, p.m === undefined ? p.label : say(S.metres, p.label, p.m)));
+      mark = el('a:svg', { href: p.url }, el('rect', { class: 'ring' }), el('circle', { class: 'mark', r: 7 }), el('text', {}, p.m === undefined ? p.label : say(S.metres, p.label, p.m)));
       shown.set(p.slug, mark);
       marks.append(mark);
     }
     const left = x(p.lon) > width - 140;
-    const [dot, words] = mark.children;
+    const [, dot, words] = mark.children;
     dot.setAttribute('cx', x(p.lon));
     dot.setAttribute('cy', y(p.lat));
     words.setAttribute('x', x(p.lon) + (left ? -12 : 12));
