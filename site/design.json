@@ -112,7 +112,7 @@
         },
         {
           "name": "ground2",
-          "ground": "#EBE2D3",
+          "ground": "#F2DFD3",
           "text": [
             "#2B1E16",
             "#5E4C40",
@@ -140,7 +140,7 @@
       ],
       "tokens": {
         "ground": "#F8EDE4",
-        "ground2": "#EBE2D3",
+        "ground2": "#F2DFD3",
         "ink": "#2B1E16",
         "ink2": "#5E4C40",
         "rule": "#8A7767",
@@ -181,7 +181,7 @@
         },
         {
           "name": "ground2",
-          "ground": "#2B2019",
+          "ground": "#33201A",
           "text": [
             "#F1E9DC",
             "#C2B5A4",
@@ -209,7 +209,7 @@
       ],
       "tokens": {
         "ground": "#1C191F",
-        "ground2": "#2B2019",
+        "ground2": "#33201A",
         "ink": "#F1E9DC",
         "ink2": "#C2B5A4",
         "rule": "#8C7868",
