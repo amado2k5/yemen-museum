@@ -1,0 +1,11 @@
+{
+ "about": "The order in which the records of The Terraces are loaded into the graph.",
+ "steps": [
+  {"name": "first rank", "where": {"imp": [1, 2]}},
+  {"name": "states, people, texts, subjects", "where": {"cls": ["state", "person", "event", "monument", "work", "group", "topic"]}},
+  {"name": "things", "where": {"cls": ["object"]}},
+  {"name": "places", "where": {"cls": ["place"]}},
+  {"name": "roads", "where": {"cls": ["route"]}}
+ ],
+ "never": ["media", "source"]
+}

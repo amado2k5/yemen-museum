@@ -1,0 +1,89 @@
+{
+ "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
+ "museum": "yemen",
+ "rev": "e10b697416ed685e",
+ "limits": {
+  "nodes": 200000,
+  "relationships": 400000,
+  "share": 0.85
+ },
+ "budget": {
+  "nodes": 170000,
+  "relationships": 340000
+ },
+ "records": 40,
+ "nodes": 33,
+ "relationships": 54,
+ "used_percent": {
+  "nodes": 0.02,
+  "relationships": 0.01
+ },
+ "labels": {
+  "Area": 8,
+  "Holder": 1,
+  "Object": 4,
+  "Period": 1,
+  "Person": 14,
+  "Place": 3,
+  "State": 1,
+  "Work": 1
+ },
+ "types": {
+  "ABOUT": 1,
+  "CHILD_OF": 11,
+  "HELD_BY": 4,
+  "IN_REIGN_OF": 3,
+  "LIVED_IN": 2,
+  "LOCATED_IN": 1,
+  "MEMBER_OF": 13,
+  "REACHED": 2,
+  "RELATED_TO": 1,
+  "RULER_OF": 13,
+  "SEAT_AT": 2,
+  "WRITTEN_BY": 1
+ },
+ "steps": [
+  {
+   "name": "first rank",
+   "records": 25,
+   "loaded": 25,
+   "left_out": 0
+  },
+  {
+   "name": "states, people, texts, subjects",
+   "records": 8,
+   "loaded": 8,
+   "left_out": 0
+  },
+  {
+   "name": "things",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  },
+  {
+   "name": "places",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  },
+  {
+   "name": "roads",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  }
+ ],
+ "left_out": {
+  "never": {
+   "source": 7
+  },
+  "no_step": 0,
+  "cut": 0,
+  "cut_by": null,
+  "relationships": 0
+ },
+ "properties": {
+  "in_area": 2
+ }
+}

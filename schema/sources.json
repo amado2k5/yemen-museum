@@ -1,0 +1,85 @@
+{
+ "about": "The sources of the thin slice. The harvest of Yemen has not started: each source was read as single pages, after the robots.txt of its host, on 26 December 2026.",
+ "sources": [
+  {
+   "id": "source/yemen-museum",
+   "kind": "reference",
+   "label": "The Terraces, the museum of Yemen",
+   "desc": "The choices of this museum itself: its heights, its eras and its words",
+   "lic": "cc0",
+   "url": "https://yemen.islam.museum/",
+   "publisher": "islam.museum"
+  },
+  {
+   "id": "source/wikidata",
+   "kind": "dataset",
+   "label": "Wikidata",
+   "desc": "The free knowledge base; one entity page was read for each record that names it",
+   "lic": "cc0",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/met-open-access",
+   "kind": "museum-collection",
+   "label": "The Metropolitan Museum of Art: Open Access",
+   "desc": "The open collection data of The Metropolitan Museum of Art, read through its own interface for programs, one object at a time",
+   "lic": "cc0",
+   "url": "https://metmuseum.github.io/",
+   "publisher": "The Metropolitan Museum of Art",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/wikipedia-en",
+   "kind": "encyclopedia",
+   "label": "Wikipedia, the English edition",
+   "desc": "Single articles, each named with its title where a text cites it",
+   "lic": "cc-by-sa",
+   "url": "https://en.wikipedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/redhouse-pearl-strings-1906",
+   "kind": "book",
+   "label": "The Pearl-Strings: a History of the Resúliyy Dynasty of Yemen",
+   "desc": "The chronicle of ʿAlī ibn al-Ḥasan al-Khazrajī in the English of Sir James W. Redhouse, with his annotations; read in the scans of the Internet Archive",
+   "lic": "pd",
+   "url": "https://archive.org/details/ThePearlStringsAHistoryOfTheResuliyyDynastyOfYemenVolI",
+   "publisher": "E. J. Brill, Leyden, and Luzac, London, for the E. J. W. Gibb Memorial",
+   "facts": [
+    ["author", "ʿAlī ibn al-Ḥasan al-Khazrajī"],
+    ["translator", "James William Redhouse"],
+    ["year", 1906]
+   ],
+   "terms": "Public domain: published from 1906 to 1908; the translator died in 1892"
+  },
+  {
+   "id": "source/kuriyama-zabid-1994",
+   "kind": "article",
+   "label": "Yasuyuki Kuriyama, “Zabid: A Cultural City in the Southern Arabia” (1994)",
+   "desc": "An article in the Bulletin of the Society for Near Eastern Studies in Japan, volume 37, number 2, pages 53 to 74; its English summary was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://doi.org/10.5356/jorient.37.2_53",
+   "publisher": "The Society for Near Eastern Studies in Japan",
+   "facts": [
+    ["author", "Yasuyuki Kuriyama"],
+    ["year", 1994]
+   ]
+  },
+  {
+   "id": "source/kuriyama-ulama-1999",
+   "kind": "article",
+   "label": "Yasuyuki Kuriyama, “The Rasulids and the ‘Ulama’ Families” (1999)",
+   "desc": "An article in the Bulletin of the Society for Near Eastern Studies in Japan, volume 42, number 1, pages 67 to 83; its English summary was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://doi.org/10.5356/jorient.42.67",
+   "publisher": "The Society for Near Eastern Studies in Japan",
+   "facts": [
+    ["author", "Yasuyuki Kuriyama"],
+    ["year", 1999]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "about": "The holders of the thin slice.",
+ "holders": [
+  {
+   "id": "holder/metropolitan-museum-of-art",
+   "label": "The Metropolitan Museum of Art",
+   "short": "Metropolitan Museum of Art",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.metmuseum.org/",
+   "source": "source/met-open-access"
+  }
+ ]
+}

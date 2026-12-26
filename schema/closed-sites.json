@@ -1,0 +1,7 @@
+{
+ "about": "Sites whose robots.txt says no to the reading of this museum's makers, as read on the day named. None of them is a source of a record; where a page names one, it is by link only.",
+ "sites": [
+  ["whc.unesco.org", "The robots.txt names ClaudeBot and disallows it", "2026-12-26"],
+  ["persee.fr", "The robots.txt disallows every agent but named search engines", "2026-12-26"]
+ ]
+}

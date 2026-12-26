@@ -1,0 +1,10 @@
+# The engine is fetched by tools/engine.mjs. No slash at the end: .engine may also be a symbolic link.
+/.engine
+node_modules/
+/dist/
+.wrangler/
+._*
+.DS_Store
+.env
+.env.*
+.dev.vars

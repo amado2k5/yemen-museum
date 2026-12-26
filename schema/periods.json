@@ -1,0 +1,30 @@
+{
+ "about": "The eras of The Terraces. The thin slice holds one: the years of the Rasulid sultans. Its two years are read from Wikidata; the cut of the line into eras is the museum's own (docs/engineering/01-concept.md, section 4). The concept's working era for these centuries is \"Ayyubids and Rasulids\": it waits for a source of its first year, and the other eras follow with their records.",
+ "first_sure_year": 1229,
+ "first_dated_year": 1229,
+ "chapters": [
+  {
+   "n": 1,
+   "id": "period/rasulid-sultans",
+   "label": "The Rasulid sultans",
+   "long": "The years in which the sultans of the house of Rasul ruled the Tihama and the southern highlands, from Zabid and from Ta'izz.",
+   "start": 1229,
+   "end": 1454,
+   "src": {
+    "start": {
+     "wikidata": "Q2132267",
+     "label": "Rasulid dynasty",
+     "note": "Wikidata gives 1229 as the year in which it began and 1454 as the year in which it ended."
+    },
+    "end": {
+     "wikidata": "Q2132267",
+     "label": "Rasulid dynasty",
+     "note": "Wikidata gives 1229 as the year in which it began and 1454 as the year in which it ended."
+    }
+   }
+  }
+ ],
+ "words": [
+  ["rasulid", "period/rasulid-sultans"]
+ ]
+}

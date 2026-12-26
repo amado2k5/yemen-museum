@@ -1,0 +1,21 @@
+/* The colours of The Terraces, as site/design.json names them: plaster in the light theme, basalt in the dark one. */
+:root { color-scheme: light; --ground: #F7E8E0; --ground2: #F2DFD3; --ink: #2B1E16; --ink2: #5E4C40; --rule: #8A7767; --link: #32671F; --visited: #5A5520; --accent: #7B4B33; --on-accent: #FFFFFF; --focus: #1F5FAE; --glass-amber: #855408; --glass-blue: #1F5FAE; --glass-red: #B3261E; --glass-teal: #17705E; --focus-on-accent: #F7E8E0; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --ground: #1C191F; --ground2: #33201A; --ink: #F1E9DC; --ink2: #C2B5A4; --rule: #8C7868; --link: #A9D27C; --visited: #CFC98A; --accent: #94593D; --on-accent: #FFFFFF; --focus: #82B5F2; --glass-amber: #E8A93C; --glass-blue: #82B5F2; --glass-red: #F28B81; --glass-teal: #66C9B4; --focus-on-accent: #F1E9DC; } }
+:root[data-theme="dark"] { color-scheme: dark; --ground: #1C191F; --ground2: #33201A; --ink: #F1E9DC; --ink2: #C2B5A4; --rule: #8C7868; --link: #A9D27C; --visited: #CFC98A; --accent: #94593D; --on-accent: #FFFFFF; --focus: #82B5F2; --glass-amber: #E8A93C; --glass-blue: #82B5F2; --glass-red: #F28B81; --glass-teal: #66C9B4; --focus-on-accent: #F1E9DC; }
+
+/* Type: 19 px at the base, a scale of 1.25, and a larger base on large screens (docs/engineering/04-design-system.md, section 2.2). */
+:root {
+  --s-1: .79rem; --s0: 1rem; --s1: 1.25rem; --s2: 1.5625rem; --s3: 1.953rem; --s4: 2.441rem; --s5: 3.052rem;
+  --step: 0px; --column: 44rem;
+  --reading: "Alegreya", "Alegreya fallback", serif;
+  --interface: "Alegreya Sans", "Alegreya", "Alegreya Sans fallback", sans-serif;
+}
+html { font-size: 118.75%; }
+@media (min-width: 1600px) { html { font-size: 128.125%; } }
+@media (min-width: 1920px) { html { font-size: 137.5%; } }
+@media (min-width: 2560px) { html { font-size: 193.75%; } }
+@media (min-width: 3840px) { html { font-size: 275%; } }
+/* A projector of exactly 1280 by 720: the layout of a laptop with the body one step up. */
+@media (width: 1280px) and (height: 720px) { html { font-size: 128.125%; } }
+@media (min-width: 768px) { :root { --step: 16px; } }
+@media (min-width: 1024px) { :root { --step: 24px; } }

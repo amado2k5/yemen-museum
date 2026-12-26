@@ -1,0 +1,17 @@
+{
+  "name": "yemen-museum",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "imports": { "#engine/*": "./.engine/*" },
+  "scripts": {
+    "engine": "node tools/engine.mjs",
+    "build": "node .engine/bin/museum.ts build",
+    "check": "node .engine/bin/museum.ts check",
+    "check:built": "node .engine/bin/museum.ts check:built",
+    "check:browser": "node .engine/bin/museum.ts check:browser",
+    "check:launch": "node .engine/bin/museum.ts check:launch",
+    "serve": "node .engine/bin/museum.ts serve",
+    "test": "node --test \"tests/**/*.test.{js,mjs,ts}\""
+  }
+}
