@@ -23,7 +23,7 @@ The page “Hadramawt” tells the long valley with its towns of mud brick, the 
 
 - The record `area/hadramawt` of `schema/areas.json`; the places, monuments, events and routes whose height it is; `docs/work-orders/heights-of-the-districts.md` of Y-02.
 - **Sources, in the order in which they are opened:** Bent 1900, `southernarabia00bentuoft`; Stark 1936, `in.ernet.dli.2015.76158`, read and cited; the Encyclopaedia Britannica of 1911 on Hadramut; Jerome, Chiari and Borelli 1999 on building with mud, when the ground work has its licence; the articles on Shibam, Seiyun, Tarim, al-Mukalla, al-Shihr and Wadi Dawan, for old history only. A book that is named by its number at archive.org was not in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how its pages are read.
-- The number of records of this height was not known on 26 December 2026, because the harvest had not begun: Y-09 writes it into `docs/work-orders/missing.md`.
+- The number of records of this height is not known before the imports of group A have run: Y-09 writes it into `docs/work-orders/missing.md`.
 - **Example:** `content/en/place/zabid.md` for a town; `data/area/schema-00.jsonl` for the record of a height.
 - **Files that this order writes:** `content/en/area/hadramawt.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says. Beside these, `schema/sources.json` with `data/source/` for a new source (“Records by hand”), and `ingest/reports/private-lists.json`.
 

@@ -6,7 +6,7 @@
 | Needs | Y-02 for the outline; Y-09, so that every place has its record and its importance; E-09; E-15; the extract of OpenStreetMap and the terrain in the harvest |
 | May run beside | every order of group B; it changes no record. It shares `site/templates/tools.ts` with Y-62 and Y-64, each its own function |
 | Model | Sonnet; the reader Opus |
-| Size | frame `[41.5, 11.5, 55, 19.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from the plan of the builder. On 26 December 2026 the harvest of Yemen had not begun |
+| Size | frame `[41.5, 11.5, 55, 19.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from the plan of the builder. On 27 December 2026 the extract of OpenStreetMap stands, and no other source of the map |
 | Second reader | yes: 24 looks at the land, step 11; the page by keyboard alone, with a screen reader, with two fingers, without scripts and without the archives, step 12 |
 
 ## Goal
@@ -22,7 +22,8 @@ The page `/map/` shows the land rising from the sea, strongest in its relief, wi
 
 ## Inputs
 
-- `/Volumes/LaCie/yemen-museum-raw/`: the extract of OpenStreetMap, the Copernicus tiles, ESA WorldCover, Natural Earth, the outline of the governorates. Count first; if one has no line, ask for it and build without that layer.
+- The extract of OpenStreetMap: `/Volumes/LaCie/country-museums/osm/extracts/yemen.osm.pbf`, 71,268,971 bytes, of the planet file of 21 December 2026; its hash stands in `manifests/harvest_manifest-osm.jsonl`. It is copied to the Mac's own disk, and `osm` of `ingest/maps.json` names the copy, the hash and the day `2026-12-21`.
+- `/Volumes/LaCie/yemen-museum-raw/`: the Copernicus tiles, ESA WorldCover, Natural Earth, the outline of the governorates; none stood there on 27 December 2026. Count first; if one has no line, ask for it and build without that layer.
 - `site/map-styles.json`: the colours of this museum's land in both themes. It is `/Volumes/country-build/work/design/map-styles/yemen.json`, letter by letter; if it is not in the repository yet, copy it. No value is changed; the check `map-styles` reads it.
 - **The page as the slice has it:** `mapPage` in `site/templates/tools.ts` prints it; `mapped`, `MAP_LIST` and `mapList` in `site/templates/land.ts` choose its places; `site/scripts/map.js` draws degrees and points from `search/map.json`. This order owns all of these.
 - The slice has no drawing of the land that could stand as the still map, so `build-locator.py` makes it. `map.known` in `museum.json` holds two pairs, Zabid north of Ta'izz and Ta'izz east of Zabid, that the check `positions` reads. It stays.

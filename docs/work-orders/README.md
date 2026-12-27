@@ -5,8 +5,8 @@ a second reader. Each order is one branch and one pull request, and an agent tha
 `docs/work-orders/README.md` (the rules of every order), the order, and the passages of this file that the order names.
 
 Written on 26 December 2026 by Claude Opus 5.6, from the museum's documents, the slice on `main` at `2eecef1`, the engine's `main`, and single articles that
-were read that day. **The harvest of Yemen had not begun:** `/Volumes/LaCie/yemen-museum-raw` was not there. So no order gives a measured number of the harvest: a size
-says “estimated” and from what. Y-01 can be done at once; Y-02 to Y-09 wait until the harvest is GROWING or FINAL.
+were read that day. **Of the harvest only the first part stands** (27 December 2026): the extract of Wikidata, the check lists and the extract of OpenStreetMap. Their numbers stand under “What stands, and what does not yet”; every other size
+says “estimated” and from what. Y-01 can be done at once; Y-02 to Y-09 begin as that part says.
 
 `STATE.md` has one line for each order; `QUESTIONS.md` takes what an order cannot decide; `proof.py` and `waiting.mjs` hold the proofs that no command of the engine gives.
 
@@ -15,13 +15,13 @@ says “estimated” and from what. Y-01 can be done at once; Y-02 to Y-09 wait 
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
 | Y-01 | [The base lists](Y-01-base-lists.md) | the thin slice (merged as pull request 12) | nothing: every other order of this folder waits for it | Sonnet | no | 13 eras, 8 heights, 14 holders, 25 sources, 22 governorates; 20 files of the slice (counted with `wc -l … |
-| Y-02 | [Places: the gazetteer, and the metres of every height](Y-02-places.md) | Y-01; E-01 with its step for heights; E-09 for the outline; the country's state is GROWING or FINAL; the manifest lines for `index/` | Y-08 | Sonnet | no | estimated: 4,000 to 12,000 records, from the four countries of the engine's `contracts/places.md`, section 8. Wikipedia … |
-| Y-03 | [islam.museum's records of this land](Y-03-islam-museum-records.md) | Y-02; E-02; the country's state is GROWING or FINAL | Y-08 | Haiku | no | estimated: 100 to 1,100 records, from the four counts of `contracts/im.md`, section 8 (472, 1,085, 709 and 98). Yemen … |
-| Y-04 | [States, rulers, persons, events and works](Y-04-states-rulers-persons.md) | Y-03; E-03; the country's state is GROWING or FINAL; the manifest lines for `index/` | Y-08 | Sonnet | yes | estimated: 5,000 to 30,000 records, from `contracts/wikidata.md`, with `max_records` 80000; 33 states and dynasties in … |
-| Y-05 | [Objects from the open collections](Y-05-objects.md) | Y-04; E-13; the country's state is GROWING or FINAL | Y-08 | Sonnet | yes | estimated: 150 to 1,000 records, from the numbers of the sister museum of Pakistan (500 to 1,000). The slice has four … |
-| Y-06 | [Pictures](Y-06-pictures.md) | Y-05; E-14; the country's state is GROWING or FINAL | Y-07 and Y-08 | Sonnet for the import; Opus for every look | yes | estimated: 500 to 5,000 pictures, from the plan of the ground work for the sister museum of Pakistan (13,745 files at … |
+| Y-02 | [Places: the gazetteer, and the metres of every height](Y-02-places.md) | Y-01; E-01 with its step for heights; E-09 for the outline; the harvest as far as “What stands, and what does not yet” of the README says; the manifest lines for `index/` | Y-08 | Sonnet | no | estimated: 4,000 to 12,000 records, from the four countries of the engine's `contracts/places.md`, section 8. Wikipedia … |
+| Y-03 | [islam.museum's records of this land](Y-03-islam-museum-records.md) | Y-02; E-02; the harvest as far as “What stands, and what does not yet” of the README says | Y-08 | Haiku | no | estimated: 100 to 1,100 records, from the four counts of `contracts/im.md`, section 8 (472, 1,085, 709 and 98). Yemen … |
+| Y-04 | [States, rulers, persons, events and works](Y-04-states-rulers-persons.md) | Y-03; E-03; the harvest as far as “What stands, and what does not yet” of the README says; the manifest lines for `index/` | Y-08 | Sonnet | yes | estimated: 5,000 to 30,000 records, from `contracts/wikidata.md`, with `max_records` 80000; 33 states and dynasties in … |
+| Y-05 | [Objects from the open collections](Y-05-objects.md) | Y-04; E-13; the harvest as far as “What stands, and what does not yet” of the README says | Y-08 | Sonnet | yes | estimated: 150 to 1,000 records, from the numbers of the sister museum of Pakistan (500 to 1,000). The slice has four … |
+| Y-06 | [Pictures](Y-06-pictures.md) | Y-05; E-14; the harvest as far as “What stands, and what does not yet” of the README says | Y-07 and Y-08 | Sonnet for the import; Opus for every look | yes | estimated: 500 to 5,000 pictures, from the plan of the ground work for the sister museum of Pakistan (13,745 files at … |
 | Y-07 | [Roads and sea roads](Y-07-routes.md) | Y-02; E-12 | Y-03 to Y-06 | Sonnet | no | 10 roads by hand (the table of “Steps”); how many Itiner-e or another data set adds is counted on the day |
-| Y-08 | [The library: books, articles, inscriptions](Y-08-library.md) | Y-01; E-10; E-11; the country's state is GROWING or FINAL | Y-02 to Y-07 | Sonnet | no | estimated: 50 to 200 books and articles, from the list “What the orders of Yemen need” of this folder's README; … |
+| Y-08 | [The library: books, articles, inscriptions](Y-08-library.md) | Y-01; E-10; E-11; the harvest as far as “What stands, and what does not yet” of the README says | Y-02 to Y-07 | Sonnet | no | estimated: 50 to 200 books and articles, from the list “What the orders of Yemen need” of this folder's README; … |
 | Y-09 | [Flags, gaps, and the sharing out of the accounts](Y-09-flags-and-gaps.md) | Y-03; Y-04; Y-05; Y-06; Y-07; Y-08 | nothing: it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 10,000 to 40,000 after Y-04. The slice has 24 … |
 | Y-10 | [Era 1: The first people and the first farmers](Y-10-the-first-people.md) | Y-09 | every other order of group B | Opus | no | estimated: 5 to 12 accounts, because few sites of this era have an item. The exact number of accounts is the row count … |
 | Y-11 | [Era 2: The caravan kingdoms: Saba, Ma'in, Qataban, Hadramawt, Awsan](Y-11-the-caravan-kingdoms.md) | Y-09 | every other order of group B | Opus | no | estimated: 20 to 40 accounts, from the 19 items (Q numbers) of “Steps”. The exact number of accounts is the row count … |
@@ -71,7 +71,7 @@ says “estimated” and from what. Y-01 can be done at once; Y-02 to Y-09 wait 
 | Y-70 | [Every screen and every reader](Y-70-every-screen-and-every-reader.md) | all of group B: Y-10 to Y-19c, Y-20 to Y-27, Y-30a to Y-30c, Y-31, Y-32, Y-40 to Y-40c, Y-50a to Y-55, Y-60 to Y-65 | nothing: it reads and repairs the whole site | Sonnet; Opus for what a screen reader hears | no | six screens by two themes by 30 kinds of pages: 360 looks, and the whole site by `check:browser` |
 | Y-71 | [Ready to open](Y-71-ready-to-open.md) | Y-70, which needs all of group B: Y-10 to Y-19c fill the floors of the eras; these, Y-20 to Y-27, Y-30a to Y-30c, Y-31, Y-32, Y-53 and Y-50a to Y-55 the accounts and the … | nothing | Sonnet; the reader Opus | yes | 8 journeys, 5 workflows, one list of launch checks |
 | Y-72 | [After the founder's first deploy](Y-72-after-the-first-deploy.md) | Y-71; the founder's first deploy to production | Y-81 | Sonnet | no | one deploy; a second one of at most 50 changed files |
-| Y-80 | [The final import](Y-80-final-import.md) | Y-09; Y-65; `HARVEST-STATUS.md` gives Yemen as FINAL. Its last step, `check:launch`, needs the orders that fill the floors: Y-02, Y-06, Y-10 to Y-19c, Y-20 to Y-27, … | Y-70 to Y-72 wait for it when it starts first; else nothing | Sonnet; Opus for the looks and the reader | yes | the difference between the count of that day and the counts in the pull requests of Y-02 to Y-08. On 26 December 2026 … |
+| Y-80 | [The final import](Y-80-final-import.md) | Y-09; Y-65; `HARVEST-STATUS.md` gives Yemen as FINAL. Its last step, `check:launch`, needs the orders that fill the floors: Y-02, Y-06, Y-10 to Y-19c, Y-20 to Y-27, … | Y-70 to Y-72 wait for it when it starts first; else nothing | Sonnet; Opus for the looks and the reader | yes | the difference between the count of that day and the counts in the pull requests of Y-02 to Y-08. On 27 December 2026 … |
 | Y-81 | [A second language, proved on ten pages](Y-81-second-language.md) | Y-63; Y-64; question 1 of the README | Y-72; Y-80 | Opus; the reader Opus, and a person who speaks the language … | yes | 10 pages and the 220 strings of `site/strings/en.json` (counted with `grep -c '": "' site/strings/en.json` on 26 … |
 
 ## What can run at the same time
@@ -98,12 +98,13 @@ Everything else is settled, and an order that meets it does as the frames, the c
 
 ## What the orders of Yemen need
 
-The harvest had not begun on 26 December 2026. Y-01 sends this list to `ground-work`. A general request for four museums stands already in
+What has come since 26 December 2026 stands under “What stands, and what does not yet”. Y-01 sends the rest of this list to `ground-work`. A general request for four museums stands already in
 `/Volumes/LaCie/country-museums/REQUESTS-pakistan-yemen-sudan-algeria.md`; this list says it for each order. Licences are to be read by the ground work; “read and cite” means that no text is copied.
 
 | What | For which orders | Note |
 |---|---|---|
-| The extract of Wikidata for Yemen with `index/`, its manifest lines, and the check lists `index/must-not-miss/` | Y-02, Y-04, Y-09 | without them group A does not start |
+| **First of all:** manifest lines of the kind `index` for `index/wikidata/`, `index/must-not-miss/` and `index/gazetteer/`. The files stand but for the last; without the lines the importers stop | Y-02, Y-04, Y-09 | without them group A does not go beyond its settings |
+| Items that the orders name and the extract lacks: 70, above all the Hamdanids of Sana'a Q1573264, Turan-Shah Q1400207, the Queen of Saba Q159888, the airlift Q113016, the year of the Elephant Q1265281; the years and fathers of the Rasulid sultans | Y-04, Y-15, Y-16, Y-50a, Y-54a | the orders make by hand what does not come |
 | The 21 governorates, the capital city and the 333 districts: items, outlines, licence; an outline of the country | Y-02 makes the file; Y-03, Y-60 and Y-65 read it | an outline that has Socotra as its own governorate |
 | Pleiades, al-Thurayya, Copernicus heights, ESA WorldCover, Natural Earth, the extract of OpenStreetMap | Y-02, Y-60 | frame 41.5 to 55 east, 11.5 to 19.5 north |
 | Open collections by origin, with provenance and pictures: Metropolitan Museum, Walters, Cleveland, Chicago, Minneapolis, Smithsonian (National Museum of Asian Art above all), Penn Museum, Wellcome; later the Rijksmuseum and the coin cabinet of Berlin | Y-05, Y-55 | the words to look for stand in Y-05 |
@@ -206,7 +207,7 @@ export PLAYWRIGHT_SKIP_BROWSER_GC=1
 mkdir -p "$MUSEUM_WORK"
 ```
 
-- `MUSEUM_RAW` is read only. Nothing is ever written, moved or deleted there. On 26 December 2026 the folder was not there yet.
+- `MUSEUM_RAW` is read only. Nothing is ever written, moved or deleted there.
 - `MUSEUM_OWN_RAW` holds the 20 files that `ingest/own-manifest.jsonl` names. They are there; order Y-01 checks them.
 - `MUSEUM_PRIVATE` is read by the engine's tools alone. Never open, print or copy a file of it.
 
@@ -228,8 +229,38 @@ for k,n in sorted(c.items(),key=lambda x:str(x[0])): print(n,*k,sep="\t")
 print(len(last),"paths")' /Volumes/LaCie/yemen-museum-raw
 ```
 
-On 26 December 2026 there was nothing to count: the harvest of Yemen had not begun. The first order that runs, Y-02, writes the table (number, source, kind, licence class) with
-the day into its pull request, and the later ones compare with it.
+On 27 December 2026 the sum was 204 paths: 201 of Wikidata of the kind `entities`, 2 of the kind `entities-extra` (all `cc0`), and 1 `map-extract` of OpenStreetMap (`odbl`). The first order that runs, Y-02, writes the table (number, source, kind, licence class)
+with the day into its pull request, and the later ones compare with it.
+
+### What stands, and what does not yet
+
+Looked at on 27 December 2026, read only. Paths are below `/Volumes/LaCie/yemen-museum-raw/`:
+
+| What | Path | Number |
+|---|---|---|
+| The items of Wikidata | `wikidata/entities/`, `wikidata/entities-extra/`, with lines in `manifests/harvest_manifest-wikidata.jsonl` | 203 files |
+| The short form of all items | `index/wikidata/compact.jsonl.gz`, with `compact-summary.json` | 100,970 items; 30,146 with a label in English, 90,231 in Arabic; 59,648 with a position |
+| Among them | the same file, by `instance_of` | 22 governorates; 338 districts, 336 with a position; 2,281 sub-districts; 18,758 villages, 306 with a position; 18,311 other settlements; 9,604 quarters; 4,619 valleys; 4,060 mountains; 36,779 mosques, of which 79 have an article in Arabic |
+| The check lists | `index/must-not-miss/`, sizes in `summary.json` | 66 states and dynasties; 910 rows of rulers under 12 states; 1,431 people; 1,000 places, 763 with a position; 800 buildings and sites; 117 events; 46 works |
+| The extract of OpenStreetMap | `/Volumes/LaCie/country-museums/osm/extracts/yemen.osm.pbf`, with its line in `manifests/harvest_manifest-osm.jsonl` | 71,268,971 bytes, of the planet file of 21 December 2026 |
+
+**Not there yet:** manifest lines for `index/`; the names of places (`index/gazetteer/` is empty: no Pleiades, no al-Thurayya); the heights of Copernicus; the land cover; Natural Earth; an outline of the country and its units; the open collections of the holders; the inscriptions; the books and articles;
+the pictures of Wikimedia Commons.
+
+**What each order of group A can do now:**
+
+| Order | Now | Waits for |
+|---|---|---|
+| Y-01 | all of it | nothing |
+| Y-02 | the settings of steps 4 to 9 that need the items alone, read in the short form | the lines for `index/`, before any import; the outline for step 3; the heights for step 10; Pleiades and al-Thurayya cost nothing when they are missing and come with Y-80 |
+| Y-03 | nothing | Y-02 and its outline |
+| Y-04 | all settings of steps 2 to 10 | the lines for `index/`, before the plan |
+| Y-05, Y-06 | the settings | the collections; Commons |
+| Y-07 | the roads by hand, after Y-02 | a data set of roads costs nothing when it is missing |
+| Y-08 | nothing | books, articles, inscriptions |
+| Y-09 | nothing | Y-02 to Y-08 |
+
+A setting that is written before its source stands is no import: the pull request says so, and the order stays `taken` until it has run whole.
 
 ### Read the state first
 
@@ -237,14 +268,14 @@ the day into its pull request, and the later ones compare with it.
 grep -n -i yemen /Volumes/LaCie/country-museums/HARVEST-STATUS.md
 ```
 
-On 26 December 2026 the row said **NOT STARTED**, “After Pakistan”. Y-01 needs no harvest. The orders Y-02 to Y-09 run when the row says GROWING, FINAL or HANDED OVER.
+On 27 December 2026 the row still said **NOT STARTED**, though the first part stands: the manifests of the folder decide, not the row. Y-01 needs no harvest. An order of Y-02 to Y-09 runs as far as “What stands, and what does not yet” says.
 Write the state, the day and the count of paths at the head of the pull request. When a source that the order names has
 no line yet, import what is there, list the source under "Not here yet" in the pull request, and send the request of the
 order to `ground-work`. The rest comes with Y-80.
 
 ### A book that is not in the harvest
 
-The orders name about 40 works. None was in the harvest on 26 December 2026. A name such as `southernarabia00bentuoft` or `in.ernet.dli.2015.49919` is the item's name at
+The orders name about 40 works. None was in the harvest on 27 December 2026. A name such as `southernarabia00bentuoft` or `in.ernet.dli.2015.49919` is the item's name at
 archive.org, as the articles of the English Wikipedia give it; look at the title page before the first citation, because an item can hold another volume. So:
 
 1. Look first whether the book has come: `grep -l <name> "$MUSEUM_RAW"/manifests/*.jsonl`.
@@ -346,7 +377,7 @@ pacification, relocation. For every order:
 
 - **a. An official name** of a state, a party, an army, a treaty, a holiday or an institution that holds such a word gets a row in the museum's own `schema/own-voice.json`: `{"names":[{"name":"<letter for letter>","why":"<whose official name it is>"}]}`.
   Y-04 writes the file, with “National Liberation Front” (1963 to 1967); later orders add rows.
-- **b. The label of an event** that merely needs the word gets plain words, by a row of `label` in `schema/record-fixes.json`: who did what, where, when.
+- **b. The label of an event** that merely needs the word gets plain words, by a row of `labels` in `schema/record-fixes.json`, `["<Q number>","<label of the item>","<plain words>","<reason>"]`: who did what, where, when.
 - **c. A name that one side gives to an event** is no settled name: it stands inside the account of that side.
 - **d.** Such a word is not repeated in `left_to_others` of a frame when a settled name on the page holds it.
 

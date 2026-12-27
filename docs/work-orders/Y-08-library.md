@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-01; E-10; E-11; the country's state is GROWING or FINAL |
+| Needs | Y-01; E-10; E-11; the harvest as far as “What stands, and what does not yet” of the README says |
 | May run beside | Y-02 to Y-07; all write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | estimated: 50 to 200 books and articles, from the list “What the orders of Yemen need” of this folder's README; inscriptions: Wikipedia counts about 12,000 Ancient South Arabian ones, 6,500 of them Sabaic (“Sheba”, revision 1390679506); how many are open is the harvest's number |
@@ -20,6 +20,7 @@ Every book, article and inscription that a page cites has its own page: title, a
 
 ## Inputs
 
+- On 27 December 2026 the harvest had no book, no article and no inscription: until they come, single pages are read as “A book that is not in the harvest” of this folder's README says.
 - Manifest sources, when they have lines: `archive-org`, `zenodo`, the hosts of articles, and the source of the inscriptions with its licence.
 - Record classes: `source`, `work`. Example of a source with a book, `data/source/schema-00.jsonl`: `source/redhouse-pearl-strings-1906`. Example of a work, `data/work/selected-first-00.jsonl`: `work/the-pearl-strings`. The slice has no inscription: see the engine's `contracts/inscriptions.md`.
 - Not to be touched: the eight sources of the slice.

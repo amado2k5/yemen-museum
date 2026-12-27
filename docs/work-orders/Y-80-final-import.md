@@ -6,7 +6,7 @@
 | Needs | Y-09; Y-65; `HARVEST-STATUS.md` gives Yemen as FINAL. Its last step, `check:launch`, needs the orders that fill the floors: Y-02, Y-06, Y-10 to Y-19c, Y-20 to Y-27, Y-30a to Y-30c, Y-31, Y-32, Y-40 to Y-40c, Y-50a to Y-55, Y-61 to Y-63 |
 | May run beside | Y-70 to Y-72 wait for it when it starts first; else nothing |
 | Model | Sonnet; Opus for the looks and the reader |
-| Size | the difference between the count of that day and the counts in the pull requests of Y-02 to Y-08. On 26 December 2026 the harvest had not begun |
+| Size | the difference between the count of that day and the counts in the pull requests of Y-02 to Y-08. On 27 December 2026 the harvest had 204 paths |
 | Second reader | yes: every new picture that waits or lost a flag |
 
 ## Goal

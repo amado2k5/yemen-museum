@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-04; E-13; the country's state is GROWING or FINAL |
+| Needs | Y-04; E-13; the harvest as far as “What stands, and what does not yet” of the README says |
 | May run beside | Y-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | estimated: 150 to 1,000 records, from the numbers of the sister museum of Pakistan (500 to 1,000). The slice has four objects of the Metropolitan Museum; step 1 counts the rest |
@@ -20,7 +20,7 @@ The things of this land that stand in open collections abroad come home to their
 
 ## Inputs
 
-- No path of the harvest of Yemen existed on 26 December 2026, so no count stands here. Step 1 counts with “Count the harvest” of this folder's README, by `source` and `kind`.
+- On 27 December 2026 no collection of a holder was in the harvest, so no count stands here. Step 1 counts with “Count the harvest” of this folder's README, by `source` and `kind`.
 - Manifest sources that the importer reads: `met`, `walters`, `cleveland`, `aic`, `mia`, `smithsonian`, `penn-museum`, `wellcome`.
 - Record classes: `object`, `media`, `holder`. Example, `data/object/selected-first-00.jsonl`: `object/astrolabe-of-umar-ibn-yusuf`, held by `holder/metropolitan-museum-of-art`. The slice has no example of `media`: see the engine's `fixture/data/media/test-00.jsonl`.
 - Not to be touched: the four objects of the slice, but for the step “One thing, one record”.

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-05; E-14; the country's state is GROWING or FINAL |
+| Needs | Y-05; E-14; the harvest as far as “What stands, and what does not yet” of the README says |
 | May run beside | Y-07 and Y-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | estimated: 500 to 5,000 pictures, from the plan of the ground work for the sister museum of Pakistan (13,745 files at most); the slice has no picture |
@@ -22,6 +22,7 @@ Pages have pictures with their maker, licence and a description for people who c
 
 ## Inputs
 
+- On 27 December 2026 neither a collection of a holder nor a file of Wikimedia Commons was in the harvest; 1,464 items of Wikidata name a picture.
 - Manifest sources: the holders of Y-05 (`image`), `wikimedia-commons` and `nasa` when they have lines. Count first.
 - Record class: `media`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/media/test-00.jsonl`. `content/reviews/media.json` exists and is empty.
 - **Examples:** `{"path":"<path of the manifest line>","label":"A map of Yemen, 1771","credit":"<maker>, <year>, Wikimedia Commons"}` for a row of `labels` in `ingest/commons.json`; `["media/met-<number>","<title of the file>","A brass basin with a wide rim. Large Arabic letters run round it in one band."]` for a row of `ingest/alt.json`.
