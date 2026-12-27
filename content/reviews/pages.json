@@ -2,6 +2,24 @@
  "v": 1,
  "reviewed": [
   {
+   "id": "event/the-border-treaty-of-2000",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "ac1b3a8cc040e11cc646fa51e6d4763df85e9af99f53df046e13172b2f85bc15",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Opened in Chrome on this day: the whole treaty at al-bab.com, page 161 and all notes of Al-Enazy 2002, Schofield 1999 in the Internet Archive, Ramadan and Al-Ganad 2022, and A/HRC/39/43 paragraphs 9 to 26.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
    "id": "tension/origin-of-the-house-of-rasul",
    "reader": "Claude Sonnet 5.6, reader A",
    "date": "2026-12-26",
@@ -35,6 +53,24 @@
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-26"
+   }
+  },
+  {
+   "id": "topic/the-old-city-of-sanaa-since-2015",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "c4229778acfc8e9660c1d5b32a01a9b4a371aabbc1665d5cf8e08fbc4698b94a",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "Opened in Chrome on this day: UNESCO's report of 2021 on the state of the city, its news 1310, 1295 and 2105, the World Heritage entries, the fund page, AFP, the charity's report, Khalidi 2017, Nagi 2020, S/2015/217 whole, A/HRC/39/43 paragraphs 9 to 26, S/RES/2216 page 1, and most of Yemen's summary of 2019.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
    }
   }
  ]
