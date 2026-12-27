@@ -1,0 +1,27 @@
+# Wikisource pages on Yemen, from its categories (27 December 2026)
+en	United Nations Security Council Resolution 29	0
+en	United Nations Security Council Resolution 179	0
+en	United Nations Security Council Resolution 188	0
+en	United Nations Security Council Resolution 243	0
+en	United Nations Security Council Resolution 2014	0
+en	United Nations Security Council Resolution 2342	0
+en	Epistle to Yemen	1
+en	Executive Order 13611	1
+en	China Yemen Communique Establishing Diplomatic Relations	1
+fr	Voyages de M. Henri Lambert	1
+ar	التيجان في ملوك حمير	1
+ar	العقود اللؤلؤية في تاريخ الدولة الرسولية	1
+ar	القصيدة الحميرية	1
+ar	كشف أسرار الباطنية وأخبار القرامطة	1
+ar	نثر الدر المكنون من فضائل اليمن الميمون	1
+ar	نيل الوطر من تراجم رجال اليمن في القرن الثالث عشر	1
+ar	معاهدة الطائف	1
+ar	وثيقة الرياض 2015	1
+ar	وثيقة مؤتمر الحوار الوطني الشامل	1
+ar	المبادرة الخليجية	1
+ar	وثيقة العهد والاتفاق اليمنية 1994	1
+ar	نص اتفاق إعلان الجمهورية اليمنية	1
+ar	دستور اليمن	1
+ar	قانون رقم 25 لسنة 1990 (اليمن) بشأن الصحافة والمطبوعات	1
+ar	قانون حقوق الطفل (اليمن)	1
+ar	قانون رقم 15 لسنة 2012 (اليمن) بشأن حق المؤلف والحقوق المجاورة	1

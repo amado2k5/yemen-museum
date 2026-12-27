@@ -1,0 +1,37 @@
+[
+[
+"pa-x",
+"yemen-corpus",
+"https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=148&export=corpus",
+"modern/treaties/pa-x/yemen-corpus.csv",
+"read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+],
+[
+"pa-x",
+"yemen-data",
+"https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=148&export=data",
+"modern/treaties/pa-x/yemen-data.csv",
+"read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+],
+[
+"constitute",
+"Yemen_2015",
+"https://www.constituteproject.org/constitution/Yemen_2015",
+"modern/law/constitute/Yemen_2015.html",
+"read and cite only: Constitute Project, terms of its site; the constitution itself is an official text"
+],
+[
+"constitute",
+"Yemen_2015D",
+"https://www.constituteproject.org/constitution/Yemen_2015D",
+"modern/law/constitute/Yemen_2015D.html",
+"read and cite only: Constitute Project, terms of its site; the constitution itself is an official text"
+],
+[
+"mjp",
+"yemen-2011",
+"https://mjp.univ-perp.fr/constit/ye2011.htm",
+"modern/law/mjp/yemen-2011.htm",
+"read and cite only: Digithèque MJP, Université de Perpignan (its own edition and notes); the law, treaty or constitution itself is an official text"
+]
+]

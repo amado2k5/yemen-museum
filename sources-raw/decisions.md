@@ -40,3 +40,11 @@ Made by Claude Code (Opus 5.6) under `country-museums/SOURCE-RULES.md` and the f
 - **Left out by hand (`drop`):** three actions against pirates at sea, a referendum of the Libyan federation that Wikidata gives to Yemen, and an early raid whose name only sounds like Yemen.
 - **To check before use:** the constitutional referendum "2013" (Q14509522): look whether it was ever held. Two entries tell of the same earthquake of 1991 (Q5938789, Q126178533).
 - **Safety check:** the screen of names was widened. Nine more texts were flagged and read: all are events with neutral titles, and they stay.
+
+## Laws, agreements and old texts (added on 27 December 2026)
+
+- **From where:** the PA-X database (University of Edinburgh), the Constitute Project, the Digithèque MJP (University of Perpignan), and Wikisource in Arabic, English and French.
+- **Rights:** the first three are read and cited only. Wikisource's copy is CC BY-SA 4.0; the text itself follows its own page.
+- **Three pages of Wikisource are only covers of scans:** al-Khazraji's *al-Uqud al-lu'lu'iyya*, al-Ahdal's *Nathr al-durr al-maknun*, Zabara's *Nayl al-watar*. Al-Khazraji is on the book list (Redhouse's edition, five volumes); the other two are still missing.
+- ***Al-Tijan*** is legend about the kings of Himyar as it was told in the first Islamic centuries. Show it as a source for the story, not for the facts.
+- **Agreements name the parties of the wars.** Some parties are organisations that the museum never names. The files stay on the drive; screen every sentence that is taken from them.
