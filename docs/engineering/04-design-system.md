@@ -102,7 +102,7 @@ in a style sheet that no surface lists.
 | Reading | Alegreya | All running text, and every name of a person, a place or a thing, wherever it stands |
 | Interface | Alegreya Sans | The museum's own words, labels and figures |
 | Arabic script | Markazi Text | As the table of scripts says |
-| The sign after the Prophet's name | Scheherazade New 400, cut to U+FDFA alone | This one sign, which Markazi Text does not hold. No other sign and no other use |
+| The sign after the Prophet's name | Scheherazade New 400, served as Terraces Arabic | This one sign, which Markazi Text does not hold. No other sign and no other use |
 
 All faces are under the SIL Open Font License. The measured coverage is in the engine's
 `docs/engineering/notes/font-lab.md`. Font files are files of this repository, split by Unicode range and cut to the
@@ -129,8 +129,9 @@ characters that the records use. No page fetches a font from another host.
 - The first screen preloads two font files at most: the reading face in weight 400 and the interface face, each
   for the basic Latin range. Every other range loads when a page uses it, with `font-display: swap` and a fallback
   of matched width so that lines do not jump.
-- The sign after the Prophet's name is one file with `unicode-range: U+FDFA`. Its family stands behind Markazi Text
-  in the list for Arabic, and it is never preloaded. `tools/cut-sign.py` cuts it.
+- The sign after the Prophet's name comes from one file. Its family stands behind Markazi Text in the list for Arabic, so only what
+  Markazi Text lacks is set in it, and it is never preloaded. `museum fonts:subset`
+  cuts it, under the name Terraces Arabic, because the licence keeps the name Scheherazade for the unchanged font.
 
 ### 2.1 Scripts
 
