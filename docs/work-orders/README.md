@@ -132,6 +132,21 @@ What has come since 26 December 2026 stands under “What stands, and what does 
 
 An order points to a passage by its heading. The passage then belongs to the order, word for word.
 
+### How a website is opened
+
+The founder decided on 27 December 2026 that every website is opened in Chrome on their Mac, single pages and large collections alike.
+
+- **In Chrome, with the browser tools.** No API of a website, no `curl`, no `wget`, no script that asks a website for pages, and no header of our own: Chrome sends its own.
+- **`https://<host>/robots.txt` first,** in Chrome too, and looked at before any other page of that host. A path that it closes to every program, and a host that keeps ClaudeBot out by name, stay closed: Chrome is no way round a refusal. So are the hosts in `schema/closed-sites.json`.
+- **No login, no paywall, no bot check, no CAPTCHA.** Where one appears, the page is closed to us: write it down and go on.
+- **An AI is never denied.** If a site or a person asks whether an AI is at work, the answer is yes.
+- **Tabs of your own,** closed when you are done. One session at a time works in the browser: ask for it by the mailbox. Never sign out, never change an account.
+- **A download goes through Chrome too,** books included: the founder agreed to it on 27 December 2026. Only a work that is free to download and that its licence or its age lets us keep; no pirate copy; nothing that the manifests, the catalogue or the queues of the ground work already hold. The file goes from the download folder to `MUSEUM_OWN_RAW`, with its line in the manifest.
+- **A scan without a text layer is read with Apple Vision** on the Mac, with `country-museums/tools/ocr_book.py`, one book at a time. The ground work reads its books on the same Mac: ask it by the mailbox before you start.
+- **A large collection that would need thousands of pages** is not begun: count the pages, write the number into `QUESTIONS.md`, and go on with what the harvest already holds.
+
+This passage stands above every other line of these orders that speaks of opening a page.
+
 ### The engine
 
 ```sh
