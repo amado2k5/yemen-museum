@@ -45,7 +45,14 @@
     "interface": "Alegreya Sans",
     "arabic": [
       "Markazi Text"
-    ]
+    ],
+    "sign": {
+      "what": "The sign after the Prophet's name",
+      "family": "Scheherazade New",
+      "weight": 400,
+      "range": "U+FDFA",
+      "use": "this one sign and nothing else, behind Markazi Text"
+    }
   },
   "type": {
     "base": 19,

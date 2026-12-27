@@ -1,0 +1,17 @@
+name: Deploy UAT
+on:
+  workflow_dispatch:
+    inputs:
+      plan_only: { type: boolean, default: false, description: "Plan only: print what a run would write, and change nothing" }
+      max_writes: { type: string, default: "", description: "Most R2 Class A operations. Empty: floors.max_writes of museum.json" }
+      allow_deletes: { type: boolean, default: false, description: "Allow the publish to delete more than 2% of the live files" }
+permissions:
+  contents: read
+jobs:
+  deploy-uat:
+    uses: amado2k5/museum-engine/.github/workflows/deploy-uat.yml@6d8aa989bb41d7e078ba88130f44178679a56392
+    with:
+      plan_only: ${{ inputs.plan_only }}
+      max_writes: ${{ inputs.max_writes }}
+      allow_deletes: ${{ inputs.allow_deletes }}
+    secrets: inherit

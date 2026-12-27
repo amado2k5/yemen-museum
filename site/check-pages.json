@@ -1,0 +1,110 @@
+{
+ "about": "One address of every page family of The Terraces, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, section 2). The family `method` is the page that says how the museum was made; the build counts it under `about`. The page of the family `quiet` waits for its second reader and is looked at when it is there.",
+ "families": {
+  "home": "/",
+  "heights": "/height/",
+  "height": "/height/tihama/",
+  "height-era": "/height/tihama/rasulid-sultans/",
+  "eras": "/era/",
+  "era": "/era/rasulid-sultans/",
+  "inscriptions": "/inscriptions/",
+  "builders": "/builders/",
+  "trade": "/trade/",
+  "peoples": "/peoples/",
+  "place": "/place/zabid/",
+  "object": "/object/astrolabe-of-umar-ibn-yusuf/",
+  "work": "/work/the-pearl-strings/",
+  "person": "/person/al-muzaffar-yusuf-i/",
+  "state": "/state/rasulids/",
+  "holder": "/holder/metropolitan-museum-of-art/",
+  "source": "/source/redhouse-pearl-strings-1906/",
+  "quiet": "/topic/rasulid-sultans-and-the-schools-of-zabid/",
+  "walk": "/story/from-zabid-up-to-taizz/",
+  "walks": "/walks/",
+  "search": "/search/",
+  "map": "/map/",
+  "stair": "/stair/",
+  "names": "/register/",
+  "list": "/register/place/z/",
+  "about": "/about/",
+  "method": "/about/method/"
+ },
+ "also": [
+  "/place/taizz/",
+  "/height/highlands/",
+  "/height/hadramawt/",
+  "/register/person/",
+  "/about/privacy/"
+ ],
+ "scripted": [
+  {
+   "fills": "find-results",
+   "page": "/search/#q=Zabid",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#find-results",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "find-results",
+   "page": "/search/#q=colleges+winter",
+   "service": "texts",
+   "ready": "[data-answered]",
+   "region": "#find-results",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "map",
+   "page": "/map/#zabid",
+   "service": "search",
+   "ready": "[data-map-ready]",
+   "region": "#map",
+   "empty": "/map/#box=20,40,21,41"
+  },
+  {
+   "fills": "map-status",
+   "page": "/map/",
+   "service": "search",
+   "ready": "[data-map-ready]",
+   "region": "#map-status",
+   "empty": "/map/#box=20,40,21,41"
+  },
+  {
+   "fills": "stair",
+   "page": "/stair/?from=place/zabid&to=person/al-muzaffar-yusuf-i",
+   "service": "graph",
+   "ready": "[data-stair-ready]",
+   "region": "#stair-answer",
+   "reply": {
+    "answer": {
+     "from": {"id": "place/zabid", "cls": "place", "label": "Zabid"},
+     "to": {"id": "person/al-muzaffar-yusuf-i", "cls": "person", "label": "al-Muzaffar Yusuf I"},
+     "found": true,
+     "length": 2,
+     "paths": [
+      {
+       "length": 2,
+       "nodes": [
+        {"id": "place/zabid", "cls": "place", "label": "Zabid"},
+        {"id": "state/rasulids", "cls": "state", "label": "Rasulids"},
+        {"id": "person/al-muzaffar-yusuf-i", "cls": "person", "label": "al-Muzaffar Yusuf I"}
+       ],
+       "steps": [
+        {"predicate": "seat_at", "a": "state/rasulids", "b": "place/zabid", "forward": false},
+        {"predicate": "ruler_of", "a": "person/al-muzaffar-yusuf-i", "b": "state/rasulids", "forward": false}
+       ]
+      }
+     ],
+     "limits": {"steps": 6, "paths": 5}
+    },
+    "empty": {
+     "from": {"id": "place/zabid", "cls": "place", "label": "Zabid"},
+     "to": {"id": "person/al-muzaffar-yusuf-i", "cls": "person", "label": "al-Muzaffar Yusuf I"},
+     "found": false,
+     "paths": [],
+     "limits": {"steps": 6, "paths": 5}
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+name: Neo4j sync
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run: { type: boolean, default: true, description: "Dry run: print the plan, ask no database, write nothing" }
+      allow_large_delete: { type: boolean, default: false, description: "Allow a run that removes more than 2% of the stored nodes or relationships, or more than 500 nodes, or more than 1,000 relationships" }
+      min_nodes: { type: string, default: "", description: "Least number of nodes. Empty: floors.min_nodes of museum.json" }
+permissions:
+  contents: read
+jobs:
+  neo4j-sync:
+    uses: amado2k5/museum-engine/.github/workflows/neo4j-sync.yml@6d8aa989bb41d7e078ba88130f44178679a56392
+    with:
+      dry_run: ${{ inputs.dry_run }}
+      allow_large_delete: ${{ inputs.allow_large_delete }}
+      min_nodes: ${{ inputs.min_nodes }}
+    secrets: inherit

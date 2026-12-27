@@ -1,0 +1,13 @@
+{
+ "about": "The museum's own words for the classes (docs/engineering/03-information-architecture.md, section 1.2). What a class means is the engine's.",
+ "classes": {
+  "period": {"label": "era", "plural": "eras"},
+  "area": {"label": "height", "plural": "heights"},
+  "place": {"label": "place", "plural": "places"},
+  "monument": {"label": "building or site", "plural": "buildings and sites"},
+  "work": {"label": "inscription or book", "plural": "inscriptions and books"},
+  "topic": {"label": "trade or subject", "plural": "trades and subjects"},
+  "route": {"label": "road or sea road", "plural": "roads and sea roads"},
+  "story": {"label": "walk", "plural": "walks"}
+ }
+}

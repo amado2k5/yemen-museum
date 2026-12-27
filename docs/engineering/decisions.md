@@ -53,6 +53,10 @@ name.
 face for Arabic. The choice rests on measured coverage (`docs/engineering/notes/font-lab.md` in the engine), and no
 sister uses these faces in these roles.
 
+**Added on 26 December 2026.** Markazi Text does not hold the sign after the Prophet's name (U+FDFA). One file with
+that sign alone, cut from Scheherazade New 400, stands behind it. Iraq's museum sets its Arabic in that face; here it
+sets one sign and no word, so `site/design.json` names it under `faces.sign` and not among the Arabic faces.
+
 **To reverse.** Change the face in `site/design.json`, run the lab's script for it, and let `check fonts` read the
 built pages.
 

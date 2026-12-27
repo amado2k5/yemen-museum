@@ -1,0 +1,12 @@
+{
+ "about": "The units of government. The thin slice names one governorate, from Wikidata; the others, and the districts, follow with the first import of places.",
+ "unit_key": "unit",
+ "levels": [
+  {"kind": "country", "rank": 5},
+  {"kind": "governorate", "rank": 4, "words": ["Governorate"]},
+  {"kind": "district", "rank": 3, "words": ["District"]}
+ ],
+ "units": [
+  {"unit": "hudaydah", "kind": "governorate", "name": "Al Hudaydah Governorate"}
+ ]
+}

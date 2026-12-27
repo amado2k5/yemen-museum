@@ -1,0 +1,14 @@
+{
+ "about": "The rulers of the land in the thin slice: the sultans of the house of Rasul whose records the museum holds.",
+ "offices": [],
+ "office_facts": [],
+ "generic_offices": [],
+ "ruler_of": ["state/rasulids"],
+ "words": [],
+ "consort": [],
+ "houses": ["state/rasulids"],
+ "doubt": [],
+ "exclude": [],
+ "jurisdictions": [],
+ "about_dates": {"qualifier": "", "values": []}
+}
