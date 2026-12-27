@@ -16,7 +16,8 @@ import type { R, Store } from '#engine/site/lib/store.ts';
 import { hasString, t } from '#engine/site/lib/strings.ts';
 import { heightUrl, mapList, mapped, metresOf, rowItem } from './land.ts';
 import { REGISTER } from './lists.ts';
-import { frame, link, nextStep, pageHead, terrace } from './shell.ts';
+import { frame, link, mail, nextStep, pageHead, SHOP, terrace } from './shell.ts';
+import { donate, volunteer } from './support.ts';
 
 const classLists = (store: Store): Raw => h`<ul class="rows">${REGISTER.map((c) => h`<li><a href="/register/${c}/">${capital(store.schema.classes[c]!.plural)}</a></li>`)}</ul>`;
 const words = (keys: readonly string[], prefix: string): Record<string, string> => Object.fromEntries(keys.filter((k) => hasString(`${prefix}.${k}`)).map((k) => [k, t(`${prefix}.${k}`)]));
@@ -70,26 +71,35 @@ export function aboutPages(ctx: Ctx): void {
   const { store } = ctx;
   const { title } = config();
   const { parent } = family();
-  const PAGES = ['', 'method', 'sources', 'data', 'cite', 'accessibility', 'privacy'] as const;
+  const PAGES = ['', 'method', 'sources', 'data', 'cite', 'accessibility', 'privacy', 'volunteer', 'donate'] as const;
   const url = (key: string) => (key ? `/about/${key}/` : '/about/');
   const name = (key: string) => t(key ? `about.${key}.title` : 'about.title');
-  const page = (key: (typeof PAGES)[number], first: string, body: Raw) => {
-    ctx.page(url(key), frame(store, { url: url(key), title: name(key), desc: first }, pageHead({ title: name(key) }),
-      h`<section class="terrace"><p class="lede">${first}</p>${body}</section>${terrace(`others-${key || 'about'}`, t('about.others'), h`<ul class="rows">${PAGES.filter((k) => k !== key).map((k) => h`<li><a href="${url(k)}">${name(k)}</a></li>`)}</ul>`)}${nextStep([{ text: t('next.profile'), href: '/' }])}`), { family: 'about' });
-  };
+  const others = (key: string): Raw | '' => terrace(`others-${key || 'about'}`, t('about.others'), h`<ul class="rows">${PAGES.filter((k) => k !== key).map((k) => h`<li><a href="${url(k)}">${name(k)}</a></li>`)}</ul>`);
+  const write = (key: string, first: string, top: Raw, body: Raw) => ctx.page(url(key), frame(store, { url: url(key), title: name(key), desc: first }, top, h`${body}${others(key)}${nextStep([{ text: t('next.profile'), href: '/' }])}`), { family: 'about' });
+  const page = (key: (typeof PAGES)[number], first: string, body: Raw) => write(key, first, pageHead({ title: name(key) }), h`<section class="terrace"><p class="lede">${first}</p>${body}</section>`);
+  /** A page that carries the emblem: its first sentence stands beside it, and each part is a terrace of its own. */
+  const marked = (key: (typeof PAGES)[number], first: string, parts: Raw) => write(key, first, pageHead({ title: name(key), lines: [h`<p class="lede">${first}</p>`], emblem: true }), parts);
   const sources = (store.byClass.get('source') ?? []).slice().sort((a, b) => (a.sort < b.sort ? -1 : 1));
   const collections = sources.filter((s) => ['dataset', 'museum-collection'].includes(s.kind));
   const files = dataFiles(store);
+  const total = [...store.byClass].filter(([c]) => c !== 'media').reduce((n, [, l]) => n + l.length, 0);
 
-  page('', `${title} is a museum of the history of Yemen on the web, and a visitor enters it by height.`,
-    h`<p>The land rises from the plain of the Red Sea to the mountains and falls again to the desert and the long valleys of the east. The museum follows that rise. Each step of the land is a page, each town states how high it stands, and two words lead on: “Climb” and “Go down”. A second order runs across the first: the eras, on one line that turns at the end of each row, as the ox ploughs.</p>
+  marked('', `${title} is a museum of the history of Yemen on the web, and a visitor enters it by height.`,
+    h`<section class="terrace"><p>The land rises from the plain of the Red Sea to the mountains and falls again to the desert and the long valleys of the east. The museum follows that rise. Each step of the land is a page, each town states how high it stands, and two words lead on: “Climb” and “Go down”. A second order runs across the first: the eras, on one line that turns at the end of each row, as the ox ploughs.</p>
 <p>The north and the south of the land are both told in full. Where the story has two sides, both stand on the page, each under its own name, and the museum gives no verdict.</p>
-<p>${title} is one of the museums of the family of <a href="${parent.url}" rel="external">${parent.name}</a>. AI agents built it under the direction of the founder of islam.museum; <a href="/about/method/">${name('method')}</a> says how. The museum is at its beginning: it holds the first records, and each of them names its sources.</p>
+<p>${title} is one of the museums of the family of <a href="${parent.url}" rel="external">${parent.name}</a>. AI agents built it under the direction of the founder of islam.museum; <a href="/about/method/">${name('method')}</a> says how. The museum is at its beginning: it holds <span data-claim="records">${num(total)}</span> records, and each of them names its sources.</p></section>
+${terrace('letters', 'Write to the museum', h`<p>The museum reads letters at ${mail()}. Write with a question, a comment or a concern, if you have found a mistake, if you would like to work with the museum, or if you would like to help.</p>
+<p>Say which page, town or height your letter is about. If you know a book or a page that proves your point, name it.</p>`)}
+${terrace('part', 'Take part', h`<ul class="rows"><li><a href="/about/volunteer/">${name('volunteer')}</a> <span class="desc">What the museum lacks, and how you can help from home.</span></li><li><a href="/about/donate/">${name('donate')}</a> <span class="desc">The ways to give, and where the money goes.</span></li><li><a href="${SHOP}" rel="external">${t('part.shop')}</a> <span class="desc">The shop of the family of islam.museum.</span></li></ul>`)}
+${terrace('emblem', 'The emblem and the typefaces', h`<p>The emblem shows three terraces, one above the other. The lowest is brown like brick, and the highest is green like the fields in the mountains. ChatGPT drew it for this museum in December 2026.</p>
 <p>The words of the museum are set in Alegreya and Alegreya Sans, and Arabic in Markazi Text. One Arabic sign is set in Scheherazade New. The four typefaces are open, under the SIL Open Font License.</p>
-<ul>${typefaceCredits().map((f) => h`<li>${f.family === f.cutFrom ? f.family : `${f.family}, cut from ${f.cutFrom}`}. ${f.copyright} <a href="${f.licence!}">The licence</a></li>`)}</ul>`);
+<ul>${typefaceCredits().map((f) => h`<li>${f.family === f.cutFrom ? f.family : `${f.family}, cut from ${f.cutFrom}`}. ${f.copyright} <a href="${f.licence!}">The licence</a></li>`)}</ul>`)}`);
+
+  marked('volunteer', ...volunteer(store));
+  marked('donate', ...donate());
 
   page('method', 'AI agents built this museum under the direction of the founder of islam.museum.',
-    h`<p>The agents are AI models. They wrote the programs that make the pages, they collected the records from open data and from books, and they wrote the texts. Each text names the model that wrote it and the day. No picture and no text of the museum is made up: where no source could be opened, the museum says nothing.</p>
+    h`<p>The agents are AI models. They wrote the programs that make the pages, they collected the records from open data and from books, and they wrote the texts. Each text names the model that wrote it and the day. No picture and no text of the museum is made up: where no source could be opened, the museum says nothing. No human historian has reviewed the texts yet. If you can, <a href="/about/volunteer/">read one of them for the museum</a>.</p>
 <h2>Sources</h2><p>Every record names its sources, and a number beside a statement leads to the source that proves it. <a href="/about/sources/">${name('sources')}</a> lists them with their licences.</p>
 <h2>Second readers</h2><p>Some subjects are told in more than one way. For these the museum first states what the sources agree on, and then gives each account under the name of those who hold it, in an order that is fixed beforehand. Such a page is shown only after a second reader has read it. The second reader is an AI model that had no part in writing the page. It checks that nothing serious is left out, that each label is right, and that the museum's own voice takes no side.</p>
 <h2>Names that the museum does not give</h2><p>This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom.</p>
@@ -117,13 +127,15 @@ export function aboutPages(ctx: Ctx): void {
   page('accessibility', 'The museum is made to be read by everyone, on any screen and with any tool.',
     h`<h2>What works</h2><ul><li>Every page can be read and used with the keyboard alone. The first link of a page leads past the header to the text.</li><li>Every page is complete without scripts. The field, the map and the stair have a list behind them.</li><li>The page follows the light or the dark setting of the device, and the switch in the footer changes it.</li><li>Text in Arabic is real text, marked with its language, so that a screen reader changes its voice.</li><li>The page moves only when a visitor climbs or goes down, and not at all where the device asks for less movement.</li></ul>
 <h2>What is known to fail</h2><p>The map draws its places with a script and offers no way to read distances. The list under the map holds the same places.</p>
-<h2>How to report</h2><p>A fault can be reported in the open repository of the museum: <a href="${repositoryUrl()}/issues" rel="external">${t('about.accessibility.report')}</a>.</p>`);
+<h2>How to report</h2><p>If something does not work for you, write to ${mail()}. A fault can also be reported in the open repository of the museum: <a href="${repositoryUrl()}/issues" rel="external">${t('about.accessibility.report')}</a>.</p>`);
 
   page('privacy', 'The museum sets no cookies and has no accounts.',
     h`<p>The field runs in the browser. What is typed is sent neither to the museum nor to its host: in the address of a look-up the words stand behind the sign #, and a browser keeps that part to itself. The page asks the host for small files of names, and each file is named after the first letters of a word or after a number.</p>
 <p>The stair sends the names of two records to the graph service of the museum, and nothing about the visitor.</p>
 <p>The browser stores the choice of the theme on the device alone.</p>
-<p>The host of the site, Cloudflare, adds one script to each page (<code>/.webmcp/bridge.js</code>), which lets a program that a visitor uses ask for the tools of the page.</p>`);
+<h2>When you write or give</h2><p>If you write to ${mail()}, your letter goes by e-mail. The museum then has your address and what you wrote. The pages of the site ask for neither.</p>
+<p>The links to the shop and to the ways to give lead to other sites, which have rules of their own about your data. The service that you choose handles the payment, and the museum never sees your card.</p>
+<h2>The host</h2><p>The host of the site, Cloudflare, adds one script to each page (<code>/.webmcp/bridge.js</code>), which lets a program that a visitor uses ask for the tools of the page.</p>`);
 }
 
 export function notFoundPage(ctx: Ctx): void {

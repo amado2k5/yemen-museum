@@ -21,6 +21,11 @@ export const UNDER: Readonly<Record<string, string>> = {
   place: '/height/', area: '/height/', period: '/era/', event: '/era/', group: '/peoples/', work: '/inscriptions/',
   state: '/builders/', person: '/builders/', monument: '/builders/', topic: '/trade/', route: '/trade/',
 };
+/** The address for letters, and the shop of the family. */
+export const MAIL = 'yemen@islam.museum';
+export const SHOP = 'https://shop.islam.museum/';
+/** The three ways to take part, in the header and in the footer of every page. */
+const PART = [['/about/volunteer/', 'part.volunteer'], [SHOP, 'part.shop'], ['/about/donate/', 'part.donate']] as const;
 const FOOT = [
   ['/about/', 'foot.about'], ['/about/sources/', 'foot.sources'], ['/about/data/', 'foot.data'], ['/about/method/', 'foot.method'],
   ['/about/cite/', 'foot.cite'], ['/about/accessibility/', 'foot.accessibility'], ['/about/privacy/', 'foot.privacy'],
@@ -53,8 +58,15 @@ export function standing(parts: Standing): Raw | '' {
 /** One line of names in other scripts and languages, under the heading. */
 export const nameLine = (forms: readonly NameRow[]): Raw | '' => (forms.length ? h`<p class="forms">${join(forms.map((n) => h`${name(n.text, n.lang)}${n.latin ? h` ${name(n.latin, n.latinLang)}` : ''}${cites(n.note)}`), ' · ')}</p>` : '');
 
-/** The heading block: the standing line, the heading, and the lines that belong to it. */
-export const pageHead = (o: { standing?: Standing; title: string | Raw; lines?: readonly (Raw | string | '')[] }): Raw => h`<div class="page-head"><div class="in">${standing(o.standing ?? [])}<h1>${o.title}</h1>${(o.lines ?? []).filter((l) => l !== '' && String(l) !== '')}</div></div>`;
+/** The address for letters as a link. The two comments ask the host, Cloudflare, to leave the address readable without a script. */
+export const mail = (): Raw => h`${raw('<!--email_off-->')}<a href="mailto:${MAIL}">${MAIL}</a>${raw('<!--/email_off-->')}`;
+/** The emblem beside words that name the museum: decoration, so it has no words of its own. */
+const emblem = (size: number): Raw => h`<img class="emblem" src="/emblem.svg" alt="" width="${size}" height="${size}">`;
+/** The three links. `url` marks the page itself in the header; the footer is the same on every page and marks none. */
+const partLinks = (url = ''): Raw => h`<ul>${PART.map(([href, key]) => h`<li><a href="${href}"${href === SHOP ? raw(' rel="external"') : ''}${href === url ? raw(' aria-current="page"') : ''}>${t(key)}</a></li>`)}</ul>`;
+
+/** The heading block: the standing line, the heading, and the lines that belong to it. `emblem` shows the emblem large beside them. */
+export const pageHead = (o: { standing?: Standing; title: string | Raw; lines?: readonly (Raw | string | '')[]; emblem?: boolean }): Raw => h`<div class="page-head"><div class="in">${o.emblem ? h`<img class="emblem" src="/emblem.svg" alt="${t('emblem.alt')}" width="160" height="160">` : ''}${standing(o.standing ?? [])}<h1>${o.title}</h1>${(o.lines ?? []).filter((l) => l !== '' && String(l) !== '')}</div></div>`;
 
 /** One terrace: a section with its heading. Nothing when it holds nothing. */
 export function terrace(id: string, title: string | Raw, body: Raw | '' | undefined, cls = ''): Raw | '' {
@@ -99,15 +111,18 @@ ${head(LOOK, { early: ['/assets/theme.js'], ...o })}
 </head>
 <body${raw(attrs)}>
 <a class="skip" href="#main">${t('site.skip')}</a>
-<header class="site-head"><div class="bar"><a class="home" href="/">${title}</a>
-<nav aria-label="${t('nav.label')}"><ul>${WORDS.map(([href, key]) => h`<li><a href="${href}"${o.under === href ? raw(' aria-current="page"') : ''}>${t(key)}</a></li>`)}</ul></nav>
+<header class="site-head"><div class="bar"><a class="home" href="/">${emblem(36)}<span>${title}</span></a>
+<nav class="part" aria-label="${t('part.label')}">${partLinks(o.url)}</nav>
+<nav class="words" aria-label="${t('nav.label')}"><ul>${WORDS.map(([href, key]) => h`<li><a href="${href}"${o.under === href ? raw(' aria-current="page"') : ''}>${t(key)}</a></li>`)}</ul></nav>
 <form class="find" action="/search/" role="search" data-find><label for="find-q">${t('find.field')}</label><input id="find-q" type="search" autocomplete="off" spellcheck="false" aria-describedby="find-hint"><button type="submit">${t('find.button')}</button><span id="find-hint" class="hint">${t('find.hint')}</span></form>
 <p class="find-link"><a href="/search/">${t('find.button')}</a></p></div></header>
 <main id="main" tabindex="-1"${raw(main)}>
 ${top}
 ${o.height ? h`<div class="with-scale">${terraces}${scale(store, o.height)}</div>` : terraces}
 </main>
-<footer class="site-foot"><div class="bar"><nav aria-label="${t('foot.museum')}"><ul>${FOOT.map(([href, key]) => h`<li><a href="${href}">${t(key)}</a></li>`)}</ul></nav>
+<footer class="site-foot"><div class="bar"><p class="mark"><a href="/">${emblem(44)}<span>${title}</span></a></p>
+<nav aria-label="${t('part.foot')}">${partLinks()}</nav>
+<nav aria-label="${t('foot.museum')}"><ul>${FOOT.map(([href, key]) => h`<li><a href="${href}">${t(key)}</a></li>`)}</ul></nav>
 <button type="button" class="switch" data-switch="theme" data-dark="${t('switch.theme.dark')}" data-light="${t('switch.theme.light')}" hidden>${t('switch.theme')}</button>
 <nav aria-label="${t('foot.family')}"><h2>${t('foot.family')}</h2><ul><li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s: { url: string; name: string }) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></nav>
 <p>${t('foot.line', textLicence(), dataTermsLine(store))}</p></div></footer>

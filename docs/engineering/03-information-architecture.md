@@ -53,6 +53,8 @@ filled from the data. `<n>` stands for a number that the build reads from the da
 /about/cite/                       Citing a page
 /about/accessibility/              Access for everyone
 /about/privacy/                    Your privacy
+/about/volunteer/                  Volunteer
+/about/donate/                     Donate
 
 /404.html   /sitemap.xml   /robots.txt   /llms.txt
 ```
@@ -799,13 +801,25 @@ titles in the museum's own voice.
 
 | Address | Title | What it says |
 |---|---|---|
-| `/about/` | About The Terraces | the idea, north and south both in full, who made it, the typefaces |
+| `/about/` | About The Terraces | the idea, north and south both in full, who made it; how to write to the museum; the three ways to take part; the emblem and the typefaces |
 | `/about/method/` | How we know | who built the museum, sources, second readers, frames, the names not given, the graph |
 | `/about/sources/` | Sources and licences | every collection of data and its licence; texts; pictures |
 | `/about/data/` | Open data | the files, their form, their licence |
 | `/about/cite/` | Citing a page | the form of a citation; addresses do not change |
 | `/about/accessibility/` | Access for everyone | what works, what is known to fail, how to report |
-| `/about/privacy/` | Your privacy | no cookies, no accounts, the theme kept on the device |
+| `/about/privacy/` | Your privacy | no cookies, no accounts, the theme kept on the device; what happens with a letter, and when a visitor leaves for the shop or for a way to give |
+| `/about/volunteer/` | Volunteer | what is missing today, read from the records; what one can do from home; safety; how to begin |
+| `/about/donate/` | Donate | the seven ways to give, where the money goes, other ways to help |
+
+- **The three pages with the emblem** are About, Volunteer and Donate. The emblem stands large in the brick block, with
+  the first sentence of the page beside it, and each part of the text is a terrace of its own.
+- **The address for letters** is `yemen@islam.museum`. It stands on About, Volunteer, Donate, "Access for everyone" and
+  "Your privacy". No other address is given.
+- **Volunteer** asks nobody to travel, to go into danger or to take photographs where it is dangerous or forbidden. It
+  asks for no news of who holds a place. A gap that the records have closed leaves the page by itself.
+- **Donate** names the ways to give of islam.museum (`site/templates/support.ts`; the test `tests/take-part.test.mjs`
+  holds their addresses). It says that the money goes to the whole family, that no access is sold, and that a gift is
+  not aid for people in Yemen.
 
 - "How we know" is the page on how this museum was made. It begins: "AI agents built this museum under the direction
   of the founder of islam.museum." It also says that the second reader of a page is an AI model.
@@ -856,18 +870,28 @@ titles in the museum's own voice.
 | 5 | Inscriptions | `/inscriptions/` |
 | 6 | Builders | `/builders/` |
 | 7 | Trade | `/trade/` |
-| 8 | Find a town or a village (field), Find (button) | `/search/` |
+| 8 | Volunteer | `/about/volunteer/` |
+| 9 | Shop | `https://shop.islam.museum/` |
+| 10 | Donate | `/about/donate/` |
+| 11 | Find a town or a village (field), Find (button) | `/search/` |
 
-- **On a phone, upright:** three rows. The name; the six words; the field. The words may wrap to a second line.
+- **The emblem** stands before the museum's name and belongs to the same link. It has no words of its own.
+- **Volunteer, Shop, Donate** are a list of their own, "Take part", in smaller type at the end of the first row, after
+  the name. In the order of the page they come before the six words.
+- **On a phone, upright:** the name; the three ways to take part; the six words; the field. The three ways stand beside
+  the name where the width allows it, and under it on a small phone. The words may wrap to a second line.
   There is no menu button, so nothing is hidden and no script is needed.
-- **On a phone, on its side:** one row. The field becomes the link "Find" to `/search/`. The header scrolls away
-  with the page.
+- **From a laptop up** (1024 px): two rows. The name with the three ways; the six words with the field.
+- **On a phone, on its side:** one row. The field becomes the link "Find" to `/search/`. The header
+  scrolls away with the page.
 - The word of the current part has `aria-current`. On a place it is "Heights"; on a people or a faith "Peoples"; on
   a state, a person or a building "Builders"; on a work "Inscriptions"; on a trade or a road "Trade"; on an event
   "Eras". Other pages mark none.
 - `/search/` has its own field, so the header's field is left out there. The same holds for the home page.
 
 ### 3.2 The footer
+
+First the emblem with the museum's name, a link to `/`. Then the list "Take part": Volunteer, Shop, Donate. Then:
 
 | Order | Word | Address |
 |---|---|---|
@@ -1014,7 +1038,8 @@ No number is typed. Each stands in an element with `data-claim`.
 | "<n> m" of a place | place, lists, results | the fact `elevation`, with its source |
 | records of a height in an era | a height, an era | `areaView().chapters`, `chapterView().areas` |
 | "On the line: <n> of <n>" | an era | `store.chapters` |
-| "<n> records from <n> sources" | home, About The Terraces | `store.byClass`, without `media` |
+| "<n> records from <n> sources" | home; the records alone on About The Terraces | `store.byClass`, without `media` |
+| "<n> places so far" | Volunteer | `store.byClass`, the class `place` |
 | records of a class, letter or kind | Names, long lists | `azView`, `listView` |
 | inscriptions of a script | Inscriptions | the script of each `work` |
 | buildings of a kind | Builders | the `kind` of each `monument` |
