@@ -1,0 +1,72 @@
+{
+ "note": "Per-source settings of the Yemen open-museum harvest (27 December 2026, after pakistan-museums.json). No pictures from the Smithsonian (ids.si.edu is closed to scripts), the Rijksmuseum (iiif.micr.io) or Wellcome.",
+ "met_departments_union": [],
+ "met_ids_files": [
+  "met-open-access/csv-candidates-objectIDs.json"
+ ],
+ "aic_places": [
+  "Yemen",
+  "Arabian Peninsula",
+  "South Arabia",
+  "Southern Arabia",
+  "Aden",
+  "Sana'a",
+  "Hadramaut"
+ ],
+ "smithsonian_units": [
+  "fsg",
+  "nmnhanthro",
+  "chndm",
+  "nmah",
+  "sil",
+  "naa",
+  "sia",
+  "saam",
+  "hsfa",
+  "eepa"
+ ],
+ "smithsonian_images": false,
+ "rijksmuseum_images": false,
+ "wellcome_images": false,
+ "rijksmuseum_terms": [
+  "Jemen",
+  "Jemenitisch",
+  "Aden",
+  "Mokka",
+  "Mocha",
+  "Sanaa",
+  "Socotra",
+  "Sokotra",
+  "Hadramaut",
+  "Hadhramaut",
+  "Zuid-Arabië"
+ ],
+ "mia_queries": [
+  "country:Yemen",
+  "yemen",
+  "yemeni",
+  "yemenite",
+  "south arabia",
+  "south arabian",
+  "sabaean",
+  "himyar",
+  "qataban",
+  "hadramaut",
+  "rasulid",
+  "sana'a",
+  "aden",
+  "mocha",
+  "zabid"
+ ],
+ "princeton": {
+  "status": "held"
+ },
+ "link_only": [
+  "Victoria and Albert Museum",
+  "British Museum",
+  "Harvard Art Museums",
+  "Yale",
+  "Louvre collections site"
+ ],
+ "penn_csv_from": "/Volumes/LaCie/iraq-museum-raw/museums/penn/Penn_Museum_Collections_Data.csv"
+}

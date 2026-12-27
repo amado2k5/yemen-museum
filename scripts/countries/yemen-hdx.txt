@@ -1,0 +1,15 @@
+# HDX datasets for Yemen (27 Dec 2026): "<dataset name> <folder or path> [formats or -] [file-name regex]". hdx.py accepts open licences only.
+# Outlines are each one source's drawing, with its date. Lists of incidents and of areas of control are left out on purpose.
+# "CC BY-IGO" without a version: facts and a link only (founder, 26 December 2026).
+cod-ab-yem places/hdx/cod-ab-yem geojson,xlsx
+hotosm_yem_populated_places places/hdx/hotosm-populated-places geojson,html
+hotosm_yem_cultural_places places/hdx/hotosm-cultural-places geojson,html
+hotosm_yem_waterways places/hdx/hotosm-waterways geojson,html
+yemen-subnational-boundaries-and-tabular-data modern/population/us-census-yem
+yemen-population-estimates modern/population/task-force-estimates
+hydroatlas-yem land/hydroatlas-yem geopackage,pdf
+yem-ibtracs-tropical-storm-tracks modern/disasters/storm-tracks
+yemen-cholera-outbreak-daily-epidemiology-update modern/health/cholera csv
+yem-acute-food-insecurity-classification-historical modern/food/fews-net csv
+unhcr-population-data-for-yem modern/population/unhcr csv
+idmc-idp-data-yem modern/population/idmc csv

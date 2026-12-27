@@ -1,0 +1,116 @@
+{
+ "withhold_depictions": true,
+ "scrub_if_all_fields": true,
+ "scrub_if_context": "fields",
+ "elsewhere_strip": "^\\s*(?:(?:probably|possibly|perhaps|likely)\\s+)?(?:from|at|in|near|of|said to come from|said to have come from|allegedly from|purportedly from)\\s+|^\\s*(?:probably|possibly|perhaps|likely)\\s+|\\bmodern\\b|\\bancient\\b|\\bpresent-day\\b|\\btoday\\b|\\bpeoples?\\b|\\bartist\\b|\\bisland\\b|\\bregion\\b|\\bprovince\\b|\\bclan\\b|\\bdistrict\\b|\\bdivision\\b|\\bvalley\\b|\\btribes?\\b|\\bagency\\b|\\bancient\\b|\\bkingdom of\\b|\\bnow\\b|\\buncertain\\b|\\barea\\b|\\btehsil\\b",
+ "vague": "^\\s*(?:the |eastern |east |western |west |north(?:ern)? |south(?:ern)? |central |greater |upper |lower |ancient |inland )*(?:asia|south asia|southern asia|south asian?|central asia|indian subcontinent|subcontinent|himalayas?|unknown|uncertain|unspecified|not recorded|no place|(?:buddhist )?(?:temple|stupa|monastery)|probably|possibly|attributed to|made in|found|excavated|islamic world|islamic lands|islamic|muslim|buddhist|buddhism|hindu|sikh|world|international|silk road|frontier|border|valley|river|region|province|state|city|town|village|kingdom|modern|early|late|mature|or|and|asian|earth|eastern hemisphere|eurasia|near east|middle east|former british colony)\\s*$",
+ "note": "The Yemen test for the open-museum harvest, written 27 December 2026 from pakistan-match.json. Scope: today's Yemen with Socotra, every era. Place: the country, its cities, sites and islands, the Rasulids and Himyar. Culture (South Arabia, Sabaean, Qatabanian, Minaean): shared with Najran and Dhofar, so it stands only when no other country is named. An object made in Cairo for a Rasulid or Yemeni sultan is kept as 'depicts', with made_outside_yemen. Aden, Mocha, Ibb, Habban and the like count only as a place name of their own. Scrubbed first: the Gulf of Aden, Aden in the Americas, Timna in Israel, mocha as a colour or ware, Sana as a personal name is never read.",
+ "strong": [
+  [
+   "\\byemen\\w*|\\bjemen\\w*|\\by[ée]men\\w*|اليمن|يمني",
+   "i"
+  ],
+  [
+   "\\b(?:[sṣ]an(?:[ʿ'’`‘]a[ʾ'’`‘]?a?|a[ʾ'’`‘]a?)(?!\\w)|sanaa|ta[ʿ'’`‘]?izz?|zab[iī]d|marib|ma[ʾ'’`]rib|hodeid\\w*|hudayda\\w*|[hḥ]udaydah|dham[aā]r|shib[aā]m|[sṣ]a[ʿ'’`]?dah?(?=[\\s,|(]+(?:yemen|north))|seiyun|say[ʾ'’`]?[uū]n|tar[iī]m(?=[\\s,|(]+(?:yemen|hadh?ramaw?u?t|wadi))|mukalla|shabwah?|s[ou][cqk]otra\\w*|suqu[tṭ]ra|perim(?: island)?|kamaran|bara[qk]ish|sirwah|zaf[aā]r(?=[\\s,|(]+yemen)|ra[ʾ'’`]?s al-kal[bp]|hureid(?:h|ha)|hureyd\\w*|beihan|bayhan|hajar (?:bin |ibn )?(?:[hḥ]umeid|humeid|kohlan|kuhlan|am-dhaybiyya)|sheikh othman|crater[\\s,|(]+aden|jibla|jiblah|kawkab[aā]n|al-?luhayya|loheia)(?!\\w)|صنعاء|عدن|تعز|زبيد|حضرموت|مأرب|سقطرى",
+   "i"
+  ],
+  [
+   "\\b(?:rasulids?|ras[uū]lid\\w*|himyar\\w*|[hḥ]imyar\\w*|homerit\\w*|[hḥ]a[dḍ]h?ramaw?[uū]?t\\w*|hadramauti?|hadrami|qataban\\w*|kataban\\w*|sulayhids?|najahids?|zurayids?|tahirids? of yemen|aden protectorate|aden colony|protectorate of (?:south arabia|aden)|federation of south arabia)\\b",
+   "i"
+  ]
+ ],
+ "place_only": [
+  [
+   "\\b(?:aden|adan)\\b(?=[\\s,|(/;]*(?:$|yemen|arabia|south|protectorate|colony|crater|\\||;|,|\\)))",
+   "i"
+  ]
+ ],
+ "place_exact": [],
+ "place_exact_case": [
+  "Aden",
+  "Mocha",
+  "Mokha",
+  "Moka",
+  "Mokka",
+  "Ibb",
+  "Habban",
+  "Lahej",
+  "Lahij",
+  "Abyan",
+  "Rada",
+  "Thula",
+  "Timna",
+  "Mahra",
+  "Tihama",
+  "Hajjah",
+  "Manakha",
+  "Haraz",
+  "Jawf",
+  "al-Jawf",
+  "Al-Jawf",
+  "Shihr",
+  "Shabwa",
+  "Ma'in",
+  "Najran and Yemen"
+ ],
+ "soft_place": [],
+ "culture": [
+  [
+   "\\b(?:ancient )?south(?:-?\\s?west(?:ern)?|ern)?[- ]+arabian?s?\\b|\\bs\\.? ?w?\\.? arabia\\b|\\bsab(?:a?)eans?\\b|\\bsabaic\\b|\\bsaba(?:ʾ|')?(?= *(?:$|[,;|)(]))|\\bminaeans?\\b|\\bminaic\\b|\\barabia felix\\b|\\bzaydi\\b|\\bzaidi\\b",
+   "i"
+  ]
+ ],
+ "region_only": [],
+ "region_in_culture": false,
+ "title_culture": [
+  [
+   "\\b(?:ancient )?south(?:-?\\s?west(?:ern)?|ern)?[- ]+arabian?\\b|\\bsabaean\\b|\\bsabaic\\b|\\barabia felix\\b|\\bqueen of sheba'?s? palace\\b",
+   "i"
+  ]
+ ],
+ "foreign_strip": "\\bsaudi arabia or yemen\\b|\\bred sea\\b",
+ "foreign_country": "\\b(?:saudi\\w*|oman\\w*|dhofar\\w*|ethiopia\\w*|eritrea\\w*|abyssinia\\w*|somali\\w*|djibouti|egypt\\w*|syria\\w*|iraq\\w*|iran\\w*|persian?|jordan\\w*|bahrain\\w*|kuwait\\w*|qatar\\w*|india\\w*|indonesia\\w*|turk\\w*|israel\\w*|palestin\\w*|emirates|kenya\\w*)\\b",
+ "foreign_place": "\\b(?:najran|nejran|asir|tayma|thaj|qaryat al-faw|al-?ula|dedan|mada[ʾ'’]?in salih|petra|axum|aksum|adulis|yeha|khor rori|sumhuram|cairo|damascus|mosul|mecca|medina|jeddah|muscat|salalah)\\b",
+ "needs_place": ".",
+ "period_only": "(?!x)x",
+ "period_keep": "(?!x)x",
+ "period_firm": "(?!x)x",
+ "period_reason": "period-elsewhere",
+ "style_reason": "shared-word-in-title-made-elsewhere",
+ "scrub": [
+  [
+   "\\bgulf of aden\\b|\\bgolfe d'aden\\b",
+   "i"
+  ],
+  [
+   "\\baden[\\s,|(/]+(?:new york|virginia|alberta|ontario|canada|north carolina|illinois)\\b|\\bfort aden\\b|\\b(?:konrad |von )aden\\b",
+   "i"
+  ],
+  [
+   "\\bmocha (?:ware|brown|colou?red?|cup|spoon|pot|service|decoration|glaze|creamware|pearlware)s?\\b|\\bmochaware\\b|\\bmokka(?:tasse|kanne|service|l[oö]ffel)\\w*",
+   "i"
+  ],
+  [
+   "\\bsab(?:a?)ean (?:god|gods|worship|creed)\\b",
+   "i"
+  ]
+ ],
+ "scrub_if": [
+  [
+   "\\btimna\\b",
+   "\\b(?:israel|negev|arabah|egyptian|hathor|jordan|sinai)\\b"
+  ],
+  [
+   "\\bmocha\\b",
+   "\\b(?:staffordshire|england|english|creamware|pearlware|earthenware|leeds)\\b"
+  ],
+  [
+   "\\bhadh?ramaw?u?t\\w*|\\bhadrami\\b",
+   "\\bnever\\b"
+  ],
+  [
+   "\\bmarib\\b",
+   "\\bnever\\b"
+  ]
+ ]
+}

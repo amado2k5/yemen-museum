@@ -1,0 +1,419 @@
+{
+ "country": "yemen",
+ "note": "Settings for the Yemen harvest (27 December 2026). Scope (founder, 26 Dec 2026): today's borders with Socotra, all eras: the South Arabian kingdoms, Himyar, the coming of Islam, the dynasties of Zabid, Sana'a, Ta'izz and Aden, the Zaydi imams, the Ottomans, Aden and the sultanates, the two republics, unity and today. Painful modern history as labelled perspectives from UN, academic and official sources, each community's view labelled, no verdict, under the hard block (listed organisations never named, no picture of the war). English prose first.",
+ "wikidata": {
+  "country": "Q805",
+  "civilisations": [
+   "Q216068",
+   "Q289577",
+   "Q748595",
+   "Q777779",
+   "Q1177379",
+   "Q614141",
+   "Q207017",
+   "Q1411866",
+   "Q2364248",
+   "Q230385",
+   "Q2132267",
+   "Q2342941",
+   "Q85816686",
+   "Q580188",
+   "Q267584",
+   "Q199841",
+   "Q3934843",
+   "Q784972",
+   "Q1865132",
+   "Q17509767",
+   "Q49910",
+   "Q834486",
+   "Q1517772",
+   "Q1296908",
+   "Q202775",
+   "Q1885093",
+   "Q404774",
+   "Q1367119",
+   "Q1295806",
+   "Q182279",
+   "Q2485209",
+   "Q6415938",
+   "Q1897800",
+   "Q2119459",
+   "Q60789097",
+   "Q369778",
+   "Q1884830",
+   "Q793397"
+  ],
+  "extra_areas": [
+   "Q82859"
+  ],
+  "religions": [],
+  "states_query": "states (subclass of Q3024240 historical country) whose capital lies in Q805",
+  "states_exclude": [
+   "Q139377",
+   "Q8462",
+   "Q1656908"
+  ],
+  "positions": [
+   "Q878256",
+   "Q865728",
+   "Q1192903",
+   "Q7243314",
+   "Q1042069",
+   "Q3205776",
+   "Q24810806",
+   "Q661860"
+  ],
+  "subjects": [
+   "Q657993",
+   "Q1686766",
+   "Q56578",
+   "Q3510366",
+   "Q35025",
+   "Q446074",
+   "Q1070391",
+   "Q737784",
+   "Q384101",
+   "Q1032453",
+   "Q35604",
+   "Q13361",
+   "Q13283",
+   "Q16699315",
+   "Q16911222",
+   "Q33299",
+   "Q2586893",
+   "Q7676642",
+   "Q4118704",
+   "Q287219",
+   "Q4205820",
+   "Q167089",
+   "Q1324604",
+   "Q3328786",
+   "Q1686763",
+   "Q82859",
+   "Q2860218",
+   "Q17117380",
+   "Q754999",
+   "Q838059",
+   "Q2681826",
+   "Q2710443",
+   "Q2303666",
+   "Q1127195",
+   "Q133560",
+   "Q900498",
+   "Q113016",
+   "Q521199",
+   "Q3299864",
+   "Q19686631",
+   "Q2461485",
+   "Q1265281",
+   "Q1139876",
+   "Q192518",
+   "Q138986"
+  ],
+  "place_name": "Yemen"
+ },
+ "pleiades_bbox": [
+  41.5,
+  11.5,
+  55.0,
+  19.5
+ ],
+ "gazetteer": {
+  "wikidata_country": "Q805",
+  "note": "GeoNames' dump host is closed by robots.txt; OpenStreetMap names come from the world file cut on this drive.",
+  "osm": "~/.cache/gaz/ye-places.osm.pbf",
+  "osm_outline": "~/.cache/gaz/ye-border.geojson",
+  "osm_note": "place=* nodes of osm/extracts/yemen.osm.pbf inside relation 305092 (Yemen as OpenStreetMap drew it on 21 December 2026): one source, one date, no ruling."
+ },
+ "position_states": {
+  "Q878256": "Q805",
+  "Q865728": "Q267584",
+  "Q1192903": "Q805",
+  "Q7243314": "Q267584",
+  "Q1042069": "Q85816686",
+  "Q3205776": "Q805",
+  "Q24810806": "Q805",
+  "Q661860": "Q216068"
+ },
+ "land": {
+  "note": "states: their citizens, works and participants count as the land's; also_states: kept in the state list only (centre elsewhere); not_land_countries: neighbours inside the box.",
+  "states": [
+   "Q805",
+   "Q216068",
+   "Q289577",
+   "Q748595",
+   "Q777779",
+   "Q1177379",
+   "Q614141",
+   "Q207017",
+   "Q1411866",
+   "Q2364248",
+   "Q230385",
+   "Q2132267",
+   "Q2342941",
+   "Q85816686",
+   "Q580188",
+   "Q267584",
+   "Q199841",
+   "Q3934843",
+   "Q784972",
+   "Q1865132",
+   "Q17509767",
+   "Q49910",
+   "Q834486",
+   "Q1517772",
+   "Q1296908",
+   "Q202775",
+   "Q1885093",
+   "Q404774",
+   "Q1367119",
+   "Q1295806",
+   "Q182279",
+   "Q2485209",
+   "Q6415938",
+   "Q1897800",
+   "Q2119459",
+   "Q60789097",
+   "Q369778",
+   "Q1884830",
+   "Q793397"
+  ],
+  "also_states": [
+   "Q139377",
+   "Q8462",
+   "Q1656908"
+  ],
+  "not_land_countries": [
+   "Q851",
+   "Q842",
+   "Q986",
+   "Q977",
+   "Q1045",
+   "Q34754",
+   "Q115"
+  ],
+  "bbox": [
+   41.5,
+   11.5,
+   55.0,
+   19.5
+  ],
+  "drop": [
+   "Q863493",
+   "Q5740166",
+   "Q139919340",
+   "Q8462"
+  ]
+ },
+ "museum_filters": {
+  "met_search": [
+   {
+    "q": "Yemen",
+    "hasImages": "true"
+   },
+   {
+    "q": "Yemeni",
+    "hasImages": "true"
+   },
+   {
+    "q": "Yemenite",
+    "hasImages": "true"
+   },
+   {
+    "q": "South Arabia",
+    "hasImages": "true"
+   },
+   {
+    "q": "South Arabian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Southwestern Arabia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Rasulid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Himyar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Himyarite",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sabaean",
+    "hasImages": "true"
+   },
+   {
+    "q": "Qataban",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hadramaut",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hadhramaut",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hadramawt",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sana'a",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sanaa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Aden",
+    "hasImages": "true"
+   },
+   {
+    "q": "Zabid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Marib",
+    "hasImages": "true"
+   },
+   {
+    "q": "Timna",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mocha",
+    "hasImages": "true"
+   },
+   {
+    "q": "Socotra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Shibam",
+    "hasImages": "true"
+   },
+   {
+    "q": "Taizz",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tihama",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Yemen",
+    "q": "*"
+   },
+   {
+    "geoLocation": "Sana'a",
+    "q": "*"
+   },
+   {
+    "geoLocation": "Arabian Peninsula",
+    "q": "*"
+   }
+  ],
+  "cleveland_search": [
+   "Yemen",
+   "Yemeni",
+   "Yemenite",
+   "South Arabia",
+   "South Arabian",
+   "Southwestern Arabia",
+   "Rasulid",
+   "Himyar",
+   "Himyarite",
+   "Sabaean",
+   "Qataban",
+   "Hadramaut",
+   "Hadhramaut",
+   "Hadramawt",
+   "Sana'a",
+   "Sanaa",
+   "Aden",
+   "Zabid",
+   "Marib",
+   "Timna",
+   "Mocha",
+   "Socotra",
+   "Shibam",
+   "Taizz",
+   "Tihama"
+  ],
+  "culture_words": [
+   "yemen",
+   "jemen",
+   "south arabia",
+   "southern arabia",
+   "southwest arabia",
+   "southwestern arabia",
+   "sabaean",
+   "sabean",
+   "himyar",
+   "qataban",
+   "hadram",
+   "hadhram",
+   "rasulid",
+   "zabid",
+   "marib",
+   "timna",
+   "mocha",
+   "mokha",
+   "socotra",
+   "aden",
+   "sana'a",
+   "sanaa",
+   "san'a",
+   "shibam",
+   "taizz",
+   "tihama",
+   "beihan",
+   "shabwa"
+  ],
+  "text_words": [
+   "yemen\\w*",
+   "jemen\\w*",
+   "south(?:ern|western)? arabian?",
+   "sabaean",
+   "sabean",
+   "himyar\\w*",
+   "qataban\\w*",
+   "hadh?ram\\w*",
+   "rasulid\\w*",
+   "zabid",
+   "marib",
+   "timna",
+   "mocha",
+   "mokha",
+   "socotra\\w*",
+   "aden",
+   "san[ʿ']?a[ʾ']?",
+   "sanaa",
+   "shibam",
+   "ta[ʿ']?izz",
+   "tihama",
+   "beihan",
+   "shabwa",
+   "hodeida\\w*"
+  ],
+  "wellcome_queries": [
+   "yemen",
+   "yemeni",
+   "aden",
+   "mocha",
+   "sana'a",
+   "socotra",
+   "hadramaut",
+   "rasulid",
+   "south arabia",
+   "south arabian"
+  ]
+ }
+}
