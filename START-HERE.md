@@ -21,27 +21,27 @@ This is the ground work for the museum of Yemen: the sources, the lists and the 
 - Land: heights, land cover, rivers and basins. Outlines of the country, governorates and districts.
 - Open data on Zenodo: 24 records, most of them articles on inscriptions, languages and Shibam.
 - Modern: population, displacement, cholera, food security and storm data, and the World Bank's indicators.
-- Museums: the Metropolitan Museum, the Walters, Cleveland, Chicago, Penn, Minneapolis, the Rijksmuseum and Wellcome are done.
+- Museums: the Metropolitan Museum, the Walters, Cleveland, Chicago, Penn, Minneapolis, the Rijksmuseum, Wellcome and the Smithsonian are done. 17 open articles are saved.
+- Laws and agreements: the constitution of 1991 (as changed until 2015) and the draft of 2015, the Treaty of Taif of 1934, the unity agreement of 1990, the pledge of 1994, the Gulf initiative and the agreement on the transition of 2011, the National Dialogue of 2014, the Riyadh declaration of 2015, and the peace agreements of the PA-X database.
+- Texts of Wikisource: 208 files, among them *al-Tijan*, the Himyarite Ode of Nashwan, al-Hammadi on the Batinis, and Maimonides' *Epistle to Yemen*.
 
 **Not ready**
 
 - Books: 68 are on the list (2.5 GB). None has arrived.
 - Pictures from Wikimedia Commons: 117 sets are on the list. None has arrived.
-- Smithsonian and open articles: still running.
+- 37 other articles stay links.
 - Text recognition (OCR): not started. It needs the books.
 - Inscriptions: the request asks for at least 30 with text. About 20 are in hand.
-- United Nations papers, treaties, constitutions and census tables: not gathered.
+- Missing: most papers of the United Nations and the census tables.
 
 ## Jobs
 
-Each job can be started again: it skips what its manifest already holds. First check that it is not running (`ps -p <pid>`).
+Each job can be started again: it skips what its manifest already holds. The queues of all countries lie on the Mac's own disk, in `~/.cache/ground-work-lanes/`, each with a log.
 
-| Job | Pid | Log | Start again |
-|---|---|---|---|
-| Smithsonian, then the picture check | 57375 (21429) | `logs/smithsonian.log` | `scripts/run/yemen-open-museums-C.sh` |
-| Open articles | 61703 | `logs/articles.log` | `HARVEST_MANIFEST=articles python3 -u scripts/article_pdfs.py yemen` |
-| Books, then their index | 79460, waits for Pakistan's books (97217) | `logs/books-waiter.log`, `logs/books.log` | `scripts/run/yemen_books_after_pakistan.sh <pid to wait for>` |
-| Commons pictures, then the picture check | 79470, waits for Pakistan's pictures (84091) | `logs/commons-waiter.log`, `logs/commons.log` | `scripts/run/yemen_commons_after_pakistan.sh <pid to wait for>` |
+| Job | Queue | Its place |
+|---|---|---|
+| Books, then their index | `lane.sh books` | after Indonesia and Pakistan |
+| Commons pictures, then the picture check | `lane2.sh commons-b` | after Pakistan |
 
 One download at a time from archive.org, two Commons jobs and two OCR workers at most on the whole Mac.
 
