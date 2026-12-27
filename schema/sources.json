@@ -93,6 +93,186 @@
     ["author", "Abdelhakim Seifeddin"],
     ["year", 2016]
    ]
+  },
+  {
+   "id": "source/whc-sanaa-385",
+   "kind": "web-page",
+   "label": "UNESCO World Heritage Centre: Old City of Sana'a (number 385)",
+   "desc": "The entry of the World Heritage List, with its description, its statement of value and the line on the List of World Heritage in Danger.",
+   "lic": "read-only",
+   "url": "https://whc.unesco.org/en/list/385",
+   "publisher": "UNESCO World Heritage Centre",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/whc-shibam-192",
+   "kind": "web-page",
+   "label": "UNESCO World Heritage Centre: Old Walled City of Shibam (number 192)",
+   "desc": "The entry of the World Heritage List; the line on the List of World Heritage in Danger was read.",
+   "lic": "read-only",
+   "url": "https://whc.unesco.org/en/list/192",
+   "publisher": "UNESCO World Heritage Centre",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/whc-zabid-611",
+   "kind": "web-page",
+   "label": "UNESCO World Heritage Centre: Historic Town of Zabid (number 611)",
+   "desc": "The entry of the World Heritage List; the line on the List of World Heritage in Danger was read.",
+   "lic": "read-only",
+   "url": "https://whc.unesco.org/en/list/611",
+   "publisher": "UNESCO World Heritage Centre",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/unesco-sanaa-houses-2020",
+   "kind": "web-page",
+   "label": "UNESCO Heritage Emergency Fund: emergency rehabilitation in the Old City of Sana'a (2019 and 2020)",
+   "desc": "The page of the fund on its work for old houses in Sana'a and three other cities.",
+   "lic": "read-only",
+   "url": "https://www.unesco.org/en/culture-emergencies/heritage-emergency-fund/emergency-rehabilitation-built-heritage-world-heritage-property-old-city-sanaa",
+   "publisher": "UNESCO",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/un-hrc-39-43",
+   "kind": "document",
+   "label": "Human Rights Council, document A/HRC/39/43 (2018)",
+   "desc": "The report on Yemen of the Group of Eminent Experts; paragraphs 9 to 30 were read.",
+   "lic": "read-only",
+   "url": "https://docs.un.org/en/A/HRC/39/43",
+   "publisher": "United Nations",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/un-s-2015-217",
+   "kind": "document",
+   "label": "Security Council, document S/2015/217 (26 March 2015)",
+   "desc": "Letters of Qatar to the United Nations, with a statement of five states and the letter of the president of Yemen; pages 1 to 4 were read.",
+   "lic": "read-only",
+   "url": "https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf",
+   "publisher": "United Nations",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/un-s-res-2216",
+   "kind": "document",
+   "label": "Security Council, resolution 2216 (14 April 2015)",
+   "desc": "The resolution on Yemen; its first page was read.",
+   "lic": "read-only",
+   "url": "https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_res_2216.pdf",
+   "publisher": "United Nations",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/khalidi-destruction-2017",
+   "kind": "article",
+   "label": "The Destruction of Yemen and Its Cultural Heritage (2017)",
+   "desc": "A short study of Lamya Khalidi in the International Journal of Middle East Studies, volume 49, pages 735 to 738.",
+   "lic": "read-only",
+   "url": "https://doi.org/10.1017/S0020743817000691",
+   "publisher": "Cambridge University Press",
+   "facts": [
+    [
+     "author",
+     "Lamya Khalidi"
+    ],
+    [
+     "year",
+     2017
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/aoav-sanaa-2015",
+   "kind": "web-page",
+   "label": "Action on Armed Violence: UNESCO on the bombing of Sana'a's old city (12 June 2015)",
+   "desc": "A report of the charity, with the words of the Director-General of UNESCO.",
+   "lic": "read-only",
+   "url": "https://aoav.org.uk/2015/one-of-the-worlds-oldest-jewels-unesco-condemns-bombing-of-yemens-old-city/",
+   "publisher": "Action on Armed Violence, London",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/yemen-request-2019",
+   "kind": "document",
+   "label": "Request by the Republic of Yemen to the United States under Article 9 of the 1970 Convention: public summary (2019)",
+   "desc": "The public summary, authorized by the government of Yemen, of its request to restrict the import of old objects.",
+   "lic": "read-only",
+   "url": "https://2012-2025.eca.state.gov/files/bureau/yemen_public_summary_final.pdf",
+   "publisher": "Republic of Yemen; United States Department of State",
+   "facts": [
+    [
+     "year",
+     2019
+    ]
+   ],
+   "terms": "No licence is printed; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/treaty-of-jeddah-2000",
+   "kind": "document",
+   "label": "International border treaty between the Republic of Yemen and the Kingdom of Saudi Arabia (12 June 2000)",
+   "desc": "An unofficial English translation by Brian Whitaker of the Arabic text in the newspaper al-Hayat of 22 June 2000, without the preamble.",
+   "lic": "read-only",
+   "url": "https://al-bab.com/treaty-jeddah-2000",
+   "publisher": "al-bab.com",
+   "facts": [
+    [
+     "translator",
+     "Brian Whitaker"
+    ],
+    [
+     "year",
+     2000
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
+  },
+  {
+   "id": "source/al-enazy-jeddah-2002",
+   "kind": "article",
+   "label": "Askar Halwan Al-Enazy, “‘The International Boundary Treaty’ (Treaty of Jeddah) Concluded Between the Kingdom of Saudi Arabia and the Yemeni Republic on June 12, 2000”",
+   "desc": "A study of Askar Halwan Al-Enazy in the American Journal of International Law, 2002. The museum has read its first page, 161, which the publisher shows to every reader.",
+   "lic": "read-only",
+   "url": "https://doi.org/10.2307/2686133",
+   "publisher": "American Society of International Law; Cambridge University Press",
+   "facts": [
+    [
+     "author",
+     "Askar Halwan Al-Enazy"
+    ],
+    [
+     "year",
+     2002
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-26"
   }
  ]
 }

@@ -11,6 +11,18 @@
    "run": "selected",
    "stage": "objects",
    "list": "first"
+  },
+  {
+   "name": "the-war-since-2014",
+   "run": "selected",
+   "stage": "library",
+   "list": "the-war-since-2014"
+  },
+  {
+   "name": "borders-and-islands",
+   "run": "selected",
+   "stage": "library",
+   "list": "borders-and-islands"
   }
  ]
 }

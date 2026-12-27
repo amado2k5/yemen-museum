@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "about": "The record of order Y-51 that the page on the border treaty of 2000 needs.",
+ "by": "Claude Opus 5.6",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "event/the-border-treaty-of-2000",
+   "kind": "treaty",
+   "label": "The border treaty of 2000",
+   "desc": "The treaty on the border between Yemen and Saudi Arabia of 12 June 2000.",
+   "tie": "The treaty draws the border between Yemen and Saudi Arabia.",
+   "start": {
+    "y": 2000,
+    "m": 6,
+    "d": 12,
+    "s": 0
+   },
+   "imp": 2,
+   "flags": [
+    "contested"
+   ],
+   "x": {
+    "frame": "borders-and-islands",
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/treaty-of-jeddah-2000",
+     "loc": "the heading and article 2"
+    },
+    {
+     "id": "source/al-enazy-jeddah-2002",
+     "loc": "page 161"
+    }
+   ]
+  }
+ ]
+}

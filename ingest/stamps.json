@@ -4,13 +4,23 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "01ccb3c8daccf770b516b51572777ec40f865b5f0e9a55b1a3e762960dd4c462",
+   "inputs": "62c500e6d9e79f3bfcf1947cf9c4ce0c82224512f9f292a13ee27685e1d9524f",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "1379433ac9a90b4497add9c03fd85adcd0582e0a76732eaec7977ef8e231a0bf",
-   "after": "a7284b1b22f88b0330906956211611126a1f69a7d841843010c9075f4e5815ef"
+   "inputs": "5b2dcd0828f0c86a00139865a63d1a40684e35dbe81cf623d87d0208ad441a18",
+   "after": "b7b490d29a123d4007c19379566e5e7accc8054f4d0f3f72094555178df74c13"
+  },
+  {
+   "name": "the-war-since-2014",
+   "inputs": "fdbd4acd147eb928cadbc28b8b2899ea7aa888b986dbb5eb67126ea5d5d5eb88",
+   "after": "ab220dc9b54d8efa72f7951456ebf1c16be99ce3645c0a8353eb0e62461e2039"
+  },
+  {
+   "name": "borders-and-islands",
+   "inputs": "0da7ff1fab75fe8554f52c632367f464bd975a209f628e6d1ea38dc4324e110a",
+   "after": "b57327b313c524266c743a036454ac0131ae0252b7f177716a4dbff56b329415"
   }
  ]
 }
