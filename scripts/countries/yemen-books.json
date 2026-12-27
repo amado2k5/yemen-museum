@@ -1,0 +1,413 @@
+{
+ "note": "Internet Archive items for Yemen, chosen from the work orders' list, Gemini's leads and the archive's catalogue; every identifier checked on 27 December 2026 (sources-raw/ia-candidates-checked.jsonl). pd = published before 1931 (US public domain); read-only = date, edition or rights not established: read and cite, never republished. Left out: bookofhimyarites0000axel (Moberg 1924), a lending copy. The title page wins over the words here.",
+ "items": [
+  [
+   "yamanitsearlymed00umar",
+   "Kay, Yaman, its early mediaeval history, 1892",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "kitabfihialnukat01umaruoft",
+   "Derenbourg, Oumara du Yemen, volume 1, 1897",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "india.history.resource.84901",
+   "al-Khazraji, The Pearl-Strings (Redhouse), volume 1, 1906",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "india.history.resource.84902",
+   "al-Khazraji, The Pearl-Strings (Redhouse), volume 2, 1907",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "india.history.resource.84904",
+   "al-Khazraji, The Pearl-Strings (Redhouse), volume 3, 1908",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "india.history.resource.84905",
+   "al-Khazraji, The Pearl-Strings, volume 4 (Arabic text), 1913",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "india.history.resource.84906",
+   "al-Khazraji, The Pearl-Strings, volume 5 (Arabic text), 1918",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "AAlexandrina-152018",
+   "al-Hamdani, Sifat Jazirat al-Arab (Mueller), 1884",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "originsofislamic00balarich",
+   "al-Baladhuri, The origins of the Islamic state (Hitti), 1916",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "deopkomstvanhetz00arenuoft",
+   "Van Arendonk, De opkomst van het Zaidietische imamaat in Yemen, 1919",
+   "pd",
+   "3-medieval"
+  ],
+  [
+   "ibn-al-mujawir-2008.-smith-trans.",
+   "Ibn al-Mujawir (Smith), 2008",
+   "read-only",
+   "3-medieval"
+  ],
+  [
+   "queenofshebahero00budgrich",
+   "Budge, The Queen of Sheba and her only son Menyelek, 1922",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "cu31924030139236",
+   "Schoff, The Periplus of the Erythraean Sea, 1912",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "geographyofstrab07strauoft",
+   "Strabo, Geography, volume 7 (Jones), Loeb",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "dieabessinierina00glas",
+   "Glaser, Die Abessinier in Arabien und Afrika, 1895",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "skizzedergeschic02glasuoft",
+   "Glaser, Skizze der Geschichte und Geographie Arabiens, volume 2, 1890",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "bub_gb_1wo5AQAAMAAJ",
+   "Glaser, Mittheilungen ueber sabaeische Inschriften, 1886",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "sudarabischechre00homm",
+   "Hommel, Sued-arabische Chrestomathie, 1893",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "rapportsurunemi00halgoog",
+   "Halevy, Rapport sur une mission archeologique dans le Yemen, 1872",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "tudessabenesexa00halgoog",
+   "Halevy, Etudes sabeennes, 1875",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "india.history.resource.100581",
+   "British Museum, Inscriptions in the Himyaritic character, 1863",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "dli.ministry.01928",
+   "An English translation of the Himyaritic inscriptions (Levy, Osiander), no date",
+   "read-only",
+   "2-ancient"
+  ],
+  [
+   "sabaeaninscripti00jamm",
+   "Jamme, Sabaean inscriptions from Mahram Bilqis, 1962",
+   "read-only",
+   "2-ancient"
+  ],
+  [
+   "bub_gb_QkIYAAAAYAAJ",
+   "Mueller, Die suedarabische Expedition, 1899",
+   "pd",
+   "2-ancient"
+  ],
+  [
+   "southernarabia00bentuoft",
+   "Bent, Southern Arabia, 1900",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "countriestribeso01mileuoft",
+   "Miles, The countries and tribes of the Persian Gulf, volume 1, 1919",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "countriestribeso02mileuoft",
+   "Miles, The countries and tribes of the Persian Gulf, volume 2, 1919",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "riseofportuguese00whituoft",
+   "Whiteway, The rise of Portuguese power in India, 1899",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "journeythroughye00harruoft",
+   "Harris, A journey through the Yemen, 1893",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "b28773263_0001",
+   "Niebuhr, Travels through Arabia (Heron), volume 1, 1792",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "b28773263_0002",
+   "Niebuhr, Travels through Arabia (Heron), volume 2, 1792",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "beschreibungvona00nieb",
+   "Niebuhr, Beschreibung von Arabien, 1772",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "voyagetoarabiafe00laro",
+   "La Roque, A voyage to Arabia Felix, 1732",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "relationsdunvoy00bottgoog",
+   "Botta, Relation d'un voyage dans l'Yemen, 1841",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "travelsinarabia01well",
+   "Wellsted, Travels in Arabia, volume 1, 1838",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "travelsinarabia02welluoft",
+   "Wellsted, Travels in Arabia, volume 2, 1838",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "reiseinhadhramau00wred",
+   "Wrede, Reise in Hadhramaut, 1870",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "11158632bsb",
+   "Maltzan, Reise nach Suedarabien, 1873",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "elymentreannine01manzgoog",
+   "Manzoni, El Yemen, 1884",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "voyageauyemenjou00defluoft",
+   "Deflers, Voyage au Yemen, 1889",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "reiseninsdarabie00hirs",
+   "Hirsch, Reisen in Sued-Arabien, 1897",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "ausdemjemenherma00mittuoft",
+   "Mittwoch, Aus dem Jemen: Burchardts letzte Reise",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "arabiacradleofis00zwem",
+   "Zwemer, Arabia: the cradle of Islam, 1900",
+   "pd",
+   "4-travel"
+  ],
+  [
+   "landofuz00buryuoft",
+   "Bury, The land of Uz, 1911",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "arabiainfelixort00buryrich",
+   "Bury, Arabia Infelix, or the Turks in Yamen, 1915",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "in.ernet.dli.2015.69409",
+   "Jacob, Kings of Arabia, 1923",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "arabianpeakdeser00riha",
+   "Rihani, Arabian peak and desert, 1930",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "in.ernet.dli.2015.24536",
+   "Playfair, A history of Arabia Felix or Yemen, 1859",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "india.history.resource.93608",
+   "Playfair, A memoir on the ancient reservoirs of Aden, 1857",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "memorandumontra00progoog",
+   "Playfair, Memorandum on the trade of Aden, 1859",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "cu31924099385225",
+   "Hunter, An account of the British settlement of Aden, 1877",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "in.ernet.dli.2015.83051",
+   "Hunter and Sealy, The Arab tribes in the vicinity of Aden, 1909",
+   "pd",
+   "5-modern"
+  ],
+  [
+   "20201031_20201031_1145",
+   "Gazetteer of Arabia, volume 1, 1917 (upload from another library's scan)",
+   "read-only",
+   "5-modern"
+  ],
+  [
+   "in.ernet.dli.2015.49919",
+   "Aitchison, A collection of treaties, volume 11, 1931",
+   "read-only",
+   "5-modern"
+  ],
+  [
+   "in.ernet.dli.2015.76158",
+   "Stark, The southern gates of Arabia, 1936",
+   "read-only",
+   "5-modern"
+  ],
+  [
+   "in.ernet.dli.2015.12690",
+   "Ingrams, Arabia and the Isles, 1942",
+   "read-only",
+   "5-modern"
+  ],
+  [
+   "allaboutcoffee00ukeruoft",
+   "Ukers, All about coffee, 1922",
+   "pd",
+   "6-land-and-trade"
+  ],
+  [
+   "naturalhistoryof00forb",
+   "Forbes, The natural history of Sokotra, 1903",
+   "pd",
+   "6-land-and-trade"
+  ],
+  [
+   "botanyofsocotra00balf",
+   "Balfour, Botany of Socotra, 1888",
+   "pd",
+   "6-land-and-trade"
+  ],
+  [
+   "florulaadenensis1068ande",
+   "Anderson, Florula adenensis, 1860",
+   "pd",
+   "6-land-and-trade"
+  ],
+  [
+   "bub_gb_lhYUAAAAYAAJ",
+   "Mueller, Die Mehri- und Soqotri-Sprache, 1902",
+   "pd",
+   "7-languages"
+  ],
+  [
+   "dli.ministry.23419",
+   "Bittner, Studien zur Laut- und Formenlehre der Mehri-Sprache, 1914",
+   "pd",
+   "7-languages"
+  ],
+  [
+   "tudessurlesdia01landuoft",
+   "Landberg, Etudes sur les dialectes, volume 1 (Hadramout), 1901",
+   "pd",
+   "7-languages"
+  ],
+  [
+   "p1tudessurlesdia02landuoft",
+   "Landberg, Etudes sur les dialectes, volume 2 part 1 (Datina)",
+   "pd",
+   "7-languages"
+  ],
+  [
+   "p2tudessurlesdia02landuoft",
+   "Landberg, Etudes sur les dialectes, volume 2 part 2 (Datina)",
+   "pd",
+   "7-languages"
+  ],
+  [
+   "p3tudessurlesdia02landuoft",
+   "Landberg, Etudes sur les dialectes, volume 2 part 3 (Datina)",
+   "pd",
+   "7-languages"
+  ],
+  [
+   "dervulgrarabis10rhod",
+   "Rhodokanakis, Der vulgaerarabische Dialekt im Dofar, 1908",
+   "pd",
+   "7-languages"
+  ],
+  [
+   "targumtocanticle00melauoft",
+   "Melamed, The Targum to Canticles according to six Yemen manuscripts, 1921",
+   "pd",
+   "7-languages"
+  ]
+ ]
+}

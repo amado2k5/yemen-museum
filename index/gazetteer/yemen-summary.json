@@ -1,0 +1,29 @@
+{
+ "places": 117556,
+ "divisions": {},
+ "with_wikidata": 44604,
+ "with_geonames": 0,
+ "with_osm": 84070,
+ "with_arabic_name": 107041,
+ "with_coordinates": 84930,
+ "coord_order": "lat, lon",
+ "osm_place_kinds": {
+  "city": 15,
+  "locality": 3440,
+  "town": 249,
+  "village": 10300,
+  "suburb": 2611,
+  "hamlet": 57489,
+  "neighbourhood": 101,
+  "isolated_dwelling": 9845,
+  "quarter": 6,
+  "island": 14
+ },
+ "built": "2026-12-27T02:22:34Z",
+ "licences": {
+  "wikidata": "CC0",
+  "geonames": "CC BY 4.0",
+  "osm": "ODbL 1.0 (credit OpenStreetMap contributors; share-alike on derived databases)",
+  "divisions": "CC BY 4.0 (openadmindata.org)"
+ }
+}

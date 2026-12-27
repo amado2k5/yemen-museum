@@ -8,3 +8,19 @@ node_modules/
 .env
 .env.*
 .dev.vars
+# The ground work: originals and large indexes stay on the drive, never in git
+*.pdf
+*.djvu
+*.epub
+*.tif
+*.tiff
+*.part
+__pycache__/
+/index/*
+!/index/must-not-miss/
+!/index/gazetteer/
+/index/gazetteer/*
+!/index/gazetteer/yemen-summary.json
+!/index/wikidata/
+/index/wikidata/*
+!/index/wikidata/compact-summary.json

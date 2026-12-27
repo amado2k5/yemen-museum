@@ -121,13 +121,32 @@ PAKISTAN_WAR = re.compile(r"\bwounded\b|\binjured\b|\bcasualt(?:y|ies)\b|\bvicti
                           r"\bdrone strikes?\b|\bairstrikes?\b|\bcorpses?\b|\bdead bod(?:y|ies)\b|\bfunerals? (?:of|for)\b|\bmissing persons?\b|\benforced disappear\w*|\bpellet (?:gun )?(?:victims?|injur\w*)\b", re.I)
 
 
-def iraq_screen(title, desc, cats):
+# Yemen (27 Dec 2026): no picture of a war (1962 to 1970, 1986, 1994, 2004 to 2010, since 2014), of the attack on the USS Cole, of
+# air strikes, armed men or ruins of war, nor of the sick, the hungry, the wounded, refugees or the displaced. Ruins of ancient
+# towns, wars before 1900 on old prints and maps, and monuments stay.
+YEMEN_WAR = re.compile(r"\b(?:civil|yemeni|yemen|sa['’]?dah|saada) wars?\b|\bwar (?:in|on|of) (?:yemen|1994|sa['’]?dah|saada)\b|\b(?:yemeni|yemen) (?:civil war|crisis|conflict)\b|\baden emergency\b|\bradfan\b|"
+                       r"\b(?:battle|siege|bombing|bombardment|shelling) (?:of|in|on) (?:aden|sana['’]?a|sanaa|ta['’]?iz+|hod[ei]+dah?|al[- ]hudaydah|marib|ma['’]rib|sa['’]?dah|saada)\b|\boperation (?:decisive storm|restoring hope|raahat|long arm|golden arrow|rough rider|prosperity guardian|poseidon archer)\b|"
+                       r"\bair ?strikes?\b|\bair[- ]?raids?\b|\bmissiles?\b|\bbomb(?:s|ed|ing|ings)?\b|\bshell(?:ed|ing)\b|\brubble\b|\bdestroyed (?:by|in|during) (?:the |an? )?(?:war|air|saudi|coalition|bomb\w*|fighting|conflict)|\bdamaged (?:by|in|during) (?:the |an? )?(?:war|air|saudi|coalition|bomb\w*|fighting|conflict)|"
+                       r"\bdrone (?:strikes?|attacks?)\b|\buss cole\b|\b(?:suicide|terror(?:ist)?) (?:attacks?|bomb\w*)\b|\bmilitia(?:s|men)?\b|\binsurgen\w*|\brebels?\b|\bgunmen\b|\bfighters? (?:of|from|in)\b|\blandmines?\b|"
+                       r"\bwounded\b|\binjured\b|\bcasualt(?:y|ies)\b|\bvictims?\b|\bcorpses?\b|\bdead bod(?:y|ies)\b|\bfunerals? (?:of|for)\b|\bmassacres?\b|\bcholera\b|\bmalnutrition\b|\bmalnourished\b|\bstarv(?:ing|ation)\b|\bfamine\b|"
+                       r"\brefugees?\b|\bdisplaced\b|\bidps?\b|\bmigrants?\b|\bprotesters? (?:killed|shot)\b|"
+                       r"غارة|غارات|قصف|الحرب في اليمن|الحرب الأهلية|ضحايا|جرحى|قتلى|شهداء|نازحين|نازحون|لاجئين|مجزرة|ألغام", re.I)
+WAR_YEARS = re.compile(r"\b(?:201[5-9]|202\d)\b")
+WAR_RUIN = re.compile(r"\bdestroyed\b|\bdestruction\b|\bdamaged?\b|\bruined\b|\bcoalition\b|\bsoldiers?\b|\btroops?\b|\barmed\b|\bmilitary\b|\bmortar\b|\bburn(?:ed|t|ing)\b", re.I)   # with a year from 2015 on
+
+
+def yemen_war(blob, date=""):
+    return bool(YEMEN_WAR.search(blob) or (WAR_RUIN.search(blob) and WAR_YEARS.search(f"{date} {blob}")))
+
+
+def iraq_screen(title, desc, cats, date=""):
     """(skip_reason, flags) for one Commons file of the Iraq run."""
     from openmuseum import MODERN_DEAD, REMAINS, HOLY_TITLE, holy_depiction
     blob = f"{title} {desc} {cats}"
     if AI_IMG.search(blob): return "ai-generated", {}
     if COUNTRY == "syria" and SYRIA_WAR.search(blob): return "war-victims-or-refugees", {}
     if COUNTRY == "pakistan" and PAKISTAN_WAR.search(blob): return "victims-refugees-or-violence", {}
+    if COUNTRY == "yemen" and yemen_war(blob, date): return "war-victims-or-refugees", {}
     if MODERN_DEAD.search(blob): return "photograph-of-the-dead-or-violence", {}
     if DETAINEE.search(blob): return "privacy-detainee", {}
     if COUNTRY == "indonesia":
@@ -135,7 +154,7 @@ def iraq_screen(title, desc, cats):
         if INDONESIA_DEAD.search(blob): return "photograph-of-the-dead-or-violence", {}
         if INDONESIA_PRIVACY.search(blob): return "privacy-detainee-or-victim", {}
     flags = {"human_remains": True} if REMAINS.search(blob) else {}
-    if COUNTRY == "pakistan" and flags.get("human_remains"):
+    if COUNTRY in ("pakistan", "yemen") and flags.get("human_remains"):
         if FOSSIL.search(blob): flags.pop("human_remains")
         else: flags["image_withheld"] = "photograph-of-human-remains"
     if COUNTRY == "indonesia":
@@ -197,7 +216,7 @@ def run(name, cat, depth, cap, done, opts=None):
             ext = os.path.splitext(urllib.parse.urlparse(src).path)[1].lower() or ext
             base = f"images/commons/{name}/{pid}"
             if already_have(done, base + ext): kept += 1; continue
-            if COUNTRY in ("indonesia", "pakistan") and str(pid) in saved_pids(done):   # Indonesia: a file already saved under another set is not fetched again
+            if COUNTRY in ("indonesia", "pakistan", "yemen") and str(pid) in saved_pids(done):   # Indonesia: a file already saved under another set is not fetched again
                 SCREEN["already-in-another-set"] += 1; continue
             meta = {"title": p["title"], "pageid": pid, "file_url": ii["url"], "downloaded_url": src,
                     "description_url": ii.get("descriptionurl"), "license": lic,
@@ -214,10 +233,10 @@ def run(name, cat, depth, cap, done, opts=None):
             from openmuseum import BLOCKED, NOT_BLOCKED   # nothing naming a designated terrorist organisation (title, description, categories)
             if BLOCKED.search(NOT_BLOCKED.sub(" ", f"{p['title']} {meta['description']} {meta['categories']}")):
                 # count only: the title is not printed for the hard block from the Iraq run on (the Turkey log printed one)
-                print("SCREENED (blocked organisation)" if COUNTRY not in ("iraq", "syria", "indonesia") else "SCREENED blocked-organisation (count only)",
-                      p["title"] if COUNTRY not in ("iraq", "syria", "indonesia") else "", flush=True); skipped += 1; SCREEN["blocked-organisation"] += 1; continue
-            if COUNTRY in ("iraq", "syria", "indonesia", "pakistan"):   # Syria uses Iraq's screens and its own war screen (SYRIA_WAR); Indonesia its own (INDONESIA_*)
-                why, flags = iraq_screen(p["title"], meta["description"], meta["categories"])
+                print("SCREENED (blocked organisation)" if COUNTRY not in ("iraq", "syria", "indonesia", "pakistan", "yemen") else "SCREENED blocked-organisation (count only)",
+                      p["title"] if COUNTRY not in ("iraq", "syria", "indonesia", "pakistan", "yemen") else "", flush=True); skipped += 1; SCREEN["blocked-organisation"] += 1; continue
+            if COUNTRY in ("iraq", "syria", "indonesia", "pakistan", "yemen"):   # Syria uses Iraq's screens and its own war screen (SYRIA_WAR); Indonesia its own (INDONESIA_*)
+                why, flags = iraq_screen(p["title"], meta["description"], meta["categories"], meta["date"])
                 if why:   # not downloaded at all, and nothing kept but the count (photographs of the dead, detainees, AI images)
                     SCREEN[why] += 1; skipped += 1; continue
                 meta.update(flags)
@@ -239,7 +258,7 @@ def run(name, cat, depth, cap, done, opts=None):
                    "artist": meta["artist"][:200], "templates": meta["templates"], **({"match_tier": meta["match"].get("tier")} if meta.get("match") else {})})
             saved += 1
             if _PIDS is not None: _PIDS.add(str(pid))
-    print(json.dumps({"set": name, "saved": saved, "kept": kept, "skipped_licence_or_screen": skipped, **({"screens_so_far": dict(SCREEN)} if COUNTRY in ("iraq", "syria", "indonesia", "pakistan") else {})}), flush=True)
+    print(json.dumps({"set": name, "saved": saved, "kept": kept, "skipped_licence_or_screen": skipped, **({"screens_so_far": dict(SCREEN)} if COUNTRY in ("iraq", "syria", "indonesia", "pakistan", "yemen") else {})}), flush=True)
 
 
 if __name__ == "__main__":
