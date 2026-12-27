@@ -49,7 +49,7 @@ The war of these years can be read in the neutral words that the founder decided
 
    | Source | Own voice of | Yes or no |
    |---|---|---|
-   | for each community of step 4: a text on this war whose author or publisher belongs to it, named and dated | that community | yes; none is named here yet: the writer looks for each, and what is not found is named |
+   | for each community of step 4: a text on this war whose author or publisher belongs to it, named and dated | that community | yes: for the Muhamasheen the study in the table of documents; for the others the writer looks, and what is not found is named |
    | statements of a state | that state | no community |
    | the papers of the UN, UNESCO and the open studies | nobody | no |
    | statements of the authorities in Sana'a | nobody | no, and not cited |
@@ -58,7 +58,7 @@ The war of these years can be read in the neutral words that the founder decided
 
    | Paper | What it carries | What the page tells without it | An open source that prints it |
    |---|---|---|---|
-   | S/RES/2140 (2014), S/RES/2201 and S/RES/2216 (2015), S/RES/2451 (2018) | the acts of the Security Council: sanctions, the call to end the fighting, the arms embargo, the agreement on al-Hudaydah | the day and the subject of each act, by an academic study or by A/HRC/39/43; no account of the Council | look at securitycouncilreport.org by the number |
+   | S/RES/2140 (2014), S/RES/2201 and S/RES/2216 (2015), S/RES/2451 (2018) | the acts of the Security Council: sanctions, the call to end the fighting, the arms embargo, the agreement on al-Hudaydah | S/RES/2216 is open and read, and carries the account of the Council; the day and the subject of the others, by an academic study or by A/HRC/39/43 | S/RES/2216 at securitycouncilreport.org, by the table of documents below; look there for the others by the number |
    | S/2015/217 | the letters of 26 March 2015 of Yemen and of the states that began the operations | nothing is missing: the open copy is read | `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf`, read on 26 December 2026; the page tells it in the museum's words |
    | S/2016/73, S/2018/68 and the later yearly reports of the Panel of Experts | acts of all parties, arms, money, strikes with day and place | the strikes that A/HRC/39/43 tells; the label of the Panel is left out | look at securitycouncilreport.org by the number |
    | A/HRC/39/43 (2018) | findings on all parties, the states of the coalition (paragraph 18 and annex IV), strikes, ports, detention | nothing is missing: the open copy is read | `https://www.ohchr.org/sites/default/files/Documents/Countries/YE/A_HRC_39_43_EN.docx`, read on 26 December 2026 |
@@ -69,12 +69,37 @@ The war of these years can be read in the neutral words that the founder decided
    | the decisions of the World Heritage Committee of 2015 on Sana'a and Shibam | the two entries on the List in Danger | sentence 10 as an open study prints it; else it stays out, and the label `Finding of UNESCO` with it | none was found |
 
    **What the studies under the academic label are,** found on 26 December 2026 by their number and to be read before they are cited: Camacho and others, “Cholera epidemic in Yemen, 2016–18”, 2018, `10.1016/S2214-109X(18)30230-4`; El Bcheraoui and others, “Health in Yemen: losing ground in war time”, 2018, `10.1186/s12992-018-0354-9`, CC BY; Dureab and others on malnutrition and food insecurity among children, 2019, `10.3390/children6060077`, CC BY; Weill and others on the origin of the cholera, 2019, `10.1038/s41586-018-0818-3`.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+
+   | Page | Label | Needed or wished | Document | State |
+   |---|---|---|---|---|
+   | the old city; the damage | `Finding of UNESCO` | wished | none that is open | none known |
+   | the old city; the damage | `Academic consensus` or `Academic debate` | needed | Khalidi, “The Destruction of Yemen and Its Cultural Heritage”, 2017, `10.1017/S0020743817000691` | found, not opened |
+   | the old city; the damage | `Official position of Yemen` | needed | Request of the Republic of Yemen to the United States under Article 9 of the convention of 1970, public summary, 2019: `https://2012-2025.eca.state.gov/files/bureau/yemen_public_summary_final.pdf`. It speaks of the Old City of Sana'a, Shibam and Zabid on the List in Danger, and of pillage | opened |
+   | the war | `Finding of the UN Security Council` | wished | S/RES/2216 of 14 April 2015, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_res_2216.pdf` | opened |
+   | the war; the hunger | `Finding of the UN Group of Eminent Experts` | needed | A/HRC/39/43, by the table of papers: the core rests on it | opened |
+   | the war | `Academic consensus` or `Academic debate` | needed | Lackner, “The Role of the United Nations in the Yemen Crisis”, 2020, `10.1007/978-3-030-35578-4_2`; for the forces that seek a separate south: Day, “The Role of Hirak and the Southern Transitional Council”, 2020, `10.1007/978-3-030-35578-4_16` | found, not opened |
+   | the war | `Official position of Yemen` | needed | the letter of President Hadi of 24 March 2015, in the letters of 26 March 2015, S/2015/217, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf` | opened |
+   | the war | `Official position of Saudi Arabia`, `Official position of the United Arab Emirates` | needed | the joint statement of five states in the letters of 26 March 2015, S/2015/217, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf` | opened |
+   | the war | the same for Bahrain, Kuwait, Qatar | wished | the same joint statement, in one short account each | opened |
+   | the war | `Official position of Iran` | wished | letter of the foreign minister, S/2015/263, 17 April 2015, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_263.pdf` | opened |
+   | the war | `Official position of the United Kingdom` | wished | the Foreign Secretary before parliament, 19 December 2018, `https://www.gov.uk/government/speeches/foreign-secretary-statement-to-parliament-on-yemen` | opened |
+   | the war | `Official position of the United States` | wished | the spokesperson of the National Security Council, 25 March 2015, `https://obamawhitehouse.archives.gov/the-press-office/2015/03/25/statement-nsc-spokesperson-bernadette-meehan-situation-yemen` | opened |
+   | the war | the same for Egypt, Jordan, Morocco, Senegal, Sudan | wished | none | none known |
+   | the war | `The Muhamasheen's own account` | needed | Aisha al-Warraq, “The Muhammasheen: Mobilization Among Yemen's Most Marginalized Community”, Arab Reform Initiative, April 2024, `https://www.arab-reform.net/publication/the-muhammasheen-mobilization-among-yemens-most-marginalized-community/`: two members speak in it with their names, Muhammad al-Qairaei and Ismail al-Najjar. A passage that names a blocked organisation is not cited | opened |
+   | the war | the twelve other communities of step 4 | wished, and needed for each that the page names as a victim | none | none known |
+   | the hunger | `Finding of the World Health Organization` | wished | none that is open | none known |
+   | the hunger | `Academic consensus` or `Academic debate` | needed | Camacho 2018, El Bcheraoui 2018, Dureab 2019 and Weill 2019, by their numbers above | found, not opened |
+   | the hunger | `Official position of Yemen` | needed | none | none known |
+   | the hunger | the states of the coalition, as one account | needed | the United Arab Emirates before the Security Council, 14 May 2022, `https://uaeun.org/statement/uae-unsc-yemen-14may22/`: it speaks of the hunger and of the aid that it and Saudi Arabia pledged | opened |
+
+   **What is missing today:** the position of the government on the hunger; statements of Egypt, Jordan, Morocco, Senegal and Sudan; own accounts of twelve communities; UNESCO's and the World Health Organization's papers; a second counter of the dead. **No page waits today; the card `how-many-have-died-since-2014` waits,** because only one counter has a paper that is open. **The authorities in Sana'a have no label,** and no statement of theirs is looked for or cited: what a UN body reports of them stands under its label. **The Southern Transitional Council has no label either,** and none is added: its acts are told in the core, in the words “forces that seek a separate south”, by the study above or a UN paper. This is a warning and no decision: the search of step 1 may fill it.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-war-since-2014.json` with the step `{ "name": "the-war-since-2014", "run": "selected", "stage": "library", "list": "the-war-since-2014" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-52a-the-war-since-2014` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+1. Branch `wo/Y-52a-the-war-since-2014` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -83,7 +108,7 @@ The war of these years can be read in the neutral words that the founder decided
    | `event/the-war-in-yemen-since-2014`, “The war in Yemen since 2014” | C | `Finding of the UN Security Council`, `Finding of the UN Panel of Experts on Yemen`, `Finding of the UN Group of Eminent Experts`; `Academic consensus` or `Academic debate`; `Official position of Yemen`, then the states of step 3, from A to Z; the own accounts of the communities of step 4 | `area/escarpment` |
    | `topic/the-hunger-and-the-cholera`, “The hunger and the cholera” | A, `modern` | `Finding of the World Health Organization`, `Finding of the UN Group of Eminent Experts`; `Academic consensus` or `Academic debate`; `Official position of Yemen`, then the states of the coalition of step 3, from A to Z | `topic/the-crops-of-the-terraces` (Y-32) |
    | `topic/the-damage-to-the-old-cities`, “The damage to the old cities, the museums and the sites” | A, `modern` | `Finding of UNESCO`; `Academic consensus` or `Academic debate`; `Official position of Yemen` | `place/shibam` |
-3. **The states, by name.** The coalition is the one that the Group of Eminent Experts names in A/HRC/39/43, paragraph 18 and annex IV, paragraph 1: ten countries, led by Saudi Arabia. Each has its account, `Official position of <state>`, from a dated statement of its own, or one sentence after `:: end`: “The museum has read no statement of its own of <state> yet.” The label stands in the frame only when the account stands on the page.
+3. **The states, by name.** The coalition is the one that the Group of Eminent Experts names in A/HRC/39/43, paragraph 18 and annex IV, paragraph 1: ten countries, led by Saudi Arabia. Each has its account, `Official position of <state>`, from the dated statement that the table of documents names, or one sentence after `:: end`: “The museum has read no statement of its own of <state> yet.” The label stands in the frame only when the account stands on the page.
 
    | State, in this order on the page | Its part, in the words that the page may use |
    |---|---|
@@ -97,6 +122,8 @@ The war of these years can be read in the neutral words that the founder decided
    The page on the hunger has the ten states of the coalition alone. The label of every state of the table stands in section 1 of the frames and in `labels` of `schema/perspectives.json`: `Official position of Bahrain`, and so on. None is added.
 4. **The communities, by name,** for the page on the war, in this order, each under its label, letter by letter: `The Zaydis' own account`; `The Shafi'is' own account`; `The Ismailis' own account`; `The Jews of Yemen's own account`; `The Baha'is' own account`; `The Muhamasheen's own account`; `The Hadramis' own account`; `The Mahris' own account`; `The Soqotris' own account`; `The Tihamis' own account`; `The people of the north's own account`; `The people of the south's own account`; `The Hadramis abroad's own account`. A label goes into `labels` of `schema/perspectives.json` on the day on which its account is written. Each has an account on this war from a published source of its own, under its label, or its name stands in the one sentence after `:: end`: “The museum has read no source of its own on this war for: …”. No community is a side.
 5. **Write this card** in `content/tensions/`, in the shape of “The tension cards” of this folder's README, and place it in `cards` of `site/data/pages.json`:
+
+   It is written only when two counters have a paper that was read; else no card is committed (“A framed page”, step 4).
 
    | Card | Readings, in the order of the framed page | Stands on |
    |---|---|---|
@@ -116,12 +143,12 @@ The war of these years can be read in the neutral words that the founder decided
    | Sentence | Rests on |
    |---|---|
    | 1, 2 | an academic study in open access |
-   | 3 | S/2015/217 for the day and the states; A/HRC/39/43 for the resolution |
+   | 3 | S/2015/217 for the day and the states; S/RES/2216 for the resolution |
    | 4, 8, 9 | A/HRC/39/43, with its day; what changed after it needs a later paper |
    | 7 | the studies of the table, which print the counts of the UN agencies |
    | 10 | an open study that prints the two entries |
    | 5, 6, 11, 12 | no open source was found: out until the paper is here |
-8. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+8. For a needed account without a source, write the one sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when at most one needed account lacks a source and two accounts have one; else it waits, as “A framed page”, step 4, says.
 9. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -153,7 +180,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check safety` | passes |
 | `for p in topic/the-old-city-of-sanaa-since-2015 event/the-war-in-yemen-since-2014 topic/the-hunger-and-the-cholera topic/the-damage-to-the-old-cities tension/how-many-have-died-since-2014; do if ! grep -q "\"id\": *\"$p\"" content/reviews/pages.json; then echo $p; fi; done` | prints nothing, or only what waits: those are named with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/topic/the-old-city-of-sanaa-since-2015.md content/en/event/the-war-in-yemen-since-2014.md content/en/topic/the-hunger-and-the-cholera.md content/en/topic/the-damage-to-the-old-cities.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-52a-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: all parties for whom the Group of Eminent Experts found acts stand on the page in the museum's words, not one side alone. |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-52a-five.md 5 content/en/topic/the-old-city-of-sanaa-since-2015.md content/en/event/the-war-in-yemen-since-2014.md content/en/topic/the-hunger-and-the-cholera.md content/en/topic/the-damage-to-the-old-cities.md` | 0 open; 5 rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: all parties for whom the Group of Eminent Experts found acts stand on the page in the museum's words, not one side alone. |
 | `for p in topic/the-old-city-of-sanaa-since-2015 event/the-war-in-yemen-since-2014 topic/the-hunger-and-the-cholera topic/the-damage-to-the-old-cities; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card and to the quiet look |
 | “The proof of a content order” of this folder's README | all rows |

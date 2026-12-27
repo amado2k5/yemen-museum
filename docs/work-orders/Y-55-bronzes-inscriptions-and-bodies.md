@@ -40,13 +40,25 @@ A visitor can follow the bronzes, the inscriptions and the grave finds of the hi
    | the reports of the Panel of Experts, S/2018/68 and later | things sold by a party to the war | no sentence on a sale by a party | look at securitycouncilreport.org by the number |
    | Yemen's letters to UNESCO | requests for return | the government's own published statements | none was found |
 
-   The page on looting stands with the academic account and that of Yemen.
+   No page waits for a paper; what each page has and lacks stands in the next table.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+
+   | Page | Label | Needed or wished | Document | State |
+   |---|---|---|---|---|
+   | all four pages | `Official position of Yemen` | needed | Request of the Republic of Yemen to the United States under Article 9 of the convention of 1970, public summary, 2019: `https://2012-2025.eca.state.gov/files/bureau/yemen_public_summary_final.pdf`. It asks for the protection of statues, vessels, inscriptions and human remains | opened |
+   | the bronzes | `Academic consensus` or `Academic debate` | needed | *Queen of Sheba: Treasures from Ancient Yemen*, ed. Simpson, 2002 | found, not opened |
+   | the inscriptions | `Academic consensus` or `Academic debate` | needed | Renfroe, “South Arabian Inscriptions in the Yale Babylonian Collection”, 1990, `10.2143/mus.103.1.2006110`; Blume on the collection of Eduard Glaser, 1968, `10.5840/philhist196811135` | found, not opened |
+   | the looting | `Finding of UNESCO` | wished | none that is open | none known |
+   | the looting | `Academic consensus` or `Academic debate` | needed | Khalidi, “The Destruction of Yemen and Its Cultural Heritage”, 2017, `10.1017/S0020743817000691` | found, not opened |
+   | the bodies | `Academic consensus` or `Academic debate` | needed | “The Yemeni Mummies: A Brief Report and Comprehensive Bibliography”, 2025, `https://archaeopresspublishing.com/ojs/index.php/PSAS/article/view/2630`; its page was opened, the article not yet read; Buckley and others, *Proceedings of the Seminar for Arabian Studies* 37, 2007, 37–41 | found, not opened |
+
+   **What is missing today:** a paper of UNESCO; a statement of the National Museum in Sana'a and of the Smithsonian, whose page refuses our programs: both are told in the core when they come. **No page waits today.** This is a warning and no decision: the search of step 1 may fill it.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/bronzes-inscriptions-and-bodies.json` with the step `{ "name": "bronzes-inscriptions-and-bodies", "run": "selected", "stage": "library", "list": "bronzes-inscriptions-and-bodies" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-55-bronzes-inscriptions-and-bodies` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+1. Branch `wo/Y-55-bronzes-inscriptions-and-bodies` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -70,7 +82,7 @@ A visitor can follow the bronzes, the inscriptions and the grave finds of the hi
    | `topic/the-preserved-bodies-of-the-rock-tombs` | `custom` | `things-abroad` | Burials with preserved bodies in rock tombs of the highlands. | "gift", "rescued", "saved" | `tie`: “They were found in rock tombs of the highlands.” |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+5. For a needed account without a source, write the one sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when at most one needed account lacks a source and two accounts have one; else it waits, as “A framed page”, step 4, says.
 6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -100,7 +112,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check safety` | passes |
 | `for p in topic/the-bronzes-of-the-highlands topic/inscriptions-of-yemen-abroad topic/looting-since-2011 topic/the-preserved-bodies-of-the-rock-tombs tension/whose-are-the-bronzes-sold-abroad; do if ! grep -q "\"id\": *\"$p\"" content/reviews/pages.json; then echo $p; fi; done` | prints nothing, or only what waits: those are named with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-bronzes-of-the-highlands.md content/en/topic/inscriptions-of-yemen-abroad.md content/en/topic/looting-since-2011.md content/en/topic/the-preserved-bodies-of-the-rock-tombs.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-55-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every museum that a cited source names as a holder stands on the page or in its list of gaps, those in Yemen first. |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-55-five.md 5 content/en/topic/the-bronzes-of-the-highlands.md content/en/topic/inscriptions-of-yemen-abroad.md content/en/topic/looting-since-2011.md content/en/topic/the-preserved-bodies-of-the-rock-tombs.md` | 0 open; 5 rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every museum that a cited source names as a holder stands on the page or in its list of gaps, those in Yemen first. |
 | `for p in topic/the-bronzes-of-the-highlands topic/inscriptions-of-yemen-abroad topic/looting-since-2011 topic/the-preserved-bodies-of-the-rock-tombs; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |
 

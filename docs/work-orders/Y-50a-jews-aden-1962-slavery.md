@@ -64,14 +64,40 @@ Four painful subjects of the years before 1970 can be read without a verdict of 
    | a memoir by an author who says that they are of the south | the people of the south | yes |
    | a memoir by a Zaydi author | the Zaydis | yes |
    | the Red Cross; the League of Nations; the Anti-Slavery Society | nobody | no: a finding, or the core |
-   | for slavery: a text by a member of the Muhamasheen or of the Tihamis | that community | yes; none is named here yet, so the gap is likely |
+   | for slavery: a text by a member of the Muhamasheen or of the Tihamis | that community | yes: the two members who speak in the study of Aisha al-Warraq, with her named |
 
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+
+   | Page | Label | Needed or wished | Document | State |
+   |---|---|---|---|---|
+   | the airlift | `Academic consensus` or `Academic debate` | needed | Meir-Glitzenstein, “Operation Magic Carpet: Constructing the Myth of the Magical Immigration of Yemenite Jews to Israel”, *Israel Studies* 16.3, 2011, `10.2979/israelstudies.16.3.149` | found, not opened |
+   | the airlift | `Official position of Israel` | needed | none | none known |
+   | the airlift | `Official position of Yemen` | wished | none | none known |
+   | the airlift | `The Jews of Yemen's own account` | needed | the memoirs of emigrants that the chapter “The Immigration Tragedy and its Place in Memoirs and Research Literature” prints or names, 2014, `10.2307/jj.18427141.7`; each with its author, and with the scholar who prints it | found, not opened |
+   | Mawza | `Academic consensus` or `Academic debate` | needed | Tobi, *The Jews of Yemen*, 1999, the chapter “The Sabbatean Activity in Yemen and its Consequences”, `10.1163/9789004497184_006` | found, not opened |
+   | Mawza | `The Jews of Yemen's own account` | needed | none in a named edition; to be looked for: the poems of Shalom Shabazi, and Yosef Qafih | none known |
+   | Mawza | `The Zaydis' own account` | wished | none | none known |
+   | Aden | `Academic consensus` or `Academic debate` | needed | Gavin 1975, `adenunderbritish0000gavi` | found, not opened |
+   | Aden | `Official position of the United Kingdom` | needed | George Brown, Secretary of State for Foreign Affairs, in the House of Commons, 19 June 1967, `https://api.parliament.uk/historic-hansard/commons/1967/jun/19/aden`; the debate of 29 November 1967, `https://api.parliament.uk/historic-hansard/commons/1967/nov/29/south-arabia` | opened |
+   | Aden | `Official position of Yemen` | wished | none | none known |
+   | Aden | `The people of the south's own account` | needed | Ali Nasser Muhammad, *Dhakirat watan: ʿAdan wa-l-wahda al-yamaniyya*, in Arabic: a book by a former president of the south, who was himself a party in January 1986; the page says so. Look first whether it tells the years before 1967 | found, not opened |
+   | 1962 | `Academic consensus` or `Academic debate` | needed | Orkaby, *Beyond the Arab Cold War*, 2017, `10.1093/acprof:oso/9780190618445.001.0001`; his thesis is open at `https://dash.harvard.edu/bitstream/handle/1/12269828/Orkaby_gsas.harvard_0084L_11420.pdf` | found, not opened |
+   | 1962 | `Official position of the Yemen Arab Republic` | needed | its communiqué of 18 December 1962, printed in *Foreign Relations of the United States 1961–1963*, volume XVIII, document 114, `https://history.state.gov/historicaldocuments/frus1961-63v18/d114` | opened |
+   | 1962 | `Official position of Egypt` | needed | the statement of the United Arab Republic of 19 December 1962, the same volume, document 116, `https://history.state.gov/historicaldocuments/frus1961-63v18/d116` | opened |
+   | 1962 | `Official position of Saudi Arabia` | wished | a letter of Crown Prince Faysal of February 1963, known only by the summary in a note to document 163, `https://history.state.gov/historicaldocuments/frus1961-63v18/d163`: a summary is no document of the state | none known |
+   | 1962 | `The Zaydis' own account` | needed | none | none known |
+   | 1962 | `Finding of the International Committee of the Red Cross` | wished | its report on Yemen of 1967; its casebook and its review refuse our programs, so `ground-work` asks the founder | closed to programs |
+   | slavery | `Academic consensus` or `Academic debate` | needed | Moorthy-Kloss, “Race and the legacy of slavery in Yemen”, 2023, `10.1080/02757206.2023.2164927`; the same, *Unfree Lives*, 2024, `10.1163/9789004693784` | found, not opened |
+   | slavery | `The Muhamasheen's own account` | needed | Aisha al-Warraq, “The Muhammasheen: Mobilization Among Yemen's Most Marginalized Community”, Arab Reform Initiative, April 2024, `https://www.arab-reform.net/publication/the-muhammasheen-mobilization-among-yemens-most-marginalized-community/`: two members speak in it with their names, Muhammad al-Qairaei and Ismail al-Najjar. A passage that names a blocked organisation is not cited | opened |
+   | slavery | `The Tihamis' own account` | wished | none | none known |
+
+   **What is missing today:** the position of Israel on the airlift; an own account of the Jews of Yemen on Mawza in a named edition; a Zaydi account of 1962; the text of the Saudi letter; the paper of the Red Cross; an account of the Tihamis. **Waits today: `event/the-exile-to-mawza`,** which has only the academic view. The four others go in, each with one stated gap at most. This is a warning and no decision: the search of step 1 may fill it.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/jews-aden-1962-slavery.json` with the step `{ "name": "jews-aden-1962-slavery", "run": "selected", "stage": "library", "list": "jews-aden-1962-slavery" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-50a-jews-aden-1962-slavery` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+1. Branch `wo/Y-50a-jews-aden-1962-slavery` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -92,12 +118,12 @@ Four painful subjects of the years before 1970 can be read without a verdict of 
    |---|---|---|---|---|---|
    | `event/the-airlift-of-1949-and-1950` | `migration` | `jews-of-yemen-and-their-leaving` | The journey by air of the Jews of Yemen to Israel in 1949 and 1950. | "rescue", "exodus", "expulsion" | `start` 1949 |
    | `event/the-exile-to-mawza` | `exile` | `jews-of-yemen-and-their-leaving` | The sending of the Jews of the highlands to Mawza in the seventeenth century. | "rescue", "exodus", "expulsion" | the year that the studies give, as `start` |
-   | `topic/aden-and-the-protectorates` | `history` | `aden-and-the-protectorates` | Aden under British rule and the lands around it under treaties, 1839 to 1967. | "Aden Emergency", "terrorists", "liberation" | an edge `about` to `place/aden` |
+   | `topic/aden-and-the-protectorates` | `history` | `aden-and-the-protectorates` | Aden under British rule and the lands around it under treaties, 1839 to 1967. | "Aden Emergency", "terrorists" | an edge `about` to `place/aden` |
    | `event/the-end-of-the-imamate-and-the-war-to-1970` | `war` | `end-of-the-imamate` | The end of the rule of the imams in 1962 and the war that ended in 1970. | "revolution", "coup", "reactionary", "backward" | `start` 1962 |
    | `topic/slavery-and-its-end` | `social` | `slavery-and-its-end` | Slavery in Yemen, its end by law, and the strata of descent. | "noble", "servile", "low-born" | `tie`: “Slavery was abolished in the north in 1962 and in the south in 1967.” |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+5. For a needed account without a source, write the one sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when at most one needed account lacks a source and two accounts have one; else it waits, as “A framed page”, step 4, says.
 6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -111,7 +137,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - The disappearance of children after the arrival in Israel is told in one dated paragraph, by the findings of Israel's own commissions and by the families' words.
 - “The officers overthrew the imam on 26 September 1962.” “Republicans” and “royalists”. The gas is told by the Red Cross's own finding, with its date.
 - “Enslaved” and “freed”, with the law of the year. Nobody of today is named as a descendant of enslaved people. The Muhamasheen are not called former slaves in the museum's voice: who says so is named.
-- The front that became the government in 1967 is named; armed wings are not. The dead of both sides stand with who counted.
+- The front that became the government in 1967 is named, the National Liberation Front: its official name stands in `schema/own-voice.json` (“Settled names that hold a refused word”), and so “liberation” is not in `left_to_others`; outside that name the museum does not use the word; armed wings are not. The dead of both sides stand with who counted.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
@@ -128,7 +154,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check safety` | passes |
 | `for p in event/the-airlift-of-1949-and-1950 event/the-exile-to-mawza topic/aden-and-the-protectorates event/the-end-of-the-imamate-and-the-war-to-1970 topic/slavery-and-its-end tension/what-to-call-26-september-1962; do if ! grep -q "\"id\": *\"$p\"" content/reviews/pages.json; then echo $p; fi; done` | prints nothing, or only what waits: those are named with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-airlift-of-1949-and-1950.md content/en/event/the-exile-to-mawza.md content/en/topic/aden-and-the-protectorates.md content/en/event/the-end-of-the-imamate-and-the-war-to-1970.md content/en/topic/slavery-and-its-end.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-50a-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: the end of slavery is tied to a law or a decree only by a source that names its date; the article's “1962 to 1967” is not enough. |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-50a-five.md 5 content/en/event/the-airlift-of-1949-and-1950.md content/en/event/the-exile-to-mawza.md content/en/topic/aden-and-the-protectorates.md content/en/event/the-end-of-the-imamate-and-the-war-to-1970.md content/en/topic/slavery-and-its-end.md` | 0 open; 5 rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: the end of slavery is tied to a law or a decree only by a source that names its date; the article's “1962 to 1967” is not enough. |
 | `for p in event/the-airlift-of-1949-and-1950 event/the-exile-to-mawza topic/aden-and-the-protectorates event/the-end-of-the-imamate-and-the-war-to-1970 topic/slavery-and-its-end; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card and to the quiet look |
 | “The proof of a content order” of this folder's README | all rows |

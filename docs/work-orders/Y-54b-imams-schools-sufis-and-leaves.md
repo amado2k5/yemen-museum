@@ -49,12 +49,30 @@ The schools and paths of Islam in this land are told with the sources of each, S
    | Umara; al-Khazraji; Ibn Kathir; statements of Sunni scholars on the leaves | Sunni tradition | yes |
    | Kay and Redhouse in their own notes; the studies; the articles | nobody | no: academic view |
 
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+
+   | Page | Label | Needed or wished | Document | State |
+   |---|---|---|---|---|
+   | the imams; the two schools | `As Sunni tradition tells it` | wished | Umara, in Kay 1892, `yamanitsearlymed00umar`; al-Khazraji, in the *Pearl-Strings* of Redhouse | found, not opened |
+   | the imams | `Academic consensus` or `Academic debate` | needed | Haider, “How to Make a Zaydi Iman”, 2024, `10.7817/jaos.144.1.2024.a001`; Haykel, *Revival and Reform in Islam*, 2003 | found, not opened |
+   | the two schools | `Academic consensus` or `Academic debate` | needed | Haykel 2003; Messick, *The Calligraphic State*, 1993, `10.1525/9780520917828` | found, not opened |
+   | the imams; the two schools | `The Zaydis' own account` | needed | *Sirat al-Hadi ila al-Haqq Yahya ibn al-Husayn*, by Ali ibn Muhammad ibn Ubayd Allah, printed in 1972 and again in 1981, in Arabic | found, not opened |
+   | the Ismaili states | `As Sunni tradition tells it` | wished | Umara, in Kay 1892, `yamanitsearlymed00umar` | found, not opened |
+   | the Ismaili states | `Academic consensus` or `Academic debate` | needed | Daftary, *A Short History of the Ismailis*, 1998, `10.3366/edinburgh/9780748609048.001.0001` | found, not opened |
+   | the Ismaili states | `The Ismailis' own account` | needed | Idris Imad al-Din, *ʿUyun al-akhbar*, volume 7, as *The Fatimids and their Successors in Yaman*, ed. Ayman Fu'ad Sayyid, 2002, in Arabic with an English summary | found, not opened |
+   | the Sufis | `As Sunni tradition tells it` | wished | none | none known |
+   | the Sufis | `Academic consensus` or `Academic debate` | needed | Ho, *The Graves of Tarim*, `10.1525/9780520938694`; Knysh 1997, `10.1163/9789004491946_017` | found, not opened |
+   | the Sufis | `The Hadramis' own account` | needed | Abd Allah ibn Alawi al-Haddad, *The Book of Assistance*, 1989, `bookofassistance0000ibna` | found, not opened |
+   | the leaves | `As Sunni tradition tells it` | needed | M. M. al-Azami, *The History of the Qur'anic Text*, 2003, which answers on the leaves of Sana'a | found, not opened |
+   | the leaves | `Academic consensus` or `Academic debate` | needed | Sadeghi and Goudarzi, “Ṣan‘ā’ 1 and the Origins of the Qur’ān”, 2012, `10.1515/islam-2011-0025`; Sadeghi and Bergmann, 2010, `10.1163/157005810x504518`; Hilali, 2015, `10.1163/9789004289765_003` | found, not opened |
+
+   **What is missing today:** a Sunni account of the Sufis of Hadramawt: it is wished, so its label stays out and the closing part says so. No document of this table was opened yet. **No page waits today.** This is a warning and no decision: the search of step 1 may fill it.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/imams-schools-sufis-and-leaves.json` with the step `{ "name": "imams-schools-sufis-and-leaves", "run": "selected", "stage": "library", "list": "imams-schools-sufis-and-leaves" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-54b-imams-schools-sufis-and-leaves` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+1. Branch `wo/Y-54b-imams-schools-sufis-and-leaves` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -80,7 +98,7 @@ The schools and paths of Islam in this land are told with the sources of each, S
    | `topic/the-early-leaves-of-the-great-mosque` | `history` | `leaves-of-the-great-mosque` | Leaves of early copies of the Qur'an found in the Great Mosque of Sana'a. | "version", "variant Qur'an", "original" | `tie`: “They were found in the Great Mosque of Sana'a in 1972.” |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+5. For a needed account without a source, write the one sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when at most one needed account lacks a source and two accounts have one; else it waits, as “A framed page”, step 4, says.
 6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -110,7 +128,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check safety` | passes |
 | `for p in topic/the-zaydi-imams topic/shafii-and-zaydi topic/the-ismaili-states topic/the-sufis-of-hadramawt topic/the-early-leaves-of-the-great-mosque tension/what-the-twice-written-leaves-of-sanaa-show; do if ! grep -q "\"id\": *\"$p\"" content/reviews/pages.json; then echo $p; fi; done` | prints nothing, or only what waits: those are named with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-zaydi-imams.md content/en/topic/shafii-and-zaydi.md content/en/topic/the-ismaili-states.md content/en/topic/the-sufis-of-hadramawt.md content/en/topic/the-early-leaves-of-the-great-mosque.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-54b-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: a chief missionary or an imam who is known only through a study is given as “quoted by”, with that study and its page. |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-54b-five.md 5 content/en/topic/the-zaydi-imams.md content/en/topic/shafii-and-zaydi.md content/en/topic/the-ismaili-states.md content/en/topic/the-sufis-of-hadramawt.md content/en/topic/the-early-leaves-of-the-great-mosque.md` | 0 open; 5 rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: a chief missionary or an imam who is known only through a study is given as “quoted by”, with that study and its page. |
 | `for p in topic/the-zaydi-imams topic/shafii-and-zaydi topic/the-ismaili-states topic/the-sufis-of-hadramawt topic/the-early-leaves-of-the-great-mosque; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |
 

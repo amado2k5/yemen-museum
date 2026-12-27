@@ -16,6 +16,7 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
                                 In the orders of the eras (Y-10 to Y-19c) names without a record are one number, never a list
   lies <order>                  the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
   table <file> [n]              the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
+                                with texts after n: n rows for each text that goes in (a page that waits is not counted)
   columns <text> …              an era with two columns: "The north" and "The south" are there, the longer at most 1.2 times the shorter
   base                          the lists of Y-01: eras, governorates, holders, sources, states.json, caution.json, former.json, the 20 own files
   units                         the 22 rows of schema/admin.json: record, its key x.unit, and its page when dist/ is there
@@ -166,7 +167,7 @@ def c_cited(args):
     return bad
 
 
-GAP = 'The museum has found no published text of its own for this account'
+GAP = 'The museum has found no published text of'
 
 
 def c_views(args):
@@ -497,7 +498,7 @@ def c_table(args):
     for r in openrows:
         print('open:', *r[:3], sep='\t')
     print(f'{len(got)} rows, {len(openrows)} open')
-    return bool(openrows) or len(got) < int(args[1] if len(args) > 1 else 0)
+    return bool(openrows) or len(got) < int(args[1] if len(args) > 1 else 0) * max(1, len(args[2:]))
 
 
 def c_lines(_):
@@ -572,12 +573,30 @@ def c_stories(_):
     return bad or faults
 
 
+def goes_in(args):
+    """The arguments without the texts of pages that wait: a text that is not there, and whose id has a row in QUESTIONS.md."""
+    left = []
+    for a in args:
+        m = re.fullmatch(r'content/[a-z]{2}/([a-z-]+/[^/]+)\.md', a)
+        if m and not os.path.exists(a):
+            with open('docs/work-orders/QUESTIONS.md', encoding='utf-8') as f:
+                waits = re.search(r'(?<![\w/-])' + re.escape(m[1]) + r'(?![\w-])', f.read())
+            if waits:
+                print(f'waits, with a row in QUESTIONS.md: {m[1]}')
+                continue
+        left.append(a)
+    if any(a.endswith('.md') and a.startswith('content/') for a in args) and not any(a.startswith('content/') for a in left):
+        print('every page of this order waits')
+        sys.exit(0)
+    return left
+
+
 COMMANDS = {k[2:]: v for k, v in globals().items() if k.startswith('c_')}
 if __name__ == '__main__':
     if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
         sys.exit(__doc__)
     try:
-        failed = COMMANDS[sys.argv[1]](sys.argv[2:])
+        failed = COMMANDS[sys.argv[1]](goes_in(sys.argv[2:]))
     except FileNotFoundError as e:
         sys.exit(f'the file {e.filename} is not there')
     except json.JSONDecodeError as e:

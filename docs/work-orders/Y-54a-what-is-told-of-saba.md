@@ -38,15 +38,34 @@ Five subjects of belief can be read with the inscriptions and the places on one 
    | the Qur'an, al-Tabari, Ibn Kathir | Sunni tradition | yes |
    | 1 Kings 10; the Targum Sheni | Jewish tradition | yes |
    | the Kebra Nagast in the English of Budge; the letters on Najran | Christian tradition | yes: the text, with Budge or the editor named as translator; the translator's own words are none |
-   | a text on the visit to the grave of Hud by an author of Hadramawt | the Hadramis | yes; none is named here yet |
+   | a text on the visit to the grave of Hud by an author of Hadramawt | the Hadramis | yes: al-Sabban, in the table of documents |
    | the inscriptions; the studies; the articles | nobody | no: core and academic view |
 
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+
+   | Page | Label | Needed or wished | Document | State |
+   |---|---|---|---|---|
+   | the queen | `Academic consensus` or `Academic debate` | needed | *Queen of Sheba: Treasures from Ancient Yemen*, ed. Simpson, 2002; Lassner, *Demonizing the Queen of Sheba*, 1993 | found, not opened |
+   | the queen | `As Christian tradition tells it` | needed | Budge 1922, `queenofshebahero00budgrich`, by chapter | found, not opened |
+   | the queen | `As Jewish tradition tells it` | needed | 1 Kings 10:1–13; the Targum Sheni to Esther in a translation that the writer names | found, not opened |
+   | the queen; the dam | `As Sunni tradition tells it` | needed | the Qur'an, 27:20–44 and 34:15–19, with al-Tabari or Ibn Kathir on the verses | found, not opened |
+   | the dam | `Academic consensus` or `Academic debate` | needed | the inscription of Abraha of 548 in the edition of Y-08; Ganchikov and Munavvarov, “The Marib dam (History and the present time)”, 1991, `10.1007/bf01423644` | found, not opened |
+   | the Ditch | `Academic consensus` or `Academic debate` | needed | Beaucamp, Briquel-Chatonnet and Robin, 1999, `10.2143/aram.11.1.504451`; Robin, *Najrān en Arabie*, 2025, `10.1163/9789004706316` | found, not opened |
+   | the Ditch | `As Christian tradition tells it` | needed | Shahid, *The Martyrs of Najran: New Documents*, 1971, `martyrsofnajrann0000shah`, for the letters; Moberg, *The Book of the Himyarites*, 1924 | found, not opened |
+   | the Ditch | `As Sunni tradition tells it` | needed | the Qur'an, 85:4–8, with a commentary on the verses | found, not opened |
+   | the Elephant | `Academic consensus` or `Academic debate` | needed | Sayed, “The Murayghan Inscription Ascribed to Abraha”, 1990, `10.4197/art.3-1.4`; al-Bariqi and Robin, 2025, `10.1484/j.sec.5.152651` | found, not opened |
+   | the Elephant | `As Sunni tradition tells it` | needed | the Qur'an, 105, with a commentary | found, not opened |
+   | Hud | `Academic consensus` or `Academic debate` | needed | Knysh, “The Cult of Saints and Religious Reformism in Hadhramaut”, 1997, `10.1163/9789004491946_017` | found, not opened |
+   | Hud | `As Sunni tradition tells it` | wished | the Qur'an, 7:65–72 and 11:50–60, with a commentary | found, not opened |
+   | Hud | `The Hadramis' own account` | needed | Abd al-Qadir al-Sabban, *Visits and Customs: The Visit to the Tomb of the Prophet Hud*, by an author of Hadramawt, in Arabic with an English translation | found, not opened |
+
+   **What is missing today:** nothing by name: every needed account has a document, but none was opened yet. **No page waits today.** If the book of al-Sabban cannot be read, the page on the grave of Hud states that gap. This is a warning and no decision: the search of step 1 may fill it.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/what-is-told-of-saba.json` with the step `{ "name": "what-is-told-of-saba", "run": "selected", "stage": "library", "list": "what-is-told-of-saba" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-54a-what-is-told-of-saba` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+1. Branch `wo/Y-54a-what-is-told-of-saba` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
@@ -73,7 +92,7 @@ Five subjects of belief can be read with the inscriptions and the places on one 
    | `monument/the-grave-of-hud` | the kind that Y-04 gave | `saba-and-the-old-stories` | A place of visits in Hadramawt that tradition names as the grave of Hud. | "myth", "really", "proved" | an edge to a place of Hadramawt |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+5. For a needed account without a source, write the one sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when at most one needed account lacks a source and two accounts have one; else it waits, as “A framed page”, step 4, says.
 6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -91,7 +110,6 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
 - a study says that a tradition is late: say of which century its first text is, by that study, and no more;
-- the visit to the grave of Hud has no source of the visitors' own: the page tells what stands at the place, and names the gap;
 - the two readers give different answers to one of the five questions, twice in a row;
 
 ## Done when
@@ -103,7 +121,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check safety` | passes |
 | `for p in person/queen-of-saba event/the-breaking-of-the-dam-of-marib topic/the-people-of-the-ditch event/the-year-of-the-elephant monument/the-grave-of-hud tension/who-was-the-queen-of-saba tension/when-the-dam-of-marib-broke; do if ! grep -q "\"id\": *\"$p\"" content/reviews/pages.json; then echo $p; fi; done` | prints nothing, or only what waits: those are named with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/person/queen-of-saba.md content/en/event/the-breaking-of-the-dam-of-marib.md content/en/topic/the-people-of-the-ditch.md content/en/event/the-year-of-the-elephant.md content/en/monument/the-grave-of-hud.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-54a-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: the study of the inscription of Abraha is told to its end, with what it says and does not say about the march on Mecca. |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-54a-five.md 5 content/en/person/queen-of-saba.md content/en/event/the-breaking-of-the-dam-of-marib.md content/en/topic/the-people-of-the-ditch.md content/en/event/the-year-of-the-elephant.md content/en/monument/the-grave-of-hud.md` | 0 open; 5 rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: the study of the inscription of Abraha is told to its end, with what it says and does not say about the march on Mecca. |
 | `for p in person/queen-of-saba event/the-breaking-of-the-dam-of-marib topic/the-people-of-the-ditch event/the-year-of-the-elephant monument/the-grave-of-hud; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |
 

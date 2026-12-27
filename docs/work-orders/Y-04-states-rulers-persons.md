@@ -23,7 +23,7 @@ The museum knows who ruled each part of this land, north and south, who lived he
 
 - No path of the harvest of Yemen existed on 26 December 2026, so no count stands here. Step 1 counts with “Count the harvest” of this folder's README; the sizes of the check lists stand in `index/must-not-miss/summary.json`.
 - `ingest/selected/shared.json`, `ingest/wikidata.json` and two steps of `ingest/order.json` are written here too.
-- Schema files to write: `schema/rulers.json`, `schema/states.json`, `schema/wikidata-types.json`, `schema/values.json`, `schema/names-guard.json`, `schema/living.json`, `schema/first-rank.json`.
+- Schema files to write: `schema/rulers.json`, `schema/states.json`, `schema/wikidata-types.json`, `schema/values.json`, `schema/names-guard.json`, `schema/living.json`, `schema/first-rank.json`, `schema/own-voice.json`, and rows of `schema/record-fixes.json`.
 - Record classes made: `state`, `person`, `event`, `work`, `group`, `monument`, `holder`. Example of a person, `data/person/selected-first-00.jsonl`: `person/al-muzaffar-yusuf-i` with `["ruler_of","state/rasulids",{"from":1250,"to":1295}]`; of a state, `state/rasulids` in `data/state/selected-first-00.jsonl`; of a work, `work/the-pearl-strings` in `data/work/selected-first-00.jsonl`.
 - The slice has no example of the classes `event`, `group` and `monument`. See the engine's `docs/engineering/02-architecture.md`, section 5, and its made-up records in `fixture/data/event/test-00.jsonl`, `fixture/data/group/test-00.jsonl` and `fixture/data/monument/test-00.jsonl`.
 - Not to be touched: records with `own: "im"`.
@@ -73,7 +73,16 @@ The museum knows who ruled each part of this land, north and south, who lived he
 10. `schema/living.json`: `born_from` 1916, as the other museums have it: who was born from that year on and has no year of death may be living.
 11. Add the step `wikidata` after `im`. Plan, read, import, as “Run an import” says.
 12. Read `ingest/reports/joins.md` whole, and the list “the test of must-not-miss” of `ingest/reports/wikidata.md`. Write `docs/work-orders/proof/Y-04-must-not-miss.md`: one row for each entry of the lists **that has a record**, with that record. All others are one count for each list, without a name, a number or a reason; states and works that are missing may be named in `docs/work-orders/QUESTIONS.md`. The sample of the second reader goes into `docs/work-orders/proof/Y-04-reader.md`.
-13. Second reader, then repair, then the end of “Run an import”.
+13. **`schema/own-voice.json`, before the plan is run,** by “Settled names that hold a refused word” of this folder's README. This museum surely needs one name, the front that became the government in 1967:
+
+    ```json
+    { "names": [
+      { "name": "National Liberation Front", "why": "The official name of the front that fought in the south from 1963 and became the government in 1967." }
+    ] }
+    ```
+
+    Two more come in when the import brings a record with that label, letter by letter as the item has it: “Front for the Liberation of Occupied South Yemen”, the other front of those years, and the official name of the public holiday of 26 September. After the import `node .engine/tools/check/own-voice.ts` writes `reports/own-voice-labels.md`: each label in it becomes a settled name with its reason, or gets plain words by a row of `label` in `schema/record-fixes.json`. The item Q8046810 becomes “The killing of Imam Yahya and the fight over his succession, 1948”. The file is empty of rows at the end.
+14. Second reader, then repair, then the end of “Run an import”.
 
 ## Rules of this order
 
@@ -100,6 +109,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py shared state` | 22 states of “Shared subjects”, each there under its id and with its `own`; a missing one has its row in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py contested` | 0 records of the two lists without the flag |
 | `grep -h -o '"label":"al-Muzaffar Yusuf[^"]*"' data/person/*.jsonl` piped to `sort` and `uniq -c` | each of the two sultans of this name once |
+| `node .engine/tools/check/own-voice.ts` | writes `reports/own-voice-labels.md` with no label that waits |
 | `node .engine/bin/museum.ts private:check` | 0 |
 | `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 | `node .engine/bin/museum.ts graph:plan` | at most 144,500 nodes and 289,000 relations (85% of the limits) |

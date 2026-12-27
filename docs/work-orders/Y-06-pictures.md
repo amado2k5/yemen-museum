@@ -38,7 +38,7 @@ Pages have pictures with their maker, licence and a description for people who c
    Whatever the rule lets pass, a reader also looks at every picture of a religious subject with a human figure, at every picture of human remains or of a tomb, at every picture from 1900 or later with people in it, and at every picture of a town in Yemen taken since 2014: these are the first rows of the second reader's table (step 10).
 5. Each old map that draws a border gets a row in `labels` of `ingest/commons.json`, `{ "path", "label", "credit" }`: the label has the year, the credit the maker and the year, and the words “Its borders are those of its maker and its year.” Under the picture stands the museum's own note about borders: look that `site/templates/` prints it on a page whose picture is a map, and add it there if it does not. A map without a maker or a year is refused at its look.
 6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (never into `data/`; 20 to 160 signs each): what is seen, in one or two sentences, without a judgment. The others take the engine's line from their record.
-7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
+7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`. In the pull request that brings `derived/media/packs.json`, `site/promises.json` says so: `"media": false` becomes `"media": ["picture"]`, and `about` no longer says that there is no media. The deploy then asks for a picture of each family, so the founder runs the workflow Media before it.
 8. In `schema/picture-links.json` take away each row of the list `none` whose record has a picture now; `npm run check` finds one that is forgotten.
 9. **The files that must not be in the bucket.** `node .engine/tools/media/hidden-files.ts` prints them; the output goes to the founder outside the repository, by “Ask the ground work”. `docs/work-orders/pictures-to-delete.md` has the day and the count, and no file, no person and no reason.
 10. Second reader: 300 pictures that passed (all of them when there are fewer). No protective flag is taken away in this order. Repair, and run step 7 again.
@@ -67,6 +67,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-06-reader.md 300` | 300 rows or more (all pictures that passed when there are fewer); 0 open |
 | `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/tools/deploy/smoke.mjs --files-only`, after the build | passes, with `"media": ["picture"]` in `site/promises.json` |
 
 ## Hand back
 
