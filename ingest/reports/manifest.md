@@ -4,22 +4,22 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 19 files, 1384 lines, 690 different paths
+- 21 files, 1619 lines, 904 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 690 paths are left to import
+- 904 paths are left to import
 - 2 lines cannot be read
 
 ## Lines that cannot be read, by the reason
 
-- local_path leaves the raw folder: 2, such as `/Volumes/LaCie/country-museums/osm/extracts/yemen.osm.pbf (harvest_manifest-osm.jsonl, line 1)`, `/Volumes/LaCie/country-museums/osm/extracts/yemen.osm.pbf (harvest_manifest.classified.jsonl, line 404)`
+- local_path leaves the raw folder: 2, such as `/Volumes/LaCie/country-museums/osm/extracts/yemen.osm.pbf (harvest_manifest-osm.jsonl, line 1)`, `/Volumes/LaCie/country-museums/osm/extracts/yemen.osm.pbf (harvest_manifest.classified.jsonl, line 415)`
 
 ## Not copied, by the class of the ground work
 
 - copernicus: 145, such as `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E040_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E041_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E042_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E043_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E044_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E045_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E046_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E047_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E048_00_DEM.tif`, `land/copernicus-dem-glo30/Copernicus_DSM_COG_10_N10_00_E049_00_DEM.tif`
 - cc-by: 42, such as `land/hydroatlas-yem/_dataset.json`, `land/hydroatlas-yem/hydroatlas_techdoc_v10_1.pdf`, `land/hydroatlas-yem/yem_basinatlas.gpkg`, `land/hydroatlas-yem/yem_lakeatlas.gpkg`, `land/hydroatlas-yem/yem_riveratlas.gpkg`, `modern/disasters/storm-tracks/_dataset.json`, `modern/disasters/storm-tracks/ibtracs_all_list_v04r01_lines_yem.geojson`, `modern/disasters/storm-tracks/ibtracs_all_list_v04r01_yem.csv`, `modern/food/fews-net/_dataset.json`, `modern/food/fews-net/ipcphase`
 - unicode: 7, such as `scripts-and-languages/unicode/ScriptExtensions.txt`, `scripts-and-languages/unicode/U0370-greek.pdf`, `scripts-and-languages/unicode/U0600-arabic.pdf`, `scripts-and-languages/unicode/U0750-arabic-supplement.pdf`, `scripts-and-languages/unicode/U08A0-arabic-extended-a.pdf`, `scripts-and-languages/unicode/U10A60-old-south-arabian.pdf`, `scripts-and-languages/unicode/UnicodeData.txt`
-- unknown: 6, such as `articles/gh.copernicus.org/marib-new-dam.pdf`, `articles/journals.plos.org/migration-patterns.pdf`, `articles/journals.umt.edu.pk/unrest-18-19.pdf`, `articles/mdpi.com/marib-dam-site.pdf`, `articles/mdpi.com/zabid-greening.pdf`, `articles/tu.edu.ye/bamakhrama-aden.pdf`
+- read-only: 5, such as `modern/law/constitute/Yemen_2015.html`, `modern/law/constitute/Yemen_2015D.html`, `modern/law/mjp/yemen-2011.htm`, `modern/treaties/pa-x/yemen-corpus.csv`, `modern/treaties/pa-x/yemen-data.csv`
 - cc0: 1, such as `museums/rijksmuseum/metadata/NG-2011-18-27-16.json`
 
 ## For a person to decide
@@ -29,7 +29,7 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - IGO licence without a version: 22, such as `modern/disasters/storm-tracks/_dataset.json`, `modern/disasters/storm-tracks/ibtracs_all_list_v04r01_lines_yem.geojson`, `modern/disasters/storm-tracks/ibtracs_all_list_v04r01_yem.csv`, `modern/health/cholera/_dataset.json`, `modern/health/cholera/pub`, `modern/population/idmc/_dataset.json`, `modern/population/idmc/internal-displacements-new-displacements-associated-with-disasters_yem.csv`, `modern/population/idmc/internal-displacements-new-displacements-idps_yem.csv`, `modern/population/unhcr/_dataset.json`, `modern/population/unhcr/asylum_applications_originating_yem.csv`
 - a detail is missing: 20, such as `land/hydroatlas-yem/_dataset.json`, `land/hydroatlas-yem/hydroatlas_techdoc_v10_1.pdf`, `land/hydroatlas-yem/yem_basinatlas.gpkg`, `land/hydroatlas-yem/yem_lakeatlas.gpkg`, `land/hydroatlas-yem/yem_riveratlas.gpkg`, `modern/food/fews-net/_dataset.json`, `modern/food/fews-net/ipcphase`, `modern/population/task-force-estimates/2025-population-estimates-methodology-arabic_hp.pdf`, `modern/population/task-force-estimates/2025-population-estimates-methodology-english_hp.pdf`, `modern/population/task-force-estimates/_dataset.json`
 - a class that the engine does not know: 7, such as `scripts-and-languages/unicode/ScriptExtensions.txt`, `scripts-and-languages/unicode/U0370-greek.pdf`, `scripts-and-languages/unicode/U0600-arabic.pdf`, `scripts-and-languages/unicode/U0750-arabic-supplement.pdf`, `scripts-and-languages/unicode/U08A0-arabic-extended-a.pdf`, `scripts-and-languages/unicode/U10A60-old-south-arabian.pdf`, `scripts-and-languages/unicode/UnicodeData.txt`
-- the class and the statement disagree: 7, such as `articles/gh.copernicus.org/marib-new-dam.pdf`, `articles/journals.plos.org/migration-patterns.pdf`, `articles/journals.umt.edu.pk/unrest-18-19.pdf`, `articles/mdpi.com/marib-dam-site.pdf`, `articles/mdpi.com/zabid-greening.pdf`, `articles/tu.edu.ye/bamakhrama-aden.pdf`, `museums/rijksmuseum/metadata/NG-2011-18-27-16.json`
+- the class and the statement disagree: 1, such as `museums/rijksmuseum/metadata/NG-2011-18-27-16.json`
 
 ## The manifests (own-manifest.jsonl)
 

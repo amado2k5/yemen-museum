@@ -4,9 +4,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/alegreya-italic-latin-89afbd783d.woff2",
-  "bytes": 13880,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/alegreya-italic-latin-be4481f777.woff2",
+  "bytes": 13924,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E9, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -19,9 +19,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/alegreya-regular-latin-8af64a94f9.woff2",
-  "bytes": 13760,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/alegreya-regular-latin-cf2d7d6895.woff2",
+  "bytes": 13764,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E9, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -34,9 +34,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/alegreya-bold-latin-4477824c6d.woff2",
-  "bytes": 14500,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/alegreya-bold-latin-6b2096785f.woff2",
+  "bytes": 14524,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E9, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -94,9 +94,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/alegreya-sans-regular-latin-e88d396dc6.woff2",
-  "bytes": 14692,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/alegreya-sans-regular-latin-21c84f8736.woff2",
+  "bytes": 14704,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E9, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -109,9 +109,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/alegreya-sans-bold-latin-b5c5069a9c.woff2",
-  "bytes": 14756,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/alegreya-sans-bold-latin-add2d175f5.woff2",
+  "bytes": 14796,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E9, U+00EE, U+00FA, U+2013, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],

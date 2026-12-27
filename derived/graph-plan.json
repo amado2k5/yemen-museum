@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "yemen",
- "rev": "497edb2b2891a650",
+ "rev": "2bd362af9a233fc8",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,20 +11,20 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 66,
- "nodes": 38,
- "relationships": 59,
+ "records": 108,
+ "nodes": 63,
+ "relationships": 71,
  "used_percent": {
-  "nodes": 0.02,
-  "relationships": 0.01
+  "nodes": 0.03,
+  "relationships": 0.02
  },
  "labels": {
   "Area": 8,
   "Event": 1,
-  "Holder": 1,
+  "Holder": 14,
   "Monument": 1,
   "Object": 4,
-  "Period": 1,
+  "Period": 13,
   "Person": 14,
   "Place": 4,
   "State": 1,
@@ -34,6 +34,7 @@
  "types": {
   "ABOUT": 5,
   "CHILD_OF": 11,
+  "FOLLOWS": 12,
   "HELD_BY": 4,
   "IN_REIGN_OF": 3,
   "LIVED_IN": 2,
@@ -48,8 +49,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 30,
-   "loaded": 30,
+   "records": 55,
+   "loaded": 55,
    "left_out": 0
   },
   {
@@ -79,7 +80,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 28
+   "source": 45
   },
   "no_step": 0,
   "cut": 0,

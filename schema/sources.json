@@ -21,7 +21,7 @@
    "terms": "CC0 1.0"
   },
   {
-   "id": "source/met-open-access",
+   "id": "source/met",
    "kind": "museum-collection",
    "label": "The Metropolitan Museum of Art: Open Access",
    "desc": "The open collection data of The Metropolitan Museum of Art, read through its own interface for programs, one object at a time",
@@ -403,6 +403,175 @@
    "terms": "Copyright; read for facts, cited and linked",
    "read": "chrome",
    "read_on": "2026-12-27"
+  },
+  {
+   "id": "source/walters",
+   "kind": "museum-collection",
+   "label": "The Walters Art Museum: open data",
+   "desc": "The open collection data of the Walters Art Museum",
+   "lic": "cc0",
+   "url": "https://art.thewalters.org/",
+   "publisher": "The Walters Art Museum",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/cleveland",
+   "kind": "museum-collection",
+   "label": "The Cleveland Museum of Art: Open Access",
+   "desc": "The open collection data of the Cleveland Museum of Art",
+   "lic": "cc0",
+   "url": "https://www.clevelandart.org/open-access",
+   "publisher": "The Cleveland Museum of Art",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/aic",
+   "kind": "museum-collection",
+   "label": "Art Institute of Chicago: open access",
+   "desc": "The open collection data of the Art Institute of Chicago",
+   "lic": "cc0",
+   "url": "https://www.artic.edu/open-access",
+   "publisher": "Art Institute of Chicago",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/mia",
+   "kind": "museum-collection",
+   "label": "Minneapolis Institute of Art: collection data",
+   "desc": "The published descriptions of the artworks of the Minneapolis Institute of Art",
+   "lic": "cc0",
+   "url": "https://github.com/artsmia/collection",
+   "publisher": "Minneapolis Institute of Art",
+   "terms": "CC0 for the descriptions; pictures are not covered"
+  },
+  {
+   "id": "source/smithsonian",
+   "kind": "museum-collection",
+   "label": "Smithsonian Open Access",
+   "desc": "The open collection data of the museums of the Smithsonian Institution",
+   "lic": "cc0",
+   "url": "https://www.si.edu/openaccess",
+   "publisher": "Smithsonian Institution",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/wellcome",
+   "kind": "museum-collection",
+   "label": "Wellcome Collection",
+   "desc": "The catalogue of Wellcome Collection. Each picture keeps its own open licence",
+   "lic": "cc0",
+   "url": "https://wellcomecollection.org/",
+   "publisher": "Wellcome Collection",
+   "terms": "CC0 1.0 for the catalogue data"
+  },
+  {
+   "id": "source/penn-museum",
+   "kind": "museum-collection",
+   "label": "Penn Museum: collections data",
+   "desc": "The collections data of the Penn Museum, text only",
+   "lic": "cc-by",
+   "url": "https://www.penn.museum/collections/data.php",
+   "publisher": "University of Pennsylvania Museum of Archaeology and Anthropology",
+   "terms": "CC BY for the data; no picture"
+  },
+  {
+   "id": "source/pleiades",
+   "kind": "gazetteer",
+   "label": "Pleiades",
+   "desc": "A gazetteer of ancient places",
+   "lic": "cc-by",
+   "url": "https://pleiades.stoa.org/",
+   "publisher": "Institute for the Study of the Ancient World and Ancient World Mapping Center",
+   "terms": "CC BY 3.0"
+  },
+  {
+   "id": "source/al-thurayya",
+   "kind": "gazetteer",
+   "label": "al-Thurayya",
+   "desc": "A gazetteer of places of the early Islamic world; the museum reads its positions, never its roads or names",
+   "lic": "cc-by",
+   "url": "https://althurayya.github.io/",
+   "publisher": "The al-Thurayya Project",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/wikimedia-commons",
+   "kind": "media-collection",
+   "label": "Wikimedia Commons",
+   "desc": "The media library of the Wikimedia projects. Each file keeps its own licence and credit",
+   "lic": "cc-by-sa",
+   "url": "https://commons.wikimedia.org/",
+   "publisher": "Wikimedia Foundation"
+  },
+  {
+   "id": "source/nasa",
+   "kind": "media-collection",
+   "label": "NASA: images",
+   "desc": "Pictures of the Earth from space",
+   "lic": "us-gov",
+   "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "publisher": "National Aeronautics and Space Administration",
+   "terms": "Generally not subject to copyright in the United States; a picture by a third party is not used"
+  },
+  {
+   "id": "source/copernicus-dem",
+   "kind": "dataset",
+   "label": "Copernicus DEM GLO-30",
+   "desc": "A height model of the land",
+   "lic": "copernicus",
+   "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+   "publisher": "European Union and European Space Agency",
+   "terms": "The licence of Copernicus DEM. produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30."
+  },
+  {
+   "id": "source/esa-worldcover",
+   "kind": "dataset",
+   "label": "ESA WorldCover 2021",
+   "desc": "A map of what covers the land",
+   "lic": "cc-by",
+   "url": "https://esa-worldcover.org/en/data-access",
+   "publisher": "European Space Agency (ESA) and the ESA WorldCover consortium",
+   "terms": "CC BY 4.0. © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium"
+  },
+  {
+   "id": "source/openstreetmap",
+   "kind": "dataset",
+   "label": "OpenStreetMap",
+   "desc": "The free map of the world, made by its contributors",
+   "lic": "odbl",
+   "url": "https://www.openstreetmap.org/copyright",
+   "publisher": "OpenStreetMap contributors",
+   "terms": "ODbL 1.0"
+  },
+  {
+   "id": "source/natural-earth",
+   "kind": "dataset",
+   "label": "Natural Earth",
+   "desc": "Coasts, seas, rivers and land at small scales",
+   "lic": "pd",
+   "url": "https://www.naturalearthdata.com/",
+   "publisher": "Tom Patterson, Nathaniel Vaughn Kelso and contributors",
+   "terms": "Public domain"
+  },
+  {
+   "id": "source/geoboundaries",
+   "kind": "dataset",
+   "label": "geoBoundaries",
+   "desc": "Outlines of countries and their units",
+   "lic": "unknown",
+   "url": "https://www.geoboundaries.org/",
+   "publisher": "William & Mary geoLab",
+   "terms": "The files of Yemen (country and 22 units, 2017) come from OpenStreetMap: ODbL 1.0. The file of the districts (2021) is CC BY 3.0 IGO"
+  },
+  {
+   "id": "source/hdx",
+   "kind": "dataset",
+   "label": "Humanitarian Data Exchange",
+   "desc": "Open data on lands and people, gathered by the UN's office for humanitarian affairs",
+   "lic": "link-only",
+   "url": "https://data.humdata.org/",
+   "publisher": "UN Office for the Coordination of Humanitarian Affairs",
+   "terms": "Each set has its own licence. Facts and links alone; a set under “CC BY-IGO” without a version is not copied"
   }
  ]
 }

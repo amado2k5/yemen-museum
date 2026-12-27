@@ -169,3 +169,21 @@ that the money goes to the whole family and is not aid for people in Yemen.
 **To reverse.** Take `PART` out of `site/templates/shell.ts`, the two pages out of `aboutPages` in
 `site/templates/tools.ts`, and their addresses out of `site/addresses.lock` with a redirect to `/about/`. For the first
 icon, take `favicon.svg` and `apple-touch-icon.png` from the commit before this decision.
+
+## D14 · The base lists (order Y-01)
+
+The thirteen eras with their years stand in `schema/periods.json`, the 22 governorates in `schema/admin.json`, the
+items of the governorates of each height in `schema/areas.json`, the holders in `schema/holders.json` and the sources in
+`schema/sources.json`. The cut into eras is the museum's own, and so is the height of a governorate where the concept is
+silent.
+
+- The era of the slice is now `period/ayyubids-and-rasulids`, and `source/met-open-access` is now `source/met`: the
+  museum has one id for one source. `schema/former.json` leads both old addresses to the new ones.
+- The row of the capital in `schema/admin.json` has the kind `city`, as its record has; `source/geoboundaries` has the class
+  `unknown` while its words name two licences (both stand in `docs/work-orders/QUESTIONS.md`).
+- The old lists of one era on one height or among the inscriptions (`…/rasulid-sultans/`) are not published again.
+- A card of tension can stand on a page that has no frame: `site/data/pages.json`, key `cards`, by the id of the record.
+  The record page prints it after its text, and only when both readers have passed the card.
+
+**To reverse.** The lists are data: change the row and run the import again. A published address keeps its row in
+`schema/former.json`.

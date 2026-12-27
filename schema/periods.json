@@ -1,30 +1,343 @@
 {
- "about": "The eras of The Terraces. The thin slice holds one: the years of the Rasulid sultans. Its two years are read from Wikidata; the cut of the line into eras is the museum's own (docs/engineering/01-concept.md, section 4). The concept's working era for these centuries is \"Ayyubids and Rasulids\": it waits for a source of its first year, and the other eras follow with their records.",
- "first_sure_year": 1229,
- "first_dated_year": 1229,
+ "about": "The eras of The Terraces: thirteen, each with its two years and the source of each year. The cut of the line into eras is the museum's own (docs/engineering/01-concept.md, section 4). first_sure_year 818: from this year on the limits of the eras are known to the year, and the limits before it print with “c.”, because the sources give two years, or a tradition; its source is that of the limit 818 (the src of the era that begins in 818). first_dated_year 548: the most detailed inscription of king Abraha is dated to 548 CE (the article “Abraha” of the English Wikipedia, revision 1392354026); a bare year before it prints with “c.”, and a year of an older inscription that a study dates to the year is written with that study as its source. first_days gives, for 1839, 1918, 1962 and 1990, the day on which the era began, from the notes of those limits (19 January 1839, 30 October 1918, 26 September 1962, 22 May 1990). Three pairs of eras overlap. A record with a year alone goes to the shorter era (chapterForYear): 110 BCE to 275 CE to era 3, 1839 to 1848 to era 10, 1962 to 1967 to era 12. Two kinds of record need more than the year: a thing of Saba, Ma'in, Qataban, Hadramawt or Awsan after 110 BCE goes to era 2 by the word of its kingdom (words), and a record of the south between 26 September 1962 and 30 November 1967 goes to era 11, by the repair of Y-09.",
+ "first_sure_year": 818,
+ "first_dated_year": 548,
+ "first_days": {
+  "1839": [
+   1,
+   19
+  ],
+  "1918": [
+   10,
+   30
+  ],
+  "1962": [
+   9,
+   26
+  ],
+  "1990": [
+   5,
+   22
+  ]
+ },
  "chapters": [
   {
    "n": 1,
-   "id": "period/rasulid-sultans",
-   "label": "The Rasulid sultans",
-   "long": "The years in which the sultans of the house of Rasul ruled the Tihama and the southern highlands, from Zabid and from Ta'izz.",
-   "start": 1229,
+   "id": "period/the-first-people-and-the-first-farmers",
+   "label": "The first people and the first farmers",
+   "long": "In this time people first lived in this land, made tools of stone, and later kept animals and grew grain in the highlands.",
+   "start": -1000000,
+   "end": -1000,
+   "deep": true,
+   "shown_start": "the first people",
+   "src": {
+    "start": {
+     "wikidata": "Q1015916",
+     "label": "Hadibu",
+     "note": "The article “Hadibu” of the English Wikipedia (revision 1377370170) says that stone tools found near the town in 2008 suggest that people may have lived on Socotra more than a million years ago."
+    },
+    "end": {
+     "wikidata": "Q216068",
+     "label": "Sheba",
+     "note": "The article “Sheba” of the English Wikipedia (revision 1390679506) says that Saba began between about 1000 and about 800 BCE. The museum takes the first of the two years."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "id": "period/the-caravan-kingdoms",
+   "label": "The caravan kingdoms: Saba, Ma'in, Qataban, Hadramawt, Awsan",
+   "long": "In this time the kingdoms on the edge of the desert led water to their fields, cut their words in stone, and sent incense north by camel.",
+   "start": -1000,
+   "end": 275,
+   "src": {
+    "start": {
+     "wikidata": "Q216068",
+     "label": "Sheba",
+     "note": "The article “Sheba” of the English Wikipedia (revision 1390679506) says that Saba began between about 1000 and about 800 BCE. The museum takes the first of the two years."
+    },
+    "end": {
+     "wikidata": "Q216068",
+     "label": "Sheba",
+     "note": "The article “Sheba” of the English Wikipedia (revision 1390679506) says that the kingdom existed before 275 CE. The article “Shammar Yahri'sh” (revision 1382497691) says that this king of Himyar took Marib."
+    }
+   }
+  },
+  {
+   "n": 3,
+   "id": "period/himyar",
+   "label": "Himyar",
+   "long": "In this time the kings of Himyar ruled from Zafar in the highlands and joined the older kingdoms under one rule.",
+   "start": -110,
+   "end": 525,
+   "src": {
+    "start": {
+     "wikidata": "Q289577",
+     "label": "Himyar",
+     "note": "The article “Himyar” of the English Wikipedia (revision 1392732161) gives 110 BCE as the year in which it was founded. The era begins before the one before it ends: until about 275 CE Himyar and the older kingdoms stood beside each other."
+    },
+    "end": {
+     "wikidata": "Q289577",
+     "label": "Himyar",
+     "note": "The article “Himyar” of the English Wikipedia (revision 1392732161) puts the conquest by the army of Aksum between 525 and 530. The museum takes the first of the two years."
+    }
+   }
+  },
+  {
+   "n": 4,
+   "id": "period/rule-from-aksum-and-from-persia",
+   "label": "Rule from Aksum and from Persia",
+   "long": "In this time an army from Aksum, across the Red Sea, and then an army from Persia took the rule of this land.",
+   "start": 525,
+   "end": 628,
+   "src": {
+    "start": {
+     "wikidata": "Q289577",
+     "label": "Himyar",
+     "note": "The article “Himyar” of the English Wikipedia (revision 1392732161) puts the conquest by the army of Aksum between 525 and 530. The museum takes the first of the two years."
+    },
+    "end": {
+     "wikidata": "Q4119142",
+     "label": "History of Islam in Yemen",
+     "note": "The article “History of Islam in Yemen” of the English Wikipedia (revision 1389929237) says that Badhan, the Persian governor, became a Muslim in the year 6 of the Hijra, 628 CE; it puts the coming of Islam at around 630."
+    }
+   }
+  },
+  {
+   "n": 5,
+   "id": "period/the-coming-of-islam-and-the-governors-of-the-caliphs",
+   "label": "The coming of Islam and the governors of the caliphs",
+   "long": "In this time the people of this land became Muslims, and governors ruled it in the name of the caliphs.",
+   "start": 628,
+   "end": 818,
+   "src": {
+    "start": {
+     "wikidata": "Q4119142",
+     "label": "History of Islam in Yemen",
+     "note": "The article “History of Islam in Yemen” of the English Wikipedia (revision 1389929237) says that Badhan, the Persian governor, became a Muslim in the year 6 of the Hijra, 628 CE; it puts the coming of Islam at around 630."
+    },
+    "end": {
+     "wikidata": "Q207017",
+     "label": "Ziyadid dynasty",
+     "note": "The article “Ziyadid dynasty” of the English Wikipedia (revision 1389393141) says that Muhammad ibn Ziyad came to Yemen in 818 with an army of the caliph al-Ma'mun, and won the Tihama in the next year."
+    }
+   }
+  },
+  {
+   "n": 6,
+   "id": "period/the-local-dynasties",
+   "label": "The local dynasties: Ziyadids, Yu'firids, the first Zaydi imams, Sulayhids and others",
+   "long": "In this time houses of this land ruled beside each other: on the plain, in the highlands, at Sa'da and at Aden.",
+   "start": 818,
+   "end": 1174,
+   "src": {
+    "start": {
+     "wikidata": "Q207017",
+     "label": "Ziyadid dynasty",
+     "note": "The article “Ziyadid dynasty” of the English Wikipedia (revision 1389393141) says that Muhammad ibn Ziyad came to Yemen in 818 with an army of the caliph al-Ma'mun, and won the Tihama in the next year."
+    },
+    "end": {
+     "wikidata": "Q1400207",
+     "label": "Turan-Shah",
+     "note": "The article “Turan-Shah” of the English Wikipedia (revision 1387314968) says that Turan-Shah set out in 1174 and took Zabid in May of that year."
+    }
+   }
+  },
+  {
+   "n": 7,
+   "id": "period/ayyubids-and-rasulids",
+   "label": "Ayyubids and Rasulids",
+   "long": "In this time the Ayyubid princes, and then the sultans of the house of Rasul, ruled the Tihama and the southern highlands.",
+   "start": 1174,
    "end": 1454,
    "src": {
     "start": {
-     "wikidata": "Q2132267",
-     "label": "Rasulid dynasty",
-     "note": "Wikidata gives 1229 as the year in which it began and 1454 as the year in which it ended."
+     "wikidata": "Q1400207",
+     "label": "Turan-Shah",
+     "note": "The article “Turan-Shah” of the English Wikipedia (revision 1387314968) says that Turan-Shah set out in 1174 and took Zabid in May of that year."
     },
     "end": {
-     "wikidata": "Q2132267",
-     "label": "Rasulid dynasty",
-     "note": "Wikidata gives 1229 as the year in which it began and 1454 as the year in which it ended."
+     "wikidata": "Q2342941",
+     "label": "Tahirid Sultanate",
+     "note": "The article “Tahirid Sultanate” of the English Wikipedia (revision 1391186153) gives 1454 as its first year. Wikidata gives the same year as the last of the Rasulid dynasty (Q2132267)."
+    }
+   }
+  },
+  {
+   "n": 8,
+   "id": "period/tahirids-the-first-ottoman-rule-the-kathiri-sultans",
+   "label": "Tahirids, the first Ottoman rule, the Kathiri sultans",
+   "long": "In this time the Tahirid sultans, and then Ottoman governors, ruled much of the west, and the Kathiri sultans ruled in Hadramawt.",
+   "start": 1454,
+   "end": 1636,
+   "src": {
+    "start": {
+     "wikidata": "Q2342941",
+     "label": "Tahirid Sultanate",
+     "note": "The article “Tahirid Sultanate” of the English Wikipedia (revision 1391186153) gives 1454 as its first year. Wikidata gives the same year as the last of the Rasulid dynasty (Q2132267)."
+    },
+    "end": {
+     "wikidata": "Q85816686",
+     "label": "Qasimid State",
+     "note": "The article “Qasimid State” of the English Wikipedia (revision 1378720224) says that the Ottomans were expelled completely by 1636."
+    }
+   }
+  },
+  {
+   "n": 9,
+   "id": "period/the-qasimi-imams-and-the-coffee-ports",
+   "label": "The Qasimi imams and the coffee ports",
+   "long": "In this time the imams of the house of al-Qasim ruled from the highlands, and ships came to Mokha for coffee.",
+   "start": 1636,
+   "end": 1849,
+   "src": {
+    "start": {
+     "wikidata": "Q85816686",
+     "label": "Qasimid State",
+     "note": "The article “Qasimid State” of the English Wikipedia (revision 1378720224) says that the Ottomans were expelled completely by 1636."
+    },
+    "end": {
+     "wikidata": "Q3934843",
+     "label": "Yemen Eyalet",
+     "note": "The article “Yemen Eyalet” of the English Wikipedia (revision 1392650712) says that the Ottoman province was set up again in 1849; the article “Qasimid State” (revision 1378720224) gives 1849 as the last year of that state."
+    }
+   }
+  },
+  {
+   "n": 10,
+   "id": "period/two-powers",
+   "label": "Two powers: the British at Aden, the Ottomans in the highlands",
+   "long": "In this time Britain held Aden, and the Ottoman Empire held the Tihama and then Sana'a.",
+   "start": 1839,
+   "end": 1918,
+   "src": {
+    "start": {
+     "wikidata": "Q4682165",
+     "label": "Aden Expedition",
+     "note": "The article “Aden Expedition” of the English Wikipedia (revision 1370104254) gives 19 January 1839 as the day on which British forces took Aden. The era begins before the one before it ends: until 1849 the imams still ruled in the highlands."
+    },
+    "end": {
+     "wikidata": "Q580188",
+     "label": "Kingdom of Yemen",
+     "note": "The article “Kingdom of Yemen” of the English Wikipedia (revision 1388340239) gives 30 October 1918 as the day of its independence from the Ottoman Empire."
+    }
+   }
+  },
+  {
+   "n": 11,
+   "id": "period/a-kingdom-in-the-north-a-colony-and-protectorates-in-the-south",
+   "label": "A kingdom in the north; a colony and protectorates in the south",
+   "long": "In this time the imams Yahya and Ahmad ruled a kingdom in the north, and Britain ruled Aden and held protectorates in the south.",
+   "start": 1918,
+   "end": 1967,
+   "src": {
+    "start": {
+     "wikidata": "Q580188",
+     "label": "Kingdom of Yemen",
+     "note": "The article “Kingdom of Yemen” of the English Wikipedia (revision 1388340239) gives 30 October 1918 as the day of its independence from the Ottoman Empire."
+    },
+    "end": {
+     "wikidata": "Q199841",
+     "label": "South Yemen",
+     "note": "The article “South Yemen” of the English Wikipedia (revision 1392675371) gives 30 November 1967 as the day of its independence."
+    }
+   }
+  },
+  {
+   "n": 12,
+   "id": "period/two-republics",
+   "label": "Two republics",
+   "long": "In this time the north was a republic from 1962 and the south from 1967, each with its own government.",
+   "start": 1962,
+   "end": 1990,
+   "src": {
+    "start": {
+     "wikidata": "Q267584",
+     "label": "Yemen Arab Republic",
+     "note": "The article “Yemen Arab Republic” of the English Wikipedia (revision 1390201169) gives 26 September 1962 as the day on which officers overthrew the imam. The era begins before the one before it ends: until 30 November 1967 the south was under British rule."
+    },
+    "end": {
+     "wikidata": "Q1139876",
+     "label": "Yemeni unification",
+     "note": "The article “Yemeni unification” of the English Wikipedia (revision 1382064900) gives 22 May 1990."
+    }
+   }
+  },
+  {
+   "n": 13,
+   "id": "period/one-republic",
+   "label": "One republic",
+   "long": "From 22 May 1990 to the present this land is one state, the Republic of Yemen.",
+   "start": 1990,
+   "end": null,
+   "src": {
+    "start": {
+     "wikidata": "Q1139876",
+     "label": "Yemeni unification",
+     "note": "The article “Yemeni unification” of the English Wikipedia (revision 1382064900) gives 22 May 1990."
     }
    }
   }
  ],
  "words": [
-  ["rasulid", "period/rasulid-sultans"]
+  [
+   "pala?eolithic|neolithic|bronze age",
+   "period/the-first-people-and-the-first-farmers"
+  ],
+  [
+   "sab(ae|e)an|qataban|minae?an|awsan",
+   "period/the-caravan-kingdoms"
+  ],
+  [
+   "himyar",
+   "period/himyar"
+  ],
+  [
+   "aksumite|axumite|sasanian yemen",
+   "period/rule-from-aksum-and-from-persia"
+  ],
+  [
+   "umayyad",
+   "period/the-coming-of-islam-and-the-governors-of-the-caliphs"
+  ],
+  [
+   "ziyadid|najahid|sulayhid|zurayid|yu.?firid",
+   "period/the-local-dynasties"
+  ],
+  [
+   "ayyubid|rasulid",
+   "period/ayyubids-and-rasulids"
+  ],
+  [
+   "tahirid",
+   "period/tahirids-the-first-ottoman-rule-the-kathiri-sultans"
+  ],
+  [
+   "qasimid?",
+   "period/the-qasimi-imams-and-the-coffee-ports"
+  ],
+  [
+   "mutawakkilite",
+   "period/a-kingdom-in-the-north-a-colony-and-protectorates-in-the-south"
+  ],
+  [
+   "yemen arab republic|democratic republic of yemen",
+   "period/two-republics"
+  ],
+  [
+   "south arabian",
+   "period/the-caravan-kingdoms",
+   "period/himyar"
+  ],
+  [
+   "abbasid",
+   "period/the-coming-of-islam-and-the-governors-of-the-caliphs",
+   "period/the-local-dynasties"
+  ],
+  [
+   "ottoman",
+   "period/tahirids-the-first-ottoman-rule-the-kathiri-sultans",
+   "period/two-powers"
+  ]
  ]
 }
