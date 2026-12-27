@@ -558,7 +558,7 @@
    "kind": "dataset",
    "label": "geoBoundaries",
    "desc": "Outlines of countries and their units",
-   "lic": "odbl",
+   "lic": "unknown",
    "url": "https://www.geoboundaries.org/",
    "publisher": "William & Mary geoLab",
    "terms": "The files of Yemen (country and 22 units, 2017) come from OpenStreetMap: ODbL 1.0. The file of the districts (2021) is CC BY 3.0 IGO"

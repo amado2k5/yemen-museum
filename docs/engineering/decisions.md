@@ -179,6 +179,8 @@ silent.
 
 - The era of the slice is now `period/ayyubids-and-rasulids`, and `source/met-open-access` is now `source/met`: the
   museum has one id for one source. `schema/former.json` leads both old addresses to the new ones.
+- The row of the capital in `schema/admin.json` has the kind `city`, as its record has; `source/geoboundaries` has the class
+  `unknown` while its words name two licences (both stand in `docs/work-orders/QUESTIONS.md`).
 - The old lists of one era on one height or among the inscriptions (`…/rasulid-sultans/`) are not published again.
 - A card of tension can stand on a page that has no frame: `site/data/pages.json`, key `cards`, by the id of the record.
   The record page prints it after its text, and only when both readers have passed the card.

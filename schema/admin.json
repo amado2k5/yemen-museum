@@ -14,7 +14,7 @@
   {"unit": "saada", "kind": "governorate", "name": "Sa'da Governorate", "item": "Q275732", "record": "place/sada-governorate"},
   {"unit": "amran", "kind": "governorate", "name": "'Amran Governorate", "item": "Q275720", "record": "place/amran-governorate"},
   {"unit": "sanaa", "kind": "governorate", "name": "Sana'a Governorate", "item": "Q388291", "record": "place/sanaa-governorate"},
-  {"unit": "sanaa-city", "kind": "governorate", "name": "the city of Sana'a", "item": "Q2471", "record": "place/sanaa"},
+  {"unit": "sanaa-city", "kind": "city", "name": "the city of Sana'a", "item": "Q2471", "record": "place/sanaa"},
   {"unit": "dhamar", "kind": "governorate", "name": "Dhamar Governorate", "item": "Q328193", "record": "place/dhamar-governorate"},
   {"unit": "ibb", "kind": "governorate", "name": "Ibb Governorate", "item": "Q388274", "record": "place/ibb-governorate"},
   {"unit": "taizz", "kind": "governorate", "name": "Ta'izz Governorate", "item": "Q388330", "record": "place/taizz-governorate"},
