@@ -1,0 +1,9 @@
+# Questions
+
+An order that cannot decide writes one row here, and goes on with the next order that does not depend on it. A name that the hard block catches never stands here: give the number of the entry that the engine prints. A private person is never named.
+
+The three questions for the founder stand in `README.md`, “Open for the founder”.
+
+| No. | Order | Day | The question, with file and line, record id or Q number | What the museum does until the answer | Answer, by whom, on which day |
+|---|---|---|---|---|---|
+| 1 | Y-02, Y-04, Y-09 | 2026-12-27 | For `ground-work`: these 14 files below `/Volumes/LaCie/yemen-museum-raw/` have no line in any manifest, and the importers stop without one. `index/wikidata/compact.jsonl.gz`, `index/wikidata/compact-summary.json`; `index/must-not-miss/buildings-and-sites-top-800.json`, `index/must-not-miss/events-top-800.json`, `index/must-not-miss/gemini-coverage-checklist-resolved.json` (an empty list of 2 bytes), `index/must-not-miss/people-top-1500.json`, `index/must-not-miss/places-top-1000.json`, `index/must-not-miss/rulers-by-state.json`, `index/must-not-miss/states-and-dynasties.json`, `index/must-not-miss/summary.json`, `index/must-not-miss/works-top-500.json`; `index/gazetteer/yemen-places.jsonl`, `index/gazetteer/yemen-divisions.json` (empty, 2 bytes), `index/gazetteer/yemen-summary.json`. Two more files of items have none: `wikidata/entities-extra/part-gemini-leads.jsonl.gz`, `wikidata/entities-extra/part-states-2026-12-27.jsonl.gz`. Not read by an importer, and without a line: `wikidata/ids.txt`, `wikidata/ids-extra.txt`, the 12 files of `wikidata/queries/` and the 16 of `wikidata/queries-extra/`. May each of the first 16 get its line, of the kind `index` or `entities`, with hash, size, licence and day? | the settings of Y-02 and Y-04 are written; no import runs | |
