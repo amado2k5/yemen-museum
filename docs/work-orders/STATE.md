@@ -1,6 +1,6 @@
 # The state of the orders
 
-One line for each order. The agent that does the order changes its own line in its own pull request: `open`, `running`, `waits` (for what), `done`. The last column holds the numbers of “Done when” in one line.
+One line for each order. The agent that does the order changes its own line in its own pull request: `open`, `taken` (by whom, since when), `in review`, `merged` (pull request), `blocked` (the question). The last column holds the numbers of “Done when” in one line.
 
 | Order | State | Pull request | Numbers |
 |---|---|---|---|

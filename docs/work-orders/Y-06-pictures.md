@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-05; E-14; the engine from `2bf1a25` on, with `museum flags:lock` and the rule of `tools/safety/pictures/rule.ts`; the country's state is GROWING or FINAL |
+| Needs | Y-05; E-14; the country's state is GROWING or FINAL |
 | May run beside | Y-07 and Y-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | estimated: 500 to 5,000 pictures, from the plan of the ground work for the sister museum of Pakistan (13,745 files at most); the slice has no picture |
@@ -34,12 +34,12 @@ Pages have pictures with their maker, licence and a description for people who c
 3. Add the steps `media` after the objects, plan, import.
 4. Look at every picture that waits, as “The look at a picture” says. **Two lists, one for each road by which a picture comes:**
    - **The pictures of the holders:** `node docs/work-orders/waiting.mjs met` prints each record of this source that waits after the import, with the reason and the object, by the engine's own rule. Their copies to look at: `node .engine/tools/media/derive.ts --all met`. The same for each other holder.
-   - **Wikimedia Commons:** `ingest/reports/commons-queue.jsonl` lists the pictures that have no record yet, and `node .engine/tools/media/look.ts` (it comes with E-14) makes the copies; `node docs/work-orders/waiting.mjs commons` prints those that have a record and wait.
+   - **Wikimedia Commons:** `ingest/reports/commons-queue.jsonl` lists the pictures that have no record yet, and `node .engine/tools/media/look.ts` makes the copies; `node docs/work-orders/waiting.mjs commons` prints those that have a record and wait.
    Whatever the rule lets pass, a reader also looks at every picture of a religious subject with a human figure, at every picture of human remains or of a tomb, at every picture from 1900 or later with people in it, and at every picture of a town in Yemen taken since 2014: these are the first rows of the second reader's table (step 10).
 5. Each old map that draws a border gets a row in `labels` of `ingest/commons.json`, `{ "path", "label", "credit" }`: the label has the year, the credit the maker and the year, and the words “Its borders are those of its maker and its year.” Under the picture stands the museum's own note about borders: look that `site/templates/` prints it on a page whose picture is a map, and add it there if it does not. A map without a maker or a year is refused at its look.
-6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (it comes with E-14; never into `data/`): what is seen, in one or two sentences, without a judgment. The others take the engine's line from their record.
+6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (never into `data/`; 20 to 160 signs each): what is seen, in one or two sentences, without a judgment. The others take the engine's line from their record.
 7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
-8. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now; the check `media` finds one that is forgotten.
+8. In `schema/picture-links.json` take away each row of the list `none` whose record has a picture now; `npm run check` finds one that is forgotten.
 9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
 10. Second reader: every protective flag that was removed, and 300 pictures that passed (all of them when there are fewer). Repair, and run step 7 again.
 

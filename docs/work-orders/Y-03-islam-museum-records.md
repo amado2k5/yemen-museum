@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-02; E-02; the engine command `museum private:check` (an engine pull request that was not merged on 26 December 2026); the country's state is GROWING or FINAL |
+| Needs | Y-02; E-02; the country's state is GROWING or FINAL |
 | May run beside | Y-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Haiku |
 | Size | estimated: 100 to 1,100 records, from the four counts of `contracts/im.md`, section 8 (472, 1,085, 709 and 98). Yemen was not counted: the plan of step 3 gives the number |
@@ -30,7 +30,7 @@ The records of islam.museum that belong to this land stand in this museum too, u
 1. Read the state of the harvest. Run `node .engine/bin/museum.ts private:check`. An import without the lists stops, and that is right.
 2. Write `ingest/im.json`: `v` 1; `commit` as above; `review` ["published"]; `lived_in` true; `max_records` 5000; `keep` and `leave_out` empty; `expect` {"records": the number of the first plan, "within": 0.15}.
 3. Add the step `im` after `places` in `ingest/order.json`. Plan. Read the counts by class and by the relation that brought each record in. Then import.
-4. Read the list of flags in `ingest/reports/im.md`. A Companion, a prophet or a member of the Prophet's household keeps `no-depiction`. Look at the prophet Hud, at the Companions who were sent to Yemen, and at Zayd ibn Ali.
+4. Read the list of flags in `ingest/reports/im.md`. A Companion, a prophet or a member of the Prophet's household keeps `no-depiction`. An import that flags a Rasulid as a member of that household is a fault to report, not to commit. Look at the prophet Hud, at the Companions who were sent to Yemen, and at Zayd ibn Ali.
 5. Compare ten copied records, chosen as every tenth of the report, with their page on islam.museum: label, years, relations, flags.
 6. What looks wrong in a copied record goes into `ingest/reports/im-suggestions.md`, by its id. A copied record is never corrected here.
 7. Finish “Run an import” from step 5 on.

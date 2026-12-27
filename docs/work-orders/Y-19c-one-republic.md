@@ -11,7 +11,7 @@
 
 ## Goal
 
-The page “One republic” tells the years since 22 May 1990 in the neutral words that the founder decided, with United Nations documents. The land and the people of today stand beside the wars, and nobody who is listed is named.
+The page “One republic” tells the years since 22 May 1990 in the neutral words that the founder decided, with documents of the United Nations where they could be read. The land and the people of today stand beside the wars, and nobody who is listed is named.
 
 ## Read
 
@@ -23,14 +23,14 @@ The page “One republic” tells the years since 22 May 1990 in the neutral wor
 ## Inputs
 
 - The record `period/one-republic` of `schema/periods.json`; every record whose era it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
-- **Sources, in the order in which they are opened:** the framed pages of Y-50b, Y-51, Y-52a and Y-52b and their UN documents; “Yemeni unification” (revision 1382064900); the census of 2004 by the UN's data; Wikidata for elections and offices. No newspaper is needed. A book that is named by its number at archive.org was not in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how its pages are read.
+- **Sources, in the order in which they are opened:** the framed pages of Y-50b, Y-51, Y-52a and Y-52b and the documents that they cite. This order asks for no paper of its own: what those pages lack, this text lacks too, and says so (“Papers of the United Nations and of UNESCO” of this folder's README). Then “Yemeni unification” (revision 1382064900); the census of 2004 as a study or the statistics office of Yemen prints it; Wikidata for elections and offices. No newspaper is needed. A book that is named by its number at archive.org was not in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how its pages are read.
 - **Example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md` for a page whose words are bound by a frame.
 - **Files that this order writes:** `content/en/period/one-republic.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
 1. Branch `wo/Y-19c-one-republic` from `main`. List the records of the era by class and height with their importance, from `docs/work-orders/accounts.md` and `data/`. An era with fewer than 20 record pages (`floors.chapter_pages`) is a question before a word is written.
-2. **The text of the era,** as “An era”, step 2, says. It must tell, each with a source: the union of 1990 and the vote of 1993; the war of 1994 in the words of the frames; the borders agreed in 2000; the awards on the islands; the sentences 1 to 12 of section 4 of the frames, each filled from the document that Y-52a and Y-52b cite, and no other sentence on the war; how people live: qat and coffee, water and wells, workers abroad, the schools; poets, singers and builders of these years; what is not known, because nobody could count.
+2. **The text of the era,** as “An era”, step 2, says. It must tell, each with a source: the union of 1990 and the vote of 1993; the war of 1994 in the words of the frames; the borders agreed in 2000; the awards on the islands; the sentences 1 to 12 of section 4 of the frames, each filled from the document that Y-52a and Y-52b cite, and no other sentence on the war. A sentence whose document is not here stays out, and the part “what is not known” names it: “The museum has not read the paper of the United Nations on …”. The era is written in full without it; how people live: qat and coffee, water and wells, workers abroad, the schools; poets, singers and builders of these years; what is not known, because nobody could count.
 3. **Names that must have a page** (each item was read on 26 December 2026 in its article of the English Wikipedia): Yemen Q805, Sana'a Q2471, Aden Q131694, Socotra Q82859, the old city of Sana'a Q1650596, the dragon's blood tree Q133560. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 4. **“Who ruled where”:** open `/era/one-republic/`. Beside each height stand the states of this era on that height, by the edges `reached` and `under_state` of the states. A state without its edge gets it by a row of `rels` in `schema/record-fixes.json`, with the source that names the place or the height. A height without a source says “no record of a ruler yet” in the page's own words.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
@@ -49,7 +49,6 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
-- a sentence of section 4 has no UN document for its number: the sentence waits, and the gap is named;
 - who holds Aden has changed since a document was written: write the document's day;
 
 ## Done when

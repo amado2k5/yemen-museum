@@ -52,15 +52,15 @@ Five subjects of belief can be read with the inscriptions and the places on one 
    |---|---|---|
    | `who-was-the-queen-of-saba.json`, “Who was the Queen of Saba” | `As Sunni tradition tells it`; `As Jewish tradition tells it`; `As Christian tradition tells it`, for the Ethiopian book; `Academic consensus` or `Academic debate` on the inscriptions | `person/queen-of-saba` |
    | `when-the-dam-of-marib-broke.json`, “When the dam of Marib broke” | the inscriptions on the dam, in `agreed`; `As Sunni tradition tells it`; `Academic consensus` or `Academic debate` | `event/the-breaking-of-the-dam-of-marib` |
-4. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row:
+4. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row. `label` is the title of the table above. `kind`, `frame`, `desc` and `left_to_others` are given here; a word of a text under `left_to_others` stands only inside an account or a citation. If a source says the sentence of `desc` otherwise, write what the source says:
 
-   | Record | Carries |
-   |---|---|
-   | `person/queen-of-saba` | `tie`: “Saba had its seat at Marib.” |
-   | `event/the-breaking-of-the-dam-of-marib` | an edge to `monument/marib-dam` |
-   | `topic/the-people-of-the-ditch` | `tie`: “Many commentators tie the verses to a king of Himyar.” |
-   | `event/the-year-of-the-elephant` | an edge to `person/abraha` |
-   | `monument/the-grave-of-hud` | an edge to a place of Hadramawt |
+   | Record | `kind` | `frame` | `desc` | `left_to_others` | Carries |
+   |---|---|---|---|---|---|
+   | `person/queen-of-saba` | the kind that Y-04 gave | `saba-and-the-old-stories` | The queen of Saba in the holy books and in the stories of three traditions. | "myth", "really", "proved" | `tie`: “Saba had its seat at Marib.” |
+   | `event/the-breaking-of-the-dam-of-marib` | `flood` | `saba-and-the-old-stories` | The last breaking of the great dam of Marib. | "myth", "really", "proved" | an edge to `monument/marib-dam` |
+   | `topic/the-people-of-the-ditch` | `religion` | `saba-and-the-old-stories` | The People of the Ditch, whom the Qur'an names, and the Christians of Najran. | "myth", "really", "proved" | `tie`: “Many commentators tie the verses to a king of Himyar.” |
+   | `event/the-year-of-the-elephant` | `expedition` | `saba-and-the-old-stories` | The march on Mecca that Islamic tradition ties to king Abraha. | "myth", "really", "proved" | an edge to `person/abraha` |
+   | `monument/the-grave-of-hud` | the kind that Y-04 gave | `saba-and-the-old-stories` | A place of visits in Hadramawt that tradition names as the grave of Hud. | "myth", "really", "proved" | an edge to a place of Hadramawt |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
 5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
@@ -90,7 +90,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 5 pages and 2 cards, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/person/queen-of-saba.md content/en/event/the-breaking-of-the-dam-of-marib.md content/en/topic/the-people-of-the-ditch.md content/en/event/the-year-of-the-elephant.md content/en/monument/the-grave-of-hud.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-54a-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: the study of the inscription of Abraha is told to its end, with what it says and does not say about the march on Mecca. |

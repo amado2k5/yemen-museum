@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09; Y-19 for the form of the two columns; Y-50a and Y-51 for the links, which wait until those pages are read |
+| Needs | Y-09; Y-19 for the form of the two columns |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `schema/record-fixes.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 18 to 35 accounts, from the 14 items (Q numbers) of “Steps”. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
@@ -42,6 +42,7 @@ The page tells the kingdom of the imams in the north and the colony and protecto
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
+- The links to the pages of Y-50a and Y-51 are set when those pages have passed their readers. This order does not wait: a subject whose page is not there has its dated line without a link, and the pull request names it.
 - The imams are told by what they did, signed and built. “Backward”, “medieval” and “closed” belong to those who used them.
 - The war and the treaty of 1934 belong to Y-51, the airlift of 1949 and 1950, slavery, and the armed struggle from 1963 to Y-50a: one dated line each, and the link once each page is read.
 - The front that became the government in 1967 is named; armed wings are not.

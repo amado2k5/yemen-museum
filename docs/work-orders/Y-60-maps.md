@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-02; Y-51 for the sources of the borders; E-09; an outline of the governorates under an open licence; the extract of OpenStreetMap and the terrain in the harvest |
+| Needs | Y-02; Y-51 for the sources of the borders; E-09; the extract of OpenStreetMap and the terrain in the harvest |
 | May run beside | every order of group B; it changes no record |
 | Model | Sonnet |
 | Size | frame `[41.5, 11.5, 55, 19.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from the plan of the builder. On 26 December 2026 the harvest of Yemen had not begun |
@@ -25,12 +25,12 @@ Every place page shows where it lies, and the map shows the land rising from the
 - `docs/work-orders/proof/Y-51-lines.md`: the treaties and awards, and whether an open file of each line exists. The README, “Open for the founder”, question 2.
 - The slice has no map file. `map.known` in `museum.json` holds two pairs, Zabid north of Ta'izz and Ta'izz east of Zabid, that the check `positions` reads. It stays.
 - **Example:** the settings of the engine's `contracts/maps.md`, section 9; a row of `pairs`: `{"shape":"<name in the file>","place":"place/al-hudaydah-governorate"}`.
-- **Files that this order writes:** `ingest/maps.json`; `site/static/map-yemen.svg`; `schema/geo/units-1.json`; `schema/geo/water.json`; `site/strings/en.json`, the key `map.borders`; `docs/work-orders/proof/Y-60-looks.md`; `derived/` (not in git).
+- **Files that this order writes:** `ingest/maps.json`; `site/static/map-yemen.svg`; `schema/geo/water.json`; `site/strings/en.json`, the key `map.borders`; `docs/work-orders/proof/Y-60-looks.md`; `derived/` (not in git).
 
 ## Steps
 
 1. Branch `wo/Y-60-maps` from `main`. Count the harvest for the map's sources.
-2. Write `ingest/maps.json` as `contracts/maps.md` says: `frame` from `museum.json`; `zooms` [4, 12]; `detail_tiles` 6000; `osm` the extract; `units` the outline; `pairs`, one row for each shape of the outline (22: 21 governorates and the capital city; an outline older than 2013 has no Socotra of its own: say so and leave it out), `{ "shape", "place" }`, where `place` is the `record` of `schema/admin.json`; `overlays` empty; `notes`: the note of step 3; `no_points` empty.
+2. Y-02 has written `ingest/maps.json` with its key `units`, and `schema/geo/units-1.json` with its licence at its head: read both, and change neither the outline nor that key. Add the other keys as `contracts/maps.md` says: `frame` from `museum.json`; `zooms` [4, 12]; `detail_tiles` 6000; `osm` the extract; `pairs`, one row for each shape of the outline (22: 21 governorates and the capital city; an outline older than 2013 has no Socotra of its own: say so and leave it out), `{ "shape", "place" }`, where `place` is the `record` of `schema/admin.json`; `overlays` empty; `notes`: the note of step 3; `no_points` empty.
 3. **Borders.** Two cases, and nothing between them:
    - **Question 2 of the README is not answered, or no open file of a line exists:** the map draws the coast, the wadis and the relief, and **no border**. The string `map.borders` stays as the slice has it: “This map draws no border yet. It shows no front line and says nothing about who holds a place.”
    - **It is answered:** draw those stretches that the founder named, each from the open file of `docs/work-orders/proof/Y-51-lines.md`, in one plain weight. `map.borders` becomes, letter by letter: “Borders are drawn as the treaties and the awards named on the page about the borders set them. The map shows no front line and says nothing about who holds a place.” The words “the page about the borders” link to `event/the-border-treaty-of-2000`.
@@ -66,7 +66,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
 - two sources draw the coast of an island of the Red Sea differently and the note does not cover it;
-- the tiles are above the budget: lower `detail_tiles`, and if that does not suffice, ask;
+- the tiles are above the budget: lower `detail_tiles`, and when that is not enough, ask;
 
 ## Done when
 

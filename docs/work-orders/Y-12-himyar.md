@@ -6,7 +6,7 @@
 | Needs | Y-09 |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `schema/record-fixes.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
-| Size | estimated: 12 to 25 accounts, from the 8 items (Q numbers) of “Steps” and the kings of the check lists. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
+| Size | estimated: 12 to 25 accounts, from the 7 items (Q numbers) of “Steps” and the kings of the check lists. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: the part on the kings and their faith, and on Najran |
 
 ## Goal
@@ -30,7 +30,7 @@ The page “Himyar” tells how the kings of Zafar joined the older kingdoms, tu
 
 1. Branch `wo/Y-12-himyar` from `main`. List the records of the era by class and height with their importance, from `docs/work-orders/accounts.md` and `data/`. An era with fewer than 20 record pages (`floors.chapter_pages`) is a question before a word is written.
 2. **The text of the era,** as “An era”, step 2, says. It must tell, each with a source: the beginning about 110 BCE and the seat at Zafar; the wars with Saba and Hadramawt; the joining of the kingdoms about 275 to 300; the titles of the kings; the turn to one God in the fourth century, as the inscriptions show it; Jews and Christians under the kings; the land's farms, terraces and roads; King Dhu Nuwas, the killing at Najran in 523 and the war with Aksum, as inscriptions and letters of the time tell them, each named; what later books made of these kings.
-3. **Names that must have a page** (each item was read on 26 December 2026 in its article of the English Wikipedia): Himyar Q289577, Zafar Q140131, Shammar Yahri'sh Q2276688, Abu Karib Q1965311, Dhamar Ali Yahbur II Q12193584, Dhu Nuwas Q878766, Himyaritic Q35604, Nashwan al-Himyari Q16123037. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+3. **Names that must have a page** (each item was read on 26 December 2026 in its article of the English Wikipedia): Himyar Q289577, Zafar Q140131, Shammar Yahri'sh Q2276688, Abu Karib Q1965311, Dhamar Ali Yahbur II Q12193584, Dhu Nuwas Q878766, Nashwan al-Himyari Q16123037. The language Himyaritic is named in the text without a link: Y-31 makes its page only if a source with words of the language can be read. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 4. **“Who ruled where”:** open `/era/himyar/`. Beside each height stand the states of this era on that height, by the edges `reached` and `under_state` of the states. A state without its edge gets it by a row of `rels` in `schema/record-fixes.json`, with the source that names the place or the height. A height without a source says “no record of a ruler yet” in the page's own words.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **The tension cards:** none of its own; the People of the Ditch belong to Y-54a.

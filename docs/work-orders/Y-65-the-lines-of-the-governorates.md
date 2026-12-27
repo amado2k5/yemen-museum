@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-05; Y-09; the engine command `museum unit-lines` (it was promised with the engine pull request “The points of the first slices”, and the branch did not hold it on 26 December 2026) |
+| Needs | Y-05; Y-09 |
 | May run beside | every other order of group B; no other order of this group writes `ingest/unit-lines.json` |
 | Model | Opus; the reader Sonnet |
 | Size | 22 units (21 governorates and the capital city) by 13 eras: 286 entries, counted from `units` of `schema/admin.json` and `chapters` of `schema/periods.json`. How many are lines and how many say “none” is what the command of step 2 prints |
@@ -34,7 +34,7 @@ A visitor who opens the page of a governorate sees at each of the thirteen eras 
 
 ## Steps
 
-1. Branch `wo/Y-65-the-lines-of-the-governorates` from `main`. Look that `node .engine/bin/museum.ts --help` names `unit-lines`. If it does not, this order waits. Look also that each of the 22 records has `x.unit` with its key (`proof.py units`): without it `check:launch` says “has no record” of that unit.
+1. Branch `wo/Y-65-the-lines-of-the-governorates` from `main`. Look that `node .engine/bin/museum.ts --help` names `unit-lines`. If it does not, stop and tell. Look also that each of the 22 records has `x.unit` with its key (`proof.py units`): without it `check:launch` says “has no record” of that unit.
 2. `node .engine/bin/museum.ts unit-lines` prints, for each unit and each era, the records that the museum holds. Keep the list in `$MUSEUM_WORK/unit-lines.txt`.
 3. **One line for each unit and era that has a record.** One sentence, at most 200 signs, that says what stood, happened, was made or was found **in this governorate in this era**. Take the record with the lowest number of importance; of two, the one with more sources in `src`; of two again, the first by the alphabet. The sentence rests on one place in one source, which was opened: `src` is the id of the source, `at` the item, the page or the article with its revision.
 4. A record under a frame gives no line while another record is there. If it is the only one, the line is a dated sentence of the agreed core of its page, once both readers have passed that page; until then the entry is missing, and the pull request names it.

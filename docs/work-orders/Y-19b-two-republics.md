@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09; Y-19 for the form of the two columns; Y-50a and Y-50b for the links, which wait until those pages are read |
+| Needs | Y-09; Y-19 for the form of the two columns |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `schema/record-fixes.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 15 to 30 accounts, from the 9 items (Q numbers) of “Steps”. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
@@ -23,7 +23,7 @@ The page “Two republics” tells two states with one name for their people, ea
 ## Inputs
 
 - The record `period/two-republics` of `schema/periods.json`; every record whose era it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
-- **Sources, in the order in which they are opened:** the constitutions and the agreements between the two states, when the ground work has them; the Yearbooks of the United Nations, by page; the chronology to 1970, `https://journals.openedition.org/cy/67`; “Yemen Arab Republic” (revision 1390201169) and “South Yemen” for dates; the page of the UN observation mission, `https://peacekeeping.un.org/mission/past/unyombackgr.html`. A book that is named by its number at archive.org was not in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how its pages are read.
+- **Sources, in the order in which they are opened:** the constitutions and the agreements between the two states, when the ground work has them; the chronology to 1970, `https://journals.openedition.org/cy/67`; “Yemen Arab Republic” (revision 1390201169) and “South Yemen” for dates. The UN observation mission of 1963 and 1964 (S/RES/179) is told by a study: its own papers come by “Papers of the United Nations and of UNESCO” of this folder's README, and the text does not wait. A book that is named by its number at archive.org was not in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how its pages are read.
 - **Example:** `content/en/state/rasulids.md` and `content/en/place/zabid.md` for an account; `content/en/period/ayyubids-and-rasulids.md` for the head of a text of an era (short: the slice wrote it, and Y-16 writes it anew).
 - **Files that this order writes:** `content/en/period/two-republics.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
 
@@ -42,6 +42,7 @@ The page “Two republics” tells two states with one name for their people, ea
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
+- The links to the pages of Y-50a and Y-50b are set when those pages have passed their readers. This order does not wait: a subject whose page is not there has its dated line without a link, and the pull request names it.
 - “The officers overthrew the imam on 26 September 1962”; “republicans” and “royalists”. “Revolution” and “coup” stand only under the label of who uses them.
 - Each president has his years, his offices and how his rule ended, as a source states it; who ordered a killing is told only when a court or a named scholar says so, as their word.
 - The south is “the People's Republic of South Yemen”, then “the People's Democratic Republic of Yemen”, by their years; “Marxist” is told as the party's own word with its document.

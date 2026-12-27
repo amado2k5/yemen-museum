@@ -28,7 +28,7 @@ The open museum is looked at with the eyes of a visitor, and a small second depl
 2. Look at the site as step 9 of the runbook lists it: one page of each family of `site/check-pages.json` (the profile, the map and a quiet page are among them), the field with a name in Arabic, a wrong address, the preview card of an ordinary and of a quiet page: 30 looks, at 390 and at 1440 pixels, one row each in `docs/work-orders/proof/Y-72-looks.md`.
 3. Compare ten pages with the build: the same text and the same stamp. The page on the war since 2014 is one of them.
 4. Prepare a small second change that is worth making, for example ten repaired accounts. Predict the number of writes from the build's list of changed files, and write the number down **before** the founder runs it.
-5. After the founder ran it: compare. A difference of more than 10% gets a cause, or an issue in the engine.
+5. After the founder ran it: compare. A difference of more than 10% gets a cause, or a row in `docs/work-orders/QUESTIONS.md` and a line in the pull request.
 
 ## Rules of this order
 

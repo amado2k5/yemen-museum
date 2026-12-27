@@ -33,7 +33,7 @@ The page tells three rules side by side: the Tahirids of Rada'a, the first Ottom
 3. **Names that must have a page** (each item was read on 26 December 2026 in its article of the English Wikipedia): the Tahirids Q2342941, the Amiriya Madrasa Q4746764, the Kathiri Q1296908, the Yemen Eyalet Q3934843, Hadım Suleiman Pasha Q3826903, Özdemir Pasha Q3818634, al-Mutawakkil Yahya Sharaf al-Din Q4702989, al-Mutahhar Q4702981, al-Mansur al-Qasim Q4702822, Abu Bakr al-Aydarus Q3698991, Rada'a Q2125362. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 4. **“Who ruled where”:** open `/era/tahirids-the-first-ottoman-rule-the-kathiri-sultans/`. Beside each height stand the states of this era on that height, by the edges `reached` and `under_state` of the states. A state without its edge gets it by a row of `rels` in `schema/record-fixes.json`, with the source that names the place or the height. A height without a source says “no record of a ruler yet” in the page's own words.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
-6. **The tension cards:** “Where coffee was first drunk” is written by Y-32 and stands on the page `topic/coffee`; this text links to it.
+6. **The tension cards:** “Where coffee was first drunk” is written by Y-32 and stands on the page `topic/coffee-trade`; this text links to it once its readers have passed it, and does not wait.
 7. Build, and look at `/era/tahirids-the-first-ottoman-rule-the-kathiri-sultans/`: the heights stand in their fixed order with their numbers, and the eras before and after are linked. Read the page aloud once against its sources.
 
 ## Rules of this order

@@ -30,7 +30,17 @@ A visitor can follow the bronzes, the inscriptions and the grave finds of the hi
    - The museum's own words: bought, excavated, exported, looted, seized, returned, held in safekeeping.
    - Left to those who use them: "gift"; "rescued"; "saved".
 
-- **Sources, by whose account they carry:** **Holders:** the records of Y-05 with their provenance, by number; the pages of the British Museum, the Louvre, the Kunsthistorisches Museum and the National Museum of Asian Art on their South Arabian things, read and cited; the National Museum of Yemen (Q1837324). **Glaser:** the article on him (Q88099), which says that thousands of inscriptions that he collected are in Vienna, and his own reports. **Seizures and returns:** statements of the United States attorney, of customs and of courts with their dates; the agreement of 2023 by which the Smithsonian keeps pieces for Yemen, by its own statement. **Yemen:** the law of antiquities of 1994 and later; statements of the government that the UN recognises; its letters to UNESCO. **Bodies:** the studies of the burials of Shibam al-Ghiras and al-Mahwit; the museum of the university of Sana'a, in the words of the studies. No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Sources, by whose account they carry:** **Holders:** the records of Y-05 with their provenance, by number; the pages of the British Museum, the Louvre, the Kunsthistorisches Museum and the National Museum of Asian Art on their South Arabian things, read and cited; the National Museum of Yemen (Q1837324). **Glaser:** the article on him (Q88099), which says that thousands of inscriptions that he collected are in Vienna, and his own reports. **Seizures and returns:** statements of the United States attorney, of customs and of courts with their dates; the agreement of 2023 by which the Smithsonian keeps pieces for Yemen, by its own statement. **Yemen:** the law of antiquities of 1994 and later; statements of the government that the UN recognises; its letters to UNESCO, by the table below. **Bodies:** the studies of the burials of Shibam al-Ghiras and al-Mahwit; the museum of the university of Sana'a, in the words of the studies. No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Papers of the United Nations and of UNESCO,** by “Papers of the United Nations and of UNESCO” of this folder's README. None is waited for:
+
+   | Paper | What it carries | What the page tells without it | An open source that prints it |
+   |---|---|---|---|
+   | the reports of the Director-General of UNESCO on Yemen and its lists of things at risk | looting of sites and museums, by place and year | the open studies from satellite pictures and the statement of Yemen; the label `Finding of UNESCO` is left out | none was found |
+   | S/RES/2199 and S/RES/2347 (2015 and 2017) | the trade in looted things | nothing on trade by a UN document | look at securitycouncilreport.org by the number |
+   | the reports of the Panel of Experts, S/2018/68 and later | things sold by a party to the war | no sentence on a sale by a party | look at securitycouncilreport.org by the number |
+   | Yemen's letters to UNESCO | requests for return | the government's own published statements | none was found |
+
+   The page on looting stands with the academic account and that of Yemen.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/bronzes-inscriptions-and-bodies.json` with the step `{ "name": "bronzes-inscriptions-and-bodies", "run": "selected", "stage": "library", "list": "bronzes-inscriptions-and-bodies" }` at the end of `ingest/order.json`.
 
@@ -50,14 +60,14 @@ A visitor can follow the bronzes, the inscriptions and the grave finds of the hi
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
    | `whose-are-the-bronzes-sold-abroad.json`, “Whose are the bronzes sold abroad” | the holder's statement, in `agreed`; `Official position of Yemen`; `Academic consensus` or `Academic debate` | `topic/the-bronzes-of-the-highlands` |
-4. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row:
+4. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row. `label` is the title of the table above. `kind`, `frame`, `desc` and `left_to_others` are given here; a word of a text under `left_to_others` stands only inside an account or a citation. If a source says the sentence of `desc` otherwise, write what the source says:
 
-   | Record | Carries |
-   |---|---|
-   | `topic/the-bronzes-of-the-highlands` | `tie`: “They were cast in the highlands of Yemen.” |
-   | `topic/inscriptions-of-yemen-abroad` | `tie`: “They were cut in the towns of Saba, Ma'in and Himyar.” |
-   | `topic/looting-since-2011` | `start` 2011 |
-   | `topic/the-preserved-bodies-of-the-rock-tombs` | `tie`: “They were found in rock tombs of the highlands.” |
+   | Record | `kind` | `frame` | `desc` | `left_to_others` | Carries |
+   |---|---|---|---|---|---|
+   | `topic/the-bronzes-of-the-highlands` | `art-form` | `things-abroad` | Bronzes cast in the ancient kingdoms, and where they are kept. | "gift", "rescued", "saved" | `tie`: “They were cast in the highlands of Yemen.” |
+   | `topic/inscriptions-of-yemen-abroad` | `history` | `things-abroad` | Inscriptions of the ancient kingdoms in museums outside Yemen. | "gift", "rescued", "saved" | `tie`: “They were cut in the towns of Saba, Ma'in and Himyar.” |
+   | `topic/looting-since-2011` | `history` | `things-abroad` | Things taken from sites and museums of Yemen since 2011. | "gift", "rescued", "saved" | `start` 2011 |
+   | `topic/the-preserved-bodies-of-the-rock-tombs` | `custom` | `things-abroad` | Burials with preserved bodies in rock tombs of the highlands. | "gift", "rescued", "saved" | `tie`: “They were found in rock tombs of the highlands.” |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
 5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
@@ -87,7 +97,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-bronzes-of-the-highlands.md content/en/topic/inscriptions-of-yemen-abroad.md content/en/topic/looting-since-2011.md content/en/topic/the-preserved-bodies-of-the-rock-tombs.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-55-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every museum that a cited source names as a holder stands on the page or in its list of gaps, those in Yemen first. |

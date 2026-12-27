@@ -58,15 +58,15 @@ The schools and paths of Islam in this land are told with the sources of each, S
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
    | `what-the-twice-written-leaves-of-sanaa-show.json`, “What the twice-written leaves of Sana'a show” | `As Sunni tradition tells it`; `Academic debate` | `topic/the-early-leaves-of-the-great-mosque` |
-4. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row:
+4. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row. `label` is the title of the table above. `kind`, `frame`, `desc` and `left_to_others` are given here; a word of a text under `left_to_others` stands only inside an account or a citation. If a source says the sentence of `desc` otherwise, write what the source says:
 
-   | Record | Carries |
-   |---|---|
-   | `topic/the-zaydi-imams` | `tie`: “Al-Hadi came to Sa'da in 897.” |
-   | `topic/shafii-and-zaydi` | an edge `about` to `place/zabid` or another place that a source names |
-   | `topic/the-ismaili-states` | an edge `about` to `state/sulayhids` |
-   | `topic/the-sufis-of-hadramawt` | an edge `about` to `place/tarim` |
-   | `topic/the-early-leaves-of-the-great-mosque` | `tie`: “They were found in the Great Mosque of Sana'a in 1972.” |
+   | Record | `kind` | `frame` | `desc` | `left_to_others` | Carries |
+   |---|---|---|---|---|---|
+   | `topic/the-zaydi-imams` | `history` | `imams-schools-and-sufis` | The imams of the Zaydi school in Yemen, from 897 to 1962. | "sect", "heresy" | `tie`: “Al-Hadi came to Sa'da in 897.” |
+   | `topic/shafii-and-zaydi` | `law` | `imams-schools-and-sufis` | The two schools of law of this land. | "sect", "heresy" | an edge `about` to `place/zabid` or another place that a source names |
+   | `topic/the-ismaili-states` | `history` | `imams-schools-and-sufis` | The states of the Sulayhids and of their time in the eleventh and twelfth centuries. | "sect", "heresy" | an edge `about` to `state/sulayhids` |
+   | `topic/the-sufis-of-hadramawt` | `religion` | `imams-schools-and-sufis` | The Sufi families and schools of Hadramawt. | "sect", "heresy" | an edge `about` to `place/tarim` |
+   | `topic/the-early-leaves-of-the-great-mosque` | `history` | `leaves-of-the-great-mosque` | Leaves of early copies of the Qur'an found in the Great Mosque of Sana'a. | "version", "variant Qur'an", "original" | `tie`: “They were found in the Great Mosque of Sana'a in 1972.” |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
 5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
@@ -96,7 +96,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 5 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-zaydi-imams.md content/en/topic/shafii-and-zaydi.md content/en/topic/the-ismaili-states.md content/en/topic/the-sufis-of-hadramawt.md content/en/topic/the-early-leaves-of-the-great-mosque.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-54b-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: a chief missionary or an imam who is known only through a study is given as “quoted by”, with that study and its page. |

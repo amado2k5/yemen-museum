@@ -17,6 +17,7 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   columns <text> …              an era with two columns: "The north" and "The south" are there, the longer at most 1.2 times the shorter
   base                          the lists of Y-01: eras, governorates, holders, sources, states.json, caution.json, former.json, the 20 own files
   units                         the 22 rows of schema/admin.json: record, its key x.unit, and its page when dist/ is there
+  shared [state | <id> …]       “Shared subjects” of the README against data/ and the engine's registry: each id there, with its label and its `own`
   contested                     the rows "contested" of ingest/places.json and ingest/wikidata.json against the flags in data/
   pictures                      pictures that wait (waiting.mjs and the Commons queue); a row of QUESTIONS.md excuses one; the rows of ingest/alt.json
   lines                         ingest/unit-lines.json: 22 units by 13 eras, each a line with its source, or "none"
@@ -365,6 +366,33 @@ def c_units(_):
     print(*bad, sep='\n') if bad else None
     print(f'{len(units)} units, {len(bad)} faults')
     return bad or len(units) != 22
+
+
+def c_shared(args):
+    """The registry of the engine says which ids are shared; a row of QUESTIONS.md excuses a record that no source allows."""
+    recs, bad, n = records(), 0, 0
+    excused = asked()
+    for s in load('.engine/registry/subjects.json')['subjects']:
+        i, home = s['id'], s['home']
+        if home != 'yemen' and 'yemen' not in s['also']:
+            continue
+        if args and i not in args and i.split('/')[0] not in args:
+            continue
+        n += 1
+        r = recs.get(i)
+        own = home if home not in ('yemen', None) else None
+        if not r:
+            why = 'a row in QUESTIONS.md' if i in excused else 'NOT THERE'
+        elif r.get('own') != own:
+            why = f'own is {r.get("own")}, and {own} is asked'
+        elif r.get('label') != s['label']:
+            why = f'the label is {r.get("label")}, and {s["label"]} is asked'
+        else:
+            continue
+        bad += why != 'a row in QUESTIONS.md'
+        print(i, why, sep='\t')
+    print(f'{n} shared subjects, {bad} faults')
+    return bad or not n
 
 
 def c_contested(_):

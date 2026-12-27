@@ -27,7 +27,7 @@ The founder gets one message with everything that is needed to open the museum: 
 
 ## Steps
 
-1. Branch `wo/Y-71-ready-to-open` from `main`. Set these seven numbers of `floors` in `museum.json` from the real counts, each at 80% to 90% of what is there, and give a reason for each that becomes lower than it is today: `min_nodes` (the present 15000 is Egypt's number and no target: take the proposal of Y-62, compared with a new `graph:plan`), `min_pages`, `chapter_pages` (80% to 90% of the pages of the **thinnest** era, as `derived/coverage.json` counts them after `check:launch`; it will be the first one, or “Rule from Aksum and from Persia”), `stories`, `guides`, `start_people`, `typed_queries`. The others stay: `major_accounts` 0.5 and `cornerstone_accounts` 1 are shares, `connections`, `chapter_words` and `chapter_citations` are the least that one page needs, and `same_point` is a most.
+1. Branch `wo/Y-71-ready-to-open` from `main`. **The floors of `museum.json` are never lowered by a builder.** Write the real count beside each of these seven, from `derived/coverage.json` after `check:launch`, `graph:plan` and the build: `min_nodes` 15000, `min_pages` 60, `chapter_pages` 20 (the thinnest era counts), `stories` 20, `guides` 50, `start_people` 40, `typed_queries` 12. A floor that is far below the real count is raised to 80% to 90% of it, so that a later loss is noticed. A floor that the museum does not reach stays as it is and goes to “Stop and ask”, with the count, the era or the class that is thin, and the source that could fill it. The others stay as they are.
 2. **`max_writes` is a ceiling and no floor:** above it a deploy stops. It is 2000 today, for the slice. Take the number of files of the build, `find dist -type f -not -path 'dist/_meta/*' | wc -l`, and set `max_writes` to it, rounded up to the next thousand: a first deploy writes every file once. The pictures and the tiles have their own runs, whose number the founder reads from the plan and types into the field. Compare the sum of all (the pages twice, for UAT and production) with “R2 writes are shared” of the runbook.
 3. `node .engine/bin/museum.ts unit-lines` once more: where a governorate has a record of an era now and its entry still says `{"none":true}`, write the line as Y-65 says. The other orders of group B made records after Y-65.
 4. `node .engine/bin/museum.ts check:launch`. Repair each finding, or name the order that owes it and stop. What its checks read, and which order writes it:
@@ -41,7 +41,7 @@ The founder gets one message with everything that is needed to open the museum: 
    | `verified`, `own-voice` | no open note of a writer, no word of judgment | the order of the text |
    | the flags and the registry | the lock of the flags; the entry of this museum | Y-09; the lead |
 5. The fresh reader walks the eight journeys on the built site, one by one, as the person that each describes, and the journey through painful history of section 4, and writes where it was lost, what it did not understand and what it missed. Repair, and let the reader walk the failed ones again.
-6. **One more look at the modern pages.** A second fresh reader opens every page of the kinds A, B and C and the last four eras, with sections 3 and 4 of the frames beside it, and writes one row each in `docs/work-orders/proof/Y-71-modern.md`: page, whether each sentence on a party has a form of section 4, and last the answer. `node .engine/bin/museum.ts check hard-block` passes on the built site.
+6. **One more look at the modern pages.** A second fresh reader opens every page of the kinds A, B and C and the last four eras, with sections 3 and 4 of the frames beside it, and writes one row each in `docs/work-orders/proof/Y-71-modern.md`: page, whether each sentence on a party has a form of section 4, and last the answer. `node .engine/bin/museum.ts check safety` passes, and `npm run check:built` holds the built site to the same block.
 7. Look that the folder `yemen` is on the protected list (`SEPARATE`) of islam.museum's clean-up script, `scripts/r2-cleanup.mjs` in `amado2k5/islam-museum`: `gh api repos/amado2k5/islam-museum/contents/scripts/r2-cleanup.mjs -H 'Accept: application/vnd.github.raw' | grep -n yemen`. `check:launch` asks the same. If it is not there, write the line for the founder; do not edit.
 8. Write `docs/work-orders/launch.md`: the steps of the runbook with their order for this museum; the table of “The fields of each workflow” with every field that is known, and **“the founder reads it from the plan-only run”** where the runbook asks for one, because plan-only runs are the founder's too; the pictures to delete; the estimate of writes (new files of pages, pictures and tiles, counted from the build) against the budget that the museums share; the secrets **by name only**.
 9. The open rows of `docs/work-orders/QUESTIONS.md` with what the site does until each is answered.
@@ -56,6 +56,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
+- the museum does not reach a floor, for example an era with fewer than 20 pages or a graph below 15,000 nodes: the founder decides, and the floor stays until then;
 - `check:launch` fails for a reason that no order owns;
 - the sum of all writes does not fit into what is left of the month's free million, less the fifth that the runbook keeps for repairs;
 
@@ -68,6 +69,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-71-modern.md 20` | 0 open |
 | `grep -c 'the founder reads it from the plan-only run' docs/work-orders/launch.md` | 3 or more: `max_writes` of the runs for UAT, production and media, as the runbook's table has them |
 | `find dist -type f -not -path 'dist/_meta/*'` piped to `wc -l`, and `grep max_writes museum.json` | the second is the first, rounded up to the next thousand |
+| `python3 -I docs/work-orders/proof.py shared` | 29 shared subjects, 0 faults; one that no source allows has its row in `docs/work-orders/QUESTIONS.md` |
 | `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
 
 ## Hand back

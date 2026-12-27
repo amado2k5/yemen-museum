@@ -49,7 +49,15 @@ The Mahris and the Soqotris have pages in which their own languages stand first.
    | the people of the south | `group/people-of-the-south` | none was read | “They lived in the People's Democratic Republic of Yemen until 1990.” | `The people of the south's own account` |
 
    Write the pages of the north and of the south together, and give them to the same two readers.
-3. **The frame of each page:** `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`, the community's account first, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place or the height where the community lives.
+3. **The record and the frame of each page.** `label` is the community's name as the first column of the table above has it, with a capital letter and without “the”. `kind` of the frame is D; it has no `order`, because the engine asks for one only in the kinds A and E. `labels`: the community's account first, then `Academic consensus` or `Academic debate`. Names that others gave are added to `left_to_others` as the cited sources print them:
+
+   | Record | `kind` | `frame` | `desc` | `left_to_others` | `way_out` |
+   |---|---|---|---|---|---|
+   | `group/mahris` | `people` | `communities-of-yemen` | The people of al-Mahra, who speak Mehri. | "dialect", "sect", "heretic" | `area/mahra` |
+   | `group/soqotris` | `people` | `communities-of-yemen` | The people of Socotra, who speak Soqotri. | "dialect", "sect", "heretic" | `area/islands` |
+   | `group/people-of-the-north` | `community` | `people-of-the-north-and-the-south` | The people of the land that was the Yemen Arab Republic until 1990. | "backward", "tribal" | `area/highlands` |
+   | `group/people-of-the-south` | `community` | `people-of-the-north-and-the-south` | The people of the land that was the People's Democratic Republic of Yemen until 1990. | "separatist", "secessionist" | `area/aden-and-its-coast` |
+
 4. **The text of each page:** the agreed facts (“Where they live and lived”, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic view beside it; the names that others gave, with who used them; the way out.
 5. **When no source of the community's own can be read,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
@@ -82,7 +90,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-30c-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: a memoir of one person is “one writer of the south”, not “the south says”. |
 | `for p in group/mahris group/soqotris group/people-of-the-north group/people-of-the-south; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where Y-04 made the record, use its id |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
-| `node .engine/bin/museum.ts check frames`, `check own-voice` and `check hard-block` | all pass |
+| `node .engine/bin/museum.ts check frames`, `check own-voice` and `check safety` | all pass |
 | `grep -o 'Its page is not written yet' dist/peoples/index.html` piped to `wc -l` | as many as the loop above prints, and the communities of the later orders. This count alone proves nothing: it is also right when every page is missing |
 | “The proof of a content order” of this folder's README | all rows |
 

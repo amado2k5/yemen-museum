@@ -6,7 +6,7 @@
 | Needs | Y-09 |
 | May run beside | every other order of group B; it shares `site/data/pages.json` (“Files that several orders write”) |
 | Model | Haiku; Sonnet for the template of step 4 |
-| Size | the number of records after Y-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). `min_nodes` 15000 in `museum.json` is an old number of the museum of Egypt and no target; Y-71 sets the floors |
+| Size | the number of records after Y-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). The floor `min_nodes` is 15,000 |
 | Second reader | no |
 
 ## Goal
@@ -29,7 +29,7 @@ The connections of the museum fit into the graph database with room to spare, an
 
 1. Branch `wo/Y-62-graph` from `main`. `node .engine/bin/museum.ts graph:plan --summary "$MUSEUM_WORK/graph.md"`. Write down nodes, relations and the largest classes.
 2. If a number is above 85%: leave out of the projection first the villages without a relation of their own beyond `in_area`, then the works without a page, through `schema/graph.json`. Plan again.
-3. Write the planned numbers into `docs/work-orders/STATE.md` as the proposal for `floors.min_nodes`: 80% of the planned nodes, rounded down to a thousand. `museum.json` is not changed here: Y-71 sets the floors.
+3. Write the planned numbers into `docs/work-orders/STATE.md` beside the floor `floors.min_nodes` of `museum.json`, 15000. `museum.json` is not changed here, and no floor is lowered by a builder: a plan below the floor is a case for “Stop and ask”.
 4. **Twelve pairs to begin with.** Choose records that a visitor would think far apart, of different eras and heights, with a way of three to six ties, into `between` of `site/data/pages.json`: `[["<id>","<id>"], …]`. No pair has a page under a frame at an end. Under the button of `/stair/` the page then lists them as links, “Or begin with:”, each `/stair/?from=<id>&to=<id>`: a new line of `site/strings/en.json`, key `stair.begin`. Read each way aloud: every tie is a true sentence with a source. One row for each pair in `docs/work-orders/proof/Y-62-pairs.md`: the two ids, the way as `/stair/` prints it, its ties, and last “true, each tie has a source”.
 5. Check, build, look at `/stair/` with and without scripts: the exact words of the three states of section 2.27 stand there.
 
@@ -43,13 +43,14 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
 - the plan is above the limit after both cuts of step 2;
+- the plan has fewer nodes than `floors.min_nodes`: write the number of the plan, the classes that are thin, and that the founder decides;
 
 ## Done when
 
 | Command | Result |
 |---|---|
 | `node .engine/bin/museum.ts graph:plan` | at most 144,500 nodes and 289,000 relations |
-| `grep Y-62 docs/work-orders/STATE.md` | the planned nodes and relations, and the proposal for `floors.min_nodes` |
+| `grep Y-62 docs/work-orders/STATE.md` | the planned nodes and relations, beside the floor of 15,000 |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-62-pairs.md 12` | 12 rows, 0 open; each way was read from the built site |
 | `grep -o 'href="/stair/?from=' dist/stair/index.html` piped to `wc -l` | 12 |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
