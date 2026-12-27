@@ -84,7 +84,7 @@ export function buildersPage(ctx: Ctx): void {
   const built = (r: R) => { const list = buildingsOf(r); return list.length ? list.map((x) => x.label).join(', ') : ''; };
   landing(ctx, {
     url: '/builders/', family: 'builders', word: 'head.builders', sentence: 'builders.sentence',
-    blocks: h`${terrace('built', t('builders.built'), kinds.size ? h`<ul class="rows">${[...kinds].sort(([x], [y]) => (x < y ? -1 : 1)).map(([k, list]) => h`<li><a href="/register/monument/kind/${k}/">${capital(kindLabel(store, { cls: 'monument', kind: k }, true))}</a> ${counted(list.length)}</li>`)}</ul>` : none())}
+    blocks: h`${terrace('built', t('builders.built'), kinds.size ? h`<ul class="rows">${[...kinds].sort(([x], [y]) => (x < y ? -1 : 1)).map(([k, list]) => h`<li><a href="${kinds.size > 1 ? `/register/monument/kind/${k}/` : '/register/monument/'}">${capital(kindLabel(store, { cls: 'monument', kind: k }, true))}</a> ${counted(list.length)}</li>`)}</ul>` : none())}
 ${terrace('who', t('builders.who'), eras.length ? h`${eras.map(({ c, states, rulers }) => h`<h3><a href="${eraUrl(c.id)}">${c.label}</a></h3>${rowsOf(store, states, {}, built)}${rowsOf(store, rulers.slice(0, 24), {}, built)}`)}` : none())}
 ${terrace('nameless', t('builders.nameless'), rowsOf(store, nameless.slice(0, 24)))}`,
     next: [{ text: t('builders.states'), href: '/register/state/' }, { text: t('builders.people'), href: '/register/person/' }],

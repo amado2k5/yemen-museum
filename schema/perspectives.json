@@ -1,5 +1,5 @@
 {
- "about": "The labels and the frames of The Terraces (docs/engineering/05-editorial-frames.md). `labels` is the closed list of section 1 of that document, as far as it names a holder in full; the label of a community's own account is added with the page of that community, in the name that the community uses. There is no label for the authorities in Sana'a since 2014. `frames` holds one frame so far: row 16 of the frames, for the page on the Rasulid sultans and the schools of Zabid.",
+ "about": "The labels and the frames of The Terraces (docs/engineering/05-editorial-frames.md). `labels` is the closed list of section 1 of that document, as far as it names a holder in full; the label of a community's own account is added with the page of that community, in the name that the community uses. There is no label for the authorities in Sana'a since 2014. `frames` holds the frames of the example pages: the Rasulid sultans and the schools of Zabid (kind F), the border treaty of 2000 (kind B) and the old city of Sana'a since 2015 (kind C).",
  "labels": [
   "As Sunni tradition tells it",
   "As Zaydi tradition tells it",
@@ -47,6 +47,40 @@
     "heresy"
    ],
    "way_out": "state/rasulids"
+  },
+  "event/the-border-treaty-of-2000": {
+   "frame": "borders-and-islands",
+   "kind": "B",
+   "labels": [
+    "Academic debate",
+    "Official position of Yemen",
+    "Official position of Saudi Arabia"
+   ],
+   "left_to_others": [
+    "lost provinces",
+    "occupied"
+   ],
+   "way_out": "area/desert-rim"
+  },
+  "topic/the-old-city-of-sanaa-since-2015": {
+   "frame": "war-since-2014",
+   "kind": "C",
+   "labels": [
+    "Finding of UNESCO",
+    "Academic debate",
+    "Official position of Yemen",
+    "Official position of Saudi Arabia"
+   ],
+   "left_to_others": [
+    "coup",
+    "aggression",
+    "legitimacy",
+    "rebels",
+    "militia",
+    "mercenaries",
+    "proxy"
+   ],
+   "way_out": "monument/great-mosque-of-sanaa"
   }
  }
 }

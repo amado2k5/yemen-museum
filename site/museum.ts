@@ -11,7 +11,7 @@ import { aboutPages, mapPage, notFoundPage, searchPage, stairPage } from './temp
 const slug = (id: string): string => id.slice(id.indexOf('/') + 1);
 
 export default {
-  styles: { sheet: ['tokens.css', 'fonts.css', 'base.css'] },
+  styles: { sheet: ['tokens.css', 'fonts.css', 'fallback.css', 'base.css'] },
   ...LOOK,
   engineScripts: ['search-keys.js', 'search-text.js', 'theme.js'],
   classIndex: CLASS_INDEX,

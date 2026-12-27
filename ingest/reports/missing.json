@@ -10,6 +10,14 @@
    "no_licence": 0,
    "no_second_source": 8
   },
+  "event": {
+   "records": 1,
+   "no_date": 0,
+   "no_place": 1,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
   "holder": {
    "records": 1,
    "no_date": 1,
@@ -17,6 +25,14 @@
    "no_picture": 1,
    "no_licence": 0,
    "no_second_source": 1
+  },
+  "monument": {
+   "records": 1,
+   "no_date": 1,
+   "no_place": 0,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 0
   },
   "object": {
    "records": 4,
@@ -43,20 +59,20 @@
    "no_second_source": 11
   },
   "place": {
-   "records": 3,
-   "no_date": 3,
+   "records": 4,
+   "no_date": 4,
    "no_place": 1,
-   "no_picture": 3,
+   "no_picture": 4,
    "no_licence": 0,
    "no_second_source": 1
   },
   "source": {
-   "records": 8,
-   "no_date": 8,
-   "no_place": 8,
-   "no_picture": 8,
+   "records": 28,
+   "no_date": 28,
+   "no_place": 28,
+   "no_picture": 28,
    "no_licence": 0,
-   "no_second_source": 8
+   "no_second_source": 28
   },
   "state": {
    "records": 1,
@@ -67,10 +83,10 @@
    "no_second_source": 0
   },
   "topic": {
-   "records": 1,
-   "no_date": 1,
+   "records": 2,
+   "no_date": 2,
    "no_place": 0,
-   "no_picture": 1,
+   "no_picture": 2,
    "no_licence": 0,
    "no_second_source": 0
   },
