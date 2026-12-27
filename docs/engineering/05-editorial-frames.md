@@ -121,11 +121,11 @@ sources are filled in from cited UN documents.
 
 | Card | Readings |
 |---|---|
-| What to call 26 September 1962 | Official position of Yemen; Zaydi account; Academic consensus or debate |
-| Was 1990 a union of equals | Official position of Yemen; account of the people of the south; Academic debate |
+| What to call 26 September 1962 | Academic consensus or debate; Official position of Yemen; Zaydi account |
+| Was 1990 a union of equals | Academic debate; Official position of Yemen; account of the people of the south |
 | How many have died since 2014 | each count with who counted and how |
-| Who was the Queen of Saba | as Islamic, Jewish and Ethiopian Christian tradition each tell it; Academic consensus on the inscriptions |
-| When the dam of Marib broke | the inscriptions on the dam; as Islamic tradition tells it; Academic consensus |
+| Who was the Queen of Saba | Academic consensus on the inscriptions; as Islamic, Jewish and Ethiopian Christian tradition each tell it |
+| When the dam of Marib broke | the inscriptions on the dam; Academic consensus; as Islamic tradition tells it |
 | Where coffee was first drunk | the Arabic sources of Yemen; the Ethiopian tradition; Academic debate |
 | What the twice-written leaves of Sana'a show | Sunni sources; Academic debate |
 | Whose are the bronzes sold abroad | Holder's statement; Official position of Yemen |

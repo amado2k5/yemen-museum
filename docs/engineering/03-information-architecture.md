@@ -714,9 +714,21 @@ titles in the museum's own voice.
   says nothing about who holds a place." Once the map draws the border lines, each with its source, the first sentence
   says: "Borders are drawn as the treaties and the awards named on the page about the borders set them."
 - **Data:** the `geo` of places and monuments, written by the build as a file; `areaView` for the list.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
+  cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
+  of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<slug>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `geo`, `geop`, `area`, `elevation`. A place with a doubtful position is in the list and not on the map.
-- **Without scripts:** the map's space is not drawn. The words are: "The map needs a script. The list below holds the
-  same places." The list follows.
+- **Without scripts:** the still map stands in the map's space. The words are: "The map needs a script. The list below
+  holds the same places." The list follows.
 - **The three states:**
 
 | `data-fills` | An answer | An empty answer | The service away |

@@ -294,3 +294,37 @@ or with a caution flag, uses `/share.jpg`.
 - Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
 - Each movement of section 4, with and without reduced motion.
 - The contrast table against the rendered page, not only against the tokens.
+
+## 12. The land map
+
+Relief comes first: the shading is the strongest of the eight museums, and the terraces are a clear green.
+
+The file `site/map-styles.json` holds these colours for both themes. The engine draws the land with them
+(order E-09, `tools/maps/build-basemap.py`), and the moving map takes the colour of its places from it
+(`03-information-architecture.md`, section 2.26). The file is final, by decision E30 of the engine; no order changes it.
+
+| What it is | Name in the file | Light | Dark |
+|---|---|---|---|
+| The ground of the page | `background` | `#F7E8E0` | `#1C191F` |
+| Bare land, in shadow | `land.shadow` | `#CBAE9E` | `#130F13` |
+| Bare land, flat | `land.flat` | `#EBD7CB` | `#2E2523` |
+| Bare land, in the light | `land.light` | `#FCF3EE` | `#5B463C` |
+| Farmland, in shadow | `cultivated.shadow` | `#A9BD8C` | `#18240F` |
+| Farmland, flat | `cultivated.flat` | `#C3D2A6` | `#2C3E1D` |
+| Farmland, in the light | `cultivated.light` | `#D9E3C2` | `#476030` |
+| Scrub | `scrub` | `#D8D3B2` | `#33321F` |
+| Built land | `built` | `#D2A98F` | `#593828` |
+| Wetland | `wetland` | `#AACDBF` | `#1D3D36` |
+| Shallow water | `water_shallow` | `#A9CBD9` | `#1F3F55` |
+| Deep water | `water_deep` | `#C9DEE5` | `#16293A` |
+| Rivers | `river_line` | `#7FAEC4` | `#305F7C` |
+| Canals | `canal_line` | `#A9CBD9` | `#1F3F55` |
+| The coast | `coast_line` | `#7B4B33` | `#8C7868` |
+| A place on the map | `point` | `#7B4B33` | `#A9D27C` |
+| Strength of scrub, a share of 1 | `scrub_strength` | 0.5 | 0.5 |
+| Strength of built land, a share of 1 | `built_strength` | 0.8 | 0.8 |
+| Strength of the coast, a share of 1 | `coast_strength` | 0.6 | 0.6 |
+| Strength of the relief on farmland, a share of 1 | `relief_on_cultivated` | 1 | 1 |
+
+- A place has at least 3 to 1 against every layer of the land, the shadows included.
+- The picture of the land holds no border and no name.
