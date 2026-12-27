@@ -710,13 +710,24 @@ titles in the museum's own voice.
   4. The note about borders.
   5. "The same places as a list": every height with its best-known places and the link to the rest.
   6. The next step: the profile.
-- **The note about borders,** under every map of the museum: "This map draws no border yet. It shows no front line and
-  says nothing about who holds a place." Once the map draws the border lines, each with its source, the first sentence
-  says: "Borders are drawn as the treaties and the awards named on the page about the borders set them."
+- **The note about borders,** under every map of the museum: "This map draws no border. It shows no front line and
+  says nothing about who holds a place." No map draws a border line (decision E30 of the engine).
 - **Data:** the `geo` of places and monuments, written by the build as a file; `areaView` for the list.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
+  cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
+  of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<slug>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `geo`, `geop`, `area`, `elevation`. A place with a doubtful position is in the list and not on the map.
-- **Without scripts:** the map's space is not drawn. The words are: "The map needs a script. The list below holds the
-  same places." The list follows.
+- **Without scripts:** the still map stands in the map's space. The words are: "The map needs a script. The list below
+  holds the same places." The list follows.
 - **The three states:**
 
 | `data-fills` | An answer | An empty answer | The service away |
@@ -1022,7 +1033,6 @@ The number of heights and the number of eras are never written in a sentence. Ea
 | The exact eras, above all for the local dynasties | 1, 4, 5, 6 |
 | Which trades get a page at the start | 9, 19 |
 | Which craft the escarpment, the desert rim and the coast of Aden carry | 3, 4, 10, 11 |
-| Which border lines there are, each with its source; until then the map draws none and shows its note | 26 |
 | Which scripts have inscriptions to show | 7, 13, 29 |
 | Pictures: the thin slice has no harvested picture | 1, 2, 3, 10 to 22; they are built without pictures first |
 

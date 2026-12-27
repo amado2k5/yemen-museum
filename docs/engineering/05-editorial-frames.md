@@ -35,6 +35,16 @@ The closed list for `schema/perspectives.json`:
 There is no label for the authorities in Sana'a since 2014. Their statements are not cited. What they hold, and what
 a UN body reports that they did or said, is told under that UN body's label.
 
+Three accounts are **needed** on a framed page: the academic view; the official position of the state whose act or
+claim the page tells; and the own account of each people that the page names as a victim. A finding of a court, a
+commission or a UN body is needed when it is the only source of the core. Every other account of the row is
+**wished**: when the museum has no text of it, its label is left off that page, and the closing part says in one
+sentence whose account the museum has not read. At least two accounts always have a source.
+
+One needed account of a page may say openly that the museum found no published text of it. It then stands under its
+label with that one sentence, which begins "The museum has found no published text of". With two such gaps, or without
+the own account on the page of a community itself (kind D), the page waits.
+
 ## 2. The frames
 Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
 (decision E28 of the engine); the second letter says only which further accounts are collected.
@@ -121,18 +131,18 @@ sources are filled in from cited UN documents.
 
 | Card | Readings |
 |---|---|
-| What to call 26 September 1962 | Official position of Yemen; Zaydi account; Academic consensus or debate |
-| Was 1990 a union of equals | Official position of Yemen; account of the people of the south; Academic debate |
+| What to call 26 September 1962 | Academic consensus or debate; Official position of Yemen; Zaydi account |
+| Was 1990 a union of equals | Academic debate; Official position of Yemen; account of the people of the south |
 | How many have died since 2014 | each count with who counted and how |
-| Who was the Queen of Saba | as Islamic, Jewish and Ethiopian Christian tradition each tell it; Academic consensus on the inscriptions |
-| When the dam of Marib broke | the inscriptions on the dam; as Islamic tradition tells it; Academic consensus |
+| Who was the Queen of Saba | Academic consensus on the inscriptions; as Islamic, Jewish and Ethiopian Christian tradition each tell it |
+| When the dam of Marib broke | the inscriptions on the dam; Academic consensus; as Islamic tradition tells it |
 | Where coffee was first drunk | the Arabic sources of Yemen; the Ethiopian tradition; Academic debate |
 | What the twice-written leaves of Sana'a show | Sunni sources; Academic debate |
 | Whose are the bronzes sold abroad | Holder's statement; Official position of Yemen |
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|
