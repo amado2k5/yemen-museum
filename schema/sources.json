@@ -104,7 +104,7 @@
    "publisher": "UNESCO World Heritage Centre",
    "terms": "Copyright; read for facts, cited and linked",
    "read": "chrome",
-   "read_on": "2026-12-26"
+   "read_on": "2026-12-27"
   },
   {
    "id": "source/whc-shibam-192",
@@ -116,7 +116,7 @@
    "publisher": "UNESCO World Heritage Centre",
    "terms": "Copyright; read for facts, cited and linked",
    "read": "chrome",
-   "read_on": "2026-12-26"
+   "read_on": "2026-12-27"
   },
   {
    "id": "source/whc-zabid-611",
@@ -128,7 +128,7 @@
    "publisher": "UNESCO World Heritage Centre",
    "terms": "Copyright; read for facts, cited and linked",
    "read": "chrome",
-   "read_on": "2026-12-26"
+   "read_on": "2026-12-27"
   },
   {
    "id": "source/unesco-sanaa-houses-2020",
@@ -158,13 +158,13 @@
    "id": "source/un-s-2015-217",
    "kind": "document",
    "label": "Security Council, document S/2015/217 (26 March 2015)",
-   "desc": "Letters of Qatar to the United Nations, with a statement of five states and the letter of the president of Yemen; pages 1 to 4 were read.",
+   "desc": "Letters of Qatar to the United Nations, with a statement of five states and the letter of the president of Yemen; all five pages were read.",
    "lic": "read-only",
    "url": "https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf",
    "publisher": "United Nations",
    "terms": "Copyright; read for facts, cited and linked",
    "read": "chrome",
-   "read_on": "2026-12-26"
+   "read_on": "2026-12-27"
   },
   {
    "id": "source/un-s-res-2216",
@@ -198,7 +198,7 @@
    ],
    "terms": "Copyright; read for facts, cited and linked",
    "read": "chrome",
-   "read_on": "2026-12-26"
+   "read_on": "2026-12-27"
   },
   {
    "id": "source/aoav-sanaa-2015",
@@ -250,13 +250,13 @@
    ],
    "terms": "Copyright; read for facts, cited and linked",
    "read": "chrome",
-   "read_on": "2026-12-26"
+   "read_on": "2026-12-27"
   },
   {
    "id": "source/al-enazy-jeddah-2002",
    "kind": "article",
    "label": "Askar Halwan Al-Enazy, “‘The International Boundary Treaty’ (Treaty of Jeddah) Concluded Between the Kingdom of Saudi Arabia and the Yemeni Republic on June 12, 2000”",
-   "desc": "A study of Askar Halwan Al-Enazy in the American Journal of International Law, 2002. The museum has read its first page, 161, which the publisher shows to every reader.",
+   "desc": "A study of Askar Halwan Al-Enazy in the American Journal of International Law, 2002. The museum has read its first page, 161, and its notes, which the publisher shows to every reader.",
    "lic": "read-only",
    "url": "https://doi.org/10.2307/2686133",
    "publisher": "American Society of International Law; Cambridge University Press",
@@ -272,7 +272,125 @@
    ],
    "terms": "Copyright; read for facts, cited and linked",
    "read": "chrome",
-   "read_on": "2026-12-26"
+   "read_on": "2026-12-27"
+  },
+  {
+   "id": "source/unesco-sanaa-12-june-2015",
+   "kind": "web-page",
+   "label": "UNESCO World Heritage Centre: on the destruction of historic buildings in the Old City of Sana’a (12 June 2015)",
+   "desc": "A notice of UNESCO on the bombing raid of that day, with the words of its Director-General.",
+   "lic": "read-only",
+   "url": "https://whc.unesco.org/en/news/1295",
+   "publisher": "UNESCO World Heritage Centre",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-27"
+  },
+  {
+   "id": "source/unesco-danger-list-2015",
+   "kind": "web-page",
+   "label": "UNESCO World Heritage Centre: Sana’a and Shibam added to the List of World Heritage in Danger (2 July 2015)",
+   "desc": "A notice of UNESCO on the decision of the World Heritage Committee.",
+   "lic": "read-only",
+   "url": "https://whc.unesco.org/en/news/1310",
+   "publisher": "UNESCO World Heritage Centre",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-27"
+  },
+  {
+   "id": "source/unesco-sanaa-floods-2020",
+   "kind": "web-page",
+   "label": "UNESCO World Heritage Centre: on flash floods in the Old City of Sana’a (21 April 2020)",
+   "desc": "A notice of UNESCO on the floods of April 2020.",
+   "lic": "read-only",
+   "url": "https://whc.unesco.org/en/news/2105",
+   "publisher": "UNESCO World Heritage Centre",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-27"
+  },
+  {
+   "id": "source/nagi-old-sanaa-2020",
+   "kind": "article",
+   "label": "Yemen’s Old City of Sana’a: Stripped of Its Identity (2020)",
+   "desc": "An essay of Ahmed Nagi for the Carnegie Endowment, with interviews of people of the city, September 2020.",
+   "lic": "read-only",
+   "url": "https://carnegieendowment.org/posts/2020/09/yemens-old-city-of-sanaa-stripped-of-its-identity",
+   "publisher": "Carnegie Endowment for International Peace",
+   "facts": [
+    [
+     "author",
+     "Ahmed Nagi"
+    ],
+    [
+     "year",
+     2020
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-27"
+  },
+  {
+   "id": "source/afp-sanaa-2015",
+   "kind": "newspaper",
+   "label": "AFP: UNESCO condemns ancient houses’ destruction in Sanaa “strike” (12 June 2015)",
+   "desc": "A report of the news agency AFP, printed by Yahoo News Singapore, with the words of residents and of the spokesman of the coalition.",
+   "lic": "read-only",
+   "url": "https://sg.news.yahoo.com/saudi-led-coalition-denies-bombing-yemen-heritage-142652970.html",
+   "publisher": "Agence France-Presse; Yahoo News Singapore",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-27"
+  },
+  {
+   "id": "source/schofield-boundary-1999",
+   "kind": "article",
+   "label": "Richard Schofield: Negotiating the Saudi-Yemeni international boundary (1999)",
+   "desc": "A talk to the British-Yemeni Society of 31 March 1999, abridged; read in the copy of the Internet Archive of 9 December 2003.",
+   "lic": "read-only",
+   "url": "https://web.archive.org/web/20031209160618/http://www.al-bab.com/bys/articles/schofield00.htm",
+   "publisher": "The British-Yemeni Society",
+   "facts": [
+    [
+     "author",
+     "Richard Schofield"
+    ],
+    [
+     "year",
+     1999
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-27"
+  },
+  {
+   "id": "source/ramadan-al-ganad-border-2022",
+   "kind": "article",
+   "label": "Resolving the Yemen-Saudi Border Problem: Time To Revive the Joint Committees (2022)",
+   "desc": "A paper of Muhsin Ramadan and Tawfeek Al-Ganad for the Sana’a Center, 6 June 2022.",
+   "lic": "read-only",
+   "url": "https://sanaacenter.org/publications/policy-research/17828",
+   "publisher": "Sana’a Center for Strategic Studies",
+   "facts": [
+    [
+     "author",
+     "Muhsin Ramadan"
+    ],
+    [
+     "author",
+     "Tawfeek Al-Ganad"
+    ],
+    [
+     "year",
+     2022
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-27"
   }
  ]
 }

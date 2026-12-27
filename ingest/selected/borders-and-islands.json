@@ -9,7 +9,7 @@
    "kind": "treaty",
    "label": "The border treaty of 2000",
    "desc": "The treaty on the border between Yemen and Saudi Arabia of 12 June 2000.",
-   "tie": "The treaty draws the border between Yemen and Saudi Arabia.",
+   "tie": "In this treaty Yemen and Saudi Arabia agreed on the border between them.",
    "start": {
     "y": 2000,
     "m": 6,
@@ -35,6 +35,10 @@
     {
      "id": "source/al-enazy-jeddah-2002",
      "loc": "page 161"
+    },
+    {
+     "id": "source/ramadan-al-ganad-border-2022",
+     "loc": "the introduction"
     }
    ]
   }
