@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-10, Y-11, Y-12, Y-13, Y-14, Y-15, Y-16, Y-17, Y-18, Y-19, Y-19a, Y-19b, Y-19c; Y-20, Y-21, Y-22, Y-23, Y-24, Y-25, Y-26, Y-27; Y-32 |
+| Needs | Y-10, Y-11, Y-12, Y-13, Y-14, Y-15, Y-16, Y-17, Y-18, Y-19, Y-19a, Y-19b, Y-19c; Y-20, Y-21, Y-22, Y-23, Y-24, Y-25, Y-26, Y-27; Y-32; Y-62a for the drawing of the profile |
 | May run beside | Y-50a to Y-55, Y-61, Y-62; it shares `site/data/pages.json` and `site/strings/en.json` with them (“Files that several orders write”) |
 | Model | Opus for the words; Sonnet for the templates |
 | Size | the landing pages of `docs/engineering/03-information-architecture.md`, sections 2.1, 2.2, 2.5, 2.7, 2.8, 2.9, 2.23, 2.26, 2.28 and 2.32: ten; and the pages of a height in one era: at most 104 (8 heights by 13 eras), and one only where the height has a record of that era |
@@ -27,7 +27,7 @@ The profile and each page behind a header word show the real museum: true number
 ## Steps
 
 1. Branch `wo/Y-63-landing-pages-and-home` from `main`.
-2. The profile, section 2.1, with its blocks in the order written there: the eight heights from the sea to the desert and beyond, each with its metres from real places, never a round number of the concept; the ploughed line with thirteen eras; the ways on.
+2. The profile, section 2.1, with its blocks in the order written there: the eight heights from the sea to the desert and beyond, drawn by Y-62a from the heights of the land: this order changes neither the drawing nor its numbers, and no height is drawn by the number of its places; the ploughed line with thirteen eras; the ways on.
 3. Heights, Eras, Inscriptions, Builders, Trade and Peoples, sections 2.2, 2.5, 2.7, 2.8, 2.9 and 2.32, each with its blocks in the order written there. Each number is counted from the data.
 4. **Inscriptions:** the one inscription in full at the head is one of `docs/work-orders/inscriptions-by-height.md` with its Musnad text, its reading, its English and its edition: choose the one with the most sources, then the first by the alphabet. **Builders:** a building without a builder in its sources stands under “Builders without a name”.
 5. The pages `/height/<height>/<era>/`: each that exists leads on to the next era and the next height that have records. A height without a record of an era has no such page: its row says “no record yet” and is no link. Count both, together 104.
