@@ -1,5 +1,5 @@
 {
- "about": "The faces of The Terraces, as the packages @fontsource/alegreya, @fontsource/alegreya-sans, @fontsource/markazi-text and @fontsource/scheherazade-new (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. Of Scheherazade New the museum serves one sign alone, U+FDFA, cut by tools/cut-sign.py. The licence of each face stands beside its files in site/fonts/src/.",
+ "about": "The faces of The Terraces, as the packages @fontsource/alegreya, @fontsource/alegreya-sans, @fontsource/markazi-text and @fontsource/scheherazade-new (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. Of Scheherazade New the museum serves one sign alone, U+FDFA, and `museum fonts:subset` cuts the served files from them. The licence of each face stands beside its files in site/fonts/src/.",
  "faces": [
   {
    "family": "Alegreya",

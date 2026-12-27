@@ -2,7 +2,7 @@
 * { box-sizing: border-box; }
 html { background: var(--ground); color: var(--ink); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; font-family: var(--reading); font-size: var(--s0); line-height: 1.55; overflow-wrap: break-word; }
-:lang(ar) { font-family: "Markazi Text", "Scheherazade New", "Alegreya", "Alegreya fallback", serif; }
+:lang(ar) { font-family: "Markazi Text", "Terraces Arabic", "Alegreya", "Alegreya fallback", serif; }
 bdi:lang(ar), span:lang(ar) { font-size: 1.2em; line-height: 1.2; }
 a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 a:visited { color: var(--visited); }
