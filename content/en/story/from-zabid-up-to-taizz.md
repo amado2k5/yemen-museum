@@ -12,7 +12,7 @@ For more than two hundred years one house of sultans ruled the plain of the Red 
 
 :: place place/zabid
 
-:: period period/rasulid-sultans
+:: period period/ayyubids-and-rasulids
 
 :: see place/zabid
 
@@ -22,7 +22,7 @@ Zabid lies on the coastal plain, about 114 metres above the sea {cite:wikidata Q
 
 :: place place/zabid
 
-:: period period/rasulid-sultans
+:: period period/ayyubids-and-rasulids
 
 :: see person/ali-ibn-al-hasan-al-khazraji
 
@@ -34,7 +34,7 @@ Al-Khazraji was a native of Zabid; he was born in 1331 or 1332 and died early in
 
 :: place place/taizz
 
-:: period period/rasulid-sultans
+:: period period/ayyubids-and-rasulids
 
 :: see place/taizz
 
@@ -44,7 +44,7 @@ Ta'izz stands about 1,400 metres above the sea {cite:wikidata Q466216}. Under al
 
 ## What the sultans left in brass
 
-:: period period/rasulid-sultans
+:: period period/ayyubids-and-rasulids
 
 :: see object/astrolabe-of-umar-ibn-yusuf
 
@@ -52,4 +52,4 @@ Ta'izz stands about 1,400 metres above the sea {cite:wikidata Q466216}. Under al
 
 :: see object/tray-of-al-muayyad-dawud
 
-A son of al-Muzaffar Yusuf made an astrolabe of brass in the year 690 of the Hijra, 1291, four years before he became sultan himself {cite:met-open-access 91.1.535a–h}. The holder names a brazier of brass, inlaid with silver, as that of his father, the sultan {cite:met-open-access 91.1.540}. Both are kept today in a museum in New York {cite:met-open-access 91.1.535a–h} {cite:met-open-access 91.1.540}.
+A son of al-Muzaffar Yusuf made an astrolabe of brass in the year 690 of the Hijra, 1291, four years before he became sultan himself {cite:met 91.1.535a–h}. The holder names a brazier of brass, inlaid with silver, as that of his father, the sultan {cite:met 91.1.540}. Both are kept today in a museum in New York {cite:met 91.1.535a–h} {cite:met 91.1.540}.

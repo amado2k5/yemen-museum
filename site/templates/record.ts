@@ -1,7 +1,10 @@
 // The page of one record, in the common order of docs/engineering/03-information-architecture.md, section 2: the standing
 // line, the heading, the name line, the years, the opening line, the account, at a glance, the names, what it is joined
 // to, near here, elsewhere, the credits, the sources, the next step. Each class adds its own blocks.
+import { readFileSync } from 'node:fs';
+import { join as path } from 'node:path';
 import { country } from '#engine/tools/lib/config.mjs';
+import { ROOT } from '#engine/tools/lib/paths.ts';
 import { tensionView, type FrameView } from '#engine/site/kit/frames.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { cites, figure, honorific, name } from '#engine/site/kit/parts.ts';
@@ -113,9 +116,13 @@ function accounts(v: FrameView, order: string, list: RecordView['sources']): Raw
   return h`<section class="terrace accounts" aria-labelledby="h-views"><h2 id="h-views">${v.accounts.title}</h2><p class="m-derived">${order}</p>${v.accounts.list.map((a, i) => h`<section class="account" aria-labelledby="h-view-${i + 1}"><h3 id="h-view-${i + 1}">${a.label}</h3>${a.text}${a.notes.length ? h`<p class="hint">${t('frame.accountSources')}</p><ul class="hint">${a.notes.map((n) => byN.get(n)).filter((s) => s !== undefined).map((s) => h`<li><a href="#src-${s.n}">${s.label}</a>${s.loc ? h`, ${s.loc}` : ''}</li>`)}</ul>` : ''}</section>`)}</section>${v.after ? h`<section class="terrace">${v.after}</section>` : ''}`;
 }
 
-/** The tension cards that a record names in `x.tensions`, once their second reader has read them. */
+/** The cards that the museum's own data put on a page, by the id of its record. */
+const CARDS = (JSON.parse(readFileSync(path(ROOT, 'site', 'data', 'pages.json'), 'utf8')) as { cards: Record<string, string[]> }).cards;
+
+/** The tension cards of a page (those that its record names in `x.tensions`, and those of site/data/pages.json), once their second reader has read them. */
 function tensions(r: R, notes: Notes): Raw | '' {
-  const slugs = Array.isArray(r.x?.tensions) ? (r.x.tensions as string[]) : [];
+  const named = Array.isArray(r.x?.tensions) ? (r.x.tensions as string[]) : [];
+  const slugs = [...new Set([...named, ...(CARDS[r.id] ?? [])])];
   const cards = slugs.filter((s) => openTensions().has(s)).flatMap((s) => tensionView(s, notes) ?? []);
   return cards.length ? h`${cards.map((c) => h`<section id="t-${c.slug}"><h3>${c.question}</h3><p><strong>${c.agreed.title}:</strong> ${c.agreed.text}</p><p><strong>${c.open.title}:</strong> ${c.open.text}</p><h4>${c.readings.title}</h4><ul>${c.readings.list.map((x) => h`<li><strong>${x.label}.</strong> ${x.says}${cites(...x.notes)}</li>`)}</ul></section>`)}<p class="m-derived">${cards[0]!.verdict}</p>` : '';
 }
@@ -140,7 +147,7 @@ export function recordPage(ctx: Ctx, r: R): void {
   // The sources of the tension cards join the numbered list of the page, after its own.
   const notes = new Notes();
   v.sources.forEach((s, i) => notes.add({ id: s.id, loc: `\u0000${i}` }));
-  const cardsHtml = f ? tensions(r, notes) : '';
+  const cardsHtml = tensions(r, notes);
   const sources = [...v.sources, ...sourceRows(store, notes).slice(v.sources.length)];
 
   const leftWords = f?.left_to_others ?? [];
@@ -168,6 +175,7 @@ ${r.cls === 'state' ? terrace('held', t('state.heights'), heightsHeld(store, r))
 ${r.cls === 'work' ? h`${terrace('text', t('work.text'), h`<p>${t('work.noText')}</p>`)}${terrace('edition', t('work.edition'), edition.length ? h`<dl class="facts">${edition.map((x) => h`<div><dt>${capital(x.label)}</dt><dd>${join(x.parts.map(part), '; ')}</dd></div>`)}</dl>` : '')}` : ''}
 ${v.pictures.lead ? h`<section class="terrace">${figure(store, v.pictures.lead, { lead: true, of: r })}</section>` : ''}
 ${v.account ? h`<section class="terrace">${v.account}</section>` : ''}
+${v.frame && v.quiet ? '' : terrace('tensions', t('frame.tensions'), cardsHtml)}
 ${v.frame && v.quiet ? h`<section class="terrace m-account" aria-labelledby="h-account"><h2 id="h-account">${v.frame.core.title}</h2>${v.frame.core.text}</section>${accounts(v.frame, v.quiet.order, v.sources)}${terrace('tensions', t('frame.tensions'), cardsHtml)}${leftWords.length ? terrace('words', t('frame.words'), h`<p>${t('frame.words.own', quoted(leftWords).s)}</p><p>${used.length ? t('frame.words.used', quoted(used).s) : t('frame.words.unused')}</p>`) : ''}<section class="terrace">${v.frame.written}</section>` : ''}
 ${r.cls === 'object' ? terrace('left', t('object.left'), provenance ? h`<p>${provenance}</p>` : credit ? h`<p>${t('object.left.credit')}</p><p>${credit}</p>` : h`<p>${t('object.left.none')}</p>`) : ''}
 ${r.cls === 'state' ? terrace('rulers', t('state.rulers'), rulers(store, r)) : ''}
