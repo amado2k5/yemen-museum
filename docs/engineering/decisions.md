@@ -4,7 +4,7 @@ The decisions of the museum of Yemen, each with what was decided, why, and how t
 decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own decisions
 below these, with the next number.
 
-All decisions below are of 26 December 2026.
+All decisions below are of 26 December 2026, unless the decision names another day.
 
 ## D1 · The idea: The Terraces
 
@@ -153,3 +153,19 @@ AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
+
+## D13 · An emblem, an address for letters, and three ways to take part
+
+**Decided on 27 December 2026.** The museum has an emblem of its own, three terraces one above the other, and it takes
+the place of the first icon. It stands in the header, in the footer, in the browser's tab and on About, Volunteer and
+Donate. The address for letters is `yemen@islam.museum`. Every page leads to `/about/volunteer/`, to
+`https://shop.islam.museum/` and to `/about/donate/`, in the header and in the footer. In the header the three stand in
+the first row beside the name, apart from the six words, because they are not parts of the land.
+
+**Why.** The founder asked all museums for it. Volunteer says what is missing as the records show it, and asks for help
+from home only, because the country is at war. Donate lists the seven ways to give of islam.museum and says plainly
+that the money goes to the whole family and is not aid for people in Yemen.
+
+**To reverse.** Take `PART` out of `site/templates/shell.ts`, the two pages out of `aboutPages` in
+`site/templates/tools.ts`, and their addresses out of `site/addresses.lock` with a redirect to `/about/`. For the first
+icon, take `favicon.svg` and `apple-touch-icon.png` from the commit before this decision.

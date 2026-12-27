@@ -36,6 +36,12 @@ i:lang(ar-Latn), i[lang] { font-style: italic; }
 .site-head a { color: var(--on-accent); }
 .site-head :focus-visible, .page-head :focus-visible { outline-color: var(--focus-on-accent); }
 .site-head .home { font-family: var(--reading); font-weight: 700; font-size: var(--s1); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+/* The emblem stands before the name; the three ways to take part stand at the end of the first row. */
+.emblem { flex: none; display: block; }
+.site-head .home { gap: 8px; }
+.site-head .home .emblem { width: 28px; height: 28px; }
+@media (min-width: 380px) { .site-head .part { margin-inline-start: auto; } }
+.site-head .part a { font-size: var(--s-1); }
 .site-head nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 4px; margin: 0 0 0 -6px; padding: 0; }
 .site-head nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 6px; font-size: var(--s0); text-decoration: none; border-bottom: 2px solid var(--accent); }
 .site-head nav a:hover { border-bottom-color: var(--on-accent); }
@@ -50,7 +56,10 @@ button, .button { min-height: 44px; min-width: 44px; padding: 4px 16px; font-siz
 .site-head .find-link a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 /* The home page and the page of the results have the field in their own text. */
 body[data-page="home"] .site-head .find, body[data-page="search"] .site-head .find { display: none; }
-@media (min-width: 768px) { .site-head .find { margin-inline-start: auto; } .find label { flex-basis: auto; } }
+/* The name takes what the three ways leave, so the six words begin the second row. */
+@media (min-width: 768px) { .site-head .home .emblem { width: 36px; height: 36px; } .site-head .home { flex: 1 0 calc(100% - 16rem); } .site-head .find { margin-inline-start: auto; } .find label { flex-basis: auto; } }
+/* From a laptop up the field stands in the second row, after the six words. */
+@media (min-width: 1024px) { .site-head .find { flex: 1 1 22rem; } .site-head .words { align-self: flex-start; } }
 /* In the text of a page the label and the hint have a row of their own at every width: a letter that comes late changes no row. */
 main .find label, main .find .hint { flex-basis: 100%; }
 /* A phone on its side has little height: one row, and the field is a link. */
@@ -58,16 +67,23 @@ main .find label, main .find .hint { flex-basis: 100%; }
   .site-head .bar { flex-wrap: nowrap; padding-block: 0; gap: 0 16px; }
   .site-head nav ul { flex-wrap: nowrap; gap: 0 2px; }
   .site-head nav a { font-size: var(--s-1); }
-  .site-head .home { font-size: var(--s0); white-space: nowrap; }
+  .site-head .home { flex: none; font-size: var(--s0); white-space: nowrap; }
+  .site-head .home .emblem { width: 24px; height: 24px; }
+  .site-head .find-link { margin-block: 0; }
   .site-head .find { display: none; }
   .site-head .find-link { display: block; margin-inline-start: auto; }
   body[data-page="home"] .site-head .find-link, body[data-page="search"] .site-head .find-link { display: none; }
 }
+/* The narrowest of them: the row keeps every word, with less room between them. */
+@media (orientation: landscape) and (max-height: 480px) and (max-width: 839px) { .site-head .bar { padding-inline: 8px; gap: 0 8px; } .site-head nav a { padding: 0 4px; } }
 
 /* The head of a page: the brick block goes on under the header, and a white line closes it. */
 .page-head { background: var(--accent); color: var(--on-accent); }
 .page-head .in { max-width: calc(var(--column) + 12rem); margin: 0 auto; padding: 16px 16px 24px; }
 .page-head .in::after { content: ""; display: block; height: 2px; margin-top: 16px; background: var(--on-accent); }
+/* The emblem of the three pages on the museum itself, on its own tile. */
+.page-head .emblem { float: inline-end; width: 5.5rem; height: 5.5rem; margin: 0 0 8px 16px; }
+.page-head .in::after { clear: both; }
 .page-head a { color: var(--on-accent); }
 .page-head h1 { margin-bottom: 8px; }
 .page-head p { margin: 0 0 8px; max-width: 64ch; }
@@ -78,7 +94,7 @@ main .find label, main .find .hint { flex-basis: 100%; }
 .standing li + li::before { content: "·"; margin-inline-end: 8px; }
 .standing a { display: inline-flex; align-items: center; min-height: 44px; }
 .forms { font-size: var(--s1); }
-@media (min-width: 768px) { .page-head h1 { font-size: var(--s4); } body[data-page="home"] .page-head h1 { font-size: var(--s5); } }
+@media (min-width: 768px) { .page-head .emblem { width: 8rem; height: 8rem; margin-inline-start: 32px; } .page-head h1 { font-size: var(--s4); } body[data-page="home"] .page-head h1 { font-size: var(--s5); } }
 @media (orientation: landscape) and (max-height: 480px) { .page-head .in { padding-top: 4px; } .page-head h1 { font-size: var(--s2); } .standing a { min-height: 24px; } }
 
 /* A framed page of painful history is quiet: the heading stands on the reading ground, and no craft closes a terrace. */
@@ -237,6 +253,8 @@ html:not([data-js]) .map-box, html:not([data-js]) .map-tools, html:not([data-js]
 .site-foot .bar { max-width: calc(var(--column) + 12rem); margin: 0 auto; padding: 24px 16px 48px; }
 .site-foot h2 { font-family: var(--interface); font-size: var(--s0); margin: 16px 0 4px; }
 .site-foot ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0 0 16px; padding: 0; }
+.site-foot .mark { margin: 0 0 8px; }
+.site-foot .mark a { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-family: var(--reading); font-weight: 700; font-size: var(--s1); }
 .site-foot nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 .site-foot p { margin: 16px 0 0; max-width: 64ch; }
 

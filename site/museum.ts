@@ -17,7 +17,7 @@ export default {
   classIndex: CLASS_INDEX,
   // An era and a height have their one page in the museum's own two orders.
   standsFor: { period: (r) => `/era/${slug(r.id)}/`, area: (r) => `/height/${slug(r.id)}/` },
-  llms: () => 'The Terraces tells the history of Yemen by height: `/height/` lists the steps of the land from west to east, and `/era/` the eras in the order of time. `/register/` lists every record by name.',
+  llms: () => 'The Terraces tells the history of Yemen by height: `/height/` lists the steps of the land from west to east, and `/era/` the eras in the order of time. `/register/` lists every record by name. `/about/volunteer/` says what the museum lacks and `/about/donate/` how to give. Letters: yemen@islam.museum.',
   pages(ctx) {
     homePage(ctx);
     heightPages(ctx);

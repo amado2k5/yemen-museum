@@ -205,12 +205,26 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The museum's own structures: `/height/<slug>/`, `/era/<slug>/`.
 - A class whose page stands at an own address: `period` at `/era/<slug>/`; `area` at `/height/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/register/`, and the page that ties two records is `/stair/`.
-- The header: Heights, Eras, Peoples, Inscriptions, Builders, Trade. The field in it says "Find a town or a
+- The header: Heights, Eras, Peoples, Inscriptions, Builders, Trade; and apart from them Volunteer, Shop, Donate. The field in it says "Find a town or a
   village". The move words: Climb, Go down.
 - The caption that says where a thing is kept: "In <holder>, <city>". It never has "From here." before it.
 - The footer has this museum's own words: "About The Terraces", "Sources and licences", "Open data".
+- The pages on helping the museum stand at `/about/volunteer/` and `/about/donate/`.
 - The page on how this museum was made has the title "How we know" and stands at `/about/method/`.
 - No map draws a border line (decision E30 of the engine). The note stands under the map.
+
+### 3.2 The emblem
+
+Three terraces, one above the other, each shorter than the one below: brown, ochre and green, on a tile of plaster with
+one cut corner. The drawing comes from ChatGPT and is never redrawn here.
+
+- Files: `site/static/emblem.svg`, the same drawing as `favicon.svg`; `apple-touch-icon.png`, 180 by 180 px, with the
+  tile filled to its corners.
+- One drawing serves both themes, because it stands on its own tile. Its colours are its own: the ochre is no mark of
+  coloured glass, and no style sheet paints it.
+- It stands before the name in the header (36 px; 28 px on a phone, 24 px on a phone on its side), in the footer (44 px), in the browser's tab, and large in the brick
+  block of About, Volunteer and Donate (5.5 rem on a phone, 8 rem from 768 px up). It stands on no other page and is
+  never a pattern.
 
 ## 4. Motion
 
