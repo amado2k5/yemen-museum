@@ -1,0 +1,124 @@
+# Y-50a · The airlift of 1949, Aden before 1967, the year 1962, and slavery
+
+| | |
+|---|---|
+| Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
+| Needs | Y-09; Y-32 for the way out of two pages |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `site/data/pages.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus; both readers Opus |
+| Size | 5 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
+| Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+Four painful subjects of the years before 1970 can be read without a verdict of the museum. What was counted and by whom stands in the middle, and each people and state stands beside it in its own words.
+
+## Read
+
+- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, section 2.24.
+
+## Inputs
+
+- **The frames of this order:**
+
+1. **The row “The Jews of Yemen and their leaving”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: A and D.
+   - The agreed core is taken from: Official records; counts of the people flown out in 1949 and 1950; the reports on the last families.
+   - Perspectives, in this order: Jewish account; Academic consensus; Official positions of Israel and Yemen.
+   - The museum's own words: "the airlift of 1949 and 1950", with the name Israel gave it stated as Israel's; left, were flown, stayed.
+   - Left to those who use them: "rescue"; "exodus"; "expulsion" unless a cited scholar uses it.
+
+2. **The row “Aden and the protectorates, 1839 to 1967”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: A.
+   - The agreed core is taken from: British and Yemeni official records; counts with who counted.
+   - Perspectives, in this order: Academic consensus; Official positions of the United Kingdom and Yemen; account of the people of the south.
+   - The museum's own words: "British rule in Aden"; "the armed struggle from October 1963"; the front that became the government in 1967 is named.
+   - Left to those who use them: "Aden Emergency"; "terrorists"; "liberation" in the museum's voice.
+
+3. **The row “The end of the imamate in 1962 and the war to 1970”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: A and F.
+   - The agreed core is taken from: Proclamations; UN mission records; Red Cross reports on the use of poison gas.
+   - Perspectives, in this order: Finding of the Red Cross; Academic consensus; Official positions of Egypt, Saudi Arabia and Yemen; Zaydi account.
+   - The museum's own words: "the officers overthrew the imam on 26 September 1962"; "republicans" and "royalists".
+   - Left to those who use them: "revolution" and "coup", each under the label of who uses it; "reactionary"; "backward".
+
+4. **The row “Slavery and its end; the strata of descent”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: A and D.
+   - The agreed core is taken from: Laws; travellers' and official records.
+   - Perspectives, in this order: Academic consensus; accounts of the communities concerned.
+   - The museum's own words: enslaved, freed, the law of <year>.
+   - Left to those who use them: words of rank used as praise or insult.
+
+- **Sources, by whose account they carry:** **The airlift:** the articles on it (Q113016) and on the Jews of Yemen (Q657993) for the names of studies and counts; the yearbooks of the American Jewish Committee for 1949 to 1951, which count the people; statements of the state of Israel with their dates; memoirs and books by Jews of Yemen, among them Yosef Qafih (Q2911194). **Mawza:** Qafih and the poems of Shalom Shabazi (Q2916129) by way of a named edition; the studies that the article (Q12404940) names. **Aden:** Aitchison 1931, `in.ernet.dli.2015.49919`, for the treaties, read and cited; Gavin 1975, `adenunderbritish0000gavi`, read and cited; the debates of the British parliament by date; the resolutions of the General Assembly on Aden from 1963 on; a memoir of the south. **1962 to 1970:** the UN observation mission, `https://peacekeeping.un.org/mission/past/unyombackgr.html`; the reports of the International Committee of the Red Cross on poison gas in 1967; proclamations of the republic by date; statements of Egypt and Saudi Arabia in the records of the Security Council; a Zaydi memoir. **Slavery:** the article (Q20983979), which says that it was abolished in two stages from 1962 to 1967; reports of the League of Nations and of the Anti-Slavery Society; Stark 1936, `in.ernet.dli.2015.76158`, as a witness, read and cited. No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/jews-aden-1962-slavery.json` with the step `{ "name": "jews-aden-1962-slavery", "run": "selected", "stage": "library", "list": "jews-aden-1962-slavery" }` at the end of `ingest/order.json`.
+
+## Steps
+
+1. Branch `wo/Y-50a-jews-aden-1962-slavery` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+2. **Write these pages,** each as “A framed page” says:
+
+   | Record | Kind, `order` | Labels, in this order | Way out |
+   |---|---|---|---|
+   | `event/the-airlift-of-1949-and-1950`, “The airlift of the Jews of Yemen, 1949 and 1950” (Q113016): the example page of kind A | A, `modern` | `Academic consensus` or `Academic debate`; `Official position of Israel`, `Official position of Yemen`; `The Jews of Yemen's own account` | `topic/the-works-of-the-jews-of-yemen` (Y-32) |
+   | `event/the-exile-to-mawza`, “The exile to Mawza” (Q12404940) | A, `modern` | `Academic consensus` or `Academic debate`; `The Jews of Yemen's own account`; `The Zaydis' own account` when a source of its own speaks of it | `topic/the-works-of-the-jews-of-yemen` (Y-32) |
+   | `topic/aden-and-the-protectorates`, “Aden and the protectorates, 1839 to 1967”, with the taking of Aden in 1839 (Q4682165) and the armed struggle from October 1963 as parts | A, `modern` | `Academic consensus` or `Academic debate`; `Official position of the United Kingdom`, `Official position of Yemen`; `The people of the south's own account` | `place/aden` |
+   | `event/the-end-of-the-imamate-and-the-war-to-1970`, “The end of the imamate in 1962 and the war to 1970” (Q521199) | A, `modern` | `Finding of the International Committee of the Red Cross`; `Academic consensus` or `Academic debate`; `Official position of Egypt`, `Official position of Saudi Arabia`, `Official position of the Yemen Arab Republic`; `The Zaydis' own account` | `area/highlands` |
+   | `topic/slavery-and-its-end`, “Slavery in Yemen and its end; the strata of descent” (Q20983979) | A, `modern` | `Academic consensus` or `Academic debate`; the own account of each community that has written of it, `The Muhamasheen's own account` and `The Tihamis' own account` among them | `area/tihama` |
+3. **Write this card** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and place it in `cards` of `site/data/pages.json`:
+
+   | Card | Readings, by the row of section 5 | Stands on |
+   |---|---|---|
+   | `what-to-call-26-september-1962.json`, “What to call 26 September 1962” | `Official position of Yemen`; `The Zaydis' own account`; `Academic consensus` or `Academic debate` | `event/the-end-of-the-imamate-and-the-war-to-1970` |
+4. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row:
+
+   | Record | Carries |
+   |---|---|
+   | `event/the-airlift-of-1949-and-1950` | `start` 1949 |
+   | `event/the-exile-to-mawza` | the year that the studies give, as `start` |
+   | `topic/aden-and-the-protectorates` | an edge `about` to `place/aden` |
+   | `event/the-end-of-the-imamate-and-the-war-to-1970` | `start` 1962 |
+   | `topic/slavery-and-its-end` | `tie`: “Slavery was abolished in the north in 1962 and in the south in 1967.” |
+
+   A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
+5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- The words of the row are the museum's words. No synonym is chosen for them.
+- No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
+- “The airlift of 1949 and 1950”; the name that Israel gave it is stated as Israel's. “rescue”, “exodus” and “expulsion” stand with who uses them.
+- **The order of accounts:** the row names the Jewish account first, and the engine's order for kind A has the communities last. The check of the frames follows the engine. The page of kind D, “The Jews of Yemen” (Y-30b), has the Jewish account first.
+- The disappearance of children after the arrival in Israel is told in one dated paragraph, by the findings of Israel's own commissions and by the families' words.
+- “The officers overthrew the imam on 26 September 1962.” “Republicans” and “royalists”. The gas is told by the Red Cross's own finding, with its date.
+- “Enslaved” and “freed”, with the law of the year. Nobody of today is named as a descendant of enslaved people. The Muhamasheen are not called former slaves in the museum's voice: who says so is named.
+- The front that became the government in 1967 is named; armed wings are not. The dead of both sides stand with who counted.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- a count of the people flown out has no counter, or two counters;
+- a law on slavery is known only by a newspaper: name the year and ask for the text;
+- the two readers give different answers to one of the five questions, twice in a row;
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
+| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
+| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 5 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-airlift-of-1949-and-1950.md content/en/event/the-exile-to-mawza.md content/en/topic/aden-and-the-protectorates.md content/en/event/the-end-of-the-imamate-and-the-war-to-1970.md content/en/topic/slavery-and-its-end.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-50a-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: the end of slavery is tied to a law or a decree only by a source that names its date; the article's “1962 to 1967” is not enough. |
+| `for p in event/the-airlift-of-1949-and-1950 event/the-exile-to-mawza topic/aden-and-the-protectorates event/the-end-of-the-imamate-and-the-war-to-1970 topic/slavery-and-its-end; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
+| `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card and to the quiet look |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also, for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.

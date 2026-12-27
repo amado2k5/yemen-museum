@@ -1,0 +1,91 @@
+# Y-30c · Peoples: the Mahris, the Soqotris, the people of the north, the people of the south
+
+| | |
+|---|---|
+| Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
+| Needs | Y-09; Y-30b |
+| May run beside | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus; both readers Opus |
+| Size | 4 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (13 communities) |
+| Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+The Mahris and the Soqotris have pages in which their own languages stand first. The people of the north and the people of the south have pages as the labels of the museum name them, so that the pages of 1990 and 1994 have a voice to stand on.
+
+## Read
+
+- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, sections 2.17, 2.24 and 2.32; `docs/engineering/02-journeys.md`, section 2.7.
+
+## Inputs
+
+- **The frame of this order:**
+
+1. **The row “The Baha'is; the Ismailis; the people of Socotra and of al-Mahra”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: D.
+   - The agreed core is taken from: each community's own published sources; UN reports on arrests and trials.
+   - Perspectives, in this order: The community's own account first; Academic consensus; findings of UN bodies stand in the agreed core, dated.
+   - The museum's own words: the name the community uses for itself; arrested, tried, expelled, by "the authorities in Sana'a" as a UN body reports.
+   - Left to those who use them: names given by others; "sect"; "heretic"; "dialect" for a language.
+
+- **A gap of the frames:** section 2 has no row for the people of the north and the people of the south, though section 1 has their labels and the information architecture, section 2.32, asks for their pages. They take the form of the row “The Baha'is; the Ismailis; the people of Socotra and of al-Mahra” (kind D, own account first). The gap is reported; nobody waits for it.
+- **Sources of the communities themselves, and beside them:** The Mahris: poems and tales with the speaker's name in open recordings; the article (Q3375759). The Soqotris: books and recordings by islanders with their names; the article (Q16699315). The people of the north and of the south: memoirs, songs and interviews in print by people who speak of themselves as such; the census figures of the two republics of 1986 and 1988, when the ground work has them. No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is. A page of kind D has the community's own account first.
+- Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json` (Y-30a wrote its step); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`.
+
+## Steps
+
+1. Branch `wo/Y-30c-mahri-soqotri-north-south` from `main`. Look in `data/group/` and `data/topic/` for each community by its item. If Y-04 made a record of the class `group`, its id stands. If not, write it by hand, with the slug below. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says it otherwise, write what the source says.
+2. **The pages:**
+
+   | Community | Record | Item | `tie`, to be read in a source | Label of its account |
+   |---|---|---|---|---|
+   | the Mahris | `group/mahris` | Q3375759 | “Mahris live in al-Mahra and on Socotra.” | `The Mahris' own account` |
+   | the Soqotris | `group/soqotris` | Q16699315 | “Soqotris live on Socotra.” | `The Soqotris' own account` |
+   | the people of the north | `group/people-of-the-north` | none was read | “They lived in the Yemen Arab Republic until 1990.” | `The people of the north's own account` |
+   | the people of the south | `group/people-of-the-south` | none was read | “They lived in the People's Democratic Republic of Yemen until 1990.” | `The people of the south's own account` |
+
+   Write the pages of the north and of the south together, and give them to the same two readers.
+3. **The frame of each page:** `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`, the community's account first, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place or the height where the community lives.
+4. **The text of each page:** the agreed facts (“Where they live and lived”, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic view beside it; the names that others gave, with who used them; the way out.
+5. **When no source of the community's own can be read,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
+6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- The title is the name that the community uses for itself, with the source that shows it.
+- No sentence says what a community “really” is, believes or comes from. The verbs are “says”, “tells”, “keeps”.
+- Living members are not named as examples, unless they have a record of their own. No community is a side in a war.
+- No total of a community is printed without its counter and its year; where two differ, both stand.
+- The hard block binds every sentence: section 3 of the frames.
+- Mehri and Soqotri are languages. “Dialect” stands only with who uses it.
+- **“The people of the north” and “the people of the south” are names for two states' citizens before 1990,** with one page each of like length. They are no peoples by descent, no faiths and no armies. The page says so in its first sentence.
+- “The north” is never the name of a side in the war since 2014.
+- Forces that sought a separate south since 2007 are no account of the people of the south: a party's statement is a party's statement. They are told by Y-52a in the words of the frames.
+- Poems and tales are given with the speaker's name as the recording gives it, and at most 25 words from a work that is not free.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- an author of the south speaks for a party that a list holds: the source is not used;
+- the pages of the north and the south differ in length by more than a fifth;
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/mahris.md content/en/group/soqotris.md content/en/group/people-of-the-north.md content/en/group/people-of-the-south.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-30c-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: a memoir of one person is “one writer of the south”, not “the south says”. |
+| `for p in group/mahris group/soqotris group/people-of-the-north group/people-of-the-south; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where Y-04 made the record, use its id |
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
+| `node .engine/bin/museum.ts check frames`, `check own-voice` and `check hard-block` | all pass |
+| `grep -o 'Its page is not written yet' dist/peoples/index.html` piped to `wc -l` | as many as the loop above prints, and the communities of the later orders. This count alone proves nothing: it is also right when every page is missing |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: a table by community: record made by whom, own source, academic source, answers of the readers, or why it waits.

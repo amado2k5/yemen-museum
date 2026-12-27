@@ -1,0 +1,99 @@
+# Y-30b · Peoples: the Zaydis, the Shafi'is, the Ismailis, the Jews of Yemen, the Baha'is
+
+| | |
+|---|---|
+| Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
+| Needs | Y-09; Y-30a |
+| May run beside | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus; both readers Opus |
+| Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (13 communities) |
+| Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+Five communities of faith of this land have their pages, each with its own voice first. A reader of one of them finds the name, the feasts and the books of the community, and no judgment on it.
+
+## Read
+
+- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, sections 2.17, 2.24 and 2.32; `docs/engineering/02-journeys.md`, section 2.7.
+
+## Inputs
+
+- **The frames of this order:**
+
+1. **The row “The Baha'is; the Ismailis; the people of Socotra and of al-Mahra”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: D.
+   - The agreed core is taken from: each community's own published sources; UN reports on arrests and trials.
+   - Perspectives, in this order: The community's own account first; Academic consensus; findings of UN bodies stand in the agreed core, dated.
+   - The museum's own words: the name the community uses for itself; arrested, tried, expelled, by "the authorities in Sana'a" as a UN body reports.
+   - Left to those who use them: names given by others; "sect"; "heretic"; "dialect" for a language.
+
+2. **The row “The Jews of Yemen and their leaving”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: A and D.
+   - The agreed core is taken from: Official records; counts of the people flown out in 1949 and 1950; the reports on the last families.
+   - Perspectives, in this order: Jewish account; Academic consensus; Official positions of Israel and Yemen.
+   - The museum's own words: "the airlift of 1949 and 1950", with the name Israel gave it stated as Israel's; left, were flown, stayed.
+   - Left to those who use them: "rescue"; "exodus"; "expulsion" unless a cited scholar uses it.
+
+- **A gap of the frames:** section 2 has no row for the Zaydis and the Shafi'is, though section 1 has their labels and the information architecture, section 2.32, asks for their pages. They take the form of the row “The Baha'is; the Ismailis; the people of Socotra and of al-Mahra” (kind D, own account first). The gap is reported; nobody waits for it.
+- **Sources of the communities themselves, and beside them:** The Zaydis: books of the school's own scholars in print; the article (Q144333). The Shafi'is: the scholars of Zabid, Ta'izz and Tarim in their own books; the article (Q82245). The Ismailis: the public pages of the Sulaymani and the Tayyibi communities; the articles (Q4120303, Q7676642). The Jews of Yemen: Yosef Qafih (Q2911194) and other books by members, a society of heritage with a public page; the article (Q657993). The Baha'is: the statements of the Baha'i International Community; the reports of the UN on arrests and trials; the article (Q64580539). No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is. A page of kind D has the community's own account first.
+- Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json` (Y-30a wrote its step); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`.
+
+## Steps
+
+1. Branch `wo/Y-30b-the-faiths` from `main`. Look in `data/group/` and `data/topic/` for each community by its item. If Y-04 made a record of the class `group`, its id stands. If not, write it by hand, with the slug below. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says it otherwise, write what the source says.
+2. **The pages:**
+
+   | Community | Record | Item | `tie`, to be read in a source | Label of its account |
+   |---|---|---|---|---|
+   | the Zaydis | `group/zaydis` | Q144333 is the school; the group is made by hand | “Zaydis live in the northern highlands.” | `The Zaydis' own account` |
+   | the Shafi'is | `group/shafiis-of-yemen` | Q82245 is the school; the group is made by hand | “Shafi'is live in the Tihama, the southern highlands and Hadramawt.” | `The Shafi'is' own account` |
+   | the Ismailis, Sulaymani and Tayyibi | `group/ismailis-of-yemen` | Q4120303 and Q7676642 are the branches; the group is made by hand | “Ismailis live in the Haraz mountains.” | `The Ismailis' own account` |
+   | the Jews of Yemen | `group/jews-of-yemen` | Q657993 | “Jews lived in Sana'a, Sa'da, Aden and many villages.” | `The Jews of Yemen's own account` |
+   | the Baha'is | `group/bahais-of-yemen` | Q64580539 | “Baha'is live in Yemen.” | `The Baha'is' own account` |
+
+   Write the Jews of Yemen first: it has the most sources.
+3. **The frame of each page:** `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`, the community's account first, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place or the height where the community lives.
+4. **The text of each page:** the agreed facts (“Where they live and lived”, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic view beside it; the names that others gave, with who used them; the way out.
+5. **When no source of the community's own can be read,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
+6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- The title is the name that the community uses for itself, with the source that shows it.
+- No sentence says what a community “really” is, believes or comes from. The verbs are “says”, “tells”, “keeps”.
+- Living members are not named as examples, unless they have a record of their own. No community is a side in a war.
+- No total of a community is printed without its counter and its year; where two differ, both stand.
+- The hard block binds every sentence: section 3 of the frames.
+- **The Zaydi page tells a school and its people of a thousand years.** It says nothing of any movement of today, also not that it says nothing. “Hashemite” is a family's descent and not the name of a side.
+- The Ismailis have one page. The Sulaymani and the Tayyibi branch each speak in the one account, by name, at like length.
+- The Baha'is: “arrested, tried, expelled, by the authorities in Sana'a”, as a UN body reports, with the document and the day, in the agreed core. No living person is named, unless the UN document names them for their own protection and they speak in public.
+- The Jews of Yemen: the airlift and Mawza have one dated line each and the link once those pages of Y-50a are read. How many live in Yemen today is told by the last counted number with its day, and never by a name or a place.
+- A feast, a rite or a book is described from the community's own text.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- a community's public page asks not to be copied or named: respect it, and write the question;
+- the only source of a community is a statement of its opponents;
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/zaydis.md content/en/group/shafiis-of-yemen.md content/en/group/ismailis-of-yemen.md content/en/group/jews-of-yemen.md content/en/group/bahais-of-yemen.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-30b-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: both branches of the Ismailis, and for the Baha'is every UN body that is cited, stand on the page. |
+| `for p in group/zaydis group/shafiis-of-yemen group/ismailis-of-yemen group/jews-of-yemen group/bahais-of-yemen; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where Y-04 made the record, use its id |
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
+| `node .engine/bin/museum.ts check frames`, `check own-voice` and `check hard-block` | all pass |
+| `grep -o 'Its page is not written yet' dist/peoples/index.html` piped to `wc -l` | as many as the loop above prints, and the communities of the later orders. This count alone proves nothing: it is also right when every page is missing |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: a table by community: record made by whom, own source, academic source, answers of the readers, or why it waits.

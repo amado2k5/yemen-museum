@@ -1,0 +1,99 @@
+# Y-52b · The six rounds of war in Sa'da, the strikes, and the attacks
+
+| | |
+|---|---|
+| Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
+| Needs | Y-09; Y-52a for the form of the pages of kind C |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `site/data/pages.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus; both readers Opus |
+| Size | 3 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
+| Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+Three subjects on which little may be said are told exactly: when, where, what and to whom. What the museum may not say, it does not hint at.
+
+## Read
+
+- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, section 2.24.
+
+## Inputs
+
+- **The frames of this order:**
+
+1. **The row “The six rounds of war in Sa'da, 2004 to 2010”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: C.
+   - The agreed core is taken from: Academic studies; UN reports.
+   - Perspectives, in this order: Academic consensus; Official position of Yemen at the time.
+   - The museum's own words: "six rounds of war between the army and an armed movement of the northern highlands".
+   - Left to those who use them: the movement's name; its slogan; "rebellion".
+
+2. **The row “Strikes by unmanned aircraft since 2002; attacks by armed groups on ships, hotels and embassies”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: C.
+   - The agreed core is taken from: Official statements; UN reports; court judgments.
+   - Perspectives, in this order: Findings of UN bodies and courts; Official positions of the United States and Yemen.
+   - The museum's own words: "a strike by an unmanned United States aircraft killed <number> people at <place>"; "militants attacked".
+   - Left to those who use them: the names of the groups; "terrorist" in the museum's voice.
+
+- **Sources, by whose account they carry:** A document of the United Nations is cited by its symbol, its date and its paragraph. **Sa'da:** academic studies in open access whose title names no listed organisation; reports of the UN's humanitarian office from 2007 to 2010 on people who fled. **Strikes:** statements of the United States with their dates; the reports of the Special Rapporteurs to the General Assembly and the Human Rights Council; judgments of courts, each with its appeal. **Attacks:** Security Council press statements; judgments of courts in Yemen and the United States; the reports of the Panel of Experts on the armed groups that held towns in 2011, 2015 and 2016. No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/sada-and-the-strikes.json` with the step `{ "name": "sada-and-the-strikes", "run": "selected", "stage": "library", "list": "sada-and-the-strikes" }` at the end of `ingest/order.json`.
+
+## Steps
+
+1. Branch `wo/Y-52b-sada-and-the-strikes` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+2. **Write these pages,** each as “A framed page” says:
+
+   | Record | Kind, `order` | Labels, in this order | Way out |
+   |---|---|---|---|
+   | `event/six-rounds-of-war-in-sada`, “Six rounds of war in Sa'da, 2004 to 2010” | C | `Academic consensus` or `Academic debate`; `Official position of Yemen` | `place/sada` |
+   | `topic/strikes-by-unmanned-aircraft-since-2002`, “Strikes by unmanned aircraft since 2002” | C | `Finding of the UN human rights office`; `Official position of the United States`, `Official position of Yemen` | `area/desert-rim` |
+   | `topic/attacks-by-armed-groups-on-ships-hotels-and-embassies`, “Attacks by armed groups on ships, hotels and embassies” | C | `Finding of the UN Security Council`; `Academic consensus` or `Academic debate`; `Official position of the United States`, `Official position of Yemen` | `area/aden-and-its-coast` |
+3. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row:
+
+   | Record | Carries |
+   |---|---|
+   | `event/six-rounds-of-war-in-sada` | `start` 2004 |
+   | `topic/strikes-by-unmanned-aircraft-since-2002` | `start` 2002 |
+   | `topic/attacks-by-armed-groups-on-ships-hotels-and-embassies` | `start` 1992, if the first attack that a UN document names is of that year; else its year |
+
+   A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
+4. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+5. Two fresh readers for each page, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- The words of the row are the museum's words. No synonym is chosen for them.
+- No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
+- “Six rounds of war between the army and an armed movement of the northern highlands.” The movement's name, its slogan and “rebellion” stand nowhere.
+- “Militants attacked”; “an armed group held al-Mukalla from <date> to <date>”. The names of the groups stand nowhere, and neither does “terrorist” in the museum's voice.
+- Who claimed an attack is not told by a name: “a group claimed it” is enough when a UN document says so.
+- The person killed in a strike is named only when a court or a UN report names them; the number of the others stands beside them, with who counted.
+- Sentence 13 of section 4 of the frames stands on each of the three pages, letter by letter.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- a page has fewer than two accounts whose sources pass the hard block: it stays a branch;
+- the two readers give different answers to one of the five questions, twice in a row;
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
+| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
+| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 3 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/six-rounds-of-war-in-sada.md content/en/topic/strikes-by-unmanned-aircraft-since-2002.md content/en/topic/attacks-by-armed-groups-on-ships-hotels-and-embassies.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-52b-five.md 15` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: a strike is tied to a law or an order only by a document that ties them. |
+| `for p in event/six-rounds-of-war-in-sada topic/strikes-by-unmanned-aircraft-since-2002 topic/attacks-by-armed-groups-on-ships-hotels-and-embassies; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
+| `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card and to the quiet look |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also, for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.
