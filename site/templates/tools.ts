@@ -4,11 +4,12 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join as path } from 'node:path';
 import { config, family } from '#engine/tools/lib/config.mjs';
 import { ROOT } from '#engine/tools/lib/paths.ts';
+import { apiPage } from '#engine/site/kit/api-page.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl, rowOf } from '#engine/site/kit/views.ts';
 import { typefaceCredits } from '#engine/site/lib/assets.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
-import { h, num, type Raw } from '#engine/site/lib/html.ts';
+import { h, num, raw, type Raw } from '#engine/site/lib/html.ts';
 import { capital } from '#engine/site/lib/labels.ts';
 import { dataFiles, dataTermsLine, licenceName, textLicence } from '#engine/site/lib/licence.ts';
 import { origin } from '#engine/site/lib/meta.ts';
@@ -71,7 +72,7 @@ export function aboutPages(ctx: Ctx): void {
   const { store } = ctx;
   const { title } = config();
   const { parent } = family();
-  const PAGES = ['', 'method', 'sources', 'data', 'cite', 'accessibility', 'privacy', 'volunteer', 'donate'] as const;
+  const PAGES = ['', 'method', 'sources', 'data', 'api', 'cite', 'accessibility', 'privacy', 'volunteer', 'donate'] as const;
   const url = (key: string) => (key ? `/about/${key}/` : '/about/');
   const name = (key: string) => t(key ? `about.${key}.title` : 'about.title');
   const others = (key: string): Raw | '' => terrace(`others-${key || 'about'}`, t('about.others'), h`<ul class="rows">${PAGES.filter((k) => k !== key).map((k) => h`<li><a href="${url(k)}">${name(k)}</a></li>`)}</ul>`);
@@ -118,6 +119,13 @@ ${terrace('emblem', 'The emblem and the typefaces', h`<p>The emblem shows three 
     h`<p>Each class of records is one file. A file holds one record on each line, as JSON, and it is packed with gzip. The file <a href="/data/index.json">/data/index.json</a> lists them all.</p>
 <ul class="rows">${files.map((f) => h`<li><a href="/data/${f.name}">${f.name}</a> <span class="meta">${f.licence}</span></li>`)}</ul>
 <p>${dataTermsLine(store)} The texts are under ${textLicence()}.</p>`);
+
+  // The engine writes the words of this page. Each part is a terrace, and its heading keeps the id of the engine: the footer leads to #mcp.
+  // The engine links a page of the licences; here the licences stand on the page of the sources.
+  const api = apiPage(store);
+  const own = (body: Raw): Raw => raw(body.s.replace(/<a href="\/about\/licences\/">[^<]*<\/a>/, h`<a href="${url('sources')}">${name('sources')}</a>`.s));
+  write('api', api.line, pageHead({ title: api.title, lines: [h`<p class="lede">${api.line}</p>`] }),
+    h`<section class="terrace">${api.intro}</section>${api.sections.map((s) => h`<section class="terrace" aria-labelledby="${s.id}"><h2 id="${s.id}">${s.title}</h2>${own(s.body)}</section>`)}`);
 
   page('cite', 'Every page of the museum can be cited, and its address does not change.',
     h`<p>A record page gives a line to copy under the heading “${t('rec.cite')}”. It has this form:</p>
