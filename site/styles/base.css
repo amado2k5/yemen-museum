@@ -40,7 +40,8 @@ i:lang(ar-Latn), i[lang] { font-style: italic; }
 .emblem { flex: none; display: block; }
 .site-head .home { gap: 8px; }
 .site-head .home .emblem { width: 28px; height: 28px; }
-@media (min-width: 380px) { .site-head .part { margin-inline-start: auto; } }
+/* From here the three ways always stand beside the name, also before the typefaces have come: the name takes the room that is left. */
+@media (min-width: 23.75em) and (max-width: 47.99em) { .site-head .bar { column-gap: 12px; } .site-head .home { flex: 1 1 0; line-height: 1.15; } .site-head .part { margin-inline-start: auto; } }
 .site-head .part a { font-size: var(--s-1); }
 .site-head nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 4px; margin: 0 0 0 -6px; padding: 0; }
 .site-head nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 6px; font-size: var(--s0); text-decoration: none; border-bottom: 2px solid var(--accent); }
