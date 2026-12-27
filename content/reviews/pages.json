@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "tension/origin-of-the-house-of-rasul",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-26",
+   "saw": "07ac3d0fea48dbf4fe60c19763782bc92a1a731db3fd8392279cab9b951c1eed",
+   "answers": {
+    "left_out": "nothing-serious",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Compared the card with the Pearl-Strings on the family's descent, Seifeddin's sentence on it and the Wikipedia article Rasulid dynasty, revision 1388466759.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-26"
+   }
+  },
+  {
+   "id": "topic/rasulid-sultans-and-the-schools-of-zabid",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-26",
+   "saw": "0581f3390f9644d2ce804f433c7bea21f67706be51f7920fa0c201d2b1833eba",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Opened the Pearl-Strings vol. 1, both Kuriyama summaries, Seifeddin's Arabic text and three Wikipedia articles; checked the last changes against printed pages 118, 119, 123, 146 and 151 and Seifeddin, on local copies.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-26"
+   }
+  }
+ ]
+}
