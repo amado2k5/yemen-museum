@@ -15,8 +15,8 @@ This is the ground work for the museum of Yemen: the sources, the lists and the 
 
 **Ready**
 
-- Wikidata: 100,973 items in `index/wikidata/compact.jsonl.gz`.
-- Check lists in `index/must-not-miss/`: 66 states and dynasties (19 with rulers, 926 ruler rows), 1,439 people, 1,000 places (999 in Git: decision 6), 800 buildings and sites, 113 events, 46 works. 85 rows were left out by the hard block.
+- Wikidata: 100,990 items in `index/wikidata/compact.jsonl.gz`.
+- Check lists in `index/must-not-miss/`: 66 states and dynasties (19 with rulers, 926 ruler rows), 1,439 people, 1,000 places (999 in Git: decision 6), 800 buildings and sites, 150 events (repaired on 27 December: whole kinds of event were missing; see the end of `sources-raw/decisions.md`), 46 works. 87 rows were left out by the hard block.
 - Places: 117,556 in `index/gazetteer/`; 84,930 have coordinates and 107,041 an Arabic name.
 - Land: heights, land cover, rivers and basins. Outlines of the country, governorates and districts.
 - Open data on Zenodo: 24 records, most of them articles on inscriptions, languages and Shibam.

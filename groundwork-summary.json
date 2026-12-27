@@ -1,33 +1,36 @@
 {
- "written": "2026-12-27T04:33:01+00:00",
- "manifest_lines": 686,
+ "written": "2026-12-27T12:00:51+00:00",
+ "manifest_lines": 703,
  "manifest_counted_from": "manifests/harvest_manifest.classified.jsonl",
  "manifest_by_source": {
   "wikidata": 203,
   "copernicus-dem": 145,
   "met": 74,
+  "ground-work-index": 56,
   "hdx": 53,
   "zenodo": 53,
-  "ground-work-index": 51,
   "esa-worldcover": 23,
   "walters": 15,
   "mia": 14,
+  "smithsonian": 10,
   "unicode": 7,
   "natural-earth": 6,
   "cleveland": 4,
   "pleiades": 4,
   "google-fonts": 4,
   "rijksmuseum": 4,
-  "smithsonian": 4,
+  "www.mdpi.com": 3,
   "geoboundaries": 3,
   "journals.openedition.org": 2,
   "journals.sub.uni-hamburg.de": 2,
+  "journals.plos.org": 2,
   "wellcome": 2,
   "wydawnictwo.pan.pl": 1,
   "www.ojs.unito.it": 1,
-  "www.mdpi.com": 1,
   "mhru.edu.ye": 1,
-  "journals.plos.org": 1,
+  "journals.umt.edu.pk": 1,
+  "www.tu.edu.ye": 1,
+  "gh.copernicus.org": 1,
   "periodo": 1,
   "al-thurayya": 1,
   "awmc": 1,
@@ -36,9 +39,9 @@
   "penn-museum": 1
  },
  "manifest_by_license_class": {
-  "cc0": 371,
+  "cc0": 382,
   "copernicus": 145,
-  "cc-by": 133,
+  "cc-by": 139,
   "odbl": 14,
   "unicode": 7,
   "cc-by-sa": 6,
@@ -47,14 +50,20 @@
  },
  "folders": {
   "articles": {
-   "files": 12,
-   "gb": 0.024,
+   "files": 18,
+   "gb": 0.104,
    "images": 0,
-   "pdf": 12,
+   "pdf": 17,
    "top_ext": {
-    ".pdf": 12
+    ".pdf": 17,
+    ".json": 1
    },
    "sub": {
+    "gh.copernicus.org": {
+     "files": 1,
+     "gb": 0.004,
+     "images": 0
+    },
     "journals.openedition.org": {
      "files": 2,
      "gb": 0.001,
@@ -70,9 +79,14 @@
      "gb": 0.005,
      "images": 0
     },
-    "mdpi.com": {
+    "journals.umt.edu.pk": {
      "files": 1,
-     "gb": 0.008,
+     "gb": 0.0,
+     "images": 0
+    },
+    "mdpi.com": {
+     "files": 3,
+     "gb": 0.082,
      "images": 0
     },
     "mhru.edu.ye": {
@@ -83,6 +97,11 @@
     "ojs.unito.it": {
      "files": 1,
      "gb": 0.002,
+     "images": 0
+    },
+    "tu.edu.ye": {
+     "files": 1,
+     "gb": 0.001,
      "images": 0
     },
     "wydawnictwo.pan.pl": {
@@ -135,12 +154,12 @@
    }
   },
   "index": {
-   "files": 14,
-   "gb": 0.032,
+   "files": 23,
+   "gb": 0.033,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".json": 12,
+    ".json": 21,
     ".gz": 1,
     ".jsonl": 1
    },
@@ -151,6 +170,11 @@
      "images": 0
     },
     "must-not-miss": {
+     "files": 9,
+     "gb": 0.001,
+     "images": 0
+    },
+    "must-not-miss-before-20261227": {
      "files": 9,
      "gb": 0.001,
      "images": 0
@@ -266,13 +290,13 @@
    }
   },
   "museums": {
-   "files": 52,
+   "files": 64,
    "gb": 0.036,
    "images": 0,
    "pdf": 0,
    "top_ext": {
     ".json": 36,
-    ".jsonl": 13,
+    ".jsonl": 25,
     ".csv": 3
    },
    "sub": {
@@ -297,8 +321,8 @@
      "images": 0
     },
     "smithsonian": {
-     "files": 8,
-     "gb": 0.0,
+     "files": 20,
+     "gb": 0.001,
      "images": 0
     },
     "walters": {
@@ -376,12 +400,12 @@
    }
   },
   "scripts": {
-   "files": 93,
+   "files": 94,
    "gb": 0.001,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".py": 76,
+    ".py": 77,
     ".json": 8,
     ".sh": 7,
     ".txt": 2
@@ -435,12 +459,12 @@
    }
   },
   "wikidata": {
-   "files": 235,
+   "files": 236,
    "gb": 0.071,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".gz": 205,
+    ".gz": 206,
     ".json": 28,
     ".txt": 2
    },
@@ -451,7 +475,7 @@
      "images": 0
     },
     "entities-extra": {
-     "files": 4,
+     "files": 5,
      "gb": 0.01,
      "images": 0
     },
@@ -498,37 +522,37 @@
   }
  },
  "index/wikidata/compact-summary.json": {
-  "items": 100973,
+  "items": 100990,
   "labels_by_language": {
-   "ar": 90234,
-   "en": 30149,
-   "arz": 25298,
-   "fr": 2928,
-   "fa": 2705,
-   "es": 2609,
-   "de": 1811,
-   "ur": 1610,
-   "he": 1428,
-   "tr": 1157,
-   "bn": 1137,
-   "hi": 1008,
-   "id": 994,
-   "el": 663,
-   "hy": 520,
-   "pnb": 467,
-   "ckb": 408,
-   "ka": 403,
+   "ar": 90251,
+   "en": 30166,
+   "arz": 25305,
+   "fr": 2938,
+   "fa": 2714,
+   "es": 2623,
+   "de": 1821,
+   "ur": 1617,
+   "he": 1440,
+   "tr": 1168,
+   "bn": 1142,
+   "hi": 1012,
+   "id": 1008,
+   "el": 670,
+   "hy": 526,
+   "pnb": 472,
+   "ckb": 409,
+   "ka": 404,
    "ary": 317,
-   "ku": 246,
-   "ps": 201,
+   "ku": 247,
+   "ps": 202,
    "ks": 189,
-   "pa": 182,
-   "sd": 172,
+   "pa": 184,
+   "sd": 173,
    "hyw": 144,
-   "diq": 141,
-   "kab": 110,
+   "diq": 142,
+   "kab": 111,
    "lad": 73,
-   "skr": 68,
+   "skr": 69,
    "arc": 58,
    "zgh": 56,
    "ady": 52,
@@ -556,8 +580,8 @@
   "people-top-1500.json": 1439,
   "places-top-1000.json": 1000,
   "buildings-and-sites-top-800.json": 800,
-  "events-top-800.json": 114,
+  "events-top-800.json": 150,
   "works-top-500.json": 46,
-  "rows_left_out_by_the_hard_block": 85
+  "rows_left_out_by_the_hard_block": 87
  }
 }

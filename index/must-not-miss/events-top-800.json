@@ -75,6 +75,18 @@
   ]
  },
  {
+  "id": "Q1139876",
+  "en": "Yemeni unification",
+  "ar": "الوحدة اليمنية",
+  "fr": "unification du Yémen",
+  "desc": "1990 merger of the People's Democratic Republic of Yemen (South Yemen) and the Yemen Arab Republic (North Yemen) into a single state, forming the Republic of Yemen",
+  "sitelinks": 26,
+  "wiki_en": "Yemeni unification",
+  "kind": [
+   "Q1140229"
+  ]
+ },
+ {
   "id": "Q2461485",
   "en": "1994 Summer War",
   "ar": "حرب 1994 الأهلية في اليمن",
@@ -205,6 +217,18 @@
   ]
  },
  {
+  "id": "Q1270130",
+  "en": "1947 Aden pogrom",
+  "ar": "مذبحة عدن 1947",
+  "fr": "pogrom d'Aden",
+  "desc": "antisemitic Pogrom in Yemen",
+  "sitelinks": 12,
+  "wiki_en": "1947 anti-Jewish riots in Aden",
+  "kind": [
+   "Q177716"
+  ]
+ },
+ {
   "id": "Q3696172",
   "en": "Battle of Zafar",
   "ar": "معركة ظفر",
@@ -295,6 +319,23 @@
   "coord": {
    "lat": 13.1286,
    "lon": 45.3805
+  }
+ },
+ {
+  "id": "Q3504562",
+  "en": "1982 North Yemen earthquake",
+  "ar": "زلزال ذمار 1982",
+  "desc": "1982 seismic event in the southern Arabian Peninsula",
+  "sitelinks": 8,
+  "wiki_en": "1982 North Yemen earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 14.7,
+   "lon": 44.38
   }
  },
  {
@@ -391,6 +432,19 @@
    "lat": 12.773611111111,
    "lon": 45.026388888889
   }
+ },
+ {
+  "id": "Q135954095",
+  "en": "September 2025 Israeli attacks in Yemen",
+  "ar": "الغارات الإسرائيلية على اليمن (سبتمبر 2025)",
+  "fr": "attaques israéliennes au Yémen en septembre 2025",
+  "desc": "series of airstrikes against various targets",
+  "sitelinks": 7,
+  "wiki_en": "September 2025 Israeli attacks in Yemen",
+  "kind": [
+   "Q3199915",
+   "Q2380335"
+  ]
  },
  {
   "id": "Q4116455",
@@ -540,6 +594,39 @@
   }
  },
  {
+  "id": "Q134437528",
+  "en": "2025 Saada prison airstrike",
+  "ar": "الغارات الجوية الأمريكية على سجن في صعدة (أبريل 2025)",
+  "fr": "frappe aérienne de la prison de Sa'dah en 2025",
+  "desc": "US attack in Yemen",
+  "sitelinks": 6,
+  "wiki_en": "2025 Saada prison airstrike",
+  "kind": [
+   "Q2380335",
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 16.93044,
+   "lon": 43.733537
+  }
+ },
+ {
+  "id": "Q3297462",
+  "en": "Sana'a school shooting",
+  "ar": "حادثة إطلاق النار في مدرسة صنعاء",
+  "fr": "massacre de Sanaa",
+  "desc": "1997 school shooting",
+  "sitelinks": 5,
+  "wiki_en": "Sanaa school shooting",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 15.2859,
+   "lon": 44.2371
+  }
+ },
+ {
   "id": "Q7096824",
   "en": "Operation Blow to the Head",
   "ar": "عملية ضربة على الرأس",
@@ -551,6 +638,23 @@
   ]
  },
  {
+  "id": "Q8340620",
+  "en": "National Dialogue Conference",
+  "ar": "الحوار الوطني اليمني",
+  "fr": "conférence du dialogue nationale",
+  "desc": "transitional dialogue process held in Sanaa, Yemen from March 2013 to January 2014",
+  "sitelinks": 5,
+  "wiki_en": "National Dialogue Conference (Yemen)",
+  "kind": [
+   "Q273120",
+   "Q625994"
+  ],
+  "coord": {
+   "lat": 15.361944444444443,
+   "lon": 44.231944444444444
+  }
+ },
+ {
   "id": "Q12207429",
   "en": "NDF Rebellion",
   "ar": "حرب الجبهة",
@@ -560,6 +664,17 @@
   "wiki_en": "NDF Rebellion",
   "kind": [
    "Q124734"
+  ]
+ },
+ {
+  "id": "Q16951829",
+  "en": "Corrective Move",
+  "ar": "الخطوة التصحيحية",
+  "desc": "1969 Marxist internal coup in South Yemen",
+  "sitelinks": 5,
+  "wiki_en": "Corrective Move",
+  "kind": [
+   "Q45382"
   ]
  },
  {
@@ -600,6 +715,22 @@
   "kind": [
    "Q2223653"
   ]
+ },
+ {
+  "id": "Q26714923",
+  "en": "August 2016 Aden bombing",
+  "ar": "تفجير عدن 2016",
+  "fr": "attentat du 29 août 2016 à Aden",
+  "desc": "Terrorist attack",
+  "sitelinks": 5,
+  "wiki_en": "August 2016 Aden bombing",
+  "kind": [
+   "Q18493502"
+  ],
+  "coord": {
+   "lat": 12.77355,
+   "lon": 45.026522
+  }
  },
  {
   "id": "Q66370931",
@@ -650,6 +781,18 @@
   }
  },
  {
+  "id": "Q105393774",
+  "en": "2005 Yemeni uprising",
+  "ar": "احتجاجات 2005 (اليمن)",
+  "desc": "Wikinews article",
+  "sitelinks": 5,
+  "wiki_en": "2005 Yemeni uprising",
+  "kind": [
+   "Q273120",
+   "Q17633526"
+  ]
+ },
+ {
   "id": "Q131563997",
   "en": "26 December 2024 Israeli attack on Yemen",
   "ar": "الغارات الإسرائيلية على اليمن في 26 ديسمبر 2024",
@@ -670,6 +813,20 @@
   "kind": [
    "Q645883",
    "Q2380335"
+  ]
+ },
+ {
+  "id": "Q133894632",
+  "en": "2025 Ras Isa oil terminal airstrikes",
+  "ar": "الغارات الجوية الأمريكية على ميناء رأس عيسى (أبريل 2025)",
+  "fr": "frappes aériennes de 2025 contre le terminal pétrolier de Ras Isa",
+  "desc": "U.S. airstrike on a Yemeni oil terminal",
+  "sitelinks": 5,
+  "wiki_en": "2025 Ras Isa oil terminal airstrikes",
+  "kind": [
+   "Q2380335",
+   "Q3199915",
+   "Q135010"
   ]
  },
  {
@@ -849,6 +1006,18 @@
   ]
  },
  {
+  "id": "Q141917272",
+  "en": "November 2010 Yemen bombings",
+  "desc": "Suicide bombings",
+  "sitelinks": 4,
+  "wiki_en": "November 2010 Yemen bombings",
+  "kind": [
+   "Q891854",
+   "Q18493502",
+   "Q17633526"
+  ]
+ },
+ {
   "id": "Q68006695",
   "en": "1931 Saudi–Yemeni border skirmish",
   "ar": "المناوشات الحدودية السعودية ـ اليمنية 1931",
@@ -870,6 +1039,41 @@
   "wiki_en": "Najran conflict",
   "kind": [
    "Q350604"
+  ]
+ },
+ {
+  "id": "Q4682165",
+  "en": "Aden Expedition",
+  "ar": "حملة عدن",
+  "desc": "1839 British capture of Aden",
+  "sitelinks": 3,
+  "wiki_en": "Aden Expedition",
+  "kind": [
+   "Q1261499"
+  ],
+  "coord": {
+   "lat": 12.77972222,
+   "lon": 45.04916667
+  }
+ },
+ {
+  "id": "Q8052122",
+  "en": "Yemeni constitutional referendum, 2001",
+  "ar": "الاستفتاء الدستوري اليمني 2001",
+  "sitelinks": 3,
+  "wiki_en": "2001 Yemeni constitutional referendum",
+  "kind": [
+   "Q2515494"
+  ]
+ },
+ {
+  "id": "Q8052123",
+  "en": "Yemeni constitutional referendum, 1991",
+  "ar": "الاستفتاء الدستوري اليمني 1991",
+  "sitelinks": 3,
+  "wiki_en": "1991 Yemeni constitutional referendum",
+  "kind": [
+   "Q2515494"
   ]
  },
  {
@@ -1024,6 +1228,40 @@
   ]
  },
  {
+  "id": "Q125314858",
+  "en": "2024 al-Bayda bombing",
+  "ar": "مجزرة رداع",
+  "fr": "attentat à la bombe d'al-Bayda en 2024",
+  "desc": "2024 bombing in al-Bayda, Yemen",
+  "sitelinks": 3,
+  "wiki_en": "2024 al-Bayda bombing",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q126454261",
+  "en": "Capture of the Grand Mughal Fleet",
+  "desc": "1695 capture of Mughal vessels",
+  "sitelinks": 3,
+  "wiki_en": "Capture of the Grand Mughal Fleet",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q136956676",
+  "en": "January 13 massacre",
+  "ar": "مجزرة اجتماع المكتب السياسي",
+  "fr": "Massacre du 13 janvier 1986 à Aden",
+  "desc": "1986 massacre in South Yemen",
+  "sitelinks": 3,
+  "wiki_en": "January 13 massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q125497957",
   "en": "Yawm al-Nakhla",
   "ar": "يوم نخلة",
@@ -1057,6 +1295,28 @@
    "lat": 12,
    "lon": 48
   }
+ },
+ {
+  "id": "Q16058089",
+  "en": "Aden Street Riots",
+  "ar": "أعمال الشغب في عدن",
+  "desc": "anti British riots in Aden",
+  "sitelinks": 2,
+  "wiki_en": "Aden Street riots",
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
+  "id": "Q16961833",
+  "en": "Arab Police Mutiny",
+  "ar": "تمرد الشرطة العربية",
+  "desc": "1967 rebellion among Arab police and soldiers against British rule",
+  "sitelinks": 2,
+  "wiki_en": "Arab police mutiny",
+  "kind": [
+   "Q511866"
+  ]
  },
  {
   "id": "Q17039175",
@@ -1143,6 +1403,26 @@
   ]
  },
  {
+  "id": "Q113669215",
+  "en": "Battle of Bab al-Mandab",
+  "desc": "1551 naval battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Bab al-Mandab",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
+  "id": "Q113685703",
+  "en": "Battle of Kamaran",
+  "desc": "1560 naval battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Kamaran",
+  "kind": [
+   "Q1261499"
+  ]
+ },
+ {
   "id": "Q124835003",
   "en": "Operation Tribal Kat",
   "fr": "opération Tribal Kat",
@@ -1151,6 +1431,17 @@
   "kind": [
    "Q645883",
    "Q23036198"
+  ]
+ },
+ {
+  "id": "Q131850516",
+  "en": "MV Limburg bombing",
+  "ar": "تفجير سفينة إم في ليمبورغ",
+  "desc": "2002 suicide attack on a French oil tanker",
+  "sitelinks": 2,
+  "wiki_en": "MV Limburg bombing",
+  "kind": [
+   "Q18493502"
   ]
  },
  {
@@ -1177,6 +1468,16 @@
    "lat": 17.4917,
    "lon": 44.1322
   }
+ },
+ {
+  "id": "Q139759866",
+  "en": "Conquests of Karib'il Watar",
+  "ar": "فتوحات كاريبيل واتار",
+  "sitelinks": 2,
+  "wiki_en": "Conquests of Karib'il Watar",
+  "kind": [
+   "Q1361229"
+  ]
  },
  {
   "id": "Q141450432",
@@ -1219,6 +1520,28 @@
   ]
  },
  {
+  "id": "Q5907322",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 16.4,
+   "lon": 43.5
+  }
+ },
+ {
+  "id": "Q5938789",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 13.887,
+   "lon": 44.068
+  }
+ },
+ {
   "id": "Q12205950",
   "ar": "جمعة الكرامة",
   "fr": "Vendredi de la dignité",
@@ -1230,6 +1553,57 @@
   ]
  },
  {
+  "id": "Q12238894",
+  "ar": "مجزرة جولة كنتاكي",
+  "fr": "massacre de la tournée du Kentucky",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q14509522",
+  "en": "Yemeni constitutional referendum, 2013",
+  "ar": "الاستفتاء الدستوري اليمني 2015",
+  "sitelinks": 1,
+  "kind": [
+   "Q2515494",
+   "Q126723767"
+  ]
+ },
+ {
+  "id": "Q20397125",
+  "en": "Bombing of Jabal Attan",
+  "ar": "قصف جبل عطان",
+  "fr": "bombardement de Jabal Attan",
+  "sitelinks": 1,
+  "kind": [
+   "Q2380335",
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q20397143",
+  "en": "Bombing of Al-Marzuq Camp",
+  "ar": "قصف مخيم المرزق",
+  "fr": "bombardement du camp d'Al-Marzuq",
+  "sitelinks": 1,
+  "kind": [
+   "Q2380335",
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q20422205",
+  "ar": "مجزرة الحوطة 2014",
+  "fr": "massacre de Hota en 2014",
+  "desc": "Wikimedia list article",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q20423846",
   "en": "Battle of the presidential house in Sanaa",
   "ar": "معركة دار الرئاسة بصنعاء",
@@ -1237,6 +1611,15 @@
   "sitelinks": 1,
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q20423984",
+  "ar": "مذبحة الحوطة",
+  "fr": "massacre d’Al-Hota",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -1297,6 +1680,30 @@
   ]
  },
  {
+  "id": "Q113669139",
+  "en": "Expedition to Kamaran",
+  "ar": "حملة العثمانية إلى كمران",
+  "desc": "1523 Ottoman expedition",
+  "sitelinks": 1,
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q126178533",
+  "en": "1991 Yemen earthquake",
+  "ar": "زلزال اليمن 1991",
+  "sitelinks": 1,
+  "wiki_en": "1991 Yemen earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 13.887,
+   "lon": 44.068
+  }
+ },
+ {
   "id": "Q131686212",
   "en": "Himyarite-Axumite War",
   "fr": "guerre himyarite-axumite",
@@ -1305,6 +1712,28 @@
   "wiki_en": "Himyarite-Axumite war of 270-272",
   "kind": [
    "Q198"
+  ]
+ },
+ {
+  "id": "Q134006902",
+  "en": "American air strike on the neighborhood and market of the Farwa (April 2025)",
+  "ar": "الغارة الجوية الأمريكية على حي وسوق فروة (أبريل 2025)",
+  "fr": "frappe aérienne américaine sur le quartier et le marché de Farwa (avril 2025)",
+  "sitelinks": 1,
+  "kind": [
+   "Q2380335",
+   "Q3199915",
+   "Q135010"
+  ]
+ },
+ {
+  "id": "Q138018817",
+  "en": "Battle of Moca",
+  "desc": "1779 naval battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Moca (1779)",
+  "kind": [
+   "Q1261499"
   ]
  },
  {
@@ -1417,6 +1846,16 @@
   "sitelinks": 0,
   "kind": [
    "Q645883"
+  ]
+ },
+ {
+  "id": "Q139898251",
+  "en": "Ayyubid Conquest of Arabia",
+  "ar": "الفتح الأيوبي لشبه الجزيرة العربية",
+  "desc": "Egyptian conquest of Arabia 1173–1228",
+  "sitelinks": 0,
+  "kind": [
+   "Q1361229"
   ]
  }
 ]
