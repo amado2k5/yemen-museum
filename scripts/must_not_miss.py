@@ -248,14 +248,14 @@ def main():
     json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
 
     def top(classes, n, extra_filter=None):
-        sel = [e for e in items.values() if set(ids(e, "instance_of")) & classes and (not extra_filter or extra_filter(e))
+        sel = [e for e in items.values() if e["id"] not in drop and set(ids(e, "instance_of")) & classes and (not extra_filter or extra_filter(e))
                and (not LAND or (classes is EVENT and event_in_land(e)) or (classes is WORK and work_in_land(e))
                     or (classes not in (EVENT, WORK) and in_land(e["id"])))]
         sel.sort(key=lambda e: -e.get("sitelinks", 0))
         sel = sel[:n]
         if classes is WORK: sel += [items[q] for q in sorted(ALSO) if q in items and HUMAN not in ids(items[q], "instance_of") and items[q] not in sel]
         return [row(e, {"kind": [label(c) for c in ids(e, "instance_of")][:3], "coord": e.get("coord")}) for e in sel]
-    people = [e for e in items.values() if HUMAN in ids(e, "instance_of") and (not LAND or person_in_land(e))]
+    people = [e for e in items.values() if e["id"] not in drop and HUMAN in ids(e, "instance_of") and (not LAND or person_in_land(e))]
     people.sort(key=lambda e: -e.get("sitelinks", 0))
     listed_states = {r["id"] for r in json.load(open(os.path.join(OUT, "states-and-dynasties.json")))}
     lists = {
