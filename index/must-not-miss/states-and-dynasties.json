@@ -1,0 +1,1018 @@
+[
+ {
+  "id": "Q940785",
+  "en": "Sabaeans",
+  "ar": "السبئيون",
+  "fr": "Sabéens",
+  "desc": "ancient people of South Arabia",
+  "sitelinks": 44,
+  "wiki_en": "Sabaeans",
+  "kind": [
+   "Q3024240",
+   "Q4204501"
+  ],
+  "from": -1200,
+  "to": 275,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q216068",
+  "en": "Sheba",
+  "ar": "مملكة سبأ",
+  "fr": "royaume de Saba",
+  "desc": "ancient South Arabian kingdom mentioned in multiple religious texts",
+  "sitelinks": 47,
+  "wiki_en": "Sheba",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1000,
+  "to": 275,
+  "capital": [
+   "Marib",
+   "Sirwah",
+   "Sanaa"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q748595",
+  "en": "Qataban",
+  "ar": "مملكة قتبان",
+  "fr": "Qataban",
+  "desc": "ancient kingdom in South Arabia",
+  "sitelinks": 28,
+  "wiki_en": "Qataban",
+  "kind": [
+   "Q1250464",
+   "Q3024240"
+  ],
+  "from": -800,
+  "to": 150,
+  "capital": [
+   "Timna"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q777779",
+  "en": "Kingdom of Awsan",
+  "ar": "مملكة أوسان",
+  "fr": "Royaume d'Awsân",
+  "desc": "ancient South Arabian kingdom",
+  "sitelinks": 23,
+  "wiki_en": "Awsan",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -800,
+  "to": -700,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q289577",
+  "en": "Himyarite kingdom",
+  "ar": "مملكة حمير",
+  "fr": "Himyar",
+  "desc": "ancient kingdom in southern Arabia",
+  "sitelinks": 49,
+  "wiki_en": "Himyar",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -110,
+  "to": 525,
+  "capital": [
+   "Zafar"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q614141",
+  "en": "Yufirids",
+  "ar": "بنو يعفر",
+  "fr": "Yuʿfirides",
+  "desc": "Islamic Himyarite dynasty in Yemen",
+  "sitelinks": 9,
+  "wiki_en": "Yu'firids",
+  "kind": [
+   "Q164950"
+  ],
+  "from": 847,
+  "to": 997,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2364248",
+  "en": "Sulayhid dynasty",
+  "ar": "الدولة الصليحية",
+  "fr": "dynastie sulayhide",
+  "desc": "11th-12th century Islamic dynasty in Yemen",
+  "sitelinks": 14,
+  "wiki_en": "Sulayhid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1047,
+  "to": 1138,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q2132267",
+  "en": "Rasulid dynasty",
+  "ar": "الدولة الرسولية",
+  "fr": "Rassoulides",
+  "desc": "Yemeni Muslim dynasty",
+  "sitelinks": 20,
+  "wiki_en": "Rasulid dynasty",
+  "kind": [
+   "Q3024240",
+   "Q12759805",
+   "Q1250464"
+  ],
+  "from": 1229,
+  "to": 1454,
+  "capital": [
+   "Old City of Taiz"
+  ],
+  "rulers_found": 10
+ },
+ {
+  "id": "Q1296908",
+  "en": "Kathiri Sultanate",
+  "ar": "السلطنة الكثيرية",
+  "fr": "État Kathiri de Sai'un",
+  "desc": "1395–1967 sultanate in modern day Yemen",
+  "sitelinks": 21,
+  "wiki_en": "Kathiri",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1379,
+  "to": 1967,
+  "capital": [
+   "Seiyun"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q4116181",
+  "en": "Jabrids",
+  "ar": "الدولة الجبرية",
+  "desc": "Arab dynasty in eastern Arabia (1417–1526)",
+  "sitelinks": 9,
+  "wiki_en": "Jabrids",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1417,
+  "to": 1526,
+  "capital": [
+   "Al-Ahsa City"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q1885093",
+  "en": "Mahra Sultanate",
+  "ar": "سلطنة المهرة",
+  "fr": "Sultanat Mahri de Qishn et Socotra",
+  "desc": "1432–1967 sultanate in modern-day Yemen",
+  "sitelinks": 21,
+  "wiki_en": "Mahra Sultanate",
+  "kind": [
+   "Q12759805",
+   "Q3024240"
+  ],
+  "from": 1432,
+  "to": 1967,
+  "capital": [
+   "Qishn"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2342941",
+  "en": "Tahirid Sultanate",
+  "ar": "الدولة الطاهرية",
+  "fr": "Tahirides (Yémen)",
+  "desc": "former Arab Muslim dynasty",
+  "sitelinks": 11,
+  "wiki_en": "Tahirid Sultanate",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1454,
+  "to": 1517,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6415938",
+  "en": "Emirate of Dhala",
+  "ar": "إمارة الضالع",
+  "fr": "émirat de Dhala",
+  "desc": "former state",
+  "sitelinks": 13,
+  "wiki_en": "Emirate of Dhala",
+  "kind": [
+   "Q3024240",
+   "Q189898"
+  ],
+  "from": 1500,
+  "to": 1967,
+  "capital": [
+   "Ad Dali'"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q85816686",
+  "en": "Yemeni Zaidi State",
+  "ar": "الدولة القاسمية",
+  "fr": "Qasimides",
+  "desc": "1597–1849 state in southwest Arabia",
+  "sitelinks": 8,
+  "wiki_en": "Qasimid State",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1597,
+  "to": 1849,
+  "rulers_found": 90
+ },
+ {
+  "id": "Q2485209",
+  "en": "Emirate of Beihan",
+  "ar": "إمارة بيحان",
+  "fr": "Émirat du Beihan",
+  "desc": "1680–1967 state in southern Arabia",
+  "sitelinks": 13,
+  "wiki_en": "Emirate of Beihan",
+  "kind": [
+   "Q189898",
+   "Q3024240"
+  ],
+  "from": 1680,
+  "to": 1967,
+  "capital": [
+   "Beihan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q404774",
+  "en": "Sultanate of Lahej",
+  "ar": "سلطنة لحج",
+  "fr": "Lahej",
+  "desc": "sultanate in southern Arabia (1728–1967)",
+  "sitelinks": 24,
+  "wiki_en": "Sultanate of Lahej",
+  "kind": [
+   "Q12759805",
+   "Q3024240"
+  ],
+  "from": 1728,
+  "to": 1967,
+  "capital": [
+   "Lahij"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2121839",
+  "en": "Alawi",
+  "ar": "مشيخة العلوي",
+  "sitelinks": 12,
+  "wiki_en": "Alawi Sheikhdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1743,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q20804591",
+  "en": "Mawsata",
+  "ar": "الموسطة",
+  "desc": "State in the British Aden Protectorate",
+  "sitelinks": 7,
+  "wiki_en": "Mawsata",
+  "kind": [
+   "Q7275"
+  ],
+  "from": 1780,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q758709",
+  "en": "Audhali",
+  "ar": "سلطنة العوذلي",
+  "fr": "Audhali",
+  "desc": "former country",
+  "sitelinks": 13,
+  "wiki_en": "Audhali",
+  "kind": [
+   "Q3024240",
+   "Q3117863"
+  ],
+  "from": 1800,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1367119",
+  "en": "Upper Yafa",
+  "ar": "سلطنة يافع العليا",
+  "fr": "Haut Yafa",
+  "desc": "former country",
+  "sitelinks": 15,
+  "wiki_en": "Upper Yafa",
+  "kind": [
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1800,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1641428",
+  "en": "Upper Aulaqi Sheikhdom",
+  "ar": "مشيخة العوالق العليا",
+  "fr": "Cheikhat du Haut-Aulaqi",
+  "desc": "former country",
+  "sitelinks": 9,
+  "wiki_en": "Upper Aulaqi Sheikhdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1800,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2121850",
+  "en": "Aqrabi",
+  "ar": "مشيخة العقربي",
+  "sitelinks": 12,
+  "wiki_en": "Aqrabi",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1800,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11910203",
+  "en": "Al-Busi",
+  "ar": "مشيخة البعسي",
+  "desc": "former small state in present-day Yemen, one of the five sheikhdoms of Upper Yafa",
+  "sitelinks": 5,
+  "wiki_en": "Al-Busi",
+  "kind": [
+   "Q3024240",
+   "Q3117863"
+  ],
+  "from": 1800,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q739722",
+  "en": "Wahidi Bir Ali",
+  "ar": "ولاية الواحدي في بير علي",
+  "fr": "Sultanat Wahidi de Bir Ali Amaqin",
+  "desc": "former country",
+  "sitelinks": 8,
+  "wiki_en": "Wahidi Bir Ali",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1830,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1897800",
+  "en": "Wahidi Balhaf",
+  "ar": "سلطنة الواحدي في بالحاف",
+  "fr": "Sultanat Wahidi de Bal'haf et Azzan",
+  "desc": "wahidi state in the British Aden Protectorate",
+  "sitelinks": 13,
+  "wiki_en": "Wahidi Balhaf",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1830,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13375062",
+  "en": "Wahidi Azzan",
+  "ar": "سلطنة الواحدي في عزان",
+  "fr": "Sultanat Wahidi d'Azzan",
+  "desc": "Wahidi sultanate in the Aden Protectorate (1830–1881)",
+  "sitelinks": 6,
+  "wiki_en": "Wahidi Azzan",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1830,
+  "to": 1881,
+  "capital": [
+   "Wahidi Azzan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q751372",
+  "en": "Maflahi",
+  "ar": "مشيخة المفلحي",
+  "desc": "former country",
+  "sitelinks": 12,
+  "wiki_en": "Maflahi",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1850,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q202775",
+  "en": "Qu'aiti Sultanate",
+  "ar": "السلطنة القعيطية",
+  "fr": "État Quaiti de Shihr et Mukalla",
+  "desc": "former state in Hadhramaut",
+  "sitelinks": 16,
+  "wiki_en": "Qu'aiti",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1858,
+  "to": 1967,
+  "capital": [
+   "Mukalla"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q1865132",
+  "en": "Aden Protectorate",
+  "ar": "محمية عدن",
+  "fr": "Protectorat d'Aden",
+  "desc": "1869-1969 UK possession on the Arab Peninsula",
+  "sitelinks": 30,
+  "wiki_en": "Aden Protectorate",
+  "kind": [
+   "Q3024240",
+   "Q164142"
+  ],
+  "from": 1869,
+  "to": 1963,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q65051443",
+  "en": "Sheikhdom of al-ʽIrqa",
+  "ar": "مشيخة آل عرقة",
+  "sitelinks": 4,
+  "wiki_en": "Sheikhdom of al-ʽIrqa",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1900,
+  "to": 1967,
+  "capital": [
+   "Irqa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q580188",
+  "en": "Kingdom of Yemen",
+  "ar": "المملكة المتوكلية اليمنية",
+  "fr": "Royaume mutawakkilite du Yémen",
+  "desc": "historical Arab monarchy",
+  "sitelinks": 45,
+  "wiki_en": "Kingdom of Yemen",
+  "kind": [
+   "Q3024240",
+   "Q3624078",
+   "Q1309121"
+  ],
+  "from": 1918,
+  "to": 1970,
+  "capital": [
+   "Old City of Taiz",
+   "Sanaa"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q49910",
+  "en": "Colony of Aden",
+  "ar": "مستعمرة عدن",
+  "fr": "colonie d'Aden",
+  "desc": "1937-1967 UK possession on the Arab Peninsula",
+  "sitelinks": 32,
+  "wiki_en": "Aden Colony",
+  "kind": [
+   "Q3024240",
+   "Q133156"
+  ],
+  "from": 1937,
+  "to": 1963,
+  "capital": [
+   "Aden"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q856843",
+  "en": "United Arab States",
+  "ar": "الدول العربية المتحدة",
+  "fr": "États arabes unis",
+  "desc": "short-lived confederation of the United Arab Republic (Egypt and Syria) and North Yemen from 1958 to 1961",
+  "sitelinks": 36,
+  "wiki_en": "United Arab States",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1958,
+  "to": 1961,
+  "capital": [
+   "Cairo"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q267584",
+  "en": "Yemen Arab Republic",
+  "ar": "الجمهورية العربية اليمنية",
+  "fr": "République arabe du Yémen",
+  "desc": "state in northern Yemen (1962–1990)",
+  "sitelinks": 52,
+  "wiki_en": "Yemen Arab Republic",
+  "kind": [
+   "Q3024240",
+   "Q3624078"
+  ],
+  "from": 1962,
+  "to": 1990,
+  "capital": [
+   "Sanaa"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q834486",
+  "en": "Federation of South Arabia",
+  "ar": "اتحاد الجنوب العربي",
+  "fr": "Fédération d'Arabie du Sud",
+  "desc": "federal state under British protection in what would become South Arabia",
+  "sitelinks": 36,
+  "wiki_en": "Federation of South Arabia",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1962,
+  "to": 1967,
+  "capital": [
+   "Aden"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1517772",
+  "en": "Protectorate of South Arabia",
+  "ar": "محمية الجنوب العربي",
+  "fr": "Protectorat d'Arabie du Sud",
+  "desc": "former country",
+  "sitelinks": 29,
+  "wiki_en": "Protectorate of South Arabia",
+  "kind": [
+   "Q3024240",
+   "Q164142"
+  ],
+  "from": 1963,
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2378381",
+  "en": "State of Aden",
+  "ar": "ولاية عدن",
+  "fr": "État d'Aden",
+  "desc": "British protectorate (1963–1967)",
+  "sitelinks": 10,
+  "wiki_en": "State of Aden",
+  "kind": [
+   "Q107390"
+  ],
+  "from": 1963,
+  "to": 1967,
+  "capital": [
+   "Aden"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q199841",
+  "en": "South Yemen",
+  "ar": "اليمن الديمقراطي",
+  "fr": "République démocratique populaire du Yémen",
+  "desc": "1967–1990 state in Western Asia",
+  "sitelinks": 69,
+  "wiki_en": "South Yemen",
+  "kind": [
+   "Q3024240",
+   "Q465613"
+  ],
+  "from": 1967,
+  "to": 1990,
+  "capital": [
+   "Aden"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q805",
+  "en": "Yemen",
+  "ar": "اليمن",
+  "fr": "Yémen",
+  "zgh": "ⵢⴰⵎⴰⵏ",
+  "desc": "country in West Asia",
+  "sitelinks": 319,
+  "wiki_en": "Yemen",
+  "kind": [
+   "Q3624078",
+   "Q6256"
+  ],
+  "from": 1990,
+  "capital": [
+   "Sanaa",
+   "Aden"
+  ],
+  "rulers_found": 849
+ },
+ {
+  "id": "Q20401934",
+  "en": "Hadhramaut Tribal Alliance",
+  "ar": "حلف قبائل حضرموت",
+  "desc": "militant group in the Yemeni Civil War",
+  "sitelinks": 8,
+  "wiki_en": "Hadhramaut Tribal Alliance",
+  "kind": [
+   "Q133311",
+   "Q17149090"
+  ],
+  "from": 2013,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q182279",
+  "en": "Fadhli Sultanate",
+  "ar": "سلطنة الفضلي",
+  "fr": "Sultanat de Fadhli",
+  "desc": "sultanate",
+  "sitelinks": 16,
+  "wiki_en": "Fadhli Sultanate",
+  "kind": [
+   "Q12759805",
+   "Q82794",
+   "Q3024240"
+  ],
+  "to": 1967,
+  "capital": [
+   "Shuqrah"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q207017",
+  "en": "Ziyadid dynasty",
+  "ar": "زياديون",
+  "fr": "dynastie ziyadide",
+  "desc": "dynasty",
+  "sitelinks": 13,
+  "wiki_en": "Ziyadid dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q230385",
+  "en": "Zurayids",
+  "ar": "الدولة الزريعية",
+  "fr": "Dynastie Zurayide",
+  "desc": "Yemeni dynasty of the 11th and 12th centuries",
+  "sitelinks": 8,
+  "wiki_en": "Zurayid dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q925899",
+  "en": "Shaib",
+  "ar": "مشيخة الشعيب",
+  "fr": "Sheikhat de Shaib",
+  "desc": "former Shikhdom, now part of Yemen",
+  "sitelinks": 12,
+  "wiki_en": "Shaib",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1172593",
+  "en": "Dathina",
+  "ar": "مشيخة دثينة",
+  "fr": "Dathina",
+  "desc": "former country",
+  "sitelinks": 13,
+  "wiki_en": "Dathina",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1295806",
+  "en": "Lower Yafa",
+  "ar": "سلطنة يافع السفلى",
+  "fr": "Sultanat du Bas-Yafa",
+  "desc": "former state",
+  "sitelinks": 14,
+  "wiki_en": "Lower Yafa",
+  "kind": [
+   "Q3024240",
+   "Q1371288",
+   "Q12759805"
+  ],
+  "to": 1967,
+  "capital": [
+   "Jaʿār"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1411866",
+  "en": "Najahids",
+  "ar": "نجاحيون",
+  "fr": "Dynastie najâhide",
+  "desc": "Historical East African line of succession",
+  "sitelinks": 8,
+  "wiki_en": "Najahid dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "to": 1158,
+  "rulers_found": 2
+ },
+ {
+  "id": "Q1897860",
+  "en": "Upper Aulaqi Sultanate",
+  "ar": "سلطنة العوالق العليا",
+  "desc": "1700s–1967 state in southwest Arabia",
+  "sitelinks": 11,
+  "wiki_en": "Upper Aulaqi Sultanate",
+  "kind": [
+   "Q12759805"
+  ],
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1998401",
+  "en": "North Yemen",
+  "ar": "اليمن الشمالي",
+  "fr": "Nordjemen",
+  "desc": "generic term designating the north-western part of the state of Yemen",
+  "sitelinks": 19,
+  "wiki_en": "North Yemen",
+  "kind": [
+   "Q82794",
+   "Q3024240",
+   "Q16887380"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2121845",
+  "en": "Lower Aulaqi Sultanate",
+  "ar": "سلطنة العوالق السفلى",
+  "sitelinks": 11,
+  "wiki_en": "Lower Aulaqi Sultanate",
+  "kind": [
+   "Q12759805"
+  ],
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3133774",
+  "en": "Wahidi Haban",
+  "ar": "سلطنة الواحدي في حبان",
+  "fr": "Sultanat Wahidi de Habban",
+  "desc": "c. 1640 – 1967 state in modern Yemen",
+  "sitelinks": 8,
+  "wiki_en": "Wahidi Haban",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3443999",
+  "en": "Subeihi",
+  "ar": "سلطنة الصبيحي",
+  "desc": "tribe in Yemen",
+  "sitelinks": 5,
+  "wiki_en": "Subeihi",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3827597",
+  "en": "Banu Hamdan",
+  "ar": "همدان",
+  "desc": "Arabic tribal group",
+  "sitelinks": 11,
+  "wiki_en": "Banu Hamdan",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3913315",
+  "en": "Murad",
+  "ar": "مراد",
+  "desc": "tribe",
+  "sitelinks": 4,
+  "wiki_en": "Murad (tribe)",
+  "kind": [
+   "Q3117863",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4702204",
+  "en": "Al-Ansi",
+  "ar": "قبيلة عنس",
+  "sitelinks": 4,
+  "wiki_en": "Al-Ansi",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4849435",
+  "en": "Bakil",
+  "ar": "بكيل",
+  "desc": "tribal confederation",
+  "sitelinks": 4,
+  "wiki_en": "Bakil",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11917803",
+  "en": "Al-Dhubi",
+  "ar": "مشيخة الضبي",
+  "desc": "former state of the British Aden Protectorate",
+  "sitelinks": 5,
+  "wiki_en": "Al-Dhubi",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": 1967,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11929792",
+  "en": "Khawlan",
+  "ar": "خولان",
+  "desc": "Arabs Tribe",
+  "sitelinks": 5,
+  "wiki_en": "Khawlan",
+  "kind": [
+   "Q3117863",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11950414",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16125570",
+  "en": "al-Jund province",
+  "ar": "إقليم الجند",
+  "desc": "province in Yemen",
+  "sitelinks": 3,
+  "wiki_en": "Janad Region",
+  "kind": [
+   "Q3024240",
+   "Q56061"
+  ],
+  "capital": [
+   "Ta'izz"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16822366",
+  "en": "Banu Kathir",
+  "ar": "الكثيري",
+  "sitelinks": 1,
+  "wiki_en": "Banu Kathir",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q20391324",
+  "ar": "الخامري",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q29513482",
+  "en": "Wayla",
+  "ar": "وايله",
+  "desc": "tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1884830",
+  "en": "Mahdids",
+  "ar": "بني مهدي",
+  "fr": "Dynastie Mahdide",
+  "desc": "1159-1174 CE Himyarite dynasty in Yemen",
+  "sitelinks": 7,
+  "wiki_en": "Mahdids",
+  "kind": [
+   "Q133311",
+   "Q164950"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q369778",
+  "en": "Kingdom of Hadhramaut",
+  "ar": "مملكة حضرموت",
+  "fr": "Royaume d'Hadramaout",
+  "desc": "ancient kingdom in southern Arabia",
+  "sitelinks": 17,
+  "wiki_en": "Kingdom of Hadhramaut",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4837039",
+  "en": "Ba'Alawi Sada",
+  "ar": "آل باعلوي",
+  "desc": "family descended from Banu Hashim dynasty",
+  "sitelinks": 7,
+  "wiki_en": "Ba 'Alawi sada",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 63
+ }
+]

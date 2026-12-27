@@ -1,0 +1,10173 @@
+[
+ {
+  "id": "Q2548705",
+  "en": "Great Mosque of Sana'a",
+  "ar": "الجامع الكبير",
+  "fr": "Grande Mosquée de Sanaa",
+  "desc": "mosque in Sanaa, Yemen",
+  "sitelinks": 22,
+  "wiki_en": "Great Mosque of Sanaa",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.353089,
+   "lon": 44.214928
+  }
+ },
+ {
+  "id": "Q140131",
+  "en": "Zafar",
+  "ar": "ظفار يريم",
+  "fr": "Zafar",
+  "desc": "human settlement in Yemen",
+  "sitelinks": 20,
+  "wiki_en": "Zafar, Yemen",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 14.21389794,
+   "lon": 44.40287441
+  }
+ },
+ {
+  "id": "Q2005211",
+  "en": "Shabwa",
+  "ar": "شبوة",
+  "fr": "Chabwa",
+  "desc": "ancient city in Yemen; former capital of the Kingdom of Hadramaut",
+  "sitelinks": 18,
+  "wiki_en": "Shabwa",
+  "kind": [
+   "Q515",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.368888888889,
+   "lon": 47.023611111111
+  }
+ },
+ {
+  "id": "Q4115837",
+  "en": "Al Saleh Mosque",
+  "ar": "جامع الصالح",
+  "fr": "mosquée Al-Saleh",
+  "desc": "mosque in Sana'a, Yemen",
+  "sitelinks": 17,
+  "wiki_en": "Al-Saleh Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3258,
+   "lon": 44.2077
+  }
+ },
+ {
+  "id": "Q791823",
+  "en": "Temple of Awwam",
+  "ar": "معبد أوام",
+  "fr": "Temple d'Awām",
+  "desc": "Archaeological site in Yemen",
+  "sitelinks": 15,
+  "wiki_en": "Temple of Awwam",
+  "kind": [
+   "Q44539",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.404419,
+   "lon": 45.355844
+  }
+ },
+ {
+  "id": "Q130254",
+  "en": "Sirwah",
+  "ar": "صرواح",
+  "fr": "Sirwah",
+  "desc": "ancient city in Yemen",
+  "sitelinks": 14,
+  "wiki_en": "Sirwah",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.451778,
+   "lon": 45.018117
+  }
+ },
+ {
+  "id": "Q10951815",
+  "en": "Al-Muhdhar Mosque",
+  "ar": "مسجد المحضار",
+  "desc": "Historic mosque in Tarim, Yemen",
+  "sitelinks": 14,
+  "wiki_en": "Al-Muhdhar Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.054523,
+   "lon": 48.998379
+  }
+ },
+ {
+  "id": "Q12204214",
+  "en": "Jennad Mosque",
+  "ar": "جامع الجند",
+  "fr": "Mosquée Al-Janad",
+  "desc": "mosque in Yemen",
+  "sitelinks": 13,
+  "wiki_en": "Al-Janad Mosque",
+  "kind": [
+   "Q32815",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 13.668683980915317,
+   "lon": 44.1664575159737
+  }
+ },
+ {
+  "id": "Q12204207",
+  "en": "Al-Bakiriyya Mosque",
+  "ar": "جامع البكيرية",
+  "fr": "mosquée al-Bakiriyya",
+  "desc": "mosque in Sanaa', Yemen",
+  "sitelinks": 12,
+  "wiki_en": "Al-Bakiriyya Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.353055555556,
+   "lon": 44.215
+  }
+ },
+ {
+  "id": "Q12204250",
+  "en": "Queen Arwa Mosque",
+  "ar": "مسجد الملكة أروى بنت أحمد الصليحي",
+  "fr": "mosquée de la Reine Arwa",
+  "desc": "Historic mosque in Jiblah, Yemen",
+  "sitelinks": 10,
+  "wiki_en": "Queen Arwa Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9221,
+   "lon": 44.1459
+  }
+ },
+ {
+  "id": "Q13668725",
+  "en": "Al-Mahdi Mosque",
+  "ar": "جامع قبة المهدي",
+  "fr": "mosquée Al-Mahdi",
+  "desc": "mosque in Sanaa, Yemen",
+  "sitelinks": 10,
+  "wiki_en": "Al-Mahdi Mosque, Sanaa",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.353,
+   "lon": 44.2092
+  }
+ },
+ {
+  "id": "Q1837324",
+  "en": "National Museum of Yemen",
+  "ar": "المتحف الوطني",
+  "desc": "An Archaeological & Cultural museum in Sana'a, in Yemen",
+  "sitelinks": 9,
+  "wiki_en": "National Museum of Yemen",
+  "kind": [
+   "Q17431399",
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 15.35588,
+   "lon": 44.20606
+  }
+ },
+ {
+  "id": "Q6931751",
+  "en": "Mudhaffar Mosque",
+  "ar": "جامع المظفر",
+  "desc": "Mosque in Taiz, Yemen",
+  "sitelinks": 9,
+  "wiki_en": "Mudhaffar Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.57167227543622,
+   "lon": 44.01058184243712
+  }
+ },
+ {
+  "id": "Q16120623",
+  "en": "Barran Temple",
+  "ar": "عرش بلقيس",
+  "desc": "Sabean temple in Yemen",
+  "sitelinks": 9,
+  "wiki_en": "Bar'an Temple",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.403211,
+   "lon": 45.343122
+  }
+ },
+ {
+  "id": "Q12204201",
+  "en": "Al-Asha'ir Mosque",
+  "ar": "جامع الأشاعر",
+  "desc": "Mosque",
+  "sitelinks": 8,
+  "wiki_en": "Al-Asha'ir Mosque",
+  "kind": [
+   "Q32815",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 14.195191868084652,
+   "lon": 43.316680924254506
+  }
+ },
+ {
+  "id": "Q12204203",
+  "en": "Al-Ashrafiya Madrasa",
+  "ar": "المدرسة الأشرفية",
+  "desc": "A historic Islamic school, mosque, and Khanqah in the city of Taiz. It was built by the seventh king of the Rasulid dynasty, Sultan Al-Malik Al-Ashraf Ismail ibn Al-Abbas, in the year 800 AH (corresponding to 1397 AD).",
+  "sitelinks": 8,
+  "wiki_en": "Ashrafiya Mosque",
+  "kind": [
+   "Q35112127",
+   "Q132834",
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.569372572549923,
+   "lon": 44.01089883738531
+  }
+ },
+ {
+  "id": "Q13668727",
+  "en": "Talha Mosque",
+  "ar": "قبة طلحة",
+  "desc": "mosque in Yemen",
+  "sitelinks": 8,
+  "wiki_en": "Talha Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.353888888889,
+   "lon": 44.2125
+  }
+ },
+ {
+  "id": "Q16207731",
+  "en": "Aidrus Mosque",
+  "ar": "جامع العيدروس",
+  "desc": "mosque in Crater, Aden, Yemen",
+  "sitelinks": 8,
+  "wiki_en": "Aidrus Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7724,
+   "lon": 45.0364
+  }
+ },
+ {
+  "id": "Q20410540",
+  "en": "Al-Hadi Mosque",
+  "ar": "جامع الهادي",
+  "desc": "mosque located in Sa'da - Yemen",
+  "sitelinks": 8,
+  "wiki_en": "Al-Hadi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.938891666666667,
+   "lon": 43.76501944444445
+  }
+ },
+ {
+  "id": "Q24254212",
+  "en": "St. Francis of Assisi Church, Aden",
+  "ar": "كنيسة القديس فرنسيس الأسيزي",
+  "desc": "church in Aden, Yemen",
+  "sitelinks": 8,
+  "wiki_en": "Proto-Cathedral St. Francis of Assisi, Aden",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 12.7886,
+   "lon": 44.9796
+  }
+ },
+ {
+  "id": "Q119047189",
+  "en": "Ancient Dam of Ma’rib",
+  "fr": "barrage de Marib",
+  "desc": "ancient dam and archaeological site in Yemen",
+  "sitelinks": 8,
+  "kind": [
+   "Q839954",
+   "Q109607",
+   "Q18247357"
+  ],
+  "coord": {
+   "lat": 15.403339,
+   "lon": 45.266192
+  }
+ },
+ {
+  "id": "Q12208348",
+  "en": "Fort Al-Ghwayzi",
+  "ar": "حصن الغويزي",
+  "desc": "Historical fort in Mukalla",
+  "sitelinks": 7,
+  "wiki_en": "Al-Ghwayzi Fortress",
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 14.55838,
+   "lon": 49.13646
+  }
+ },
+ {
+  "id": "Q12233400",
+  "en": "Cairo Castle",
+  "ar": "قلعة القاهرة",
+  "desc": "Yemeni castle",
+  "sitelinks": 7,
+  "wiki_en": "Al-Qahira Castle",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 13.567,
+   "lon": 44.0135
+  }
+ },
+ {
+  "id": "Q21153119",
+  "en": "Al-Qalis Church",
+  "ar": "القليس",
+  "desc": "Oriental Orthodox church building in Sanaa, Yemen",
+  "sitelinks": 7,
+  "wiki_en": "Al-Qalis Church",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 15.353972222222222,
+   "lon": 44.21805555555556
+  }
+ },
+ {
+  "id": "Q1653152",
+  "en": "Al Tawheed Mosque",
+  "ar": "مسجد التوحيد",
+  "desc": "mosque in Yemen",
+  "sitelinks": 6,
+  "wiki_en": "Al Tawheed Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.34833333,
+   "lon": 44.22694444
+  }
+ },
+ {
+  "id": "Q1653261",
+  "en": "Alansar Mosque",
+  "ar": "مسجد الأنصار",
+  "desc": "mosque in Sana'a, Yemen",
+  "sitelinks": 6,
+  "wiki_en": "Alansar Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.33916667,
+   "lon": 44.20805556
+  }
+ },
+ {
+  "id": "Q1653270",
+  "en": "Alemaan Mosque",
+  "ar": "مسجد الإيمان",
+  "desc": "mosque in Sana'a, Yemen",
+  "sitelinks": 6,
+  "wiki_en": "Alemaan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.35027778,
+   "lon": 44.22555556
+  }
+ },
+ {
+  "id": "Q1653287",
+  "en": "Al Shohada Mosque",
+  "ar": "مسجد الشهداء",
+  "desc": "mosque in Sana'a, Yemen",
+  "sitelinks": 6,
+  "wiki_en": "Al Shohada Mosque (Sanaa)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.34861111,
+   "lon": 44.21583333
+  }
+ },
+ {
+  "id": "Q1653467",
+  "en": "Albolaily Mosque",
+  "ar": "مسجد البليلي",
+  "desc": "mosque in Sanaa, Yemen",
+  "sitelinks": 6,
+  "wiki_en": "Albolaily Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.34194444,
+   "lon": 44.21055556
+  }
+ },
+ {
+  "id": "Q1653497",
+  "en": "Hanzal Mosque",
+  "ar": "مسجد حنظل",
+  "desc": "mosque in Sana'a, Yemen",
+  "sitelinks": 6,
+  "wiki_en": "Hanzal Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.35277778,
+   "lon": 44.19916667
+  }
+ },
+ {
+  "id": "Q107889506",
+  "en": "Masjid Qubbat Bayt Az-Zum",
+  "ar": "مسجد قبة الزوم",
+  "desc": "Mosque in Jiblah, Yemen",
+  "sitelinks": 6,
+  "wiki_en": "Qubbat az-Zum Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.923158333333333,
+   "lon": 44.14803888888889
+  }
+ },
+ {
+  "id": "Q12204343",
+  "en": "Salah al-Din Mosque",
+  "ar": "جامع صلاح الدين",
+  "desc": "mosque in Old Sana'a, Yemen",
+  "sitelinks": 5,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3539,
+   "lon": 44.2125
+  }
+ },
+ {
+  "id": "Q122367701",
+  "en": "Al-Shadhili Mosque",
+  "ar": "مسجد الشاذلي (المخا)",
+  "desc": "Mosque in Mokha, Yemen",
+  "sitelinks": 5,
+  "wiki_en": "Al-Shadhili Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.322198078824202,
+   "lon": 43.247509882772775
+  }
+ },
+ {
+  "id": "Q127220475",
+  "en": "Abdulhadi as-Soudi Mosque",
+  "ar": "مسجد عبد الهادي السودي",
+  "desc": "destroyed mosque in the city of Taiz, Yemen",
+  "sitelinks": 5,
+  "wiki_en": "Abdulhadi as-Soudi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5696218,
+   "lon": 44.0079645
+  }
+ },
+ {
+  "id": "Q129332",
+  "en": "Kaminahu",
+  "ar": "كاميناهو",
+  "fr": "Kaminahu",
+  "desc": "ancient human settlement",
+  "sitelinks": 4,
+  "wiki_en": "Kaminahu",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.2025,
+   "lon": 44.70833333
+  }
+ },
+ {
+  "id": "Q20191045",
+  "en": "Al-Masajid",
+  "ar": "المساجد (موقع أثري)",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 4,
+  "wiki_en": "Al-Masajid (archaeological site)",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q20396477",
+  "en": "Qu'aiti palace",
+  "ar": "قصر السلطان القعيطي",
+  "desc": "building in Al-Mukalla, Yemen",
+  "sitelinks": 4,
+  "wiki_en": "Qu'aiti Sultan Palace",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 14.5314,
+   "lon": 49.1277
+  }
+ },
+ {
+  "id": "Q100234984",
+  "en": "Ba'alawi Mosque",
+  "ar": "مسجد باعلوي",
+  "desc": "Historical mosque in Tarim, Yemen",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.056505555555557,
+   "lon": 48.998155555555556
+  }
+ },
+ {
+  "id": "Q122387751",
+  "en": "Al Abbas Mosque",
+  "ar": "مسجد العباس",
+  "desc": "historic mosque in Yemen",
+  "sitelinks": 4,
+  "wiki_en": "Al-Abbas Mosque (Yemen)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.208075431408492,
+   "lon": 44.43114119429817
+  }
+ },
+ {
+  "id": "Q124255415",
+  "en": "Great Mosque of Zabid",
+  "ar": "الجامع الكبير في زبيد",
+  "desc": "mosque in Zabid, Yemen",
+  "sitelinks": 4,
+  "wiki_en": "Great Mosque of Zabid",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.195916666666667,
+   "lon": 43.31258333333333
+  }
+ },
+ {
+  "id": "Q1582152",
+  "en": "House of Folklore",
+  "ar": "بيت الموروث الشعبي",
+  "desc": "museum in Yemen",
+  "sitelinks": 3,
+  "wiki_en": "House of Folklore",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 15.34833333,
+   "lon": 44.19944444
+  }
+ },
+ {
+  "id": "Q1833830",
+  "en": "Aljabowbi Castle",
+  "ar": "قلعة الجبوبي",
+  "desc": "building in Sana'a, Yemen",
+  "sitelinks": 3,
+  "wiki_en": "Al-Jabowbi Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 15.29166667,
+   "lon": 44.1925
+  }
+ },
+ {
+  "id": "Q12204182",
+  "en": "Al-abhar Mosque",
+  "ar": "جامع الأبهر",
+  "desc": "mosque in Old Sana'a, Yemen",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22684997",
+  "ar": "الجامع الكبير",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q127220464",
+  "en": "Sufyan Mosque",
+  "ar": "جامع سفيان",
+  "desc": "historic mosque in the city of Lahij, Yemen",
+  "sitelinks": 3,
+  "wiki_en": "Sufyan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.0728372,
+   "lon": 44.8880235
+  }
+ },
+ {
+  "id": "Q1653309",
+  "en": "Al Khair Mosque",
+  "ar": "مسجد الخير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q1653455",
+  "en": "Sheba Palace",
+  "ar": "قصر سبأ",
+  "desc": "building in Aden, Yemen",
+  "sitelinks": 2,
+  "wiki_en": "Saba' Palace",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 12.800277777778,
+   "lon": 45.039444444444
+  }
+ },
+ {
+  "id": "Q6756134",
+  "ar": "جامع أحمد بن علوان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 18.76697059365281,
+   "lon": 41.4100485958215
+  }
+ },
+ {
+  "id": "Q12204358",
+  "ar": "جامع قبة المتوكل",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.35503,
+   "lon": 44.206321
+  }
+ },
+ {
+  "id": "Q12242763",
+  "ar": "مسجد الطواشي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16118058",
+  "en": "Madrasa Al-Motebiah",
+  "ar": "المدرسة المعتبية",
+  "sitelinks": 2,
+  "kind": [
+   "Q132834",
+   "Q32815",
+   "Q35112127"
+  ],
+  "coord": {
+   "lat": 13.568632534380958,
+   "lon": 44.00914452408122
+  }
+ },
+ {
+  "id": "Q19457972",
+  "en": "Dar as-Sa'd",
+  "ar": "دار السعادة",
+  "desc": "former royal palace in Sana'a, Yemen",
+  "sitelinks": 2,
+  "wiki_en": "Dar as-Sa'd",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q20406142",
+  "ar": "الجامع الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.931355009119802,
+   "lon": 43.47890476996606
+  }
+ },
+ {
+  "id": "Q20422565",
+  "ar": "مسجد ومدرسة الإسكندرية",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20424868",
+  "en": "Aban Mosque",
+  "ar": "مسجد أبان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7813,
+   "lon": 45.0357
+  }
+ },
+ {
+  "id": "Q22686659",
+  "en": "Al-Zumar Mosque",
+  "ar": "جامع الزمر",
+  "desc": "mosque in Old Sana'a, Yemen",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686698",
+  "en": "Al-Falihi Mosque",
+  "ar": "جامع الفليحي",
+  "desc": "mosque in Old Sana'a, Yemen",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686908",
+  "en": "Farwa bin M'sik Mosque",
+  "ar": "جامع فروة بن مسيك",
+  "fr": "mosquée de Farwa bin M'sik",
+  "desc": "mosque in Old Sana'a, Yemen",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q29877908",
+  "en": "Yemen University",
+  "ar": "جامعة اليمن",
+  "desc": "university in Yemen",
+  "sitelinks": 2,
+  "kind": [
+   "Q41176",
+   "Q4671277"
+  ],
+  "coord": {
+   "lat": 15.3707567,
+   "lon": 44.1669493
+  }
+ },
+ {
+  "id": "Q105492574",
+  "ar": "جامع النهرين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q106950368",
+  "en": "Ranad Fort",
+  "ar": "حصن الرناد",
+  "desc": "building in Hadhramaut Governorate, Yemen",
+  "sitelinks": 2,
+  "wiki_en": "Al-Ranad Fort",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 16.054833333333335,
+   "lon": 48.99627777777778
+  }
+ },
+ {
+  "id": "Q116216805",
+  "en": "Al-Math'hab Mosque",
+  "ar": "جامع المذهب",
+  "fr": "mosquée Al-Math'hab",
+  "desc": "Mosque in the old city of Sanaa - Yemen",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.35410668185459,
+   "lon": 44.216773370332575
+  }
+ },
+ {
+  "id": "Q116217543",
+  "en": "Janah Mosque",
+  "ar": "جامع جناح",
+  "fr": "mosquée Janah",
+  "desc": "Mosque in the old city of Sanaa",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.35410668185459,
+   "lon": 44.216773370332575
+  }
+ },
+ {
+  "id": "Q122235293",
+  "ar": "جامع مدينة الشحر",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.754023339289446,
+   "lon": 49.605589521137674
+  }
+ },
+ {
+  "id": "Q122235316",
+  "ar": "الجامع الكبير (الحديدة)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.793416449732733,
+   "lon": 42.94384854674689
+  }
+ },
+ {
+  "id": "Q122236126",
+  "en": "Shibam Grand Mosque",
+  "ar": "جامع هارون الرشيد (شبام)",
+  "desc": "Mosque in Shibam, Yemen",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.926492160335801,
+   "lon": 48.62549052050037
+  }
+ },
+ {
+  "id": "Q122258991",
+  "ar": "الجامع الكبير(الخوخة)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.805558838486492,
+   "lon": 43.24664273987124
+  }
+ },
+ {
+  "id": "Q122272783",
+  "ar": "الجامع الكبير (ذمار)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.549306087910717,
+   "lon": 44.40530930541571
+  }
+ },
+ {
+  "id": "Q122352643",
+  "ar": "الجامع الكبير (شهارة)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.184788971063107,
+   "lon": 43.7010379168406
+  }
+ },
+ {
+  "id": "Q122368154",
+  "ar": "جامع حبان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.93779970880122,
+   "lon": 45.59430903370223
+  }
+ },
+ {
+  "id": "Q122370933",
+  "ar": "جامع حورة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.689533990575201,
+   "lon": 43.60113475275854
+  }
+ },
+ {
+  "id": "Q122372097",
+  "ar": "جامع الشيخ عبد الكبير بن عبد الحق",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.540023578676625,
+   "lon": 46.8252121644519
+  }
+ },
+ {
+  "id": "Q122389185",
+  "ar": "مسجد الجامع (لحج)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.057667490625986,
+   "lon": 44.881289209202684
+  }
+ },
+ {
+  "id": "Q122417316",
+  "ar": "مسجد الحسني (الغيضة)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.216467432890227,
+   "lon": 52.20021981248997
+  }
+ },
+ {
+  "id": "Q122437312",
+  "ar": "الجامع الكبير (عمران)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.66369857020854,
+   "lon": 43.944441759856595
+  }
+ },
+ {
+  "id": "Q122441658",
+  "ar": "مسجد الدولة (لحج)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.056824140548214,
+   "lon": 44.885343219631146
+  }
+ },
+ {
+  "id": "Q122468459",
+  "ar": "الجامع الكبير (شبام كوكبان)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.50968856531635,
+   "lon": 43.90368168288252
+  }
+ },
+ {
+  "id": "Q122476594",
+  "ar": "الجامع الكبير (كمران)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.335348981995665,
+   "lon": 42.61180129549354
+  }
+ },
+ {
+  "id": "Q122536006",
+  "ar": "مسجد أهل الكهف",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.522532524042125,
+   "lon": 44.04905927533041
+  }
+ },
+ {
+  "id": "Q122621326",
+  "ar": "الجامع الكبير (ثلاء)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.575362551675077,
+   "lon": 43.90252956090125
+  }
+ },
+ {
+  "id": "Q122650233",
+  "ar": "جامع الناصر (صعدة)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.948075832099555,
+   "lon": 43.27511375492836
+  }
+ },
+ {
+  "id": "Q122678064",
+  "ar": "الجامع الكبير (الحزم)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.164608523381936,
+   "lon": 44.77706374606052
+  }
+ },
+ {
+  "id": "Q122687874",
+  "ar": "جامع علها (سقطرى)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q122759633",
+  "ar": "مسجد العسقلاني (عدن)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.776498484063007,
+   "lon": 45.03934525556552
+  }
+ },
+ {
+  "id": "Q122803180",
+  "ar": "مسجد النبي شعيب (تعز)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.773641911868575,
+   "lon": 43.846468597056955
+  }
+ },
+ {
+  "id": "Q122818680",
+  "ar": "الجامع الكبير (بيت الفقيه)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.518985316954973,
+   "lon": 43.32612107984221
+  }
+ },
+ {
+  "id": "Q122831840",
+  "ar": "جامع ذي إشراق",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.812935756552417,
+   "lon": 44.158360222366994
+  }
+ },
+ {
+  "id": "Q123013463",
+  "ar": "جامع قيدان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.470280715646012,
+   "lon": 43.57638594101026
+  }
+ },
+ {
+  "id": "Q125496483",
+  "ar": "مسجد المرادية",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.353055555555555,
+   "lon": 44.215
+  }
+ },
+ {
+  "id": "Q125497456",
+  "ar": "جامع الضلاع",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q125497458",
+  "ar": "جامع المجاهد علي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q125497472",
+  "ar": "الجامع الكبير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q126031583",
+  "en": "Alzahra Mosque in Sanhan, Yemen",
+  "ar": "جامع الزهراء",
+  "desc": "Mosque in Sanhan and Bani Bahlul District, Yemen",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q126101258",
+  "en": "Al Nahdain Mosque",
+  "ar": "جامع النهدين",
+  "desc": "Presidential mosque in Yemen",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.315211111111111,
+   "lon": 44.21361944444445
+  }
+ },
+ {
+  "id": "Q130327205",
+  "en": "Al-Aidarous gate",
+  "ar": "سدة العيدروس",
+  "desc": "building in Ash-Shihr, Yemen",
+  "sitelinks": 2,
+  "wiki_en": "Al-Aidarous gate",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 14.76107,
+   "lon": 49.60758
+  }
+ },
+ {
+  "id": "Q139995070",
+  "en": "Al-Zahiriyah Madrasa (Taiz)",
+  "ar": "المدرسة الظاهرية (تعز)",
+  "desc": "Historic 1428 madrasa in Taiz, Yemen, built during the Rasulid era.",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815",
+   "Q132834",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 13.5699,
+   "lon": 44.0133
+  }
+ },
+ {
+  "id": "Q11925126",
+  "en": "Hadda",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q11925619",
+  "en": "Hila",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q11925725",
+  "desc": "archaeological site in Ibb Governorate, Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q12192232",
+  "ar": "المتحف الوطني",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12192233",
+  "ar": "المتحف الوطني",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12208346",
+  "ar": "حصن الغراب",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q12216778",
+  "en": "Samdan",
+  "ar": "سمدان",
+  "sitelinks": 1,
+  "kind": [
+   "Q1081138",
+   "Q1785071"
+  ]
+ },
+ {
+  "id": "Q12238583",
+  "ar": "متحف الآثار التعليمي بجامعة ذمار",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238594",
+  "ar": "متحف الحبيلين",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238596",
+  "ar": "متحف الحوطة",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238610",
+  "ar": "متحف الضالع",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238613",
+  "ar": "متحف العادات والتقاليد",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238616",
+  "ar": "متحف الغيظة",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238617",
+  "ar": "متحف المكلا",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238618",
+  "ar": "متحف الموروث الشعبي",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238632",
+  "ar": "متحف بينون",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238633",
+  "ar": "متحف بيحان",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238640",
+  "ar": "متحف جامعة عدن",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 12.812914980754584,
+   "lon": 45.03836643243351
+  }
+ },
+ {
+  "id": "Q12238649",
+  "ar": "متحف ذمار الإقليمي",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238650",
+  "ar": "متحف زنجبار",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238651",
+  "ar": "متحف سيئون",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238659",
+  "ar": "متحف ظفار",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12246903",
+  "ar": "مينا قنا",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q16117761",
+  "ar": "المدرسة الأسدية",
+  "sitelinks": 1,
+  "kind": [
+   "Q132834",
+   "Q41176",
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16127926",
+  "ar": "حصن الموشح",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q19818975",
+  "ar": "ناعط",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.78055556,
+   "lon": 44.12972222
+  }
+ },
+ {
+  "id": "Q19834222",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.5802784,
+   "lon": 44.06999969
+  }
+ },
+ {
+  "id": "Q20382705",
+  "ar": "الحصن الشامخ",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20395913",
+  "ar": "قشلة باقم",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20395953",
+  "ar": "قشلة مجز",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396126",
+  "ar": "حصن الجاهلي الكافر",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396209",
+  "ar": "حصن الجوة",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396245",
+  "ar": "حصن الحجلة",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396406",
+  "ar": "حصن الدامغ",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396609",
+  "ar": "حصن الصمع",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396733",
+  "ar": "حصن العسلة",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396918",
+  "ar": "حصن القدم",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396941",
+  "ar": "حصن القرانع",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20396961",
+  "ar": "حصن القفل",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20397171",
+  "ar": "حصن الوجيه",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20397451",
+  "ar": "حصن براش",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20397850",
+  "ar": "حصن تالبة",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20397910",
+  "ar": "حصن جبل العشة",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20397951",
+  "ar": "حصن جبل يمين",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20398009",
+  "ar": "حصن حجر السيد",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20398273",
+  "ar": "حصن شرياف",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20398292",
+  "ar": "حصن شمسان",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20398372",
+  "ar": "حصن غالب",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20398540",
+  "ar": "حصن كوكبان",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20398728",
+  "ar": "حصن منابر",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q20400063",
+  "ar": "قلعة السنارة",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q20400227",
+  "ar": "قلعة الصفقين",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q20400428",
+  "en": "Al Hudayda Castle",
+  "ar": "قلعة الكورنيش",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 14.7851,
+   "lon": 42.9474
+  }
+ },
+ {
+  "id": "Q20401263",
+  "ar": "قلعة شداء",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q21076332",
+  "desc": "archaeological site in Abyan Governorate, Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 13.362763,
+   "lon": 45.715127
+  }
+ },
+ {
+  "id": "Q61397432",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 12.786766666666667,
+   "lon": 44.976480555555554
+  }
+ },
+ {
+  "id": "Q111475538",
+  "ar": "دار المنظر",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q119041194",
+  "en": "archaeological site of Marib",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.416667,
+   "lon": 45.333333
+  }
+ },
+ {
+  "id": "Q122386716",
+  "ar": "متحف_الآثار_(جامعة_صنعاء)",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q124470720",
+  "en": "Al-Wa'al Mosque",
+  "ar": "مسجد الوعل",
+  "desc": "mosque in Tarim",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.05485587,
+   "lon": 48.99475604
+  }
+ },
+ {
+  "id": "Q125497798",
+  "ar": "حصن بن عياش",
+  "sitelinks": 1,
+  "kind": [
+   "Q57821"
+  ]
+ },
+ {
+  "id": "Q134502456",
+  "ar": "كنيسة القديسة تريزا الطفل يسوع الرعية الكاثوليكية، تعز",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q134502790",
+  "ar": "كنيسة أبرشية القلب المقدس الكاثوليكية، الحديدة",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q136296676",
+  "en": "Mared Al Thawrah (The Revolution Titan)",
+  "ar": "مارد الثورة",
+  "desc": "a former memorial monument in Sana'a, Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 15.354,
+   "lon": 44.206
+  }
+ },
+ {
+  "id": "Q136447260",
+  "en": "Al-Guza cave",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954",
+   "Q35509"
+  ],
+  "coord": {
+   "lat": 15.460555555555555,
+   "lon": 48.30638888888889
+  }
+ },
+ {
+  "id": "Q136831878",
+  "en": "Hisn Al Manar",
+  "ar": "حصن المنار",
+  "desc": "Historical Fort in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 14.05,
+   "lon": 44.47638888888889
+  }
+ },
+ {
+  "id": "Q139799747",
+  "ar": "المدرسة الأتابكية",
+  "sitelinks": 1,
+  "kind": [
+   "Q1081138",
+   "Q132834",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 13.5651458,
+   "lon": 44.0032752
+  }
+ },
+ {
+  "id": "Q139913697",
+  "en": "Mosque of Zafar Dhibin",
+  "ar": "مسجد ظفار ذيبين",
+  "desc": "mosque in Yemen",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.993617702260936,
+   "lon": 44.15794752450707
+  }
+ },
+ {
+  "id": "Q140668412",
+  "ar": "المدرسة الفرحانية (زبيد)",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176",
+   "Q132834",
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q41530711",
+  "en": "HDOR 410",
+  "fr": "HDOR 410",
+  "desc": "mid-Holocene campsite",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q119041557",
+  "en": "Ancient City of Ma’rib",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.426878,
+   "lon": 45.335228
+  }
+ },
+ {
+  "id": "Q119052690",
+  "en": "Ancient Dam of Marib - Northern Bank",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.404497,
+   "lon": 45.269775
+  }
+ },
+ {
+  "id": "Q119053317",
+  "en": "Ancient Dam of Marib - Southern Bank",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.397567,
+   "lon": 45.268753
+  }
+ },
+ {
+  "id": "Q119053755",
+  "en": "Dam of Al-Jufaynah",
+  "desc": "archaeological site in Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.419989,
+   "lon": 45.283692
+  }
+ },
+ {
+  "id": "Q119097295",
+  "en": "Almaqah Temple",
+  "ar": "معبد المقة",
+  "desc": "temple in Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q44539",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.451954,
+   "lon": 45.018629
+  }
+ },
+ {
+  "id": "Q138244942",
+  "en": "Jami ash-Shaab",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3264512,
+   "lon": 44.2077898
+  }
+ },
+ {
+  "id": "Q138244943",
+  "en": "Dar al-Mustafa for Islamic Sciences",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0504507,
+   "lon": 48.9753657
+  }
+ },
+ {
+  "id": "Q138244944",
+  "en": "Almihdhar Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0545008,
+   "lon": 48.9985137
+  }
+ },
+ {
+  "id": "Q138244945",
+  "en": "Al Noor Mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8704057999999,
+   "lon": 44.9936611
+  }
+ },
+ {
+  "id": "Q138244946",
+  "en": "Firdous Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8724511,
+   "lon": 44.9810742999999
+  }
+ },
+ {
+  "id": "Q138244947",
+  "en": "Great Mosque of Sanaa",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3530433,
+   "lon": 44.2149265
+  }
+ },
+ {
+  "id": "Q138244948",
+  "en": "Capital Complex",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5206009,
+   "lon": 46.866558
+  }
+ },
+ {
+  "id": "Q138244949",
+  "en": "Ar-Rahman Mosque",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.970804,
+   "lon": 44.1667959
+  }
+ },
+ {
+  "id": "Q138244950",
+  "en": "Aban Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7813875,
+   "lon": 45.0358280999999
+  }
+ },
+ {
+  "id": "Q138244951",
+  "en": "Sawan mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3798520999999,
+   "lon": 44.2349599
+  }
+ },
+ {
+  "id": "Q138244952",
+  "en": "Al-Khair Mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3084063999999,
+   "lon": 44.2316865999999
+  }
+ },
+ {
+  "id": "Q138244953",
+  "ar": "دار الحديث السلفية بالفيوش",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.989303,
+   "lon": 44.9763441
+  }
+ },
+ {
+  "id": "Q138244954",
+  "en": "Al Saeed Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5897103,
+   "lon": 44.0138891
+  }
+ },
+ {
+  "id": "Q138244955",
+  "en": "Martyrs' Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5487478,
+   "lon": 49.1265357
+  }
+ },
+ {
+  "id": "Q138244956",
+  "ar": "جامع المصري",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4584427999999,
+   "lon": 45.3320839999999
+  }
+ },
+ {
+  "id": "Q138244957",
+  "en": "Al-Ashrafiyyah Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5692597,
+   "lon": 44.0109384
+  }
+ },
+ {
+  "id": "Q138244958",
+  "ar": "دار الحديث بمعبر /مسجد النور",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7928853,
+   "lon": 44.2944465
+  }
+ },
+ {
+  "id": "Q138244959",
+  "en": "Al Tawheed Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3484477,
+   "lon": 44.2270924
+  }
+ },
+ {
+  "id": "Q138244960",
+  "en": "Hail Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3456823,
+   "lon": 44.188157
+  }
+ },
+ {
+  "id": "Q138244961",
+  "ar": "مسجد الإمام الشافعي 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4644596999999,
+   "lon": 49.0250652
+  }
+ },
+ {
+  "id": "Q138244962",
+  "en": "Mosque AlRehab",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7788230999999,
+   "lon": 45.0402358
+  }
+ },
+ {
+  "id": "Q138244963",
+  "en": "Al-Rahman Mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8652381,
+   "lon": 44.9869886
+  }
+ },
+ {
+  "id": "Q138244964",
+  "ar": "حراج الغزي",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9754218,
+   "lon": 44.1700655
+  }
+ },
+ {
+  "id": "Q138244965",
+  "en": "Hajar Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3436528,
+   "lon": 44.1989312
+  }
+ },
+ {
+  "id": "Q138244966",
+  "en": "Great Mosque in Marib",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4641656999999,
+   "lon": 45.3255343
+  }
+ },
+ {
+  "id": "Q138244967",
+  "en": "Omar Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5308131,
+   "lon": 49.1345473999999
+  }
+ },
+ {
+  "id": "Q138244968",
+  "en": "Immigration Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8662333,
+   "lon": 44.9740738
+  }
+ },
+ {
+  "id": "Q138244969",
+  "en": "Masjid Al Huda",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8604907,
+   "lon": 44.9800393
+  }
+ },
+ {
+  "id": "Q138244970",
+  "ar": "مسجد الفتح 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2960865,
+   "lon": 44.2329556
+  }
+ },
+ {
+  "id": "Q138244971",
+  "ar": "مسجد عمر بن الخطاب 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9742495999999,
+   "lon": 44.1770561
+  }
+ },
+ {
+  "id": "Q138244972",
+  "en": "Algamee Alkabeer",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4303154,
+   "lon": 44.2242776
+  }
+ },
+ {
+  "id": "Q138244973",
+  "ar": "مسجد الهاشمي 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8689413999999,
+   "lon": 44.993899
+  }
+ },
+ {
+  "id": "Q138244974",
+  "ar": "جامع السلام 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9708464,
+   "lon": 44.1823702
+  }
+ },
+ {
+  "id": "Q138244975",
+  "ar": "مسجد الخلفاء الراشدين - مدينة إنما عدن",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8393436999999,
+   "lon": 44.9645842
+  }
+ },
+ {
+  "id": "Q138244976",
+  "ar": "جامع القرابة والصحابة",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4288332999999,
+   "lon": 44.2124877
+  }
+ },
+ {
+  "id": "Q138244977",
+  "en": "Al Bakiriya Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3560881,
+   "lon": 44.2198329
+  }
+ },
+ {
+  "id": "Q138244979",
+  "en": "Jaar Mosque",
+  "desc": "mosque in Abyan Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.2244462999999,
+   "lon": 45.3055184
+  }
+ },
+ {
+  "id": "Q138244980",
+  "en": "Abo Bakr Alsediq Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8576696,
+   "lon": 44.9940322
+  }
+ },
+ {
+  "id": "Q138244981",
+  "en": "Ba'abood Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5375841,
+   "lon": 49.1206266999999
+  }
+ },
+ {
+  "id": "Q138244982",
+  "en": "Al-Aidaroos Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7722512999999,
+   "lon": 45.0364656
+  }
+ },
+ {
+  "id": "Q138244983",
+  "ar": "مسجد شيخان 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8883985999999,
+   "lon": 44.9854918
+  }
+ },
+ {
+  "id": "Q138244984",
+  "ar": "جامع القطن",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.8433067999999,
+   "lon": 48.4537176
+  }
+ },
+ {
+  "id": "Q138244985",
+  "ar": "شامخ كياني",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3984531999999,
+   "lon": 44.2053271
+  }
+ },
+ {
+  "id": "Q138244986",
+  "en": "Masjid As-Sahabah",
+  "desc": "mosque in Al Mahrah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.2054096,
+   "lon": 52.1731499
+  }
+ },
+ {
+  "id": "Q138244987",
+  "en": "Al Firdaws",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2830315,
+   "lon": 44.2046197999999
+  }
+ },
+ {
+  "id": "Q138244988",
+  "ar": "مسجد القرشي 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5762752999999,
+   "lon": 44.0110929999999
+  }
+ },
+ {
+  "id": "Q138244990",
+  "en": "Masjid At Taqwa",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7562038,
+   "lon": 49.5949364999999
+  }
+ },
+ {
+  "id": "Q138244991",
+  "ar": "جامع تبارك",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2667095,
+   "lon": 44.224391
+  }
+ },
+ {
+  "id": "Q138244992",
+  "ar": "مسجد النجم",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5429452,
+   "lon": 49.1271793999999
+  }
+ },
+ {
+  "id": "Q138244993",
+  "ar": "مسجد بر الوالدين 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4825983,
+   "lon": 49.0426254
+  }
+ },
+ {
+  "id": "Q138244994",
+  "ar": "مركز دار الحديث / الشيخ البرعي",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.0887909,
+   "lon": 44.1767057
+  }
+ },
+ {
+  "id": "Q138244996",
+  "en": "Al Asqalani Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7763376,
+   "lon": 45.0393952
+  }
+ },
+ {
+  "id": "Q138244997",
+  "en": "Al-Ber Shamlan Mosque",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4019867,
+   "lon": 44.1566739
+  }
+ },
+ {
+  "id": "Q138244998",
+  "ar": "مسجد الدعوة 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.4519004999999,
+   "lon": 44.1835759
+  }
+ },
+ {
+  "id": "Q138244999",
+  "en": "Shamsan Mosque 1",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7979174,
+   "lon": 42.9563689999999
+  }
+ },
+ {
+  "id": "Q138245000",
+  "en": "Mudhaffar Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5715153,
+   "lon": 44.0106089
+  }
+ },
+ {
+  "id": "Q138245001",
+  "ar": "مسجد عذبان",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4614178,
+   "lon": 45.3212261
+  }
+ },
+ {
+  "id": "Q138245002",
+  "en": "Aldafai Masjid",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3872480999999,
+   "lon": 44.2049032
+  }
+ },
+ {
+  "id": "Q138245003",
+  "en": "Al Shohada Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3484954999999,
+   "lon": 44.2152272
+  }
+ },
+ {
+  "id": "Q138245004",
+  "ar": "مسجد منفذ الوديعه الجانب اليمني",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.9281683,
+   "lon": 47.0109658
+  }
+ },
+ {
+  "id": "Q138245005",
+  "en": "Alkumim Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3427736999999,
+   "lon": 44.2195527
+  }
+ },
+ {
+  "id": "Q138245006",
+  "ar": "مسجد الروضة 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.528976,
+   "lon": 49.1365032
+  }
+ },
+ {
+  "id": "Q138245007",
+  "ar": "مسجد الخير - الستين الغربي",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3672186999999,
+   "lon": 44.1725828
+  }
+ },
+ {
+  "id": "Q138245008",
+  "ar": "مسجد دار القرآن 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5767350999999,
+   "lon": 44.0084043999999
+  }
+ },
+ {
+  "id": "Q138245009",
+  "ar": "مسجد الصانع 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9806992,
+   "lon": 44.1546216
+  }
+ },
+ {
+  "id": "Q138245010",
+  "ar": "مسجد أنور",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.8131375,
+   "lon": 49.8406872
+  }
+ },
+ {
+  "id": "Q138245011",
+  "en": "Ahl Albait Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.812394,
+   "lon": 45.0293202
+  }
+ },
+ {
+  "id": "Q138245012",
+  "en": "Abo Dar Al-Gafary",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.810815,
+   "lon": 45.0365459
+  }
+ },
+ {
+  "id": "Q138245013",
+  "en": "Musab Ibn Amir-Mualla mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7932396999999,
+   "lon": 45.0223757
+  }
+ },
+ {
+  "id": "Q138245014",
+  "en": "Al-Rahma Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5006057999999,
+   "lon": 49.0570509
+  }
+ },
+ {
+  "id": "Q138245015",
+  "en": "Al-Ansar Mosque - Alserri",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.35952,
+   "lon": 44.1876708
+  }
+ },
+ {
+  "id": "Q138245016",
+  "en": "Aden Great Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7845091,
+   "lon": 44.9995174999999
+  }
+ },
+ {
+  "id": "Q138245017",
+  "en": "Taha Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9422036999999,
+   "lon": 48.787562
+  }
+ },
+ {
+  "id": "Q138245018",
+  "en": "Kawthar mosque 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5816152,
+   "lon": 44.0195803999999
+  }
+ },
+ {
+  "id": "Q138245019",
+  "en": "Al-khair Mosque Khor Maksar",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8024575,
+   "lon": 45.0399877
+  }
+ },
+ {
+  "id": "Q138245020",
+  "en": "Taqwa Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.535177,
+   "lon": 49.1220214999999
+  }
+ },
+ {
+  "id": "Q138245021",
+  "en": "Taqwa Mosque 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4940546,
+   "lon": 49.0540325
+  }
+ },
+ {
+  "id": "Q138245022",
+  "ar": "مسجد مصعب بن عمير 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4451746999999,
+   "lon": 44.2278243999999
+  }
+ },
+ {
+  "id": "Q138245023",
+  "en": "Abu Bakr mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4882073,
+   "lon": 49.0425074
+  }
+ },
+ {
+  "id": "Q138245024",
+  "en": "Amiriya mosque and school",
+  "desc": "mosque in Al Bayda' Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4174177,
+   "lon": 44.8405347
+  }
+ },
+ {
+  "id": "Q138245026",
+  "ar": "جامع النور. جامع إبن شيخ سابقا",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9755557999999,
+   "lon": 44.1858785
+  }
+ },
+ {
+  "id": "Q138245028",
+  "en": "Al-Anesi Mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3307542999999,
+   "lon": 44.2192402999999
+  }
+ },
+ {
+  "id": "Q138245030",
+  "en": "Furqan Mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3706003,
+   "lon": 44.2178068
+  }
+ },
+ {
+  "id": "Q138245032",
+  "ar": "مسجد البيحاني 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8209375,
+   "lon": 45.0331875
+  }
+ },
+ {
+  "id": "Q138245034",
+  "ar": "مسجد بلال 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9574752,
+   "lon": 44.1788544
+  }
+ },
+ {
+  "id": "Q138245036",
+  "en": "Abi Bin Ka'ab Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8369211999999,
+   "lon": 44.9576157
+  }
+ },
+ {
+  "id": "Q138245040",
+  "en": "Station Two Holy Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8647049999999,
+   "lon": 45.006963
+  }
+ },
+ {
+  "id": "Q138245042",
+  "en": "Rashid Mosque",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9715337,
+   "lon": 44.1575984
+  }
+ },
+ {
+  "id": "Q138245045",
+  "ar": "مسجد هائل سعيد - مسجد شعبان سابقاً",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7905509,
+   "lon": 45.0115563999999
+  }
+ },
+ {
+  "id": "Q138245047",
+  "en": "Al-Haddad Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.057982,
+   "lon": 49.0067616
+  }
+ },
+ {
+  "id": "Q138245050",
+  "en": "Al Dheya Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7713792,
+   "lon": 45.0345898
+  }
+ },
+ {
+  "id": "Q138245052",
+  "ar": "مسجد الصحابة 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8625379,
+   "lon": 44.9948133
+  }
+ },
+ {
+  "id": "Q138245055",
+  "ar": "مركز دار الحديث بإب للعلوم الشرعية",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.954497,
+   "lon": 44.1869109999999
+  }
+ },
+ {
+  "id": "Q138245057",
+  "en": "Abdul Razak San'aani mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2795730999999,
+   "lon": 44.2331739
+  }
+ },
+ {
+  "id": "Q138245060",
+  "en": "Al Jamea Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5352029,
+   "lon": 49.1255776
+  }
+ },
+ {
+  "id": "Q138245062",
+  "en": "Noor Mosque Almenkd",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5109710999999,
+   "lon": 49.0564794
+  }
+ },
+ {
+  "id": "Q138245068",
+  "ar": "مسجد الحرمين 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2799173,
+   "lon": 44.22837
+  }
+ },
+ {
+  "id": "Q138245069",
+  "en": "Abu Bakr Mosque 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3554684999999,
+   "lon": 44.1662101999999
+  }
+ },
+ {
+  "id": "Q138245071",
+  "ar": "جامع قلالة",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3472134999999,
+   "lon": 44.1852978
+  }
+ },
+ {
+  "id": "Q138245073",
+  "en": "Al Daaouah Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3426611999999,
+   "lon": 44.217428
+  }
+ },
+ {
+  "id": "Q138245076",
+  "ar": "مسجد جولة الريان",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.6378446999999,
+   "lon": 49.3065709
+  }
+ },
+ {
+  "id": "Q138245078",
+  "ar": "الجامع الكبير 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9402473,
+   "lon": 44.1687833999999
+  }
+ },
+ {
+  "id": "Q138245081",
+  "en": "Shafei Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.936829,
+   "lon": 48.7949663
+  }
+ },
+ {
+  "id": "Q138245084",
+  "en": "Masjid Al-Sahaba",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8619881,
+   "lon": 44.9809141
+  }
+ },
+ {
+  "id": "Q138245086",
+  "ar": "جامع العامري",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.271248,
+   "lon": 44.2357582
+  }
+ },
+ {
+  "id": "Q138245088",
+  "ar": "جامع أبو بكر الصديق 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.383206,
+   "lon": 44.2033057
+  }
+ },
+ {
+  "id": "Q138245091",
+  "en": "Al Nour Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5536996,
+   "lon": 49.1343841
+  }
+ },
+ {
+  "id": "Q138245093",
+  "ar": "مسجد الشافعي 1",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5219773999999,
+   "lon": 46.8496594
+  }
+ },
+ {
+  "id": "Q138245096",
+  "ar": "مسجد الشيخ عبدالله بن حسين الاحمر",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3803925,
+   "lon": 44.2068948
+  }
+ },
+ {
+  "id": "Q138245098",
+  "ar": "جامع محمد بن عمر (مسجد القرن)",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9482954,
+   "lon": 48.8048797999999
+  }
+ },
+ {
+  "id": "Q138245100",
+  "ar": "جامع الصحابي معاذ بن جبل",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.668572,
+   "lon": 44.1665247
+  }
+ },
+ {
+  "id": "Q138245103",
+  "en": "AL-yman mosque - Mathbah",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3772361999999,
+   "lon": 44.1724339
+  }
+ },
+ {
+  "id": "Q138245105",
+  "en": "Al-Quba'a Al-Khadhra'a Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3465631999999,
+   "lon": 44.1820866
+  }
+ },
+ {
+  "id": "Q138245108",
+  "en": "Aidaroos mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8717996999999,
+   "lon": 44.9911776
+  }
+ },
+ {
+  "id": "Q138245110",
+  "en": "Al-Adel Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8365531999999,
+   "lon": 44.9631751
+  }
+ },
+ {
+  "id": "Q138245113",
+  "en": "Al Hitari Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7870914999999,
+   "lon": 44.9854638
+  }
+ },
+ {
+  "id": "Q138245115",
+  "ar": "جامع السنة 1",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5319142,
+   "lon": 46.8363064
+  }
+ },
+ {
+  "id": "Q138245118",
+  "en": "Al-Rahma Mosque 2",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7556993,
+   "lon": 44.8883772
+  }
+ },
+ {
+  "id": "Q138245121",
+  "en": "Omar bin al-khattab",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3902027999999,
+   "lon": 44.2024021
+  }
+ },
+ {
+  "id": "Q138245123",
+  "en": "Bilal Al-Habashi Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8821481,
+   "lon": 45.0037581
+  }
+ },
+ {
+  "id": "Q138245125",
+  "ar": "مسجد المهاجرين 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8624371999999,
+   "lon": 44.974816
+  }
+ },
+ {
+  "id": "Q138245128",
+  "en": "Tawhid Mosque 1",
+  "desc": "mosque in Al Bayda' Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9856568,
+   "lon": 45.5739099
+  }
+ },
+ {
+  "id": "Q138245130",
+  "en": "Aldhulimai Masjid",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3000382999999,
+   "lon": 44.2350631
+  }
+ },
+ {
+  "id": "Q138245133",
+  "en": "Haj Ahmed Mosque",
+  "desc": "mosque in Abyan Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.1289453,
+   "lon": 45.3784884999999
+  }
+ },
+ {
+  "id": "Q138245135",
+  "ar": "جامع الفرقان 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8850477,
+   "lon": 44.994138
+  }
+ },
+ {
+  "id": "Q138245138",
+  "ar": "حصن خشافه",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9927821999999,
+   "lon": 44.2294306
+  }
+ },
+ {
+  "id": "Q138245141",
+  "en": "Year Mosque (Mosque of al-Qurashi)",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.215524,
+   "lon": 44.121055
+  }
+ },
+ {
+  "id": "Q138245144",
+  "en": "Alslahe Mosque",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5524957,
+   "lon": 44.4066319
+  }
+ },
+ {
+  "id": "Q138245146",
+  "ar": "مسجد عثمان بن عفان 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9691920999999,
+   "lon": 44.1463695
+  }
+ },
+ {
+  "id": "Q138245149",
+  "en": "Mosque of Abu Obeida",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3341380999999,
+   "lon": 44.1852763
+  }
+ },
+ {
+  "id": "Q138245151",
+  "en": "Alqudes Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3031145999999,
+   "lon": 44.193638
+  }
+ },
+ {
+  "id": "Q138245154",
+  "ar": "نشاط حر",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3543171,
+   "lon": 44.2209441
+  }
+ },
+ {
+  "id": "Q138245156",
+  "en": "Muad Bin Jabal Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3369705,
+   "lon": 44.2234603
+  }
+ },
+ {
+  "id": "Q138245159",
+  "en": "Alsunnah Masjid",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.798611,
+   "lon": 42.9648071
+  }
+ },
+ {
+  "id": "Q138245161",
+  "en": "Mansoob mosque",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9746695999999,
+   "lon": 44.1603397999999
+  }
+ },
+ {
+  "id": "Q138245164",
+  "ar": "مسجد النور بويش المكلا",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5902166,
+   "lon": 49.2101407
+  }
+ },
+ {
+  "id": "Q138245166",
+  "en": "Zko Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.872608,
+   "lon": 44.9944049
+  }
+ },
+ {
+  "id": "Q138245169",
+  "en": "Omer Al-Mukhtar Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8744977999999,
+   "lon": 44.9861098
+  }
+ },
+ {
+  "id": "Q138245170",
+  "ar": "مسجد الجماهير (الصوفية) بجانب تموينات المفلحي",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.876389,
+   "lon": 45.0018454
+  }
+ },
+ {
+  "id": "Q138245173",
+  "en": "Masjid Warsma",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5323485,
+   "lon": 49.1236467999999
+  }
+ },
+ {
+  "id": "Q138245175",
+  "ar": "مسجد عمر بن عبد العزيز 1",
+  "desc": "mosque in 'Amran Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6622331,
+   "lon": 43.9506702
+  }
+ },
+ {
+  "id": "Q138245177",
+  "en": "Al Quds Mosque 1",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.782497,
+   "lon": 42.9665208
+  }
+ },
+ {
+  "id": "Q138245179",
+  "ar": "جامع النور (مسجد)",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3908274999999,
+   "lon": 44.1827503999999
+  }
+ },
+ {
+  "id": "Q138245181",
+  "en": "Jawhar Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.945594,
+   "lon": 48.771553
+  }
+ },
+ {
+  "id": "Q138245184",
+  "en": "Mosque of the Revolutionaries",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.789237,
+   "lon": 45.0142667
+  }
+ },
+ {
+  "id": "Q138245186",
+  "en": "Bir Al-Walidin Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7562702,
+   "lon": 49.3769291
+  }
+ },
+ {
+  "id": "Q138245188",
+  "en": "Bilal Mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3767959,
+   "lon": 44.2260183
+  }
+ },
+ {
+  "id": "Q138245189",
+  "en": "Khalid ibn al-Walid Mosque 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.966356,
+   "lon": 44.1841846999999
+  }
+ },
+ {
+  "id": "Q138245190",
+  "en": "Mosque of Omar bin Abdul Aziz 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9750202,
+   "lon": 44.175165
+  }
+ },
+ {
+  "id": "Q138245192",
+  "en": "Masjed Catran",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3038502,
+   "lon": 44.2303892
+  }
+ },
+ {
+  "id": "Q138245194",
+  "en": "Saad bin Abi Waqas mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8396882999999,
+   "lon": 44.9596267999999
+  }
+ },
+ {
+  "id": "Q138245195",
+  "en": "Bukhari Mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8751404,
+   "lon": 45.0118
+  }
+ },
+ {
+  "id": "Q138245197",
+  "ar": "مسجد أبو قصي",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0547579,
+   "lon": 48.9763212
+  }
+ },
+ {
+  "id": "Q138245200",
+  "en": "Mosque Imam Shafi'i",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.865459,
+   "lon": 44.9699137
+  }
+ },
+ {
+  "id": "Q138245203",
+  "ar": "مسجد عثمان بن عفان 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4925249,
+   "lon": 49.0492505
+  }
+ },
+ {
+  "id": "Q138245205",
+  "en": "Sharqeen Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3552404999999,
+   "lon": 44.1894756999999
+  }
+ },
+ {
+  "id": "Q138245209",
+  "en": "Abubaker Alseddiq Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9255064,
+   "lon": 48.7965452
+  }
+ },
+ {
+  "id": "Q138245213",
+  "en": "Al-Rahman Mosque 2",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5800193,
+   "lon": 44.0062997
+  }
+ },
+ {
+  "id": "Q138245215",
+  "en": "Daoud Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8915744,
+   "lon": 44.9859754999999
+  }
+ },
+ {
+  "id": "Q138245218",
+  "ar": "الجامع الكبير زبيد",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.19604,
+   "lon": 43.3124277999999
+  }
+ },
+ {
+  "id": "Q138245220",
+  "ar": "جامع اسماعيل مذيخرة",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8858765,
+   "lon": 43.9666381
+  }
+ },
+ {
+  "id": "Q138245223",
+  "en": "Al Shadli Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7914032,
+   "lon": 44.9941494
+  }
+ },
+ {
+  "id": "Q138245226",
+  "ar": "جامع القبه الخضراء",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3463251999999,
+   "lon": 44.1814493
+  }
+ },
+ {
+  "id": "Q138245228",
+  "en": "Mosque of Omar bin Abdul Aziz 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3599727,
+   "lon": 44.1706824
+  }
+ },
+ {
+  "id": "Q138245231",
+  "ar": "جامع الهدى السيله",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8748396,
+   "lon": 44.9946201
+  }
+ },
+ {
+  "id": "Q138245233",
+  "en": "Taqwa Mosque 3",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5915182999999,
+   "lon": 44.0175690999999
+  }
+ },
+ {
+  "id": "Q138245235",
+  "ar": "جامع الإيمان 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0599125,
+   "lon": 48.9681985
+  }
+ },
+ {
+  "id": "Q138245237",
+  "en": "Victory Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3857770999999,
+   "lon": 44.1999379999999
+  }
+ },
+ {
+  "id": "Q138245240",
+  "ar": "جامع السيدة عائشة رضي الله عنها",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3933136999999,
+   "lon": 44.2380317
+  }
+ },
+ {
+  "id": "Q138245242",
+  "en": "Mosque of Ali bin Abi Talib 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8166692,
+   "lon": 45.0424406
+  }
+ },
+ {
+  "id": "Q138245245",
+  "en": "Somali mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.790432,
+   "lon": 45.0137652999999
+  }
+ },
+ {
+  "id": "Q138245247",
+  "en": "Al Aswady Mosque",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.8097158999999,
+   "lon": 42.9568756
+  }
+ },
+ {
+  "id": "Q138245250",
+  "ar": "مسجد السلف 1",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5651622999999,
+   "lon": 44.3948651
+  }
+ },
+ {
+  "id": "Q138245252",
+  "ar": "جامع السنة 2",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9738236999999,
+   "lon": 44.1811886
+  }
+ },
+ {
+  "id": "Q138245255",
+  "ar": "مسجد السلام 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3029332,
+   "lon": 44.2454952
+  }
+ },
+ {
+  "id": "Q138245257",
+  "ar": "جامع الحشحوش",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4002737,
+   "lon": 44.2100145
+  }
+ },
+ {
+  "id": "Q138245259",
+  "en": "Al Rahmah Mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8610791,
+   "lon": 44.9759965999999
+  }
+ },
+ {
+  "id": "Q138245262",
+  "en": "Bilal bin Rabah Mosque 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.6483379,
+   "lon": 44.1290492
+  }
+ },
+ {
+  "id": "Q138245265",
+  "en": "Queen Arwa Mosque",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9220293,
+   "lon": 44.1459632
+  }
+ },
+ {
+  "id": "Q138245268",
+  "en": "Mosque governor",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8760529999999,
+   "lon": 44.9726576
+  }
+ },
+ {
+  "id": "Q138245271",
+  "en": "Bazarah mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5317621,
+   "lon": 49.1302519
+  }
+ },
+ {
+  "id": "Q138245273",
+  "ar": "مسجد رباط الهدار",
+  "desc": "mosque in Al Bayda' Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9814343,
+   "lon": 45.5720589999999
+  }
+ },
+ {
+  "id": "Q138245275",
+  "en": "Open Collector",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9736433999999,
+   "lon": 44.17959
+  }
+ },
+ {
+  "id": "Q138245277",
+  "ar": "جامع العنقاء",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3861013,
+   "lon": 44.1975066
+  }
+ },
+ {
+  "id": "Q138245279",
+  "en": "Zabid historical mosque",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.1933025,
+   "lon": 43.3195468
+  }
+ },
+ {
+  "id": "Q138245282",
+  "en": "masjid jami' Rahman mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4815572999999,
+   "lon": 49.0336895999999
+  }
+ },
+ {
+  "id": "Q138245284",
+  "ar": "الجامع الكبيرالمدينه القديمه",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9763191,
+   "lon": 44.1895394
+  }
+ },
+ {
+  "id": "Q138245287",
+  "ar": "مسجد الإحسان 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3752044,
+   "lon": 44.1677691
+  }
+ },
+ {
+  "id": "Q138245289",
+  "ar": "مسجد خالد بن الوليد 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5539866,
+   "lon": 49.1319047
+  }
+ },
+ {
+  "id": "Q138245291",
+  "ar": "مسجد جامع بابكر",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9205489,
+   "lon": 48.7108469
+  }
+ },
+ {
+  "id": "Q138245293",
+  "en": "Imam Mosque Shawkaani advice",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9694247999999,
+   "lon": 44.1133455
+  }
+ },
+ {
+  "id": "Q138245297",
+  "ar": "الجامع الكبير 2",
+  "desc": "mosque in Dhale Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7027413999999,
+   "lon": 44.7323545
+  }
+ },
+ {
+  "id": "Q138245300",
+  "en": "Al-Falah Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4642155,
+   "lon": 49.0214692
+  }
+ },
+ {
+  "id": "Q138245303",
+  "ar": "مسجد الرياض 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9438996,
+   "lon": 48.7867441
+  }
+ },
+ {
+  "id": "Q138245306",
+  "en": "Al Naqeeb Mosque",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.9977053,
+   "lon": 44.9136258
+  }
+ },
+ {
+  "id": "Q138245308",
+  "en": "Bashiri Mosque",
+  "desc": "mosque in 'Amran Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6642733,
+   "lon": 43.9380038
+  }
+ },
+ {
+  "id": "Q138245311",
+  "ar": "مسجد السنة (بشائر الخير)",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4368881,
+   "lon": 44.1770147999999
+  }
+ },
+ {
+  "id": "Q138245313",
+  "en": "Great Mosque 1",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5204458999999,
+   "lon": 43.3278248999999
+  }
+ },
+ {
+  "id": "Q138245316",
+  "en": "Al-Fateh Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3577658,
+   "lon": 44.1719642
+  }
+ },
+ {
+  "id": "Q138245318",
+  "en": "Hanthel Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3529095999999,
+   "lon": 44.1993821
+  }
+ },
+ {
+  "id": "Q138245320",
+  "ar": "جامع الريان 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4297440999999,
+   "lon": 44.2006644999999
+  }
+ },
+ {
+  "id": "Q138245323",
+  "en": "Mosque of Light \\\"White\\\"",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5835394999999,
+   "lon": 44.0114491
+  }
+ },
+ {
+  "id": "Q138245326",
+  "ar": "مسجد الجامع حوطة أحمد بن زين",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9052993,
+   "lon": 48.6711448
+  }
+ },
+ {
+  "id": "Q138245328",
+  "en": "Alradhamh Mosque",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.2216089,
+   "lon": 44.5872926
+  }
+ },
+ {
+  "id": "Q138245330",
+  "en": "Sheikh Abdullah Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7770871999999,
+   "lon": 45.0373819
+  }
+ },
+ {
+  "id": "Q138245332",
+  "ar": "جامع الحافه 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3874798,
+   "lon": 44.2254102
+  }
+ },
+ {
+  "id": "Q138245335",
+  "ar": "مسجد الشهيد محمد الدرة 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3718499999999,
+   "lon": 44.1939853999999
+  }
+ },
+ {
+  "id": "Q138245337",
+  "en": "Ibn Abbas Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8579528999999,
+   "lon": 44.9719146
+  }
+ },
+ {
+  "id": "Q138245339",
+  "ar": "جامع نجد الله أكبر ( المسجد الكبير)",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7666566999999,
+   "lon": 44.1407744
+  }
+ },
+ {
+  "id": "Q138245342",
+  "en": "Alsaeed Mosque",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7855812999999,
+   "lon": 42.9486944999999
+  }
+ },
+ {
+  "id": "Q138245344",
+  "ar": "مسجد فاطمة الزهراء(منطقة خلف-المحضار مدينة المكلا)",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5113538,
+   "lon": 49.1612802999999
+  }
+ },
+ {
+  "id": "Q138245347",
+  "en": "Al-Keeir Mousqe - Al Raqas",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3564525999999,
+   "lon": 44.1855793999999
+  }
+ },
+ {
+  "id": "Q138245349",
+  "en": "Caliph Omar bin al-Khattab mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9305615999999,
+   "lon": 48.7890387
+  }
+ },
+ {
+  "id": "Q138245351",
+  "ar": "مسجد الاعتصام 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5860037,
+   "lon": 44.0148621999999
+  }
+ },
+ {
+  "id": "Q138245354",
+  "en": "Mosque of repentance 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8857433999999,
+   "lon": 44.9855551
+  }
+ },
+ {
+  "id": "Q138245356",
+  "ar": "مسجد نجد قسيم",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.4766211,
+   "lon": 43.9840932
+  }
+ },
+ {
+  "id": "Q138245359",
+  "en": "Masjid 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.8454764999999,
+   "lon": 48.4980806999999
+  }
+ },
+ {
+  "id": "Q138245361",
+  "ar": "مسجد الهدى 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7784072,
+   "lon": 45.0314526
+  }
+ },
+ {
+  "id": "Q138245363",
+  "ar": "مسجد الرحمة 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7655865,
+   "lon": 49.6045915
+  }
+ },
+ {
+  "id": "Q138245366",
+  "ar": "جامع النور 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8347958,
+   "lon": 44.1139198
+  }
+ },
+ {
+  "id": "Q138245370",
+  "ar": "جامع الكوكباني",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.407782,
+   "lon": 44.2220454
+  }
+ },
+ {
+  "id": "Q138245372",
+  "ar": "مسجد الفتح 2",
+  "desc": "mosque in Al Bayda' Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4109805999999,
+   "lon": 44.8443196
+  }
+ },
+ {
+  "id": "Q138245374",
+  "en": "Safa Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9373034999999,
+   "lon": 48.7983083999999
+  }
+ },
+ {
+  "id": "Q138245376",
+  "ar": "مسجد كود بيحان",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8721687,
+   "lon": 44.9876082
+  }
+ },
+ {
+  "id": "Q138245379",
+  "en": "Al-Mutabiyya Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5685837,
+   "lon": 44.0091259
+  }
+ },
+ {
+  "id": "Q138245381",
+  "ar": "جامع المطهر 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5750686,
+   "lon": 44.0073894999999
+  }
+ },
+ {
+  "id": "Q138245383",
+  "en": "Mosque of Imam Al Haddad",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0528196,
+   "lon": 49.0011584999999
+  }
+ },
+ {
+  "id": "Q138245386",
+  "en": "Mashhoor Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5317195,
+   "lon": 49.1317338
+  }
+ },
+ {
+  "id": "Q138245388",
+  "ar": "مركز الشيخ رشاد الضالعي",
+  "desc": "mosque in Dhale Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.6960353,
+   "lon": 44.7248985999999
+  }
+ },
+ {
+  "id": "Q138245390",
+  "ar": "الجامع الكبير ،ذمار،اليمن",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5492943,
+   "lon": 44.4052795
+  }
+ },
+ {
+  "id": "Q138245392",
+  "en": "Ehsan Mosque 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9707730999999,
+   "lon": 44.1802337999999
+  }
+ },
+ {
+  "id": "Q138245395",
+  "ar": "جامع الغيثي 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.972696,
+   "lon": 44.1711253
+  }
+ },
+ {
+  "id": "Q138245397",
+  "en": "Umm al-Qura mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2916425,
+   "lon": 44.2542186999999
+  }
+ },
+ {
+  "id": "Q138245398",
+  "en": "Badr Mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3334991999999,
+   "lon": 44.2210945
+  }
+ },
+ {
+  "id": "Q138245399",
+  "ar": "مسجد الرحمه 1",
+  "desc": "mosque in Al Bayda' Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4155611999999,
+   "lon": 44.8436052
+  }
+ },
+ {
+  "id": "Q138245402",
+  "ar": "مسجد سلمان الفارسي 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.871105,
+   "lon": 44.9786195999999
+  }
+ },
+ {
+  "id": "Q138245404",
+  "en": "Awabil Mosque",
+  "desc": "mosque in Dhale Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8370167,
+   "lon": 44.8636457
+  }
+ },
+ {
+  "id": "Q138245407",
+  "ar": "مسجد الصحابه 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5822414,
+   "lon": 49.1663487999999
+  }
+ },
+ {
+  "id": "Q138245409",
+  "ar": "مسجد الرحمة بالمكلا",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5340666,
+   "lon": 49.1172191
+  }
+ },
+ {
+  "id": "Q138245411",
+  "ar": "مسجد الشيخ الشهيد أحمد ياسين",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5025085,
+   "lon": 49.0513215
+  }
+ },
+ {
+  "id": "Q138245413",
+  "en": "Al-Khair Mosque 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4914791999999,
+   "lon": 49.0533818
+  }
+ },
+ {
+  "id": "Q138245416",
+  "en": "Abbas Mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3346942,
+   "lon": 44.225716
+  }
+ },
+ {
+  "id": "Q138245419",
+  "en": "Ammar bin Yasser mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3486956999999,
+   "lon": 44.1878217
+  }
+ },
+ {
+  "id": "Q138245422",
+  "ar": "مسجد الصفاء 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5437967999999,
+   "lon": 49.1243577
+  }
+ },
+ {
+  "id": "Q138245424",
+  "ar": "جامع المركزي",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7576007999999,
+   "lon": 44.128383
+  }
+ },
+ {
+  "id": "Q138245427",
+  "ar": "مسجد نجد ظمران",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.3078145999999,
+   "lon": 44.3380639999999
+  }
+ },
+ {
+  "id": "Q138245429",
+  "ar": "مسجد الرسالة 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7658011,
+   "lon": 44.881754
+  }
+ },
+ {
+  "id": "Q138245431",
+  "en": "Tawhid mosque 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.387894,
+   "lon": 44.240882
+  }
+ },
+ {
+  "id": "Q138245434",
+  "en": "Taqwa Mosque 4",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3823878,
+   "lon": 44.234224
+  }
+ },
+ {
+  "id": "Q138245436",
+  "en": "Alemaan Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3502090999999,
+   "lon": 44.2249633
+  }
+ },
+ {
+  "id": "Q138245439",
+  "ar": "مسجد الريان 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9350750999999,
+   "lon": 48.7955135
+  }
+ },
+ {
+  "id": "Q138245441",
+  "en": "Al-Khair Mosque 3",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9478209,
+   "lon": 48.7906158
+  }
+ },
+ {
+  "id": "Q138245443",
+  "ar": "مسجد ابراهيم 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9324341,
+   "lon": 48.7702387
+  }
+ },
+ {
+  "id": "Q138245446",
+  "en": "Hafiz Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8721974999999,
+   "lon": 45.0177556
+  }
+ },
+ {
+  "id": "Q138245448",
+  "en": "Taqwa Mosque 5",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8746625999999,
+   "lon": 44.9898018999999
+  }
+ },
+ {
+  "id": "Q138245451",
+  "en": "Virgin Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5790923999999,
+   "lon": 43.9983656
+  }
+ },
+ {
+  "id": "Q138245453",
+  "en": "Mosque immigrants 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8950851999999,
+   "lon": 44.9869476999999
+  }
+ },
+ {
+  "id": "Q138245455",
+  "en": "Abdullah bin Masood mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5511536,
+   "lon": 49.1303037
+  }
+ },
+ {
+  "id": "Q138245458",
+  "en": "Bayashoot mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5289682999999,
+   "lon": 49.1397894
+  }
+ },
+ {
+  "id": "Q138245461",
+  "en": "Mosque bathymetric",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.753637,
+   "lon": 49.5870196
+  }
+ },
+ {
+  "id": "Q138245463",
+  "en": "Collector tilling",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9484248,
+   "lon": 44.1686025
+  }
+ },
+ {
+  "id": "Q138245465",
+  "ar": "مسجد الرضوان 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3824352,
+   "lon": 44.2232406
+  }
+ },
+ {
+  "id": "Q138245468",
+  "ar": "مسجد البيحاني 2",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5768702,
+   "lon": 44.0001397
+  }
+ },
+ {
+  "id": "Q138245470",
+  "en": "Al-Khawkhah Great Mosque",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8054212999999,
+   "lon": 43.2461491
+  }
+ },
+ {
+  "id": "Q138245472",
+  "en": "Al Rahman Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5110581999999,
+   "lon": 49.1657132
+  }
+ },
+ {
+  "id": "Q138245475",
+  "en": "Ansar mosque 1",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5227466,
+   "lon": 46.8538369
+  }
+ },
+ {
+  "id": "Q138245477",
+  "en": "Bukhari Mosque 2",
+  "desc": "mosque in Abyan Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.2106623,
+   "lon": 45.3104523
+  }
+ },
+ {
+  "id": "Q138245479",
+  "ar": "مسجد باب القاع",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3471126999999,
+   "lon": 44.1923386
+  }
+ },
+ {
+  "id": "Q138245482",
+  "ar": "جامع الثور",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3673410999999,
+   "lon": 44.2202403999999
+  }
+ },
+ {
+  "id": "Q138245485",
+  "ar": "جامع دباء 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3662811,
+   "lon": 44.1701931
+  }
+ },
+ {
+  "id": "Q138245487",
+  "ar": "جامع بلال بن رباح مسجد اهل السنة مسجد بلال خط المطار",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4686892,
+   "lon": 44.2320359
+  }
+ },
+ {
+  "id": "Q138245490",
+  "en": "Al Reda Mosque",
+  "ar": "مسجد الرضا 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8576365,
+   "lon": 44.98861
+  }
+ },
+ {
+  "id": "Q138245492",
+  "en": "Imam Shafi'i Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5876586999999,
+   "lon": 44.0068389
+  }
+ },
+ {
+  "id": "Q138245494",
+  "en": "Zohra mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0610762,
+   "lon": 49.002288
+  }
+ },
+ {
+  "id": "Q138245497",
+  "ar": "الجامع الكبير بعمران",
+  "desc": "mosque in 'Amran Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6636849,
+   "lon": 43.9443817999999
+  }
+ },
+ {
+  "id": "Q138245499",
+  "ar": "مسجد عمر المختار 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9710074,
+   "lon": 44.1548373
+  }
+ },
+ {
+  "id": "Q138245502",
+  "ar": "مسجد الشهيد حميد القشيبي",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4511997,
+   "lon": 44.2311465
+  }
+ },
+ {
+  "id": "Q138245504",
+  "ar": "جامع الصيقه",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.5809508,
+   "lon": 48.8519441
+  }
+ },
+ {
+  "id": "Q138245507",
+  "en": "Mosque Ben Mitan",
+  "desc": "mosque in Al Mahrah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2061622999999,
+   "lon": 51.2460816
+  }
+ },
+ {
+  "id": "Q138245509",
+  "ar": "مسجد النور بالقرن",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9445927999999,
+   "lon": 48.8101100999999
+  }
+ },
+ {
+  "id": "Q138245512",
+  "en": "Al Kahira Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8684286999999,
+   "lon": 44.9856798
+  }
+ },
+ {
+  "id": "Q138245514",
+  "en": "Mosque happy",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3552518,
+   "lon": 44.1602302
+  }
+ },
+ {
+  "id": "Q138245516",
+  "en": "Rahma Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9393409999999,
+   "lon": 48.7922894999999
+  }
+ },
+ {
+  "id": "Q138245519",
+  "ar": "جامع طلحة",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5820417999999,
+   "lon": 44.0140868
+  }
+ },
+ {
+  "id": "Q138245521",
+  "en": "Abu Dhar al-Ghafari mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5051236999999,
+   "lon": 49.0653176
+  }
+ },
+ {
+  "id": "Q138245524",
+  "en": "Rahma Mosque 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5553865,
+   "lon": 49.1211652
+  }
+ },
+ {
+  "id": "Q138245527",
+  "en": "Shamsan Mosque 2",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7737138999999,
+   "lon": 45.0332705
+  }
+ },
+ {
+  "id": "Q138245529",
+  "en": "Wabir Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7613662999999,
+   "lon": 49.6126183
+  }
+ },
+ {
+  "id": "Q138245530",
+  "ar": "مركز جامع الإمام علي بن ابي طالب",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5253465999999,
+   "lon": 46.8449929999999
+  }
+ },
+ {
+  "id": "Q138245531",
+  "ar": "مسجد الخلفاء الراشدون",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2887142,
+   "lon": 44.2278322999999
+  }
+ },
+ {
+  "id": "Q138245532",
+  "ar": "مسجد عثمان بن عفان 3",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9209041,
+   "lon": 48.7987148
+  }
+ },
+ {
+  "id": "Q138245533",
+  "en": "Masjid Uthman Bin Affan",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8616668,
+   "lon": 44.9790114
+  }
+ },
+ {
+  "id": "Q138245536",
+  "en": "Mosque Al-Rahma",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.566357,
+   "lon": 44.0223979999999
+  }
+ },
+ {
+  "id": "Q138245537",
+  "en": "Ihsan Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0547528,
+   "lon": 49.0109002999999
+  }
+ },
+ {
+  "id": "Q138245538",
+  "en": "Masjid 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.911254,
+   "lon": 48.5771329999999
+  }
+ },
+ {
+  "id": "Q138245539",
+  "en": "Masjed Amrah",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5511486,
+   "lon": 49.1279605999999
+  }
+ },
+ {
+  "id": "Q138245540",
+  "ar": "مسجد بن صنيف",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7683276,
+   "lon": 49.602332
+  }
+ },
+ {
+  "id": "Q138245541",
+  "ar": "مسجد الشافعي 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7627262999999,
+   "lon": 49.6157423999999
+  }
+ },
+ {
+  "id": "Q138245542",
+  "ar": "مسجد الغفران 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9267796999999,
+   "lon": 44.153495
+  }
+ },
+ {
+  "id": "Q138245543",
+  "en": "Sunni mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8361789,
+   "lon": 44.9245723
+  }
+ },
+ {
+  "id": "Q138245544",
+  "ar": "دار الحديث للعلوم الشرعية بمدينة السلام العلمية يختل المخا تعز",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.4572773999999,
+   "lon": 43.2991589999999
+  }
+ },
+ {
+  "id": "Q138245545",
+  "ar": "مسجد الصحابي سلمان الفارسي",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2701131,
+   "lon": 44.2508366
+  }
+ },
+ {
+  "id": "Q138245546",
+  "ar": "جامع قرية السواد",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2614463,
+   "lon": 44.2413211
+  }
+ },
+ {
+  "id": "Q138245547",
+  "ar": "مسجد الامام الشوكاني 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3508515,
+   "lon": 44.1770519999999
+  }
+ },
+ {
+  "id": "Q138245548",
+  "en": "Al-Mahdi Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3530351999999,
+   "lon": 44.2091810999999
+  }
+ },
+ {
+  "id": "Q138245549",
+  "ar": "جامع علي بن ابي طالب 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.2892885999999,
+   "lon": 44.3714686
+  }
+ },
+ {
+  "id": "Q138245550",
+  "ar": "جامع عبدالوهاب احمد ثابت",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7607989999999,
+   "lon": 44.1369764999999
+  }
+ },
+ {
+  "id": "Q138245551",
+  "en": "Rabbet mosque",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8530204,
+   "lon": 45.2379974
+  }
+ },
+ {
+  "id": "Q138245552",
+  "en": "Sheikh Abdullah Rohr Mosque",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.3539104,
+   "lon": 43.3130540999999
+  }
+ },
+ {
+  "id": "Q138245553",
+  "en": "Dahman ( )",
+  "ar": "مسجد دحمان 1",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7908151999999,
+   "lon": 42.9481664
+  }
+ },
+ {
+  "id": "Q138245554",
+  "ar": "جامع السعيد (هائل)",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4592846,
+   "lon": 45.3241013999999
+  }
+ },
+ {
+  "id": "Q138245555",
+  "ar": "مسجد الانصار 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3895796,
+   "lon": 44.1598351999999
+  }
+ },
+ {
+  "id": "Q138245556",
+  "ar": "جامع الفرقان 2",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4049389,
+   "lon": 44.1624191
+  }
+ },
+ {
+  "id": "Q138245557",
+  "ar": "مسجد السنة 1",
+  "desc": "mosque in Al Bayda' Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4108305999999,
+   "lon": 44.8485015
+  }
+ },
+ {
+  "id": "Q138245559",
+  "en": "Hussein Mawla Khailah Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0587892,
+   "lon": 48.9940104
+  }
+ },
+ {
+  "id": "Q138245560",
+  "ar": "جامع الملحكي",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.0249037999999,
+   "lon": 44.3848729
+  }
+ },
+ {
+  "id": "Q138245561",
+  "en": "Al-Falah Mosque 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5332998,
+   "lon": 49.1302236999999
+  }
+ },
+ {
+  "id": "Q138245562",
+  "ar": "مسجد دير البليدم",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.0854205,
+   "lon": 43.2779406999999
+  }
+ },
+ {
+  "id": "Q138245563",
+  "ar": "مسجد بئر باكر",
+  "desc": "mosque in 'Amran Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6565783999999,
+   "lon": 43.9388698
+  }
+ },
+ {
+  "id": "Q138245564",
+  "en": "Abu Huraira mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8159023999999,
+   "lon": 45.0328416
+  }
+ },
+ {
+  "id": "Q138245565",
+  "ar": "مسجد الرحمن ( العيسي )",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7890500999999,
+   "lon": 42.9672068
+  }
+ },
+ {
+  "id": "Q138245566",
+  "en": "Seddiq Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.8371368,
+   "lon": 48.4566593
+  }
+ },
+ {
+  "id": "Q138245567",
+  "en": "Fatima Zahra Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5079336999999,
+   "lon": 49.0670869
+  }
+ },
+ {
+  "id": "Q138245568",
+  "ar": "جامع الفردوس 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3788892,
+   "lon": 44.2323089
+  }
+ },
+ {
+  "id": "Q138245569",
+  "ar": "جامع صبر سوق فروه",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3626624999999,
+   "lon": 44.2165107
+  }
+ },
+ {
+  "id": "Q138245570",
+  "en": "Attaqwa Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3704212999999,
+   "lon": 44.1972899999999
+  }
+ },
+ {
+  "id": "Q138245571",
+  "en": "Ali Bin Abi Talib",
+  "ar": "مسجد علي بن ابي طالب 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8832115,
+   "lon": 44.9732737
+  }
+ },
+ {
+  "id": "Q138245572",
+  "ar": "مسجد التقوى 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8654505999999,
+   "lon": 44.9808715
+  }
+ },
+ {
+  "id": "Q138245573",
+  "en": "Al Sahabah Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5785041,
+   "lon": 44.0081209
+  }
+ },
+ {
+  "id": "Q138245574",
+  "ar": "جامع الرباط 1",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8597425999999,
+   "lon": 45.2430192
+  }
+ },
+ {
+  "id": "Q138245575",
+  "en": "Masjid Kahboub",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7889362,
+   "lon": 44.9833889999999
+  }
+ },
+ {
+  "id": "Q138245576",
+  "ar": "الجامع الكبير 3",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3312054,
+   "lon": 43.0055463
+  }
+ },
+ {
+  "id": "Q138245577",
+  "ar": "( دار الحديث )مسجد عثمان بن عفان",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5523071,
+   "lon": 44.4167696999999
+  }
+ },
+ {
+  "id": "Q138245578",
+  "ar": "جامع الهدى خط صنعاء القديمة",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9654294,
+   "lon": 44.1799146
+  }
+ },
+ {
+  "id": "Q138245579",
+  "en": "Maryam Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7610621,
+   "lon": 44.8385041999999
+  }
+ },
+ {
+  "id": "Q138245580",
+  "en": "Chadli Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.3221428,
+   "lon": 43.2474688
+  }
+ },
+ {
+  "id": "Q138245581",
+  "ar": "مسجد الايمان 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3107967,
+   "lon": 44.2367987
+  }
+ },
+ {
+  "id": "Q138245582",
+  "en": "Quba Mosque 1",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3797438,
+   "lon": 44.2456521999999
+  }
+ },
+ {
+  "id": "Q138245583",
+  "en": "Salam Mosque Mikhlafi",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4128394999999,
+   "lon": 44.2287281
+  }
+ },
+ {
+  "id": "Q138245585",
+  "en": "Tawhid Mosque 3",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8852247,
+   "lon": 44.9755859
+  }
+ },
+ {
+  "id": "Q138245586",
+  "ar": "مسجد العباس 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8742016999999,
+   "lon": 45.0044632
+  }
+ },
+ {
+  "id": "Q138245587",
+  "en": "Mosque of Omar bin Abdul Aziz 3",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8545217999999,
+   "lon": 44.9612581999999
+  }
+ },
+ {
+  "id": "Q138245588",
+  "en": "Masjid Al Rahma",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.6598861,
+   "lon": 43.4028920999999
+  }
+ },
+ {
+  "id": "Q138245589",
+  "ar": "جامع منفره",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7947375,
+   "lon": 45.1579844
+  }
+ },
+ {
+  "id": "Q138245590",
+  "en": "Khair Mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7890600999999,
+   "lon": 45.0079433999999
+  }
+ },
+ {
+  "id": "Q138245591",
+  "ar": "جامع الأنصار 1",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.793394,
+   "lon": 42.9522646
+  }
+ },
+ {
+  "id": "Q138245592",
+  "ar": "مسجد البقماء",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4656197999999,
+   "lon": 45.3260627
+  }
+ },
+ {
+  "id": "Q138245593",
+  "en": "Al-aliya Mousqe.",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.8020544,
+   "lon": 45.7213788
+  }
+ },
+ {
+  "id": "Q138245594",
+  "en": "Aslan Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3139697999999,
+   "lon": 44.2277780999999
+  }
+ },
+ {
+  "id": "Q138245595",
+  "ar": "مسجد الايمان 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3009077,
+   "lon": 44.2276915
+  }
+ },
+ {
+  "id": "Q138245596",
+  "en": "Mosque of repentance 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.389355,
+   "lon": 44.2208667999999
+  }
+ },
+ {
+  "id": "Q138245597",
+  "en": "AL-Osimi Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3708043,
+   "lon": 44.2035851
+  }
+ },
+ {
+  "id": "Q138245598",
+  "ar": "مسجد مركز الدعوة العلمي",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2725163,
+   "lon": 44.2389420999999
+  }
+ },
+ {
+  "id": "Q138245599",
+  "ar": "مسجد النعمان 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8634151999999,
+   "lon": 45.0057818
+  }
+ },
+ {
+  "id": "Q138245600",
+  "en": "Assaqaf Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0568609,
+   "lon": 48.9975297999999
+  }
+ },
+ {
+  "id": "Q138245601",
+  "ar": "مسجد الرحمن مسجد أهل السنة في بئر احمد",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.873382,
+   "lon": 44.9097276
+  }
+ },
+ {
+  "id": "Q138245602",
+  "ar": "جامع ابو بكر الصديق 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3943623999999,
+   "lon": 44.1807777
+  }
+ },
+ {
+  "id": "Q138245603",
+  "en": "Khair Mosque 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4601058999999,
+   "lon": 49.0227115
+  }
+ },
+ {
+  "id": "Q138245604",
+  "en": "Aisha Mosque - Shaheer",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.6935623,
+   "lon": 49.3948799
+  }
+ },
+ {
+  "id": "Q138245605",
+  "en": "Jama'a Albelad Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5261024999999,
+   "lon": 49.1378385
+  }
+ },
+ {
+  "id": "Q138245606",
+  "ar": "جامع أبي بكر الصديق 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9572129,
+   "lon": 48.8298448
+  }
+ },
+ {
+  "id": "Q138245607",
+  "ar": "مسجد الجَهوٌري",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5847714999999,
+   "lon": 44.0089046999999
+  }
+ },
+ {
+  "id": "Q138245608",
+  "ar": "دار الحديث بالعمود القائم عليه فضيلة الشيخ يحيى الحجوري",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2733651,
+   "lon": 45.2813752
+  }
+ },
+ {
+  "id": "Q138245609",
+  "en": "Abu Dharr al-Ghifari",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8791067,
+   "lon": 45.0106647
+  }
+ },
+ {
+  "id": "Q138245611",
+  "ar": "مسجد السنة 2",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7988237,
+   "lon": 42.9621542999999
+  }
+ },
+ {
+  "id": "Q138245612",
+  "ar": "مسجد الخير 1",
+  "desc": "mosque in Al Mahwit Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.470395,
+   "lon": 43.5423897
+  }
+ },
+ {
+  "id": "Q138245613",
+  "ar": "مسجد السعيد بذمار",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5431654999999,
+   "lon": 44.4023693
+  }
+ },
+ {
+  "id": "Q138245614",
+  "en": "Rahman mosque 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9588428,
+   "lon": 44.1823526
+  }
+ },
+ {
+  "id": "Q138245615",
+  "en": "Gibran mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3846843,
+   "lon": 44.2253834
+  }
+ },
+ {
+  "id": "Q138245616",
+  "en": "Old University Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3494639,
+   "lon": 44.1907024
+  }
+ },
+ {
+  "id": "Q138245617",
+  "ar": "مسجد السنباني",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3595934999999,
+   "lon": 44.1957105
+  }
+ },
+ {
+  "id": "Q138245619",
+  "ar": "جامع الدعوه 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4227785,
+   "lon": 44.1874964999999
+  }
+ },
+ {
+  "id": "Q138245620",
+  "ar": "الجامع الكبير 4",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4490050999999,
+   "lon": 44.1281755
+  }
+ },
+ {
+  "id": "Q138245621",
+  "en": "Al-Muhajer Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9498357,
+   "lon": 48.7979862
+  }
+ },
+ {
+  "id": "Q138245622",
+  "ar": "مسجد التوفيق 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.056276,
+   "lon": 48.975733
+  }
+ },
+ {
+  "id": "Q138245623",
+  "ar": "وصاب العالي",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.2166065999999,
+   "lon": 43.8578173
+  }
+ },
+ {
+  "id": "Q138245624",
+  "en": "Balhamer Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5548220999999,
+   "lon": 49.1246493999999
+  }
+ },
+ {
+  "id": "Q138245625",
+  "ar": "مسجد منخر",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.7792082999999,
+   "lon": 48.3508559
+  }
+ },
+ {
+  "id": "Q138245626",
+  "en": "Al-Falah Mosque 3",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7521195999999,
+   "lon": 49.5909124999999
+  }
+ },
+ {
+  "id": "Q138245627",
+  "en": "Kod al-Namer Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7524538999999,
+   "lon": 44.8948135
+  }
+ },
+ {
+  "id": "Q138245628",
+  "en": "Mosque and the Mosque of Al Baraka",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4909074999999,
+   "lon": 49.0412481
+  }
+ },
+ {
+  "id": "Q138245629",
+  "ar": "مسجد علي بن ابي طالب 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4853659999999,
+   "lon": 49.0322211
+  }
+ },
+ {
+  "id": "Q138245630",
+  "en": "Al Tayseer Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3595543,
+   "lon": 44.1911178
+  }
+ },
+ {
+  "id": "Q138245631",
+  "ar": "جامع الوزير",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3504209,
+   "lon": 44.2089006
+  }
+ },
+ {
+  "id": "Q138245632",
+  "en": "Omar bin Abdulaziz Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4365823999999,
+   "lon": 44.2128687999999
+  }
+ },
+ {
+  "id": "Q138245633",
+  "ar": "جامع المجاهد",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5720856999999,
+   "lon": 44.0059804
+  }
+ },
+ {
+  "id": "Q138245634",
+  "en": "Yasser Al mosque Gul anointed",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5857599,
+   "lon": 49.1754131
+  }
+ },
+ {
+  "id": "Q138245635",
+  "ar": "مسجد الرشاد 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.8154621999999,
+   "lon": 49.8373425
+  }
+ },
+ {
+  "id": "Q138245636",
+  "en": "Alresalah Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8460401,
+   "lon": 45.0438416
+  }
+ },
+ {
+  "id": "Q138245637",
+  "en": "Fort Mosque Al Latrodectus mactans",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.8417421,
+   "lon": 48.4694967
+  }
+ },
+ {
+  "id": "Q138245638",
+  "ar": "جامع الفاروق 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.3314382,
+   "lon": 44.0912742999999
+  }
+ },
+ {
+  "id": "Q138245639",
+  "en": "Hamza mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5208646999999,
+   "lon": 49.0780071
+  }
+ },
+ {
+  "id": "Q138245640",
+  "en": "Maaz Ibn Jabal mosque - housing",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4862316,
+   "lon": 49.0398522
+  }
+ },
+ {
+  "id": "Q138245641",
+  "ar": "جامع الخرابه 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9372042,
+   "lon": 44.1570748
+  }
+ },
+ {
+  "id": "Q138245642",
+  "en": "Al-Noor Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5781478,
+   "lon": 49.2116743
+  }
+ },
+ {
+  "id": "Q138245643",
+  "en": "Judge mosque",
+  "ar": "مسجد القاضي 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2915589,
+   "lon": 44.2248388999999
+  }
+ },
+ {
+  "id": "Q138245644",
+  "ar": "مسجد علي بن ابي طالب 3",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3573425999999,
+   "lon": 44.1690928
+  }
+ },
+ {
+  "id": "Q138245646",
+  "ar": "جامع الدبوس",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3716485,
+   "lon": 44.2434037999999
+  }
+ },
+ {
+  "id": "Q138245647",
+  "en": "Saqqaf mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9460775,
+   "lon": 48.7928152
+  }
+ },
+ {
+  "id": "Q138245648",
+  "ar": "مسجد النور (الصوفي) - تعز - الضربة",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5813995,
+   "lon": 44.0061852
+  }
+ },
+ {
+  "id": "Q138245649",
+  "ar": "باعرام",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.3347201,
+   "lon": 47.5022057
+  }
+ },
+ {
+  "id": "Q138245650",
+  "ar": "مسجد عبدالرحمن بن عوف 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8560439999999,
+   "lon": 44.964976
+  }
+ },
+ {
+  "id": "Q138245652",
+  "ar": "مسجد بن جنيد",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5554375,
+   "lon": 49.1292031
+  }
+ },
+ {
+  "id": "Q138245653",
+  "en": "Taqwa Mosque - AlGwiza",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5563586999999,
+   "lon": 49.1344022
+  }
+ },
+ {
+  "id": "Q138245654",
+  "ar": "مسجد أبو بكر الصديق 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.683957,
+   "lon": 49.3964655
+  }
+ },
+ {
+  "id": "Q138245655",
+  "ar": "جامع منفذ شحن",
+  "desc": "mosque in Al Mahrah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 17.8021989,
+   "lon": 52.5518463
+  }
+ },
+ {
+  "id": "Q138245656",
+  "en": "Zahra Mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7800546,
+   "lon": 44.981566
+  }
+ },
+ {
+  "id": "Q138245657",
+  "ar": "مسجد ابو بكر الصديق 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8622321,
+   "lon": 44.9700388
+  }
+ },
+ {
+  "id": "Q138245658",
+  "ar": "الصردف",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.2351858,
+   "lon": 44.1078383
+  }
+ },
+ {
+  "id": "Q138245659",
+  "en": "Huth Mosque",
+  "desc": "mosque in 'Amran Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.2311469,
+   "lon": 43.9688087
+  }
+ },
+ {
+  "id": "Q138245660",
+  "en": "Swedish mosque",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2750463,
+   "lon": 44.2371592999999
+  }
+ },
+ {
+  "id": "Q138245661",
+  "ar": "جامع الامير الصنعاني",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3685707,
+   "lon": 44.2258297
+  }
+ },
+ {
+  "id": "Q138245662",
+  "ar": "جامع الوتاري 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3650147999999,
+   "lon": 44.2087821999999
+  }
+ },
+ {
+  "id": "Q138245663",
+  "en": "Beer Albahmah",
+  "ar": "مسجد بير البهمة",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3514986,
+   "lon": 44.2020031
+  }
+ },
+ {
+  "id": "Q138245664",
+  "ar": "جامع غدرة",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4099010999999,
+   "lon": 44.2210634
+  }
+ },
+ {
+  "id": "Q138245665",
+  "en": "Al Hamzah Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.406334,
+   "lon": 44.2027697
+  }
+ },
+ {
+  "id": "Q138245666",
+  "en": "Omer Haimed Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9459743,
+   "lon": 48.798185
+  }
+ },
+ {
+  "id": "Q138245668",
+  "ar": "مسجد عثمان بن عفان 4",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.873298,
+   "lon": 44.9764312999999
+  }
+ },
+ {
+  "id": "Q138245669",
+  "en": "Siddiq mosque Alilluah",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5826655,
+   "lon": 44.0170023999999
+  }
+ },
+ {
+  "id": "Q138245671",
+  "ar": "مسجد التوحيد 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5993315,
+   "lon": 44.068785
+  }
+ },
+ {
+  "id": "Q138245672",
+  "ar": "جامع الصفاء 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5929229999999,
+   "lon": 44.0513830999999
+  }
+ },
+ {
+  "id": "Q138245673",
+  "ar": "مسجد جامع الخريبة",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.1023874,
+   "lon": 48.3136976
+  }
+ },
+ {
+  "id": "Q138245674",
+  "ar": "مسجد قرية الوجد",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.4554271,
+   "lon": 44.0138886999999
+  }
+ },
+ {
+  "id": "Q138245675",
+  "en": "Abo Al Lail Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7752261999999,
+   "lon": 45.0386482
+  }
+ },
+ {
+  "id": "Q138245676",
+  "en": "Hawtat Nour Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.8382781,
+   "lon": 48.4896576
+  }
+ },
+ {
+  "id": "Q138245677",
+  "en": "Home mosque",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5365529,
+   "lon": 44.4088339
+  }
+ },
+ {
+  "id": "Q138245678",
+  "en": "Al-Aml Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7673007,
+   "lon": 49.3745871
+  }
+ },
+ {
+  "id": "Q138245679",
+  "en": "Hays Central Mosque",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9296955999999,
+   "lon": 43.4732969
+  }
+ },
+ {
+  "id": "Q138245680",
+  "en": "Khatib Mosque",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.0593253999999,
+   "lon": 44.8814399
+  }
+ },
+ {
+  "id": "Q138245681",
+  "en": "Al Salam Mosque",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4653555999999,
+   "lon": 45.3058113999999
+  }
+ },
+ {
+  "id": "Q138245682",
+  "ar": "مسجد دربس",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7995405999999,
+   "lon": 45.7178088
+  }
+ },
+ {
+  "id": "Q138245684",
+  "en": "Alfath Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3371128,
+   "lon": 44.2156701
+  }
+ },
+ {
+  "id": "Q138245685",
+  "en": "Al Huda Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3340734,
+   "lon": 44.2166232999999
+  }
+ },
+ {
+  "id": "Q138245686",
+  "en": "Al Moaied Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3060719,
+   "lon": 44.2514535
+  }
+ },
+ {
+  "id": "Q138245687",
+  "ar": "جامع النصر 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3903772,
+   "lon": 44.2321887999999
+  }
+ },
+ {
+  "id": "Q138245689",
+  "ar": "جامع عطية 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3885695,
+   "lon": 44.2460277
+  }
+ },
+ {
+  "id": "Q138245690",
+  "ar": "جامع السلام 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3785689,
+   "lon": 44.1696686999999
+  }
+ },
+ {
+  "id": "Q138245691",
+  "en": "Collector / Omar ibn al-Khattab may Allah be pleased with him",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4128096,
+   "lon": 44.2572028999999
+  }
+ },
+ {
+  "id": "Q138245692",
+  "ar": "مسجد الدعوة 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3696068,
+   "lon": 44.2118051
+  }
+ },
+ {
+  "id": "Q138245693",
+  "ar": "جامع الرحمن 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5897250999999,
+   "lon": 44.0451040999999
+  }
+ },
+ {
+  "id": "Q138245694",
+  "ar": "مسجد الرحمن 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.3785636999999,
+   "lon": 44.2938723
+  }
+ },
+ {
+  "id": "Q138245695",
+  "en": "Farouk Mosque 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.0288934999999,
+   "lon": 43.9995705
+  }
+ },
+ {
+  "id": "Q138245696",
+  "ar": "مسجد الإستقامة",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5318524,
+   "lon": 49.1265152
+  }
+ },
+ {
+  "id": "Q138245697",
+  "en": "Hadar Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9783125,
+   "lon": 49.0215624999999
+  }
+ },
+ {
+  "id": "Q138245698",
+  "ar": "مسجد النجاد 1",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7964325,
+   "lon": 45.1829803
+  }
+ },
+ {
+  "id": "Q138245699",
+  "en": "Spun Mosque",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4185501999999,
+   "lon": 43.9133815
+  }
+ },
+ {
+  "id": "Q138245700",
+  "ar": "مسجد الرحمة 2",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7858255999999,
+   "lon": 45.0038056
+  }
+ },
+ {
+  "id": "Q138245701",
+  "ar": "مسجد الرحمن 2",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7737875,
+   "lon": 44.9887656
+  }
+ },
+ {
+  "id": "Q138245702",
+  "ar": "الجامع الكبير 5",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7932166999999,
+   "lon": 42.9436657
+  }
+ },
+ {
+  "id": "Q138245703",
+  "ar": "مركز دار الحديث بدماج",
+  "desc": "mosque in Saada Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.8943057999999,
+   "lon": 43.8013082
+  }
+ },
+ {
+  "id": "Q138245704",
+  "ar": "جامع الأخضر",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.552769,
+   "lon": 44.4040031
+  }
+ },
+ {
+  "id": "Q138245705",
+  "en": "Baharoon mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7761585,
+   "lon": 49.3742376999999
+  }
+ },
+ {
+  "id": "Q138245706",
+  "ar": "مسجد الحسين بن علي 1",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7967202,
+   "lon": 44.2922182999999
+  }
+ },
+ {
+  "id": "Q138245707",
+  "ar": "مسجد عوين",
+  "desc": "mosque in Al Bayda' Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.0098756999999,
+   "lon": 45.6740067
+  }
+ },
+ {
+  "id": "Q138245708",
+  "ar": "جامع الجرداء",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2982509999999,
+   "lon": 44.248216
+  }
+ },
+ {
+  "id": "Q138245709",
+  "ar": "مسجد الشاطبي",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3305423999999,
+   "lon": 44.1860104
+  }
+ },
+ {
+  "id": "Q138245710",
+  "ar": "مسجد العلمي",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3576921999999,
+   "lon": 44.2111772999999
+  }
+ },
+ {
+  "id": "Q138245711",
+  "en": "Rahman mosque 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3959722999999,
+   "lon": 44.1734532
+  }
+ },
+ {
+  "id": "Q138245712",
+  "en": "thi annorain masjid",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.369235,
+   "lon": 44.2052608
+  }
+ },
+ {
+  "id": "Q138245713",
+  "ar": "مسجد الإيمان 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5850683999999,
+   "lon": 43.9686789999999
+  }
+ },
+ {
+  "id": "Q138245714",
+  "en": "Al Abrar Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.053433,
+   "lon": 48.9702593999999
+  }
+ },
+ {
+  "id": "Q138245715",
+  "en": "Mawla mosque dome sire Aideed",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0517601,
+   "lon": 48.9866155
+  }
+ },
+ {
+  "id": "Q138245716",
+  "en": "Collector paper",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5418246,
+   "lon": 44.5054207999999
+  }
+ },
+ {
+  "id": "Q138245717",
+  "en": "Mohammed bin Omar al-Zubaidi, a mosque (the mosque)",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.8682831,
+   "lon": 49.0153618999999
+  }
+ },
+ {
+  "id": "Q138245718",
+  "en": "Jamie Alkhayr Sun'at Al-Amarnah",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8617286,
+   "lon": 43.8862224
+  }
+ },
+ {
+  "id": "Q138245719",
+  "ar": "مسجد العلامة الفقيه علي شمس الدين الحجازي 825 هـ",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8814143,
+   "lon": 44.0409579999999
+  }
+ },
+ {
+  "id": "Q138245720",
+  "ar": "مسجد الشرج 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5369516,
+   "lon": 49.1262641
+  }
+ },
+ {
+  "id": "Q138245721",
+  "ar": "الجامع الكبير 6",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7551437,
+   "lon": 44.1286442
+  }
+ },
+ {
+  "id": "Q138245722",
+  "ar": "مسجد الصديق 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.7027463999999,
+   "lon": 48.2958019
+  }
+ },
+ {
+  "id": "Q138245723",
+  "ar": "مسجد الفتح 3",
+  "desc": "mosque in Al Mahrah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.2080387,
+   "lon": 52.1834882
+  }
+ },
+ {
+  "id": "Q138245724",
+  "ar": "جامع الهدى ( الدعوة والتبليغ )",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.79422,
+   "lon": 42.965308
+  }
+ },
+ {
+  "id": "Q138245725",
+  "ar": "مسجد الإمام أحمد الحبشي",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9850652,
+   "lon": 48.8718427999999
+  }
+ },
+ {
+  "id": "Q138245726",
+  "en": "Sheikh Ahmed Yassin mosque",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2477711,
+   "lon": 44.2572344
+  }
+ },
+ {
+  "id": "Q138245727",
+  "en": "Alhkma mosque",
+  "ar": "مسجد الحكمة 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9774713,
+   "lon": 44.1777684
+  }
+ },
+ {
+  "id": "Q138245728",
+  "en": "Coast Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7466637999999,
+   "lon": 44.9083689
+  }
+ },
+ {
+  "id": "Q138245729",
+  "en": "Zaid bin Haritha Mosque 1",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2679593999999,
+   "lon": 44.2468840999999
+  }
+ },
+ {
+  "id": "Q138245730",
+  "en": "Al-Ghayl mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3264787999999,
+   "lon": 44.2171531
+  }
+ },
+ {
+  "id": "Q138245731",
+  "en": "Alfelaihi Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3566284,
+   "lon": 44.2131176
+  }
+ },
+ {
+  "id": "Q138245732",
+  "ar": "جامع البركاني",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2909327999999,
+   "lon": 44.2365494
+  }
+ },
+ {
+  "id": "Q138245733",
+  "en": "Habib Ali bin Abdellah Al-Saggaf Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9401772999999,
+   "lon": 48.7856671
+  }
+ },
+ {
+  "id": "Q138245734",
+  "en": "Al Fateh Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9482077,
+   "lon": 48.7960231
+  }
+ },
+ {
+  "id": "Q138245735",
+  "en": "Conquest Dhahban Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4285895999999,
+   "lon": 44.1790790999999
+  }
+ },
+ {
+  "id": "Q138245736",
+  "ar": "مسجد الهدى 2",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.466538,
+   "lon": 47.2762309999999
+  }
+ },
+ {
+  "id": "Q138245738",
+  "ar": "مسجد عمر بن الخطاب - اربعين شقة",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5347194,
+   "lon": 49.1104222999999
+  }
+ },
+ {
+  "id": "Q138245739",
+  "en": "Bin Alawi Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.532202,
+   "lon": 49.1323371
+  }
+ },
+ {
+  "id": "Q138245740",
+  "en": "Sheikh Tahir Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4898137999999,
+   "lon": 48.3365517
+  }
+ },
+ {
+  "id": "Q138245741",
+  "ar": "مسجد السلام 2",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7749142999999,
+   "lon": 42.9626168
+  }
+ },
+ {
+  "id": "Q138245742",
+  "ar": "مسجد التقوى 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5873751999999,
+   "lon": 49.1782379
+  }
+ },
+ {
+  "id": "Q138245743",
+  "ar": "مسجد الجامع الكبير 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7538422,
+   "lon": 49.6050891999999
+  }
+ },
+ {
+  "id": "Q138245744",
+  "ar": "مسجد فرح",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5455835,
+   "lon": 44.4013187
+  }
+ },
+ {
+  "id": "Q138245745",
+  "en": "Gaza (Mona Jawas -rahmha God -)",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4702220999999,
+   "lon": 49.0233564
+  }
+ },
+ {
+  "id": "Q138245746",
+  "ar": "مسجد المروى بحافة العكابره",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4897025,
+   "lon": 49.0503443
+  }
+ },
+ {
+  "id": "Q138245747",
+  "ar": "مسجد التوفيق 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7700611,
+   "lon": 49.3710351
+  }
+ },
+ {
+  "id": "Q138245749",
+  "ar": "جامع ذو النورين 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9777756999999,
+   "lon": 44.1579523
+  }
+ },
+ {
+  "id": "Q138245750",
+  "en": "Khashamr Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9085030999999,
+   "lon": 48.5850566999999
+  }
+ },
+ {
+  "id": "Q138245751",
+  "en": "Mosque of the village ignorant",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.6554679999999,
+   "lon": 43.7304363
+  }
+ },
+ {
+  "id": "Q138245752",
+  "ar": "جامع الرضوان 1",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.463349,
+   "lon": 45.332276
+  }
+ },
+ {
+  "id": "Q138245753",
+  "en": "Abu Dhar al-Ghafari mosque 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2894166999999,
+   "lon": 44.2437296999999
+  }
+ },
+ {
+  "id": "Q138245754",
+  "ar": "مسجد النور شارع الدفاع",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3459422999999,
+   "lon": 44.2114009999999
+  }
+ },
+ {
+  "id": "Q138245755",
+  "en": "Imam Ali mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3349009,
+   "lon": 44.1960359
+  }
+ },
+ {
+  "id": "Q138245756",
+  "en": "Alansar Mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.339575,
+   "lon": 44.2082070999999
+  }
+ },
+ {
+  "id": "Q138245757",
+  "en": "Fatima mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3312203,
+   "lon": 44.2256624
+  }
+ },
+ {
+  "id": "Q138245758",
+  "ar": "جامع الصحوة",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3721103,
+   "lon": 44.2141985999999
+  }
+ },
+ {
+  "id": "Q138245759",
+  "ar": "مسجد النور 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3645290999999,
+   "lon": 44.2234943
+  }
+ },
+ {
+  "id": "Q138245762",
+  "en": "Mosque Bab al-Yemen",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3516248,
+   "lon": 44.2160703
+  }
+ },
+ {
+  "id": "Q138245764",
+  "en": "Collector Dawn",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4396002999999,
+   "lon": 44.2133703999999
+  }
+ },
+ {
+  "id": "Q138245766",
+  "en": "Alsafa Mosque",
+  "ar": "جامع ورباط الصفا",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2887788999999,
+   "lon": 44.2252341999999
+  }
+ },
+ {
+  "id": "Q138245769",
+  "en": "Abu Bakr Mosque Bahouh",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.929428,
+   "lon": 48.772228
+  }
+ },
+ {
+  "id": "Q138245771",
+  "ar": "جامع ثعبات الكبير",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5604727,
+   "lon": 44.0284213
+  }
+ },
+ {
+  "id": "Q138245773",
+  "ar": "مسجد التقوى 3",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0550466,
+   "lon": 48.981573
+  }
+ },
+ {
+  "id": "Q138245775",
+  "ar": "مسجد حوبان قدس",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.2987261,
+   "lon": 44.1321783
+  }
+ },
+ {
+  "id": "Q138245778",
+  "ar": "مسجد بني عصيدة",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.9121297,
+   "lon": 49.9912476999999
+  }
+ },
+ {
+  "id": "Q138245780",
+  "ar": "مسجد الروضة 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.9095637,
+   "lon": 49.9932699999999
+  }
+ },
+ {
+  "id": "Q138245782",
+  "en": "Ba Naseer Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7755096,
+   "lon": 45.0374543
+  }
+ },
+ {
+  "id": "Q138245785",
+  "en": "Taqwa Mosque 6",
+  "desc": "mosque in Al Mahrah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.2105800999999,
+   "lon": 52.1730754999999
+  }
+ },
+ {
+  "id": "Q138245787",
+  "en": "Abu Dhar al-Ghafari",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.8140489,
+   "lon": 42.9779684999999
+  }
+ },
+ {
+  "id": "Q138245789",
+  "en": "Sheikh Fadl Mosque (Al Khor)",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7535251,
+   "lon": 49.5959625
+  }
+ },
+ {
+  "id": "Q138245792",
+  "en": "Abdulkabeer Historical Mosque",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5399114,
+   "lon": 46.8249013
+  }
+ },
+ {
+  "id": "Q138245794",
+  "en": "Mosque imam Albanian - Construction",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5062837999999,
+   "lon": 49.0620273
+  }
+ },
+ {
+  "id": "Q138245796",
+  "en": "Furqan Mosque 2",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9719974,
+   "lon": 44.1471707
+  }
+ },
+ {
+  "id": "Q138245799",
+  "ar": "مسجد الفرقان 1",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.0617,
+   "lon": 44.8831780999999
+  }
+ },
+ {
+  "id": "Q138245801",
+  "ar": "دار الحديث بقاع القيضي (جامع الصوملي)",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.1900262,
+   "lon": 44.2450198999999
+  }
+ },
+ {
+  "id": "Q138245803",
+  "ar": "جامع النور 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3408564,
+   "lon": 44.2230894
+  }
+ },
+ {
+  "id": "Q138245805",
+  "ar": "جامع الطوقي 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3901703999999,
+   "lon": 44.2079783999999
+  }
+ },
+ {
+  "id": "Q138245807",
+  "en": "Alfatth Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3968379,
+   "lon": 44.1704119
+  }
+ },
+ {
+  "id": "Q138245810",
+  "en": "Shawkaani Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3809528999999,
+   "lon": 44.1604387
+  }
+ },
+ {
+  "id": "Q138245812",
+  "en": "Safety Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3841708999999,
+   "lon": 44.1940828
+  }
+ },
+ {
+  "id": "Q138245814",
+  "ar": "مسجد علي بن أبي طالب رضي الله عنه 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4347163,
+   "lon": 44.2522869999999
+  }
+ },
+ {
+  "id": "Q138245816",
+  "ar": "مسجد باكريات الصغير",
+  "desc": "mosque in Al Mahrah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.212686,
+   "lon": 51.2469399
+  }
+ },
+ {
+  "id": "Q138245819",
+  "ar": "مسجد إبراهيم 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9813602,
+   "lon": 48.9301068
+  }
+ },
+ {
+  "id": "Q138245821",
+  "en": "Nour Mosque Bhoilh",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9250008,
+   "lon": 48.5634783
+  }
+ },
+ {
+  "id": "Q138245825",
+  "en": "Rahma Jamae Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.8985899,
+   "lon": 48.6657347999999
+  }
+ },
+ {
+  "id": "Q138245827",
+  "ar": "قبة عدينة",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.4992135,
+   "lon": 43.8505337
+  }
+ },
+ {
+  "id": "Q138245829",
+  "ar": "مسجد السفير",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.871262,
+   "lon": 45.005139
+  }
+ },
+ {
+  "id": "Q138245831",
+  "ar": "مسجد بلال بن رباح 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5524305,
+   "lon": 49.1125372
+  }
+ },
+ {
+  "id": "Q138245833",
+  "ar": "وادي سردد",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2579654,
+   "lon": 43.1530116
+  }
+ },
+ {
+  "id": "Q138245835",
+  "ar": "مسجد القاضي جوار منزل الشيخ محمد صالح القاضي",
+  "desc": "mosque in 'Amran Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6657286999999,
+   "lon": 43.9166588
+  }
+ },
+ {
+  "id": "Q138245836",
+  "ar": "جامع البغدادي",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2150614,
+   "lon": 43.0739087
+  }
+ },
+ {
+  "id": "Q138245838",
+  "ar": "مسجد ام المؤمنيين عائشه رضي الله عنها",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8066332,
+   "lon": 45.0293872999999
+  }
+ },
+ {
+  "id": "Q138245839",
+  "en": "Hamed Mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7781244,
+   "lon": 45.0361146
+  }
+ },
+ {
+  "id": "Q138245841",
+  "ar": "مسجد النورين 1",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5325703,
+   "lon": 44.8521528
+  }
+ },
+ {
+  "id": "Q138245842",
+  "en": "Hayel Saeed Mosque",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.8083677,
+   "lon": 42.9321938
+  }
+ },
+ {
+  "id": "Q138245844",
+  "en": "Sunday Market Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.347328,
+   "lon": 44.053666
+  }
+ },
+ {
+  "id": "Q138245845",
+  "en": "Al Hawi Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.5936440999999,
+   "lon": 48.186872
+  }
+ },
+ {
+  "id": "Q138245847",
+  "ar": "مسجد بن لسود",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4575199,
+   "lon": 49.0219429
+  }
+ },
+ {
+  "id": "Q138245849",
+  "en": "Farouq Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4796929,
+   "lon": 49.0368731
+  }
+ },
+ {
+  "id": "Q138245850",
+  "en": "Ma'ayan Sheikh Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7826527,
+   "lon": 49.3703431
+  }
+ },
+ {
+  "id": "Q138245852",
+  "ar": "مسجد ثريا",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.773195,
+   "lon": 49.3781366
+  }
+ },
+ {
+  "id": "Q138245853",
+  "ar": "مسجد العاصمة قرية الشرفة",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7827975,
+   "lon": 45.132481
+  }
+ },
+ {
+  "id": "Q138245855",
+  "ar": "مسجد الفاروق(الليبي)",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.0579188999999,
+   "lon": 44.8778591999999
+  }
+ },
+ {
+  "id": "Q138245856",
+  "ar": "جامع الخليل 1",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2729752,
+   "lon": 44.2525112999999
+  }
+ },
+ {
+  "id": "Q138245858",
+  "ar": "مسجد الإحسان 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.349775,
+   "lon": 44.162925
+  }
+ },
+ {
+  "id": "Q138245860",
+  "en": "Abdul Razak San'aani Mosque 2",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3009527,
+   "lon": 44.2481497
+  }
+ },
+ {
+  "id": "Q138245862",
+  "ar": "جامع النهرين 🕌",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3552916,
+   "lon": 44.2090604
+  }
+ },
+ {
+  "id": "Q138245863",
+  "en": "Al-khalil Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3963296,
+   "lon": 44.1797551999999
+  }
+ },
+ {
+  "id": "Q138245865",
+  "en": "Al Ebadah Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4281513,
+   "lon": 44.190393
+  }
+ },
+ {
+  "id": "Q138245866",
+  "en": "Al-Amoudi Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4004158,
+   "lon": 44.1932676
+  }
+ },
+ {
+  "id": "Q138245868",
+  "ar": "مسجد الحدّاد سيؤن",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.946703,
+   "lon": 48.7747138
+  }
+ },
+ {
+  "id": "Q138245869",
+  "ar": "مُرشد ومُعلن في جوجل",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5737975,
+   "lon": 43.9979274999999
+  }
+ },
+ {
+  "id": "Q138245871",
+  "ar": "مسجد الشيخ فاضل",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5889958,
+   "lon": 44.0163793
+  }
+ },
+ {
+  "id": "Q138245873",
+  "ar": "مسجد ذو النورين 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.5826092,
+   "lon": 44.0238047
+  }
+ },
+ {
+  "id": "Q138245874",
+  "en": "MashHoor Mosque 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0679625,
+   "lon": 49.0109136999999
+  }
+ },
+ {
+  "id": "Q138245876",
+  "en": "Mosque of Omar Bin Alkhatab",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0590934,
+   "lon": 49.012118
+  }
+ },
+ {
+  "id": "Q138245877",
+  "ar": "جامع ميانق",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7968391,
+   "lon": 44.2157015
+  }
+ },
+ {
+  "id": "Q138245879",
+  "ar": "مسجد القضع",
+  "desc": "mosque in Al Mahwit Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3123039,
+   "lon": 43.3642833
+  }
+ },
+ {
+  "id": "Q138245882",
+  "en": "Maaz Bin Jabal Mosque Almmadarh",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8771127999999,
+   "lon": 45.0051031
+  }
+ },
+ {
+  "id": "Q138245883",
+  "ar": "مسجد الصوافي",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.0256481,
+   "lon": 44.0006896
+  }
+ },
+ {
+  "id": "Q138245885",
+  "ar": "جامع العقبة 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7527726,
+   "lon": 44.1341846
+  }
+ },
+ {
+  "id": "Q138245887",
+  "ar": "مسجد السلام 3",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.9016664,
+   "lon": 49.9891918
+  }
+ },
+ {
+  "id": "Q138245888",
+  "ar": "مسجد السنه باصهيب",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.786123,
+   "lon": 44.9796457
+  }
+ },
+ {
+  "id": "Q138245890",
+  "en": "Hafoon",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7897222,
+   "lon": 45.0013888999999
+  }
+ },
+ {
+  "id": "Q138245891",
+  "en": "Ghaffar Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.7907298999999,
+   "lon": 45.0131175
+  }
+ },
+ {
+  "id": "Q138245893",
+  "ar": "مسجد عمر بن الخطاب 2",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.859427,
+   "lon": 44.9721304
+  }
+ },
+ {
+  "id": "Q138245894",
+  "ar": "جامع السلام ( قرية هدى )",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.2107611,
+   "lon": 47.1615442999999
+  }
+ },
+ {
+  "id": "Q138245896",
+  "en": "An-Nasiha Mosque",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.8043357999999,
+   "lon": 42.9554468
+  }
+ },
+ {
+  "id": "Q138245898",
+  "ar": "جامع الحوطة",
+  "desc": "mosque in Shabwah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4333637,
+   "lon": 46.1553896
+  }
+ },
+ {
+  "id": "Q138245899",
+  "ar": "مسجد صائم الدهر",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3289881,
+   "lon": 43.0088225
+  }
+ },
+ {
+  "id": "Q138245901",
+  "ar": "جامع التيسير 1",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5453078,
+   "lon": 44.393692
+  }
+ },
+ {
+  "id": "Q138245902",
+  "en": "Al Fath Mosque",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5411182999999,
+   "lon": 44.3945647
+  }
+ },
+ {
+  "id": "Q138245904",
+  "en": "Imam Bukhari Mosque - housing",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.4825892999999,
+   "lon": 49.0411494999999
+  }
+ },
+ {
+  "id": "Q138245905",
+  "ar": "مسجد الخليل 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2831367,
+   "lon": 44.2289586
+  }
+ },
+ {
+  "id": "Q138245907",
+  "ar": "جامع التوفيق 1",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2768394,
+   "lon": 44.2128717
+  }
+ },
+ {
+  "id": "Q138245908",
+  "en": "Bayt Miyad Mosque 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3245437,
+   "lon": 44.2220521
+  }
+ },
+ {
+  "id": "Q138245910",
+  "en": "Aisha Mosque",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3803188999999,
+   "lon": 44.2235756
+  }
+ },
+ {
+  "id": "Q138245912",
+  "en": "Sahaba Mosque",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4003401,
+   "lon": 44.1611233
+  }
+ },
+ {
+  "id": "Q138245913",
+  "ar": "مسجد ريده(عويدين)",
+  "desc": "mosque in 'Amran Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.8144909,
+   "lon": 44.0430783
+  }
+ },
+ {
+  "id": "Q138245915",
+  "ar": "مسجد الزهراء 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.5758716,
+   "lon": 48.85281
+  }
+ },
+ {
+  "id": "Q138245916",
+  "ar": "مسجد السنة 3",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9483199,
+   "lon": 48.8070349
+  }
+ },
+ {
+  "id": "Q138245918",
+  "ar": "جامع الضليعة",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.9644789,
+   "lon": 48.0001584
+  }
+ },
+ {
+  "id": "Q138245919",
+  "ar": "مسجد الخلفاء الراشدين 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8610291,
+   "lon": 44.9920010999999
+  }
+ },
+ {
+  "id": "Q138245921",
+  "en": "Alrahbah Jama'e Mosque, \\\"Bin Ham Mosque\\\"",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0419755,
+   "lon": 48.9841033
+  }
+ },
+ {
+  "id": "Q138245923",
+  "ar": "جامع الفتح 1",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.464811,
+   "lon": 44.2734965
+  }
+ },
+ {
+  "id": "Q138245924",
+  "ar": "جامع حقبه",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8458086,
+   "lon": 45.2130526
+  }
+ },
+ {
+  "id": "Q138245926",
+  "ar": "جامع الحملي",
+  "desc": "mosque in Hajjah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9662416,
+   "lon": 43.194007
+  }
+ },
+ {
+  "id": "Q138245927",
+  "en": "Ghalibi mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5283426,
+   "lon": 49.1410361
+  }
+ },
+ {
+  "id": "Q138245929",
+  "en": "Ibne Taimiah Masjid",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5501887,
+   "lon": 49.1332519
+  }
+ },
+ {
+  "id": "Q138245930",
+  "en": "Great Mosque 2",
+  "desc": "mosque in Al Mahrah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.2106204,
+   "lon": 52.1803473
+  }
+ },
+ {
+  "id": "Q138245932",
+  "en": "Masjed Al Rahabi",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.7966397,
+   "lon": 42.9616131
+  }
+ },
+ {
+  "id": "Q138245933",
+  "ar": "السنة",
+  "desc": "mosque in Al Hudaydah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.7971085,
+   "lon": 43.2531913
+  }
+ },
+ {
+  "id": "Q138245935",
+  "en": "Farouk Mosque Batisse",
+  "desc": "mosque in Abyan Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.3414095,
+   "lon": 45.2972463
+  }
+ },
+ {
+  "id": "Q138245937",
+  "en": "Nasser Mosque",
+  "desc": "mosque in Dhamar Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.5522747,
+   "lon": 44.4006433
+  }
+ },
+ {
+  "id": "Q138245938",
+  "en": "Al-Taleb Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6000147999999,
+   "lon": 48.1855228999999
+  }
+ },
+ {
+  "id": "Q138245940",
+  "en": "Hamza Mosque 2",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.2433117999999,
+   "lon": 44.251256
+  }
+ },
+ {
+  "id": "Q138245941",
+  "ar": "جامع الحمزة (الحشاش)",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9720829,
+   "lon": 44.1625505999999
+  }
+ },
+ {
+  "id": "Q138245943",
+  "ar": "جامع عثمان 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9664913999999,
+   "lon": 44.1735148
+  }
+ },
+ {
+  "id": "Q138245944",
+  "ar": "جامع التوبة 1",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9762989,
+   "lon": 44.1827738
+  }
+ },
+ {
+  "id": "Q138245946",
+  "ar": "مسجد الدحثاث",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.9390462,
+   "lon": 44.1514123
+  }
+ },
+ {
+  "id": "Q138245949",
+  "en": "Mosque 1",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.6551689,
+   "lon": 43.4310283999999
+  }
+ },
+ {
+  "id": "Q138245950",
+  "ar": "الجامع الكبير 7",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8353424,
+   "lon": 44.9297770999999
+  }
+ },
+ {
+  "id": "Q138245952",
+  "ar": "الجامع الكبير 8",
+  "desc": "mosque in Marib Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.9296242,
+   "lon": 45.5037832
+  }
+ },
+ {
+  "id": "Q138245953",
+  "ar": "جامع جامعة ارحب",
+  "desc": "mosque in Sanaa Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6342295,
+   "lon": 44.2212069
+  }
+ },
+ {
+  "id": "Q138245957",
+  "en": "Mosque of Omar Mukhtar",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3706091999999,
+   "lon": 44.2231294
+  }
+ },
+ {
+  "id": "Q138245959",
+  "en": "Taqwa Mosque 7",
+  "desc": "mosque in Amanat al-Asimah Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.3518887,
+   "lon": 44.2278218999999
+  }
+ },
+ {
+  "id": "Q138245962",
+  "ar": "الجامع الكبير (جامع ماسيه )",
+  "desc": "mosque in Al Mahwit Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.4692592,
+   "lon": 43.5453586
+  }
+ },
+ {
+  "id": "Q138245966",
+  "en": "Rahman mosque 3",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.9368603,
+   "lon": 50.3365870999999
+  }
+ },
+ {
+  "id": "Q138245968",
+  "en": "Al Rawda Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.9430725,
+   "lon": 50.3371524
+  }
+ },
+ {
+  "id": "Q138245971",
+  "en": "Al-Rahman Mosque 3",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9262356,
+   "lon": 48.7902489999999
+  }
+ },
+ {
+  "id": "Q138245973",
+  "en": "Hassan Mosque 1",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9546757,
+   "lon": 48.7906158
+  }
+ },
+ {
+  "id": "Q138245977",
+  "en": "Badr Mosque 2",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.9480104999999,
+   "lon": 48.7812391999999
+  }
+ },
+ {
+  "id": "Q138245979",
+  "en": "Noor Al Iman Mosque",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.859451,
+   "lon": 45.0010578
+  }
+ },
+ {
+  "id": "Q138245983",
+  "en": "Kawthar mosque 2",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8672267,
+   "lon": 44.9968806
+  }
+ },
+ {
+  "id": "Q138245985",
+  "en": "Khalil Ibrahim Mosque 1",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8555573,
+   "lon": 44.9740619999999
+  }
+ },
+ {
+  "id": "Q138245988",
+  "en": "Imam Wadi'i Mosque",
+  "desc": "mosque in Ta'izz Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.6107476,
+   "lon": 44.0960258
+  }
+ },
+ {
+  "id": "Q138245991",
+  "en": "Suroor Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0602326,
+   "lon": 48.9985362
+  }
+ },
+ {
+  "id": "Q138245994",
+  "en": "Tarim Central Mosque",
+  "desc": "mosque in Hadhramaut Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 16.0553398,
+   "lon": 48.9966825
+  }
+ },
+ {
+  "id": "Q138245998",
+  "en": "Princess Mosque Complex",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.0366474,
+   "lon": 44.1720557
+  }
+ },
+ {
+  "id": "Q138246000",
+  "ar": "قريه مسجد النور",
+  "desc": "mosque in Lahij Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 13.8285431999999,
+   "lon": 45.2353783
+  }
+ },
+ {
+  "id": "Q138246004",
+  "ar": "مسجد التوحيد 2",
+  "desc": "mosque in Ibb Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 14.2907000999999,
+   "lon": 44.3742030999999
+  }
+ },
+ {
+  "id": "Q138246006",
+  "ar": "مسجد العثماني",
+  "desc": "mosque in Aden Governorate, Yemen",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 12.8762330999999,
+   "lon": 44.9990182999999
+  }
+ }
+]

@@ -1,0 +1,1422 @@
+[
+ {
+  "id": "Q122962941",
+  "en": "Gaza War",
+  "ar": "الحرب الفلسطينية الإسرائيلية (2023 – الآن)",
+  "fr": "guerre à Gaza depuis 2023",
+  "zgh": "ⵉⵎⵏⵖⵉ ⵏ ⵉⵙⵔⴰⵢⵉⵍ ⴷ ⵃⴰⵎⴰⵙ (2023)",
+  "desc": "armed conflict around the Gaza Strip that started on 7 October 2023",
+  "sitelinks": 120,
+  "wiki_en": "Gaza war",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q19686631",
+  "en": "Yemeni Civil War",
+  "ar": "الحرب الأهلية اليمنية",
+  "fr": "guerre civile yéménite (depuis 2014)",
+  "desc": "ongoing civil war in the state of Yemen",
+  "sitelinks": 62,
+  "wiki_en": "Yemeni civil war (2014–present)",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q318250",
+  "en": "Ogaden War",
+  "ar": "حرب أوغادين",
+  "fr": "guerre de l'Ogaden",
+  "desc": "1977-78 Somali military offensive over the disputed Ogaden region of Ethiopia",
+  "sitelinks": 46,
+  "wiki_en": "Ogaden War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q210005",
+  "en": "2011 Yemeni revolution",
+  "ar": "ثورة الشباب اليمنية",
+  "fr": "révolution yéménite",
+  "desc": "Yemeni upheaval occurring simultaneously with the Arab Spring (2011)",
+  "sitelinks": 40,
+  "wiki_en": "Yemeni revolution",
+  "kind": [
+   "Q124734",
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q521199",
+  "en": "North Yemen civil war",
+  "ar": "ثورة 26 سبتمبر اليمنية",
+  "fr": "guerre du Yémen",
+  "desc": "1962–1970 civil war in North Yemen",
+  "sitelinks": 33,
+  "wiki_en": "North Yemen civil war",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q698771",
+  "en": "Operation Atalanta",
+  "ar": "عملية أتلانتا",
+  "fr": "opération Atalanta",
+  "desc": "2008 European military operation in Somalia",
+  "sitelinks": 26,
+  "wiki_en": "Operation Atalanta",
+  "kind": [
+   "Q63088929",
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q2461485",
+  "en": "1994 Summer War",
+  "ar": "حرب 1994 الأهلية في اليمن",
+  "fr": "guerre civile de 1994 au Yémen",
+  "desc": "civil war in Yemen",
+  "sitelinks": 25,
+  "wiki_en": "Yemeni civil war (1994)",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q19637227",
+  "en": "2015 Sana'a mosque bombings",
+  "ar": "تفجيرات مسجدي بدر والحشوش بصنعاء",
+  "fr": "attentats suicides du 20 mars 2015 au Yemen",
+  "desc": "four suicide attacks on 20 March 2015 in Sana'a, Yemen",
+  "sitelinks": 19,
+  "wiki_en": "March 2015 Sanaa mosque bombings",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 15.3422,
+   "lon": 44.1785
+  }
+ },
+ {
+  "id": "Q3299864",
+  "en": "Aden Emergency",
+  "ar": "ثورة 14 أكتوبر",
+  "fr": "insurrection d'Aden",
+  "desc": "Armed rebellion against British colonial rule in Yemen",
+  "sitelinks": 18,
+  "wiki_en": "Aden Emergency",
+  "kind": [
+   "Q1323212",
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q141349562",
+  "en": "2026 Yemen offensives",
+  "ar": "هجمات اليمن 2026",
+  "fr": "Offensive de 2026 au Yémen",
+  "desc": "2026 military campaign in Yemen",
+  "sitelinks": 18,
+  "wiki_en": "2026 Yemen offensives",
+  "kind": [
+   "Q180684",
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q1367731",
+  "en": "Saudi–Yemeni War",
+  "ar": "الحرب السعودية اليمنية",
+  "fr": "guerre saoudo-yéménite",
+  "desc": "war between Saudi Arabia and the Kingdom of Yemen in 1934",
+  "sitelinks": 18,
+  "wiki_en": "Saudi–Yemeni war (1934)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q137209864",
+  "en": "2025–2026 southern Yemen campaign",
+  "ar": "هجوم حضرموت 2025",
+  "fr": "offensive du gouvernorat de l'Hadramaout de 2025",
+  "desc": "military campaign in Yemen",
+  "sitelinks": 15,
+  "wiki_en": "2025–2026 southern Yemen campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q632663",
+  "en": "South Yemen insurgency",
+  "ar": "التمرد في جنوب اليمن",
+  "fr": "conflit sud-yéménite",
+  "desc": "2009–2014 separatist protests and attacks on government forces",
+  "sitelinks": 14,
+  "wiki_en": "South Yemen insurgency",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q3049873",
+  "en": "Capture of Aden",
+  "ar": "الفتح العثماني لعدن",
+  "desc": "1548 Ottoman capture of Aden",
+  "sitelinks": 14,
+  "wiki_en": "Aden Revolt",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 12.7978,
+   "lon": 45.0242
+  }
+ },
+ {
+  "id": "Q2333111",
+  "en": "South Arabia during World War I",
+  "ar": "جنوب الجزيرة العربية في الحرب العالمية الأولى",
+  "fr": "Arabie du Sud durant la Première Guerre mondiale",
+  "desc": "1914 military campaign",
+  "sitelinks": 13,
+  "wiki_en": "South Arabia during World War I",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q133287207",
+  "en": "March–April 2025 United States attacks in Yemen",
+  "ar": "الحملة الأمريكية على اليمن (مارس – مايو 2025)",
+  "fr": "opération Rough Rider",
+  "desc": "United States air and naval strikes in Yemen",
+  "sitelinks": 13,
+  "wiki_en": "March–May 2025 United States attacks in Yemen",
+  "kind": [
+   "Q2380335",
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q3696172",
+  "en": "Battle of Zafar",
+  "ar": "معركة ظفر",
+  "fr": "bataille de Zafar",
+  "desc": "632 battle",
+  "sitelinks": 12,
+  "wiki_en": "Battle of Zafar",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 14.21138889,
+   "lon": 44.40333333
+  }
+ },
+ {
+  "id": "Q3491398",
+  "en": "Arab–Israeli Wars",
+  "desc": "series of armed conflicts between Israel and the Arab states",
+  "sitelinks": 11,
+  "wiki_en": "Arab–Israeli wars",
+  "kind": [
+   "Q104212151",
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q16126368",
+  "en": "First Yemenite War",
+  "ar": "الحرب اليمنية 1972",
+  "fr": "conflit inter-yéménite de 1972",
+  "desc": "short military conflict between North and South Yemen",
+  "sitelinks": 11,
+  "wiki_en": "First Yemenite War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q137757212",
+  "en": "Fall of Aden",
+  "ar": "استعادة عدن (2026)",
+  "desc": "2026 battle in Aden, Yemen",
+  "sitelinks": 10,
+  "wiki_en": "Fall of Aden (2026)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5263984",
+  "en": "Operation Scorched Earth",
+  "ar": "عملية الأرض المحروقة",
+  "desc": "2009 Yemeni military offensive in the northern Saada Governorate",
+  "sitelinks": 9,
+  "wiki_en": "Operation Scorched Earth",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q47510319",
+  "en": "Battle of Aden (2018)",
+  "ar": "معركة عدن 2018",
+  "fr": "bataille d'Aden",
+  "desc": "conflict between the STC and the Hadi-led government",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Aden (2018)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 12.8,
+   "lon": 45.0333
+  }
+ },
+ {
+  "id": "Q1091576",
+  "en": "Battle of Zinjibar",
+  "ar": "معركة زنجبار",
+  "fr": "bataille de Zinjibar",
+  "desc": "2011 battle",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Zinjibar (2011–2012)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 13.1286,
+   "lon": 45.3805
+  }
+ },
+ {
+  "id": "Q15211574",
+  "en": "Aksumite–Persian Wars",
+  "ar": "الحروب الحبشية الفارسية",
+  "desc": "6th-century conflict between the Sassanid and Aksumite empires",
+  "sitelinks": 8,
+  "wiki_en": "Aksumite–Persian wars",
+  "kind": [
+   "Q831663",
+   "Q104212151"
+  ]
+ },
+ {
+  "id": "Q19883325",
+  "en": "Operation Decisive Storm",
+  "ar": "عملية عاصفة الحزم",
+  "fr": "opération Tempête décisive",
+  "desc": "initial phase of the Saudi-led military intervention in Yemen in March–April 2015",
+  "sitelinks": 8,
+  "wiki_en": "Operation Decisive Storm",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q48735086",
+  "en": "Battle of Al Hudaydah",
+  "ar": "معركة الحديدة",
+  "fr": "bataille d'Al Hudaydah",
+  "desc": "2018 battle of the Yemeni Civil War",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Hodeidah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 14.802222,
+   "lon": 42.951111
+  }
+ },
+ {
+  "id": "Q130383328",
+  "en": "29 September 2024 Israeli attacks on Yemen",
+  "ar": "الضربات الإسرائيلية على اليمن سبتمبر 2024",
+  "fr": "attaques israéliennes contre le Yémen du 29 septembre 2024",
+  "desc": "attacks",
+  "sitelinks": 8,
+  "wiki_en": "29 September 2024 Israeli attacks on Yemen",
+  "kind": [
+   "Q645883",
+   "Q2380335"
+  ],
+  "coord": {
+   "lat": 14.83,
+   "lon": 42.935
+  }
+ },
+ {
+  "id": "Q131470509",
+  "en": "December 2024 Israeli airstrikes in Yemen",
+  "ar": "الغارات الإسرائيلية على اليمن (ديسمبر 2024)",
+  "fr": "attaques aériennes d'Israël au Yemen de décembre 2024",
+  "desc": "Israeli military operation",
+  "sitelinks": 8,
+  "wiki_en": "December 2024 Israeli airstrikes in Yemen",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q174216",
+  "en": "Operation Allied Protector",
+  "desc": "conflict",
+  "sitelinks": 7,
+  "wiki_en": "Operation Allied Protector",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q19783940",
+  "en": "Battle of Aden (2015)",
+  "ar": "معركة عدن",
+  "fr": "bataille d'Aden",
+  "desc": "battle of the Yemeni Civil War",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Aden (2015)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 12.773611111111,
+   "lon": 45.026388888889
+  }
+ },
+ {
+  "id": "Q4116455",
+  "en": "Battle of Ta'izz",
+  "ar": "معركة تعز",
+  "fr": "bataille de Taëz",
+  "desc": "2011 battle of the Yemeni Revolution",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Taiz",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4872225",
+  "en": "Battle of Sa'dah",
+  "ar": "معركة صعدة 2011",
+  "desc": "battle of the Yemeni Revolution",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Saada",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q11163323",
+  "en": "Siege of Dammaj",
+  "ar": "حصار دماج",
+  "fr": "siège de Dammaj",
+  "desc": "2011 battle of the Yemeni Revolution",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Dammaj",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 16.893888888889,
+   "lon": 43.802222222222
+  }
+ },
+ {
+  "id": "Q15211837",
+  "en": "Siege of Sanaa",
+  "ar": "حصار صنعاء",
+  "fr": "siège de Sanaa",
+  "desc": "part of the Aksumite–Persian wars of the 6th century",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Sanaa (570)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 15.35,
+   "lon": 44.2
+  }
+ },
+ {
+  "id": "Q18821624",
+  "en": "Battle of Amran",
+  "ar": "معركة عمران",
+  "fr": "bataille d'Amran",
+  "desc": "2014 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Amran",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 15.662064,
+   "lon": 43.934141
+  }
+ },
+ {
+  "id": "Q19637804",
+  "en": "Battle of Aden Airport",
+  "ar": "معركة مطار عدن",
+  "fr": "bataille de l'aéroport d'Aden",
+  "desc": "conflict between Saleh and Hadi loyalists",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Aden Airport",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 12.7736,
+   "lon": 45.0264
+  }
+ },
+ {
+  "id": "Q19759389",
+  "en": "Battle of Al Mukalla",
+  "ar": "معركة المكلا",
+  "fr": "bataille de Moukalla",
+  "desc": "battle of the Yemeni Civil War",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Mukalla (2015)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 14.534983,
+   "lon": 49.123452
+  }
+ },
+ {
+  "id": "Q19794605",
+  "en": "Battle of Dhale",
+  "ar": "معركة الضالع",
+  "desc": "battle of the Yemeni Civil War",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Dhale",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 13.704955,
+   "lon": 44.733297
+  }
+ },
+ {
+  "id": "Q22686517",
+  "en": "September 2015 Marib Toshka missile attack",
+  "ar": "تفجير مأرب",
+  "desc": "2015 missile strike on a military base in Safer",
+  "sitelinks": 6,
+  "wiki_en": "2015 Marib attack",
+  "kind": [
+   "Q2380335",
+   "Q42891972",
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q44407676",
+  "en": "Battle of Sana'a",
+  "ar": "معركة صنعاء",
+  "fr": "bataille de Sanaa",
+  "desc": "battle fought in 2017",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Sanaa (2017)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 15.369445,
+   "lon": 44.191007
+  }
+ },
+ {
+  "id": "Q7096824",
+  "en": "Operation Blow to the Head",
+  "ar": "عملية ضربة على الرأس",
+  "desc": "2010 military operation",
+  "sitelinks": 5,
+  "wiki_en": "Operation Blow to the Head",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q12207429",
+  "en": "NDF Rebellion",
+  "ar": "حرب الجبهة",
+  "fr": "Rébellion du Front démocratique national yéménite",
+  "desc": "Yemeni uprising lasting from 1978 to 1982",
+  "sitelinks": 5,
+  "wiki_en": "NDF Rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q19824143",
+  "en": "Operation Restoring Hope",
+  "ar": "عملية إعادة الأمل",
+  "fr": "opération Restaurer l'espoir",
+  "desc": "2015 military operation",
+  "sitelinks": 5,
+  "wiki_en": "Operation Restoring Hope",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q19841573",
+  "en": "Abyan campaign",
+  "ar": "حملة أبين",
+  "desc": "campaign of the Yemeni Civil War",
+  "sitelinks": 5,
+  "wiki_en": "Abyan campaign",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 13.662453,
+   "lon": 45.460863
+  }
+ },
+ {
+  "id": "Q21169320",
+  "en": "October 2015 Aden missile attack",
+  "ar": "تفجير عدن",
+  "fr": "attentats d'octobre 2015 au Yémen",
+  "desc": "terrorist incident in Yemen",
+  "sitelinks": 5,
+  "wiki_en": "October 2015 Aden hotel bombings",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q66370931",
+  "en": "2019 Southern Yemen clashes",
+  "ar": "معركة عدن 2019",
+  "fr": "bataille d'Aden",
+  "desc": "conflict between the STC and the Hadi-led government",
+  "sitelinks": 5,
+  "wiki_en": "2019 Southern Yemen clashes",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 12.8,
+   "lon": 45.033333
+  }
+ },
+ {
+  "id": "Q67184364",
+  "en": "Battle of the Jabara Valley",
+  "ar": "معركة وادي آل جبارة",
+  "fr": "offensive de Najran",
+  "desc": "2019 battle in the Yemeni Civil War",
+  "sitelinks": 5,
+  "wiki_en": "Battle of the Jabara Valley",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 17.4917,
+   "lon": 44.13222
+  }
+ },
+ {
+  "id": "Q96212103",
+  "en": "al-Jawf Offensive",
+  "ar": "هجوم الجوف",
+  "fr": "Offensive d'Al Jawf",
+  "desc": "2020 conflict",
+  "sitelinks": 5,
+  "wiki_en": "Al-Jawf offensive",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 16.783333333333,
+   "lon": 45.516666666667
+  }
+ },
+ {
+  "id": "Q131563997",
+  "en": "26 December 2024 Israeli attack on Yemen",
+  "ar": "الغارات الإسرائيلية على اليمن في 26 ديسمبر 2024",
+  "fr": "Attaque israélienne contre le Yémen du 26 décembre 2024",
+  "desc": "military operation",
+  "sitelinks": 5,
+  "wiki_en": "26 December 2024 Israeli attack on Yemen",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q131745195",
+  "en": "10 January 2025 Israeli attack on Yemen",
+  "ar": "الهجوم الإسرائيلي على اليمن (10 يناير 2025)",
+  "sitelinks": 5,
+  "wiki_en": "10 January 2025 Israeli attack on Yemen",
+  "kind": [
+   "Q645883",
+   "Q2380335"
+  ]
+ },
+ {
+  "id": "Q141655522",
+  "en": "Operation Dawn of Yemen",
+  "ar": "عملية فجر اليمن",
+  "desc": "military offensive during the Yemeni civil war",
+  "sitelinks": 5,
+  "wiki_en": "Operation Dawn of Yemen",
+  "kind": [
+   "Q645883",
+   "Q2001676",
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q2889923",
+  "en": "Battle of Sana'a",
+  "ar": "معركة صنعاء",
+  "fr": "bataille de Sanaa",
+  "desc": "2011 battle of the Yemeni Revolution",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Sanaa (2011)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5154491",
+  "en": "First Battle of Lawdar",
+  "ar": "معركة لودر 2010",
+  "desc": "2010 Yemeni army offensive",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Lawdar (2010)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 13.883333,
+   "lon": 45.866667
+  }
+ },
+ {
+  "id": "Q15211638",
+  "en": "Battle of Hadhramaut",
+  "ar": "معركة حضرموت",
+  "fr": "bataille de Sanaa",
+  "desc": "sixth century battle in Arabia",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Hadhramaut",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q19605431",
+  "en": "1965 Aden Airport Attack",
+  "ar": "هجوم مطار عدن",
+  "fr": "attaque de 1965 à l'aéroport d'Aden",
+  "desc": "grenade attack in Yemen",
+  "sitelinks": 4,
+  "wiki_en": "1965 Aden airport attack",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q19829528",
+  "en": "Siege of Taiz",
+  "ar": "معركة تعز",
+  "fr": "bataille de Taëz",
+  "desc": "military confrontation",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Taiz",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 13.580356,
+   "lon": 44.016977
+  }
+ },
+ {
+  "id": "Q22962467",
+  "en": "Aden unrest",
+  "ar": "اضطرابات عدن (2015 إلى الوقت الحاضر)",
+  "fr": "Combat d'Aden",
+  "desc": "conflict in southern Yemen between government, separatists and Islamists",
+  "sitelinks": 4,
+  "wiki_en": "Aden unrest (2015–2019)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 12.8,
+   "lon": 45.033333
+  }
+ },
+ {
+  "id": "Q23935847",
+  "en": "Battle of Al Mukalla (2016)",
+  "ar": "معركة المكلا 2016",
+  "fr": "bataille de Moukalla",
+  "desc": "battle of the Yemeni Civil War",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Mukalla (2016)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 14.534983055556,
+   "lon": 49.123451944444
+  }
+ },
+ {
+  "id": "Q24540409",
+  "en": "Radfan Campaign",
+  "ar": "حملة ردفان",
+  "desc": "series of British military actions in Yemen",
+  "sitelinks": 4,
+  "wiki_en": "Radfan Campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q24913467",
+  "en": "Ibadi Revolt",
+  "ar": "ثورة الإباضية",
+  "sitelinks": 4,
+  "wiki_en": "Ibadi revolt",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q48732617",
+  "en": "Marib campaign",
+  "ar": "حملة مأرب",
+  "fr": "bataille de Marib",
+  "desc": "campaign of the Yemeni Civil War",
+  "sitelinks": 4,
+  "wiki_en": "Marib campaign",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 15.5084150367,
+   "lon": 45.3232066632
+  }
+ },
+ {
+  "id": "Q55885827",
+  "en": "Siege of Aden",
+  "ar": "حصار عدن",
+  "fr": "siège d'Aden",
+  "desc": "1513 Portuguese siege on the Arab Peninsula",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Aden (1513)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 12.779722222222222,
+   "lon": 45.049166666666665
+  }
+ },
+ {
+  "id": "Q113331496",
+  "en": "Aksumite invasion of Himyar",
+  "ar": "غزو الأحباش لليمن",
+  "desc": "518–528 invasion of Himyarite Kingdom by Aksumite Empire",
+  "sitelinks": 4,
+  "wiki_en": "Aksumite invasion of Himyar",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q68006695",
+  "en": "1931 Saudi–Yemeni border skirmish",
+  "ar": "المناوشات الحدودية السعودية ـ اليمنية 1931",
+  "sitelinks": 4,
+  "wiki_en": "1931 Saudi–Yemeni border skirmish",
+  "kind": [
+   "Q350604"
+  ],
+  "coord": {
+   "lat": 16.9,
+   "lon": 43.17
+  }
+ },
+ {
+  "id": "Q77772903",
+  "en": "Najran conflict",
+  "ar": "نزاع نجران",
+  "sitelinks": 4,
+  "wiki_en": "Najran conflict",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q16840744",
+  "en": "Sasanian reconquest of Yemen",
+  "ar": "إعادة الاحتلال الساساني لليمن",
+  "desc": "part of the Aksumite–Persian wars of the 6th century",
+  "sitelinks": 3,
+  "wiki_en": "Sasanian reconquest of Yemen",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q16957618",
+  "en": "Childrens Party Attack",
+  "ar": "هجوم حزب الأطفال",
+  "desc": "attack in Aden, Yemen",
+  "sitelinks": 3,
+  "wiki_en": "Children's Party attack",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q16966603",
+  "en": "Battle of the Crater",
+  "ar": "معركة كريتر",
+  "desc": "1967 battle during the Aden Emergency",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Crater",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q17034099",
+  "en": "Siege of Sanaa",
+  "ar": "حصار صنعاء",
+  "fr": "siège de Sanaa",
+  "desc": "1967 part of the North Yemen Civil War",
+  "sitelinks": 3,
+  "wiki_en": "Siege of Sanaa (1967)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 15.35,
+   "lon": 44.2
+  }
+ },
+ {
+  "id": "Q19841483",
+  "en": "Shabwah campaign",
+  "ar": "حملة شبوة",
+  "desc": "campaign of the Yemeni Civil War",
+  "sitelinks": 3,
+  "wiki_en": "Shabwah campaign",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 14.797511,
+   "lon": 45.935843
+  }
+ },
+ {
+  "id": "Q22928489",
+  "en": "Battle of Port Midi",
+  "ar": "معركة حجة",
+  "desc": "battle of the Yemeni Civil War",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Port Midi",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 16.25,
+   "lon": 43
+  }
+ },
+ {
+  "id": "Q22935570",
+  "en": "fall of Zinjibar and Jaar",
+  "ar": "سقوط زنجبار وجعار",
+  "desc": "2015 action in the Yemeni civil war",
+  "sitelinks": 3,
+  "wiki_en": "Fall of Zinjibar and Jaar (2015)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q26257601",
+  "en": "Battle of Nihm",
+  "ar": "معركة نهم",
+  "fr": "bataille de Nihm",
+  "desc": "2015 military operation in the District of Nihm",
+  "sitelinks": 3,
+  "wiki_en": "Nihm Offensive",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 15.45,
+   "lon": 44.3
+  }
+ },
+ {
+  "id": "Q110536154",
+  "en": "Invasion of Cheikh Said",
+  "ar": "غزوة الشيخ سعيد",
+  "desc": "1914 offensive during World War I",
+  "sitelinks": 3,
+  "wiki_en": "Invasion of Cheikh Said",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q113946406",
+  "en": "Battle of al-Shihr",
+  "ar": "معركة الشحر (1548)",
+  "desc": "1548 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of al-Shihr (1548)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q117209890",
+  "en": "Battle of al-Shihr",
+  "ar": "الغزو البرتغالي لمدينة الشحر (1523)",
+  "fr": "Bataille d'al-Shihr",
+  "desc": "1523 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Ash-Shihr (1523)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q121047079",
+  "en": "Battle of Socotra",
+  "ar": "معركة سقطرى",
+  "desc": "1507 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Socotra",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q125497957",
+  "en": "Yawm al-Nakhla",
+  "ar": "يوم نخلة",
+  "desc": "3rd century armed conflict",
+  "sitelinks": 3,
+  "wiki_en": "Yawm al-Nakhla",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q136502090",
+  "en": "Idrisid–Mutawakillite war",
+  "ar": "الحرب الإدريسية المتوكلية",
+  "desc": "war between Asir and Yemen",
+  "sitelinks": 3,
+  "wiki_en": "Idrisid–Mutawakkilite war",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q5655209",
+  "en": "Capture of the merchant ship So San",
+  "desc": "2002 military operation",
+  "sitelinks": 2,
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 12,
+   "lon": 48
+  }
+ },
+ {
+  "id": "Q17039175",
+  "en": "withdrawal from Aden",
+  "ar": "الانسحاب من عدن",
+  "desc": "withdrawal of British troops from the colony of Aden",
+  "sitelinks": 2,
+  "wiki_en": "Withdrawal from Aden",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q19870784",
+  "en": "Assassination of Harry Barrie",
+  "ar": "اغتيال هاري باري",
+  "desc": "1965 murder in Aden, Yemen",
+  "sitelinks": 2,
+  "wiki_en": "Assassination of Harry Barrie",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q19870788",
+  "en": "Assassination of Sir Arthur Charles",
+  "ar": "اغتيال السير آرثر تشارلز",
+  "sitelinks": 2,
+  "wiki_en": "Assassination of Sir Arthur Charles",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q22935568",
+  "en": "Battle of Dhala",
+  "ar": "معركة الضالع",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Dhala",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q24901172",
+  "en": "June 2016 Mukalla attacks",
+  "ar": "الهجوم على المكلا يونيو 2016",
+  "desc": "series of terrorist attacks in Mukalla, Yemen",
+  "sitelinks": 2,
+  "wiki_en": "June 2016 Mukalla attacks",
+  "kind": [
+   "Q2223653",
+   "Q217327"
+  ],
+  "coord": {
+   "lat": 14.534395,
+   "lon": 49.109965
+  }
+ },
+ {
+  "id": "Q30089867",
+  "en": "raid on Al Hathla",
+  "ar": "هجوم الخثلة",
+  "desc": "2017 military operation",
+  "sitelinks": 2,
+  "wiki_en": "Raid on Al Hathla",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 14.598,
+   "lon": 45.06
+  }
+ },
+ {
+  "id": "Q32634886",
+  "en": "Abyan conflict",
+  "ar": "نزاع أبين",
+  "desc": "clashes of the Yemeni Civil War",
+  "sitelinks": 2,
+  "wiki_en": "Abyan conflict",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q124835003",
+  "en": "Operation Tribal Kat",
+  "fr": "opération Tribal Kat",
+  "desc": "Spanish Navy military operation to rescue a hostage from Somali pirates",
+  "sitelinks": 2,
+  "kind": [
+   "Q645883",
+   "Q23036198"
+  ]
+ },
+ {
+  "id": "Q137258750",
+  "en": "Battle of Al-Qahira",
+  "ar": "معركة القاهرة (1569)",
+  "desc": "1569 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Al-Qahira (1569)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139553050",
+  "en": "Siege of Najran",
+  "desc": "523–525 siege",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Najran (523–525)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 17.4917,
+   "lon": 44.1322
+  }
+ },
+ {
+  "id": "Q141450432",
+  "en": "Attack on Hodeidah",
+  "ar": "هجوم الحديدة (1919)",
+  "desc": "1919 military attack by Arab tribes from Tihama against British forces in Hodeidah",
+  "sitelinks": 2,
+  "wiki_en": "Attack on Hodeidah (1919)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141649233",
+  "en": "Anglo-Yemeni War",
+  "ar": "الحرب الإنجليزية اليمنية",
+  "desc": "1919–1934 war",
+  "sitelinks": 2,
+  "wiki_en": "Anglo-Yemeni War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q25101307",
+  "en": "Battle of Harar",
+  "desc": "1978 battle during the Ogaden War",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Harar",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3354688",
+  "fr": "Opération Diapason",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q12205950",
+  "ar": "جمعة الكرامة",
+  "fr": "Vendredi de la dignité",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915",
+   "Q175331",
+   "Q15631336"
+  ]
+ },
+ {
+  "id": "Q20423846",
+  "en": "Battle of the presidential house in Sanaa",
+  "ar": "معركة دار الرئاسة بصنعاء",
+  "desc": "2015 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q22928486",
+  "en": "Battle of Ibb",
+  "ar": "معركة إب",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 14.083364,
+   "lon": 44.200799
+  }
+ },
+ {
+  "id": "Q22928493",
+  "en": "Battle of Utmah",
+  "ar": "معركة عتمة",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 14.489803,
+   "lon": 43.949367
+  }
+ },
+ {
+  "id": "Q22929331",
+  "en": "Battle of Al Jawf",
+  "ar": "معركة الجوف 2015-الآن",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 16.783333333333,
+   "lon": 45.516666666667
+  }
+ },
+ {
+  "id": "Q55169967",
+  "en": "Battle of Al Bayda",
+  "ar": "معركة البيضاء (2018)",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q85865394",
+  "en": "Siege of Saná",
+  "desc": "1967 siege",
+  "sitelinks": 1,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q131686212",
+  "en": "Himyarite-Axumite War",
+  "fr": "guerre himyarite-axumite",
+  "desc": "270–272 war",
+  "sitelinks": 1,
+  "wiki_en": "Himyarite-Axumite war of 270-272",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q139571915",
+  "en": "Attack on Perim",
+  "sitelinks": 1,
+  "wiki_en": "Attack on Perim",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q141159267",
+  "en": "Battle of Radmān",
+  "desc": "c. 3rd century CE battle in Yemen",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Radmān",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141302792",
+  "en": "Siege of Halzawum",
+  "desc": "c. 3rd century CE siege",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Halzawum",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q141302852",
+  "en": "Campaign against the Southern Coalition",
+  "desc": "c. 3rd-century CE military campaign",
+  "sitelinks": 1,
+  "wiki_en": "Campaign against the Southern Coalition",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q142564234",
+  "en": "Timnaʿ",
+  "desc": "battle during the Sabaean campaign against the Southern Coalition",
+  "sitelinks": 1,
+  "wiki_en": "Timnaʿ",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q142571910",
+  "en": "Sabaean invasion of Hadramawt",
+  "desc": "Sabaean military and cultural expansion into Hadramawt",
+  "sitelinks": 1,
+  "wiki_en": "Sabaean invasion of Hadramawt",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q141302796",
+  "en": "Awsān campaign",
+  "desc": "c. 3rd-century military campaign",
+  "sitelinks": 1,
+  "wiki_en": "Awsān campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q28913510",
+  "en": "Operation Artemis",
+  "fr": "opération Artemis",
+  "desc": "2012 operation of the Canadian Armed Forces",
+  "sitelinks": 0,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q76993426",
+  "en": "Siege of Dammaj",
+  "ar": "حصار دماج الثاني",
+  "fr": "siège de Dammaj",
+  "desc": "2013 siege",
+  "sitelinks": 0,
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 16.893888888889,
+   "lon": 43.802222222222
+  }
+ },
+ {
+  "id": "Q137698503",
+  "en": "Camp Takeover Operation",
+  "ar": "عملية استلام المعسكرات",
+  "desc": "A swift military operation in Yemen's Hadhramaut province between the National Shield Forces and the Southern Transitional Council forces",
+  "sitelinks": 0,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q137701383",
+  "ar": "عملية المستقبل الواعد",
+  "sitelinks": 0,
+  "kind": [
+   "Q645883"
+  ]
+ }
+]

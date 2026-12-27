@@ -16,3 +16,11 @@
 22839871 shibam-hydro-heritage
 5112945 seismicity-in-yemen-and-gulf-of-aden
 6684037 ottoman-cities-and-divisions-early-16th-century
+# Added 27 December 2026 (second search, licence CC BY 4.0 in each record): more inscriptions with text, and Yemen's history, languages and towns
+25105195 two-inscriptions-rabbshams-nimran-dhamar-ali-yuhabirr
+25105767 three-sabaic-inscriptions-dedications-and-vows-of-women
+25106258 four-madhabian-inscriptions-kamna
+12573162 monotheistic-pre-islamic-south-arabia
+22069663 last-era-of-the-himyarite-kingdom
+23104647 epigraphic-notes-on-a-south-arabian-lexeme
+25106693 farming-and-irrigation-words-of-utma-dhamar
