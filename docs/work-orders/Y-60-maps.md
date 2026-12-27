@@ -34,7 +34,20 @@ The page `/map/` shows the land rising from the sea, strongest in its relief, wi
 
 1. Branch `wo/Y-60-maps` from `main`. Count the harvest for the map's sources.
 2. Y-02 has written `ingest/maps.json` with its key `units`, and `schema/geo/units-1.json` with its licence at its head: read both, and change neither the outline nor that key. Add the other keys as `contracts/maps.md`, section 9, says: `frame` from `museum.json`; `zooms` [4, 12]; `detail_tiles` 6000; `osm` the extract; `pairs`, one row for each shape of the outline (22: 21 governorates and the capital city; an outline older than 2013 has no Socotra of its own: say so and leave it out), `{ "shape", "place" }`, where `place` is the `record` of `schema/admin.json`; `overlays` []; `notes`: the one sentence of step 3; `no_points` `["flag:doubtful-position"]`: a row is `kind:<kind>` or `flag:<flag>`. An unknown key stops the tools.
-3. **The map draws no border:** not of the state, not of a governorate, not in the sea, and no front line. This is decided for all eight museums. The string `map.borders` stays letter by letter: “This map draws no border. It shows no front line and says nothing about who holds a place.” It is the first of `notes` in `ingest/maps.json`; the kit prints it under the map as text, never in the picture, and it is seen without a click at every size. `overlays` is empty, so no shape is drawn at all, and none of OpenStreetMap's lines above all.
+3. **The map draws no border:** not of the state, not of a governorate, not in the sea, and no front line. This is decided for all eight museums. The string `map.borders` stays letter by letter: “This map draws no border. It shows no front line and says nothing about who holds a place.” It is the first of `notes` in `ingest/maps.json`; the kit prints it under the map as text, never in the picture, and it is seen without a click at every size. `overlays` is empty, so no shape is drawn at all, and none of OpenStreetMap's lines above all. Should an overlay ever be allowed here: `frame` has one exact form, and the tools stop at any other: `05-editorial-frames.md, section 2`, and behind it, when one row is meant, a comma and the first cell of that row, letter for letter.
+
+3a. **The notes on printed maps,** `schema/map-notes.json` (contract, section 7b). A scan of a printed map that shows land with a disputed border, or whose date is doubtful, waits in the import until this file has a note for it. The note then stands before the credit of the map on every page. An engine without `schema/disputed-borders.json` does not know the file: stop and tell. The file is `{ "notes": [ … ] }`, and its rows are:
+
+   - **a disputed land,** `{ "land": "<id>", "note": "…" }`: one or two sentences in the words of its row in section 2 of `docs/engineering/05-editorial-frames.md`, without a verdict and without a word that the row does not carry:
+
+     | `land` | The row of the frames | Scans that show it |
+     |---|---|---|
+     | `yemen-saudi-border` | “The borders with Saudi Arabia and Oman; the islands of the Red Sea” | 0 |
+
+   - **a doubtful date,** `{ "map": "<local_path of its line>", "note": "…" }`, for each such map that a page or a list of the museum uses: the date that is printed on the map itself, or the one in the record of its holder, and the note says which of the two. Open the map or the record; nobody guesses a year. When both are silent, the note says that. A row for a map takes the place of the notes on lands: when the map also shows a land of the table, the note says both.
+
+   On 27 December 2026 the harvest has no such scan; the note stands ready for the maps that come later. A map without its note stays out, and the hand-back says how many. The import reads the file by itself.
+
 4. **One known pair for each height.** Before a tile is built, prove that no source has its columns exchanged:
 
    | Height | The pair |
@@ -103,6 +116,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `ls -l site/static/map-yemen.svg` | at most 40,000 bytes |
 | `git diff --exit-code main -- schema/geo/units-1.json site/map-styles.json` | prints nothing |
 | `python3 -I docs/work-orders/proof.py lies Y-60` | eight pairs, all right |
+| `node -e 'import("./.engine/tools/ingest/lib/map-notes.ts").then((m) => console.log(m.mapRules().notes.length))'` | 1 or more: the notes on printed maps are read, and no row has a fault |
 | `python3 -I -c "import json;d=json.load(open('ingest/maps.json'));print(len(d['pairs']),d['overlays'])"` | 22 `[]`, or 21 `[]` with the reason of step 2 |
 | `python3 -I -c "import json;print([a['name'] for a in json.load(open('derived/tiles/tiles.json'))['archives']])"` | two names, one for each theme |
 | `git ls-files` piped to `grep -c pmtiles` | 0 |
