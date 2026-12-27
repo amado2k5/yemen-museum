@@ -56,7 +56,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `ls -d dist/height/*/*/` piped to `wc -l`, and `grep -o 'no record yet' dist/height/*/index.html` piped to `wc -l` | 104 together |
 | `grep -o 'href="/era/[a-z-]*/"' dist/era/index.html` piped to `sort -u` and `wc -l` | 13 |
 | `grep -o 'href="/height/[a-z-]*/"' dist/index.html` piped to `sort -u` and `wc -l` | 8 |
-| `npm run check`, `npm run build`, `npm run check:browser` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:browser` | all pass |
 
 ## Hand back
 

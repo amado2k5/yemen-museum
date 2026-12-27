@@ -24,13 +24,13 @@ The page “The first people and the first farmers” tells how people first liv
 - The record `period/the-first-people-and-the-first-farmers` of `schema/periods.json`; every record whose era it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
 - **Sources, in the order in which they are opened:** the article “Ancient history of Yemen” Q439700 for the names of the sites and their studies; “History of Yemen” Q900498; “Hadibu” (revision 1377370170) for the tools of Socotra; the open studies that the ground work gathers on the obsidian and the Bronze Age of the highlands; the book on rock art, `http://books.openedition.org/cefas/1630`, for its first pages alone until its licence is read. A book that is named by its number at archive.org was not in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how its pages are read.
 - **Example:** `content/en/state/rasulids.md` and `content/en/place/zabid.md` for an account; `content/en/period/ayyubids-and-rasulids.md` for the head of a text of an era (short: the slice wrote it, and Y-16 writes it anew).
-- **Files that this order writes:** `content/en/period/the-first-people-and-the-first-farmers.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/the-first-people-and-the-first-farmers.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says. Beside these, `schema/sources.json` with `data/source/` for a new source (“Records by hand”), and `ingest/reports/private-lists.json`.
 
 ## Steps
 
 1. Branch `wo/Y-10-the-first-people` from `main`. List the records of the era by class and height with their importance, from `docs/work-orders/accounts.md` and `data/`. An era with fewer than 20 record pages (`floors.chapter_pages`) is a question before a word is written.
 2. **The text of the era,** as “An era”, step 2, says. It must tell, each with a source: the tools of stone, from Socotra to the edge of the desert; the change of the climate, as a study of lakes or caves states it; the first animals and the first grain; the towns of the Bronze Age in the highlands from about 2500 BCE; Sabir and Ma'laybah near Aden; pictures on rocks; what is not known, above all how the earliest kingdoms began.
-3. **Names that must have a page** (each item was read on 26 December 2026 in its article of the English Wikipedia): Sabir and Ma'laybah have no item that this order could read: look for their records first. Hadibu Q1015916, Hoq Cave Q107288451, the Marib Dam Q2303666, whose first works the article dates to 1750 to 1700 BCE. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+3. **Names that must have a page** (each item was read on 26 December 2026 in its article of the English Wikipedia): Sabir and Ma'laybah have no item that this order could read: look for their records first. Hadibu Q1015916, Hoq Cave Q107288451, the Marib Dam Q2303666, whose first works the article dates to 1750 to 1700 BCE. A name without a record is counted and not listed: “An era”, step 4.
 4. **“Who ruled where”:** open `/era/the-first-people-and-the-first-farmers/`. Beside each height stand the states of this era on that height, by the edges `reached` and `under_state` of the states. A state without its edge gets it by a row of `rels` in `schema/record-fixes.json`, with the source that names the place or the height. A height without a source says “no record of a ruler yet” in the page's own words.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **The tension cards:** none of its own.
@@ -56,10 +56,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py words 600-900 content/en/period/the-first-people-and-the-first-farmers.md` | 600 to 900; the head, the headings and the citations are not counted |
 | `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/the-first-people-and-the-first-farmers.md` | 10 citations or more, 4 sources or more |
 | `python3 -I docs/work-orders/proof.py accounts Y-10`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
-| `python3 -I docs/work-orders/proof.py names Y-10`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py names Y-10`, after the build | each name that has a record has its page. Names without a record are printed as one number: it goes into the pull request |
 | `test -f dist/era/the-first-people-and-the-first-farmers/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; the number of names that are not in the import.

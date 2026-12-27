@@ -28,7 +28,7 @@ The museum can be read on a small phone in the sun, on a school computer, with a
 ## Steps
 
 1. Branch `wo/Y-70-every-screen-and-every-reader` from `main`. Choose 27 page families of `site/check-pages.json`, one real page each, and three more: the longest text, the page with the most names, the page with the longest word. Add them to `also` of `site/check-pages.json`.
-2. Look at each at the six screens in both themes, one row for each look in `docs/work-orders/proof/Y-70-looks.md`: nothing is cut, nothing lies on something else, no line runs beside the screen; the inscription band of Musnad is whole and runs from right to left; the profile can be read upright and lying; the two columns of an era stand side by side on a wide screen and one under the other on a phone, the north first and the line “Both columns are told in full. Neither is the main one.” under both.
+2. Look at each at the six screens in both themes, one row for each look in `docs/work-orders/proof/Y-70-looks.md`: nothing is cut, nothing lies on something else, no line runs beside the screen; a line of Musnad, on a page that has one, is whole and runs from right to left; the profile can be read upright and lying; the two columns of an era stand side by side on a wide screen and one under the other on a phone, the north first and the line “Both columns are told in full. Neither is the main one.” under both.
 3. With the keyboard alone: skip link, header, field, “Climb” and “Go down”, the ploughed line, the map's list, the theme switch. The focus is always seen.
 4. The outline that a screen reader gets: one first heading, headings in order, each foreign string with its language, each mark of window glass with its word, each picture with its text.
 5. Without scripts: the eight journeys of `docs/engineering/02-journeys.md`, section 2, can be walked. On a slow line (1.5 megabits, 300 milliseconds): the text stands before the pictures and nothing jumps.
@@ -55,7 +55,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-70-looks.md 360` | 360 rows (30 pages, 6 screens, 2 themes): page, screen, theme, what is seen, and last “right” or its repair; 0 open |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-70-journeys.md 8` | the eight journeys without scripts, and last what was repaired; 0 open |
 | `npm run check:browser` | passes on all pages of `site/check-pages.json` |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

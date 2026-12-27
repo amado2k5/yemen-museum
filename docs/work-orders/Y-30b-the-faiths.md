@@ -33,15 +33,27 @@ Five communities of faith of this land have their pages, each with its own voice
 2. **The row “The Jews of Yemen and their leaving”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A and D.
    - The agreed core is taken from: Official records; counts of the people flown out in 1949 and 1950; the reports on the last families.
-   - Perspectives, in this order: Jewish account; Academic consensus; Official positions of Israel and Yemen.
+   - Perspectives, in this order: On the leaving (A): Academic consensus; Official positions of Israel and Yemen; Jewish account. On the page about the community (D): Jewish account; Academic consensus.
    - The museum's own words: "the airlift of 1949 and 1950", with the name Israel gave it stated as Israel's; left, were flown, stayed.
    - Left to those who use them: "rescue"; "exodus"; "expulsion" unless a cited scholar uses it.
 
 - **A gap of the frames:** section 2 has no row for the Zaydis and the Shafi'is, though section 1 has their labels and the information architecture, section 2.32, asks for their pages. They take the form of the row “The Baha'is; the Ismailis; the people of Socotra and of al-Mahra” (kind D, own account first). The gap is reported; nobody waits for it.
 - **Sources of the communities themselves, and beside them:** The Zaydis: books of the school's own scholars in print; the article (Q144333). The Shafi'is: the scholars of Zabid, Ta'izz and Tarim in their own books; the article (Q82245). The Ismailis: the public pages of the Sulaymani and the Tayyibi communities; the articles (Q4120303, Q7676642). The Jews of Yemen: Yosef Qafih (Q2911194) and other books by members, a society of heritage with a public page; the article (Q657993). The Baha'is: the statements of the Baha'i International Community; the reports of the UN on arrests and trials (A/HRC/39/43 is open at ohchr.org; the others by “Papers of the United Nations and of UNESCO” of this folder's README, and without them the page tells what the community published); the article (Q64580539). No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Whose own voice** (“A framed page”, step 17): yes or no for each source of the list above.
+
+   | Source | Own voice of | Yes or no |
+   |---|---|---|
+   | books of scholars of the Zaydi school | the Zaydis | yes, each with its author and year |
+   | books of Shafi'i scholars of Zabid, Ta'izz and Tarim | the Shafi'is | yes |
+   | public pages of the Sulaymani and of the Tayyibi community | the Ismailis | yes, each for its own branch |
+   | Yosef Qafih and other authors from the community; the society of heritage, when members of the community founded it | the Jews of Yemen | yes |
+   | statements of the Baha'i International Community | the Baha'is | yes |
+   | A/HRC/39/43 and the other reports of the UN | nobody | no: core |
+   | the articles Q144333, Q82245, Q4120303, Q7676642, Q657993, Q64580539 | nobody | no: they name studies |
+
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is. A page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
-- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json` (Y-30a wrote its step); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json` (Y-30a wrote its step); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
@@ -68,7 +80,7 @@ Five communities of faith of this land have their pages, each with its own voice
    | `group/bahais-of-yemen` | `religious-community` | `communities-of-yemen` | The Baha'is of Yemen. | "sect", "heretic" | `place/sanaa` |
 
 4. **The text of each page:** the agreed facts (“Where they live and lived”, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic view beside it; the names that others gave, with who used them; the way out.
-5. **When no source of the community's own can be read,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
+5. **When no source of the community's own can be read,** the page waits, as “A framed page”, step 4, says: no frame row, no `x.frame` and no text are committed; the record keeps `"flags":["below-floor"]`; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of this order are merged without it. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -95,12 +107,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/zaydis.md content/en/group/shafiis-of-yemen.md content/en/group/ismailis-of-yemen.md content/en/group/jews-of-yemen.md content/en/group/bahais-of-yemen.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/zaydis.md content/en/group/shafiis-of-yemen.md content/en/group/ismailis-of-yemen.md content/en/group/jews-of-yemen.md content/en/group/bahais-of-yemen.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-30b-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: both branches of the Ismailis, and for the Baha'is every UN body that is cited, stand on the page. |
 | `for p in group/zaydis group/shafiis-of-yemen group/ismailis-of-yemen group/jews-of-yemen group/bahais-of-yemen; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where Y-04 made the record, use its id |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
 | `node .engine/bin/museum.ts check frames`, `check own-voice` and `check safety` | all pass |
-| `grep -o 'Its page is not written yet' dist/peoples/index.html` piped to `wc -l` | as many as the loop above prints, and the communities of the later orders. This count alone proves nothing: it is also right when every page is missing |
+| `/peoples/`, read in the built page | behind each name that the loop above prints stands “Its page is not written yet.”; each other name of this order is a link |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

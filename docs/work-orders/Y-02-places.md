@@ -72,11 +72,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/heights-of-the-districts.md 60` | at least 60 rows, 0 open |
 | `python3 -I docs/work-orders/proof.py units` | 22 governorates, each with its record and its key `x.unit`; 0 faults |
 | `python3 -I docs/work-orders/proof.py table ingest/reports/places-by-hand.md 100` | 100 rows or more, 0 open |
-| `cat data/place/*.jsonl` piped to `grep -vc '"in_area"'`, and to `wc -l` | the first is at most 2% of the second; each such place is listed in `ingest/reports/places.md` |
-| `cat data/place/*.jsonl` piped to `grep -c elevation` | at least 80% of the places that have a position |
+| `cat data/place/*.jsonl` piped to `grep '"by":"ingest/places"'`, and that to `grep -vc '"in_area"'` and to `wc -l` | the first is at most 2% of the second; each such place is listed in `ingest/reports/places.md` |
+| `cat data/place/*.jsonl` piped to `grep '"by":"ingest/places"'`, and that to `grep -c elevation` | at least 80% of the places of this importer that have a position |
 | `node .engine/bin/museum.ts ingest --on <today>` a second time, then `git status --short` | no new change |
 | `python3 -I -c "import json;d=json.load(open('schema/geo/units-1.json'));print(d['licence'],d['year'])"` | the licence and the year of the outline |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

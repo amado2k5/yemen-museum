@@ -32,9 +32,18 @@ The Mahris and the Soqotris have pages in which their own languages stand first.
 
 - **A gap of the frames:** section 2 has no row for the people of the north and the people of the south, though section 1 has their labels and the information architecture, section 2.32, asks for their pages. They take the form of the row “The Baha'is; the Ismailis; the people of Socotra and of al-Mahra” (kind D, own account first). The gap is reported; nobody waits for it.
 - **Sources of the communities themselves, and beside them:** The Mahris: poems and tales with the speaker's name in open recordings; the article (Q3375759). The Soqotris: books and recordings by islanders with their names; the article (Q16699315). The people of the north and of the south: memoirs, songs and interviews in print by people who speak of themselves as such; the census figures of the two republics of 1986 and 1988, when the ground work has them. No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Whose own voice** (“A framed page”, step 17): yes or no for each source of the list above.
+
+   | Source | Own voice of | Yes or no |
+   |---|---|---|
+   | poems and tales in open recordings, with a named Mahri speaker | the Mahris | yes, with the scholar named who recorded them |
+   | books and recordings by islanders with their names | the Soqotris | yes |
+   | memoirs, songs and interviews in print by people who say that they are of the north, or of the south | the people of the north; the people of the south | yes, each for its own side |
+   | the articles Q3375759 and Q16699315; the census figures of the two republics | nobody | no: core and academic view |
+
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is. A page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
-- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json` (Y-30a wrote its step); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json` (Y-30a wrote its step); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
@@ -59,7 +68,7 @@ The Mahris and the Soqotris have pages in which their own languages stand first.
    | `group/people-of-the-south` | `community` | `people-of-the-north-and-the-south` | The people of the land that was the People's Democratic Republic of Yemen until 1990. | "separatist", "secessionist" | `area/aden-and-its-coast` |
 
 4. **The text of each page:** the agreed facts (“Where they live and lived”, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic view beside it; the names that others gave, with who used them; the way out.
-5. **When no source of the community's own can be read,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
+5. **When no source of the community's own can be read,** the page waits, as “A framed page”, step 4, says: no frame row, no `x.frame` and no text are committed; the record keeps `"flags":["below-floor"]`; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of this order are merged without it. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -86,12 +95,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/mahris.md content/en/group/soqotris.md content/en/group/people-of-the-north.md content/en/group/people-of-the-south.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/mahris.md content/en/group/soqotris.md content/en/group/people-of-the-north.md content/en/group/people-of-the-south.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-30c-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: a memoir of one person is “one writer of the south”, not “the south says”. |
 | `for p in group/mahris group/soqotris group/people-of-the-north group/people-of-the-south; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where Y-04 made the record, use its id |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
 | `node .engine/bin/museum.ts check frames`, `check own-voice` and `check safety` | all pass |
-| `grep -o 'Its page is not written yet' dist/peoples/index.html` piped to `wc -l` | as many as the loop above prints, and the communities of the later orders. This count alone proves nothing: it is also right when every page is missing |
+| `/peoples/`, read in the built page | behind each name that the loop above prints stands “Its page is not written yet.”; each other name of this order is a link |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

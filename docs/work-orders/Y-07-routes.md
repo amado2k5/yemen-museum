@@ -64,10 +64,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/route/*.jsonl` | at least 5 and at most 10 records by hand |
+| `wc -l data/route/selected-routes-00.jsonl` | at least 5 and at most 10 records: those of the list of this order |
 | `for r in frankincense-route the-coast-of-the-periplus aelius-gallus-in-arabia turan-shah-in-yemen-1174 from-the-coffee-hills-to-mokha carsten-niebuhr-in-yemen-1763 from-al-hudaydah-up-to-sanaa the-pilgrim-road-of-the-highlands from-al-mukalla-into-wadi-hadramawt pilgrim-sea-route-from-the-islands; do if ! test -f dist/route/$r/index.html; then echo $r; fi; done`, after the build | prints only the roads that wait for a book, each named in the pull request |
 | `python3 -I docs/work-orders/proof.py road ingest/selected/routes.json` | each road has three stops or more, each stop its `s`, and the distances show no jump back that the source does not tell |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

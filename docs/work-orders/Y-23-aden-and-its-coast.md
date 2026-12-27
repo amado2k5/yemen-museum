@@ -25,7 +25,7 @@ The page “Aden and its coast” tells a town in a dead volcano and the coast e
 - **Sources, in the order in which they are opened:** the Periplus in the English of Schoff 1912; Umara in the English of Kay 1892; Playfair's history of Aden, 1859, when the ground work has it; the articles on Aden, the cisterns, Sira, Lahij, Abyan and Zinjibar, for old history only; Gavin 1975, `adenunderbritish0000gavi`, read and cited. A book that is named by its number at archive.org was not in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how its pages are read.
 - The number of records of this height was not known on 26 December 2026, because the harvest had not begun: Y-09 writes it into `docs/work-orders/missing.md`.
 - **Example:** `content/en/place/zabid.md` for a town; `data/area/schema-00.jsonl` for the record of a height.
-- **Files that this order writes:** `content/en/area/aden-and-its-coast.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/area/aden-and-its-coast.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says. Beside these, `schema/sources.json` with `data/source/` for a new source (“Records by hand”), and `ingest/reports/private-lists.json`.
 
 ## Steps
 

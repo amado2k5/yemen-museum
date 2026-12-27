@@ -7,7 +7,7 @@
 | May run beside | Y-07 and Y-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | estimated: 500 to 5,000 pictures, from the plan of the ground work for the sister museum of Pakistan (13,745 files at most); the slice has no picture |
-| Second reader | yes: an independent reader for every protective flag that was removed, and for a sample of 300 pictures that passed; two readers where the rule asks for two |
+| Second reader | yes: an independent reader for a sample of 300 pictures that passed; two readers where the rule asks for two |
 
 ## Goal
 
@@ -40,8 +40,8 @@ Pages have pictures with their maker, licence and a description for people who c
 6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (never into `data/`; 20 to 160 signs each): what is seen, in one or two sentences, without a judgment. The others take the engine's line from their record.
 7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
 8. In `schema/picture-links.json` take away each row of the list `none` whose record has a picture now; `npm run check` finds one that is forgotten.
-9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
-10. Second reader: every protective flag that was removed, and 300 pictures that passed (all of them when there are fewer). Repair, and run step 7 again.
+9. **The files that must not be in the bucket.** `node .engine/tools/media/hidden-files.ts` prints them; the output goes to the founder outside the repository, by “Ask the ground work”. `docs/work-orders/pictures-to-delete.md` has the day and the count, and no file, no person and no reason.
+10. Second reader: 300 pictures that passed (all of them when there are fewer). No protective flag is taken away in this order. Repair, and run step 7 again.
 
 ## Rules of this order
 
@@ -65,8 +65,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check depiction` and `check licences` | both pass |
 | `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without a row in `docs/work-orders/QUESTIONS.md` (a picture that waits for an answer has its row there, with its id); 0 rows of `ingest/alt.json` without its three parts; 0 first pictures of importance 1 and 2 without a row |
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-06-reader.md 300` | 300 rows or more (all pictures that passed when there are fewer), and every removed flag; 0 open |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-06-reader.md 300` | 300 rows or more (all pictures that passed when there are fewer); 0 open |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

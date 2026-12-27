@@ -11,7 +11,7 @@
 
 ## Goal
 
-The war of these years can be read in the neutral words that the founder decided, each number with who counted it. Nobody who is listed is named, and nobody who suffered is left out.
+The war of these years can be read in the neutral words that the founder decided, each number with who counted it. Nobody who suffered is left out.
 
 ## Read
 
@@ -45,6 +45,15 @@ The war of these years can be read in the neutral words that the founder decided
    - Left to those who use them: reasons given by any party.
 
 - **Sources, by whose account they carry:** A document of the United Nations is cited by its symbol, its date and its paragraph. **The war and the counts:** the papers of the table below. **Damage:** open studies from satellite pictures; UNESCO's decisions by the table below. **States:** dated statements of each state of step 3 on its own site, after its `robots.txt`; the letters in S/2015/217. No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Whose own voice** (“A framed page”, step 17): yes or no for each source of the list above.
+
+   | Source | Own voice of | Yes or no |
+   |---|---|---|
+   | for each community of step 4: a text on this war whose author or publisher belongs to it, named and dated | that community | yes; none is named here yet: the writer looks for each, and what is not found is named |
+   | statements of a state | that state | no community |
+   | the papers of the UN, UNESCO and the open studies | nobody | no |
+   | statements of the authorities in Sana'a | nobody | no, and not cited |
+
 - **Papers of the United Nations and of UNESCO,** by “Papers of the United Nations and of UNESCO” of this folder's README. None is waited for:
 
    | Paper | What it carries | What the page tells without it | An open source that prints it |
@@ -61,7 +70,7 @@ The war of these years can be read in the neutral words that the founder decided
 
    **What the studies under the academic label are,** found on 26 December 2026 by their number and to be read before they are cited: Camacho and others, “Cholera epidemic in Yemen, 2016–18”, 2018, `10.1016/S2214-109X(18)30230-4`; El Bcheraoui and others, “Health in Yemen: losing ground in war time”, 2018, `10.1186/s12992-018-0354-9`, CC BY; Dureab and others on malnutrition and food insecurity among children, 2019, `10.3390/children6060077`, CC BY; Weill and others on the origin of the cholera, 2019, `10.1038/s41586-018-0818-3`.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-war-since-2014.json` with the step `{ "name": "the-war-since-2014", "run": "selected", "stage": "library", "list": "the-war-since-2014" }` at the end of `ingest/order.json`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-war-since-2014.json` with the step `{ "name": "the-war-since-2014", "run": "selected", "stage": "library", "list": "the-war-since-2014" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
@@ -85,14 +94,14 @@ The war of these years can be read in the neutral words that the founder decided
    | Senegal; Sudan; the United Arab Emirates | took part in the operations of the coalition |
    | the United Kingdom; the United States | “advise and support the coalition”: the words of A/HRC/39/43 |
 
-   The page on the hunger has the ten states of the coalition alone. Section 1 of the frames gives the labels of Saudi Arabia, the United Arab Emirates, Iran, the United Kingdom, the United States and Egypt; for Bahrain, Jordan, Kuwait, Morocco, Qatar, Senegal and Sudan the same form is used, `Official position of Bahrain` and so on, because the row asks for every state that took part. A label is added to `labels` of `schema/perspectives.json` when its account is written.
-4. **The communities, by name,** for the page on the war: the Zaydis, the Shafi'is, the Ismailis, the Jews of Yemen, the Baha'is, the Muhamasheen, the Hadramis, the Mahris, the Soqotris, the Tihamis, the people of the north, the people of the south, the Hadramis abroad. Each has an account on this war from a published source of its own, under its label, or its name stands in the one sentence after `:: end`: “The museum has read no source of its own on this war for: …”. No community is a side.
-5. **Write this card** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and place it in `cards` of `site/data/pages.json`:
+   The page on the hunger has the ten states of the coalition alone. The label of every state of the table stands in section 1 of the frames and in `labels` of `schema/perspectives.json`: `Official position of Bahrain`, and so on. None is added.
+4. **The communities, by name,** for the page on the war, in this order, each under its label, letter by letter: `The Zaydis' own account`; `The Shafi'is' own account`; `The Ismailis' own account`; `The Jews of Yemen's own account`; `The Baha'is' own account`; `The Muhamasheen's own account`; `The Hadramis' own account`; `The Mahris' own account`; `The Soqotris' own account`; `The Tihamis' own account`; `The people of the north's own account`; `The people of the south's own account`; `The Hadramis abroad's own account`. A label goes into `labels` of `schema/perspectives.json` on the day on which its account is written. Each has an account on this war from a published source of its own, under its label, or its name stands in the one sentence after `:: end`: “The museum has read no source of its own on this war for: …”. No community is a side.
+5. **Write this card** in `content/tensions/`, in the shape of “The tension cards” of this folder's README, and place it in `cards` of `site/data/pages.json`:
 
-   | Card | Readings, by the row of section 5 | Stands on |
+   | Card | Readings, in the order of the framed page | Stands on |
    |---|---|---|
-   | `how-many-have-died-since-2014.json`, “How many have died since 2014” | each count under the label of its counter, for example `Finding of the United Nations Development Programme`, with what it counted: the killed alone, or also the dead of hunger and disease | `event/the-war-in-yemen-since-2014` |
-6. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row. `label` is the title of the table above. `kind`, `frame`, `desc` and `left_to_others` are given here; a word of a text under `left_to_others` stands only inside an account or a citation. If a source says the sentence of `desc` otherwise, write what the source says:
+   | `how-many-have-died-since-2014.json`, “How many have died since 2014” | each count under the label of its counter, for example `Finding of the United Nations Development Programme`, with what it counted: the killed alone, or also the dead of hunger and disease. The findings first, then `Academic consensus` or `Academic debate`, then states, as on the page | `event/the-war-in-yemen-since-2014` |
+6. **What binds each record to this land.** A record without `tie`, a year, an area or an edge to a place gets no page, and no check says so. Look at the record that Y-04 or Y-05 made of the item; its id stands, also where this order names another. Where it is missing, write it by hand; where it has none of these, write the row. `label` is the title of the table above. `kind`, `frame`, `desc` and `left_to_others` are given here. `frame` stands in `x.frame` of a record by hand; for a record that an importer made it is a row of `ingest/frames.json`; a word of a text under `left_to_others` stands only inside an account or a citation. If a source says the sentence of `desc` otherwise, write what the source says:
 
    | Record | `kind` | `frame` | `desc` | `left_to_others` | Carries |
    |---|---|---|---|---|---|
@@ -121,7 +130,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - The words of the row are the museum's words. No synonym is chosen for them.
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
-- The movement that took Sana'a, its leaders, its slogan and its media are not named and not hinted at, and no page says that a name is left out for them. Before September 2014: “an armed movement from the northern highlands”. After: “the authorities in Sana'a”.
+- Two forms, and no other: before September 2014 “an armed movement from the northern highlands”, after it “the authorities in Sana'a”. The engine leaves out whom it must, and no page speaks of it.
 - No statement, map, broadcast or picture of those authorities is cited. What a UN body reports of them stands under that body's label.
 - “rebels”, “militia”, “proxy”, “coup”, “aggression” and “legitimacy” do not stand in the museum's voice. “Zaydi”, “Hashemite” and “the north” are never the name of a side.
 - **The public sentence about names** stands after “The words that people use” on the pages of the kinds C: sentence 13 of section 4, letter by letter. Section 2.24 of the information architecture has an older wording: the frames decide.
@@ -142,8 +151,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | passes |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/topic/the-old-city-of-sanaa-since-2015.md content/en/event/the-war-in-yemen-since-2014.md content/en/topic/the-hunger-and-the-cholera.md content/en/topic/the-damage-to-the-old-cities.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `for p in topic/the-old-city-of-sanaa-since-2015 event/the-war-in-yemen-since-2014 topic/the-hunger-and-the-cholera topic/the-damage-to-the-old-cities tension/how-many-have-died-since-2014; do if ! grep -q "\"id\": *\"$p\"" content/reviews/pages.json; then echo $p; fi; done` | prints nothing, or only what waits: those are named with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/topic/the-old-city-of-sanaa-since-2015.md content/en/event/the-war-in-yemen-since-2014.md content/en/topic/the-hunger-and-the-cholera.md content/en/topic/the-damage-to-the-old-cities.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-52a-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: all parties for whom the Group of Eminent Experts found acts stand on the page in the museum's words, not one side alone. |
 | `for p in topic/the-old-city-of-sanaa-since-2015 event/the-war-in-yemen-since-2014 topic/the-hunger-and-the-cholera topic/the-damage-to-the-old-cities; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card and to the quiet look |

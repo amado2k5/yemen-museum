@@ -25,7 +25,7 @@ The page “Mahra” tells the far eastern coast and its desert, whose people sp
 - **Sources, in the order in which they are opened:** the articles on al-Mahra, al-Ghaydah, Qishn, Sayhut, the Mahra Sultanate and Mehri; Miles 1919, `countriestribeso01mileuoft`; the open studies on Mehri that the ground work gathers; the Gazetteer of Arabia, 1917, by page. A book that is named by its number at archive.org was not in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how its pages are read.
 - The number of records of this height was not known on 26 December 2026, because the harvest had not begun: Y-09 writes it into `docs/work-orders/missing.md`.
 - **Example:** `content/en/place/zabid.md` for a town; `data/area/schema-00.jsonl` for the record of a height.
-- **Files that this order writes:** `content/en/area/mahra.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/area/mahra.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says. Beside these, `schema/sources.json` with `data/source/` for a new source (“Records by hand”), and `ingest/reports/private-lists.json`.
 
 ## Steps
 

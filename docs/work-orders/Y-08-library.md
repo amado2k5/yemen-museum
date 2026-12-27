@@ -55,10 +55,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/source/*.jsonl` | 25 in `schema-00.jsonl`, and in the files of the library one record for each distinct work; the plan's number and this one are the same |
+| `cat data/source/*.jsonl data/work/*.jsonl` piped to `grep -o '"by":"ingest/[a-z-]*"'`, `sort` and `uniq -c` | for each importer of this order the number of its plan: one record for each distinct work |
 | `grep -c '^## Y-' docs/work-orders/books-by-order.md` | 39: one part for each order from Y-10 to Y-55; a part without a source names the request |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/inscriptions-by-height.md 30` | 30 rows or more, 0 open; or fewer, with the licence question in `docs/work-orders/QUESTIONS.md` |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

@@ -32,9 +32,22 @@ Each community of this order has its page under the name that it uses for itself
 
 - **A gap of the frames:** section 2 has no row for this order's communities outside the row above, though section 1 has their labels and the information architecture, section 2.32, asks for their pages. They take the form of the row “The Baha'is; the Ismailis; the people of Socotra and of al-Mahra” (kind D, own account first). The gap is reported; nobody waits for it.
 - **Sources of the communities themselves, and beside them:** The Muhamasheen: statements of organisations that members founded, and interviews that name the speaker; reports of the UN's human rights bodies on the community, when they could be read (“Papers of the United Nations and of UNESCO” of this folder's README; without them the core rests on a study); the article (Q287219), which stands under the older name. The Tihamis: poets, singers and writers of the plain in print; the studies on Zabid. The Hadramis: books and family histories printed in Hadramawt; Bent 1900, `southernarabia00bentuoft`, for dates only. The Hadramis abroad: societies of families in Java, Singapore and East Africa; the article on the Hadharem (Q4120474); open studies on the journeys. No source of this list was in the harvest on 26 December 2026: “A book that is not in the harvest” of this folder's README says how single pages are read.
+- **Whose own voice** (“A framed page”, step 17): yes or no for each source of the list above.
+
+   | Source | Own voice of | Yes or no |
+   |---|---|---|
+   | statements of organisations that members of the Muhamasheen founded; interviews in which a member speaks and is named | the Muhamasheen | yes |
+   | reports of the UN's human rights bodies; the article Q287219 | nobody | no: core |
+   | poets, singers and writers of the plain, in print and with their names | the Tihamis | yes, when the author says that they are of the plain |
+   | the studies on Zabid | nobody | no: academic view |
+   | books and family histories by Hadramis, printed in Hadramawt | the Hadramis | yes |
+   | Bent 1900 | nobody | no: a traveller, for dates only |
+   | publications of societies of Hadrami families in Java, Singapore and East Africa | the Hadramis abroad | yes |
+   | the article Q4120474; open studies on the journeys | nobody | no: academic view |
+
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is. A page of kind D has the community's own account first.
 - Record class: `group`, and `topic` for the Hadrami families abroad, whose id is fixed (“Shared subjects” of this folder's README). The page `group/hadramis` links to it. The slice has no `group`: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
-- **Files that this order writes:** `content/en/group/<slug>.md` and `content/en/topic/hadrami-diaspora.md` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (the two orders after this one find it); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`.
+- **Files that this order writes:** `content/en/group/<slug>.md` and `content/en/topic/hadrami-diaspora.md` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (the two orders after this one find it); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
@@ -59,7 +72,7 @@ Each community of this order has its page under the name that it uses for itself
    | `topic/hadrami-diaspora` | `history` | `communities-of-yemen` | Families from Hadramawt in the lands around the Indian Ocean. | "foreigners", "true Hadramis" | `area/hadramawt` |
 
 4. **The text of each page:** the agreed facts (“Where they live and lived”, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic view beside it; the names that others gave, with who used them; the way out.
-5. **When no source of the community's own can be read,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
+5. **When no source of the community's own can be read,** the page waits, as “A framed page”, step 4, says: no frame row, no `x.frame` and no text are committed; the record keeps `"flags":["below-floor"]`; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of this order are merged without it. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -83,12 +96,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/muhamasheen.md content/en/group/tihamis.md content/en/group/hadramis.md content/en/topic/hadrami-diaspora.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/muhamasheen.md content/en/group/tihamis.md content/en/group/hadramis.md content/en/topic/hadrami-diaspora.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation. A shorter account, or one more than 1.5 times as long as another, prints a warning and no fault: the page then says in one sentence that its sources say no more |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/Y-30a-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: a speaker who is known only through a report of the UN is given as “told to the UN's rapporteur”, with the paragraph. |
 | `for p in group/muhamasheen group/tihamis group/hadramis topic/hadrami-diaspora; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where Y-04 made the record, use its id |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
 | `node .engine/bin/museum.ts check frames`, `check own-voice` and `check safety` | all pass |
-| `grep -o 'Its page is not written yet' dist/peoples/index.html` piped to `wc -l` | as many as the loop above prints, and the communities of the later orders. This count alone proves nothing: it is also right when every page is missing |
+| `/peoples/`, read in the built page | behind each name that the loop above prints stands “Its page is not written yet.”; each other name of this order is a link |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

@@ -5,13 +5,15 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   words [600-900] <text> …      words of each text, without its head, headings, citations and directives; with limits: which text is outside
   cited [10/4] <text> …         citations, and the number of different sources; with limits: the least of each
   views [core=300-600] [account=100-200] [page=400-700] <text> …
-                                words of the agreed core and of each `:: view`; the longest account against the shortest, at most 1.5
+                                words of the agreed core and of each `:: view`; an account that is short, or 1.5 times as long as another,
+                                is a warning and no fault; two accounts that only state a gap are a fault
   parts <story> …               words and citations of each part, and the stops without a record
   road <text or list>           the distance in km between one stop and the next, from the positions of the records
   accounts <order>              the rows of docs/work-orders/accounts.md of that order: no text, outside the form (120 to 300 words, 3 citations,
                                 2 sources), or no page in dist/
   accounts all                  the whole table: rows by order, records that stand twice, unknown orders, first ranks without a row
-  names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one
+  names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one.
+                                In the orders of the eras (Y-10 to Y-19c) names without a record are one number, never a list
   lies <order>                  the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
   table <file> [n]              the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
   columns <text> …              an era with two columns: "The north" and "The south" are there, the longer at most 1.2 times the shorter
@@ -164,6 +166,9 @@ def c_cited(args):
     return bad
 
 
+GAP = 'The museum has found no published text of its own for this account'
+
+
 def c_views(args):
     size, files = {'core': (300, 600), 'account': (100, 200), 'page': None}, []
     for a in args:
@@ -198,18 +203,29 @@ def c_views(args):
         say = [(n, 'agreed core', out(n, 'core'))]
         for label, lines in views:
             body = '\n'.join(lines)
-            wrong = out(words(body), 'account') or ('' if CITE.search(body) else 'NO CITATION')
-            say.append((words(body), label, wrong))
+            n = words(body)
+            if not CITE.search(body):
+                wrong = 'NO CITATION'
+            elif GAP in body:
+                wrong = 'warning: states a gap'
+            elif size['account'] and n < size['account'][0]:
+                wrong = 'warning: short; the page says why'
+            else:
+                wrong = out(n, 'account')
+            say.append((n, label, wrong))
         whole = words(text(f))
         say.append((whole, 'the whole page', out(whole, 'page')))
-        sizes = [words('\n'.join(x)) for _, x in views]
+        bodies = ['\n'.join(x) for _, x in views]
+        gaps = sum(GAP in x for x in bodies)
+        sizes = [words(x) for x in bodies if GAP not in x]
         ratio = max(sizes) / max(min(sizes), 1) if sizes else 0
-        say.append((f'{ratio:.2f}', 'longest against shortest', 'MORE THAN 1.5' if ratio > 1.5 else ''))
+        say.append((f'{ratio:.2f}', 'longest against shortest', 'warning: more than 1.5; an aim' if ratio > 1.5 else ''))
+        say.append((gaps, 'gaps stated', 'THE PAGE WAITS' if gaps > 1 else ''))
         say.append((len(views), 'accounts', 'FEWER THAN 2' if len(views) < 2 else ''))
         print(f)
         for row in say:
             print('', *row, sep='\t')
-            bad |= bool(row[2])
+            bad |= bool(row[2]) and not row[2].startswith('warning')
     return bad
 
 
@@ -324,6 +340,7 @@ def c_base(_):
     if len(units) != 22:
         bad.append(f'{len(units)} units, and 22 are asked')
     bad += [f'{u["unit"]} has no record' for u in units if not str(u.get('record', '')).startswith('place/')]
+    bad += [f'{u["unit"]} has no item' for u in units if not re.fullmatch(r'Q[1-9]\d*', str(u.get('item', '')))]
     known = {s['id'] for s in load('schema/sources.json')['sources']}
     holders = load('schema/holders.json')['holders']
     if len(holders) < 14 or len(known) < 25:
@@ -401,9 +418,8 @@ def c_contested(_):
         want.update({r[0]: r[1] for r in load(f)['contested']})
     by = {str(r['ext']['wikidata']): r for r in records().values() if r.get('ext', {}).get('wikidata')}
     bare = [by[q]['id'] for q in want if q in by and 'contested' not in by[q].get('flags', [])]
-    for q in want:
-        if q not in by:
-            print('no record:', q, want[q], sep='\t')
+    # Who has no record is a number, never a list (“Nobody can read who was left out”).
+    print(f'{sum(q not in by for q in want)} rows have no record')
     print(f'{len(want)} rows, {len(bare)} records without the flag', *bare)
     return bare
 
@@ -440,6 +456,11 @@ def c_names(args):
     recs, excused = records(), asked()
     by = {str(r['ext']['wikidata']): r for r in recs.values() if r.get('ext', {}).get('wikidata')}
     lost = told = 0
+    era = re.match(r'Y-1\d', args[0])
+    if era:
+        # Some of these names are of persons: who has no record is counted, and never listed (rule “Nobody can read who was left out”).
+        print(f'{sum(q not in by for q in set(want))} of {len(set(want))} names have no record')
+        want = [q for q in want if q in by]
     for q in dict.fromkeys(want):
         r = by.get(q)
         say = 'no record' if not r else '' if page(r) else 'no page in dist/'
