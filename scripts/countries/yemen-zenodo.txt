@@ -1,0 +1,18 @@
+# Zenodo records for Yemen, found and licence read 27 December 2026: "<record id> <folder>"
+23493628 dasi-knowledge-graph-louvre
+14274417 corpus-of-south-arabian-inscriptions-bibliography
+25105366 three-dedicatory-inscriptions-nashakarib-yamin-yuharhib
+25104999 two-sabaic-dedications-to-almaqah-awam
+25105530 two-sabaic-inscriptions-oracles-by-dreams
+25105968 three-sabaic-inscriptions-al-jawf
+5213595 camels-donkeys-caravan-trade-baraqish
+12573142 polytheistic-pre-islamic-south-arabia
+12573462 temple-of-athtar-dhu-qabd
+12573250 jews-and-jewish-sympathizers-in-south-arabia
+12573434 najran
+3744531 modern-south-arabian-languages
+15148184 silent-sonorants-mehri-shehret
+25477300 shibam-urban-form
+22839871 shibam-hydro-heritage
+5112945 seismicity-in-yemen-and-gulf-of-aden
+6684037 ottoman-cities-and-divisions-early-16th-century
