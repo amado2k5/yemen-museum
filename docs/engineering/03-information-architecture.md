@@ -50,6 +50,7 @@ filled from the data. `<n>` stands for a number that the build reads from the da
 /about/method/                     How we know
 /about/sources/                    Sources and licences
 /about/data/                       Open data
+/about/api/                        Open API, with MCP for AI
 /about/cite/                       Citing a page
 /about/accessibility/              Access for everyone
 /about/privacy/                    Your privacy
@@ -805,6 +806,7 @@ titles in the museum's own voice.
 | `/about/method/` | How we know | who built the museum, sources, second readers, frames, the names not given, the graph |
 | `/about/sources/` | Sources and licences | every collection of data and its licence; texts; pictures |
 | `/about/data/` | Open data | the files, their form, their licence |
+| `/about/api/` | Open API | the records as JSON, the MCP server for AI, the questions to the graph, the terms. The engine writes the words (`site/kit/api-page.ts`); each part is a terrace, and its heading keeps the id of the engine, because the footer leads to `#mcp` |
 | `/about/cite/` | Citing a page | the form of a citation; addresses do not change |
 | `/about/accessibility/` | Access for everyone | what works, what is known to fail, how to report |
 | `/about/privacy/` | Your privacy | no cookies, no accounts, the theme kept on the device; what happens with a letter, and when a visitor leaves for the shop or for a way to give |
@@ -898,14 +900,16 @@ First the emblem with the museum's name, a link to `/`. Then the list "Take part
 | 1 | About The Terraces | `/about/` |
 | 2 | Sources and licences | `/about/sources/` |
 | 3 | Open data | `/about/data/` |
-| 4 | How we know | `/about/method/` |
-| 5 | Citing a page | `/about/cite/` |
-| 6 | Access for everyone | `/about/accessibility/` |
-| 7 | Your privacy | `/about/privacy/` |
-| 8 | Names, A to Z | `/register/` |
-| 9 | The map | `/map/` |
-| 10 | Walks | `/walks/` |
-| 11 | The stair | `/stair/` |
+| 4 | Open API, put in by the engine | `/about/api/` |
+| 5 | MCP for AI, put in by the engine | `/about/api/#mcp` |
+| 6 | How we know | `/about/method/` |
+| 7 | Citing a page | `/about/cite/` |
+| 8 | Access for everyone | `/about/accessibility/` |
+| 9 | Your privacy | `/about/privacy/` |
+| 10 | Names, A to Z | `/register/` |
+| 11 | The map | `/map/` |
+| 12 | Walks | `/walks/` |
+| 13 | The stair | `/stair/` |
 
 Then the theme switch (section 3.5). Then a second list, "Other museums": islam.museum and every sister that is
 live. Then one line with the licences of the texts and the data.
