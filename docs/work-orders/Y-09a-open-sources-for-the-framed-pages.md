@@ -102,6 +102,8 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    | `group/people-of-the-north` | Y-30c | `The people of the north's own account`, `Academic consensus` | authors and associations of the highlands who speak as people of the north; for scholars theses on the Yemen Arab Republic |
    | `group/people-of-the-south` | Y-30c | `The people of the south's own account` | associations and authors of Aden and the south who speak for themselves; none that took part in the fighting |
 
+   **Begin with the leads:** `/Volumes/country-build/work/design/leads/yemen-chatgpt.md`, `/Volumes/country-build/work/design/leads/yemen-gemini.md`. ChatGPT and Gemini named them on 27 December 2026; nobody has opened them. A lead is no source: titles, authors and addresses can be wrong, and a row marked `closed` is a link at most. Each one passes the same test as every other text.
+
    **Then the rows that already count as in hand,** in every framed order of this folder, files of the harvest included: open each one, and write into `## Found` with page or paragraph what it says on the subject. A document that does not speak of its subject, that nobody can read, or that speaks for somebody else counts as missing from then on, and is looked for like the others. An official position never rests on a text that is silent on the matter. One study alone is no consensus.
 
 4. **A text counts as found** when all four are true. Otherwise go on searching, and name it in the second table with what it lacks.
