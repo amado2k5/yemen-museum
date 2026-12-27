@@ -107,6 +107,18 @@
    "read_on": "2026-12-27"
   },
   {
+   "id": "source/whc-sanaa-report-2021",
+   "kind": "web-page",
+   "label": "UNESCO World Heritage Centre: state of conservation of the Old City of Sana'a (2021)",
+   "desc": "The report to the World Heritage Committee of 2021, with the analysis of the World Heritage Centre and its advisers.",
+   "lic": "read-only",
+   "url": "https://whc.unesco.org/en/soc/4040",
+   "publisher": "UNESCO World Heritage Centre",
+   "terms": "Copyright; read for facts, cited and linked",
+   "read": "chrome",
+   "read_on": "2026-12-27"
+  },
+  {
    "id": "source/whc-shibam-192",
    "kind": "web-page",
    "label": "UNESCO World Heritage Centre: Old Walled City of Shibam (number 192)",
