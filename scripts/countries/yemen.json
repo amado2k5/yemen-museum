@@ -135,7 +135,7 @@
   "Q24810806": "Q805",
   "Q661860": "Q216068"
  },
- "land": {
+ "land": {"event_types": ["Q1140229", "Q177716", "Q511866", "Q18493502"], 
   "note": "states: their citizens, works and participants count as the land's; also_states: kept in the state list only (centre elsewhere); not_land_countries: neighbours inside the box.",
   "states": [
    "Q805",
@@ -198,7 +198,7 @@
    55.0,
    19.5
   ],
-  "drop": [
+  "drop": ["Q6542875", "Q4677332", "Q25303039", "Q15178089", "Q5420941", 
    "Q863493",
    "Q5740166",
    "Q139919340",

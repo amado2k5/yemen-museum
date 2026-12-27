@@ -25,6 +25,11 @@ BUILDING = {"Q32815", "Q44613", "Q1081138", "Q16970", "Q23413", "Q57821", "Q3350
             "Q1497364", "Q160742", "Q12518", "Q839954", "Q1195942", "Q2087181", "Q11303"}
 EVENT = {"Q178561", "Q188055", "Q645883", "Q124734", "Q180684", "Q1190554", "Q8465", "Q198", "Q467011",
          "Q350604", "Q3024240", "Q175331", "Q2223653", "Q13418847", "Q831663", "Q1656682", "Q131569"}
+# Found missing on 27 December 2026 (scripts/event_gaps.py): wars of independence and liberation, conquest, expedition, crusade,
+# naval battle, bombardment, blockade, massacre, protest, riot, coup, referendum, peace treaty, congress, expulsion, earthquake.
+# Sport, conferences, clinical trials and single years stay out.
+EVENT |= {"Q21994376", "Q1006311", "Q1361229", "Q1384277", "Q1827102", "Q1261499", "Q27653727", "Q1959141", "Q3199915", "Q273120",
+          "Q124757", "Q45382", "Q43109", "Q2515494", "Q625298", "Q2495862", "Q837556", "Q7944", "Q98607365"}
 WORK = {"Q7725634", "Q571", "Q47461344", "Q87167", "Q1371849", "Q5185279", "Q3331189", "Q838948"}
 
 
@@ -100,11 +105,12 @@ def main():
         if e.get("coord") and (cs & near) and not in_bbox(e): ok = False   # Pakistan: Chittagong and Dhaka were in Pakistan until 1971
         land_memo[q] = ok
         return ok
+    EVENT.update((LAND or {}).get("event_types", []))   # kinds of event this land needs besides the common ones (scripts/event_gaps.py)
     ALSO = set((LAND or {}).get("also_items", []))   # looked at by hand: of this land, though Wikidata names no place
     def person_in_land(e):
         return e["id"] in ALSO or bool(set(ids(e, "citizenship")) & core) or any(in_land(x) for x in ids(e, "birth_place") + ids(e, "death_place"))
     def event_in_land(e):
-        return in_land(e["id"]) or bool(set(ids(e, "participant")) & core)
+        return e["id"] in set((LAND or {}).get("also_events", [])) or in_land(e["id"]) or bool(set(ids(e, "participant")) & core)
     def work_in_land(e):
         return e["id"] in ALSO or bool(set(ids(e, "origin")) & core) or in_land(e["id"]) or \
             any(person_in_land(items[a]) for a in ids(e, "author") + ids(e, "creator") + ids(e, "architect") if a in items)

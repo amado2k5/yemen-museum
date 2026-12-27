@@ -32,3 +32,11 @@ Made by Claude Code (Opus 5.6) under `country-museums/SOURCE-RULES.md` and the f
 19. **`whc.unesco.org` and the United Nations' sites are closed to programs.** Their papers are on the list the founder saves by hand.
 20. **Manuscripts:** the metadata of vHMML holds 811 records for Yemen (CC BY 4.0, pictures not free). It lies at `/Volumes/LaCie/religion-museums/datasets/manuscripts/vhmml/`. Link each to its page, copy no picture.
 21. **Gemini's leads are advice, never a source** (`gemini-leads-2026-12-27.md`).
+
+## Events that the first lists missed (27 December 2026)
+
+- **Found:** the script knew only some kinds of event. The unification of 1990, the British capture of Aden in 1839, the events of January 1986, the referendums and the earthquakes were left out, although most entries had been downloaded. `scripts/event_gaps.py` shows what a list leaves out.
+- **Repaired:** more kinds in `must_not_miss.py`, and Yemen's own in `event_types` of `countries/yemen.json`. 17 topics that were named but never downloaded as entries were fetched.
+- **Left out by hand (`drop`):** three actions against pirates at sea, a referendum of the Libyan federation that Wikidata gives to Yemen, and an early raid whose name only sounds like Yemen.
+- **To check before use:** the constitutional referendum "2013" (Q14509522): look whether it was ever held. Two entries tell of the same earthquake of 1991 (Q5938789, Q126178533).
+- **Safety check:** the screen of names was widened. Nine more texts were flagged and read: all are events with neutral titles, and they stay.
