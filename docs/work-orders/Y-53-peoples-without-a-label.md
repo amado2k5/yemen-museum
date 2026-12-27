@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-30a; Y-30b; Y-30c |
+| Needs | Y-09a; Y-30a; Y-30b; Y-30c |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | estimated: 5 to 15 peoples as records, and a page for each that has a published source of its own; the list of step 1 gives both numbers |
@@ -15,7 +15,7 @@ Somebody whose people the thirteen labels do not name finds it under “Peoples�
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, sections 2.17, 2.24 and 2.32.
 

@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
 | Needs | Y-01; E-01 with its step for heights; E-09 for the outline; the harvest as far as “What stands, and what does not yet” of the README says; the manifest lines for `index/` |
-| May run beside | Y-08; both write `ingest/order.json` (“Files that several orders write”) |
+| May run beside | Y-09a, and Y-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | estimated: 4,000 to 12,000 records, from the four countries of the engine's `contracts/places.md`, section 8. Wikipedia counts 333 districts in 21 governorates and one municipality (“Governorates of Yemen”, revision 1393419118) |
 | Second reader | no |
@@ -22,6 +22,7 @@ The museum has the towns, villages, valleys, mountains, islands and ancient site
 ## Inputs
 
 - What stands on 27 December 2026 (“What stands, and what does not yet” of this folder's README): `index/wikidata/compact.jsonl.gz`, with 22 governorates, 338 districts, 2,281 sub-districts, 18,758 villages, 18,311 other settlements, 9,604 quarters, 4,619 valleys and 4,060 mountains; all items that this order names are in it. Few villages have a position (306), so most stay below the floor. `index/must-not-miss/places-top-1000.json` has 1,000 places, 763 with a position.
+- `index/gazetteer/yemen-places.jsonl`: 117,556 places, 84,930 with a position; it mixes Wikidata with OpenStreetMap, and a position from OpenStreetMap never goes into a record (`contracts/places.md` of the engine).
 - Not there yet: the manifest lines for `index/`; Pleiades and al-Thurayya; the heights of Copernicus; the outline of the units. Y-01 has asked for them.
 - Record class made: `place`. Example, `data/place/selected-first-00.jsonl`: `place/zabid`, kind `town`, with `["located_in","place/al-hudaydah-governorate"]`, `["in_area","area/tihama"]`, its position and its fact `elevation` (114 metres, from Wikidata).
 - **Files that this order writes:** `ingest/maps.json` (the key `units`), `schema/geo/units-1.json`, `ingest/places.json`, `schema/wikidata-types.json` (rows of units), `schema/areas.json` and `schema/admin.json` (units), `docs/work-orders/heights-of-the-districts.md`, `ingest/reports/places-by-hand.md`, a step in `ingest/order.json`.

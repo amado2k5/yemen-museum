@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
 | Needs | Y-04; E-13; the harvest as far as “What stands, and what does not yet” of the README says |
-| May run beside | Y-08; both write `ingest/order.json` (“Files that several orders write”) |
+| May run beside | Y-09a, and Y-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | estimated: 150 to 1,000 records, from the numbers of the sister museum of Pakistan (500 to 1,000). The slice has four objects of the Metropolitan Museum; step 1 counts the rest |
 | Second reader | yes: 100 objects chosen as every n-th, each against its holder's page; every sentence about where an object came from |

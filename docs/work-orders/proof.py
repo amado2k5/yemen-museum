@@ -25,6 +25,9 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   pictures                      pictures that wait (waiting.mjs and the Commons queue); a row of QUESTIONS.md excuses one; the rows of ingest/alt.json
   lines                         ingest/unit-lines.json: 22 units by 13 eras, each a line with its source, or "none"
   stories                       docs/work-orders/stories.json: 30 candidates, 19 taken; their stops, eras and heights
+  sources                       the framed pages, from the tables “The document of each account” of the orders and from accounts-found.md of Y-09a:
+                                page by page what is not in hand; the count before and after Y-09a; each account has its row
+  sources fifth                 the rows 1, 6, 11 … of accounts-found.md, and whether the reader of Y-09a has answered each
 It ends with 1 when something is missing.
 """
 import collections
@@ -571,6 +574,124 @@ def c_stories(_):
         print(f'{name}: lie on', *(f'{k.split("/")[1]}:{n}' for k, n in sorted(h.items())))
     print(*faults, sep='\n') if faults else None
     return bad or faults
+
+
+FOUND, READER = 'docs/work-orders/accounts-found.md', 'docs/work-orders/proof/Y-09a-reader.md'
+HEAD = '| Page | Label | Needed or wished |'
+CLOSED = re.compile(r'(?<![/\w])https?://([a-z0-9-]+\.)*(un\.org|undocs\.org|unesco\.org|persee\.fr|pca-cpa\.org|casebook\.icrc\.org|bic\.org|asia\.si\.edu)')
+
+
+def same(label):
+    """The two academic labels are one account."""
+    return 'Academic' if label.startswith('Academic ') else label
+
+
+def cells(line):
+    return [c.strip() for c in line.strip()[1:-1].split('|')]
+
+
+def framed_pages():
+    """page -> its order, its accounts, the needed ones and those in hand, from the tables of the framed orders."""
+    out = {}
+    for path in sorted(glob.glob('docs/work-orders/Y-*.md')):
+        inside = False
+        with open(path, encoding='utf-8') as f:
+            for line in f:
+                line = line.strip()
+                if line.startswith(HEAD + ' Document | State |'):
+                    inside = True
+                    continue
+                if not line.startswith('|'):
+                    inside = False
+                if not inside or line.startswith('|---'):
+                    continue
+                pages, label, need, _, where = cells(line)
+                pages = re.findall(r'`([^`]+)`', pages)
+                labels = [same(x) for x in re.findall(r'`([^`]+)`', label)]
+                named = re.findall(r'`([^`]+)`', need)
+                for page in pages:
+                    p = out.setdefault(page, {'order': os.path.basename(path)[:5].rstrip('-'), 'all': set(), 'need': set(), 'hand': set()})
+                    p['all'].update(labels)
+                    if need == 'needed' or page in named:
+                        p['need'].update(labels)
+                    if where.startswith(('harvest', 'opened', 'own/')):
+                        p['hand'].update(labels)
+    return out
+
+
+def state(page, p, hand):
+    """The needed accounts that are not in hand, and: full, one gap, or waits ("A framed page", step 4)."""
+    gaps = sorted(x for x in p['need'] - hand)
+    own = p['order'].startswith('Y-30') and any(x.endswith('own account') for x in gaps)
+    return gaps, 'waits' if len(gaps) > 1 or len(hand) < 2 or own else 'one gap' if gaps else 'full'
+
+
+def found_tables():
+    """The rows of the two tables of accounts-found.md, with their numbers of cells."""
+    out, now = {9: [], 5: []}, None
+    if os.path.exists(FOUND):
+        with open(FOUND, encoding='utf-8') as f:
+            for line in f:
+                if line.startswith(HEAD):
+                    now = len(cells(line))
+                elif not line.startswith('|'):
+                    now = None
+                elif now in out and not line.startswith('|---'):
+                    out[now].append(cells(line))
+    return out[9], out[5]
+
+
+def c_sources(args):
+    found, lost = found_tables()
+    bad = []
+    if args[:1] == ['fifth']:
+        read = {r[0]: r for r in rows(READER)} if os.path.exists(READER) else {}
+        for n in range(1, len(found) + 1, 5):
+            row, answer = found[n - 1], read.get(str(n))
+            print(n, row[0], row[1], row[4] if len(row) > 4 else '', answer[-1] if answer else 'not read', sep='\t')
+            if not answer or not answer[-1]:
+                bad.append(f'row {n} has no answer of the reader')
+        if not found:
+            bad.append(f'{FOUND} has no row')
+        print(*bad or ['no fault'], sep='\n')
+        return bad
+    pages = framed_pages()
+    extra, asked_for = collections.defaultdict(set), collections.defaultdict(set)
+    for kind, n, table in (('found', 9, found), ('not found', 5, lost)):
+        for i, r in enumerate(table, 1):
+            page = r[0].strip('`')
+            label = same(r[1].strip('`')) if len(r) > 1 else ''
+            if len(r) != n or not all(r):
+                bad.append(f'{kind}, row {i}: {len(r)} cells, or an empty one; {n} are asked')
+            elif page not in pages or label not in pages[page]['all']:
+                bad.append(f'{kind}, row {i}: no such page or label in the orders')
+            elif not re.fullmatch(r'\d{4}-\d\d-\d\d', r[-1]) or r[2] not in ('needed', 'wished'):
+                bad.append(f'{kind}, row {i}: the day, or needed or wished')
+            elif n == 9 and CLOSED.search(r[4]):
+                bad.append(f'{kind}, row {i}: its address is on a closed host')
+            else:
+                asked_for[page].add(label)
+                if n == 9:
+                    extra[page].add(label)
+    count, todo = {'before': collections.Counter(), 'after': collections.Counter()}, 0
+    for page, p in pages.items():
+        gaps, was = state(page, p, p['hand'])
+        left, now = state(page, p, p['hand'] | extra[page])
+        count['before'][was] += 1
+        count['after'][now] += 1
+        todo += len(gaps) or was == 'waits'
+        if left or now == 'waits':
+            print(p['order'], page, now, ', '.join(left) or 'only one account in hand', sep='\t')
+        bad += [f'{page}: no row for {x}' for x in gaps if x not in asked_for[page]]
+        if was == 'waits' and not gaps and not asked_for[page]:
+            bad.append(f'{page}: no row for a second account')
+    if not os.path.exists(FOUND):
+        bad = [f'{FOUND} is not there yet: Y-09a writes it']
+    print(*bad, sep='\n') if bad else None
+    for when, c in count.items():
+        print(f'{when}: {len(pages)} pages; {c["full"]} have every needed account in hand; {c["one gap"]} have one gap; {c["waits"]} would wait')
+    print(f'{todo} accounts to look for; {len(found)} rows found, {len(lost)} not found; {len(bad) or "no"} fault{"" if len(bad) == 1 or not bad else "s"}')
+    return bad
 
 
 def goes_in(args):

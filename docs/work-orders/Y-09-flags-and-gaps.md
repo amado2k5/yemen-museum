@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
 | Needs | Y-03; Y-04; Y-05; Y-06; Y-07; Y-08 |
-| May run beside | nothing: it reads every record |
+| May run beside | Y-09a, which touches no record; no other: it reads every record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 10,000 to 40,000 after Y-04. The slice has 24 records by hand |
 | Second reader | yes: every record that is flagged never shown, human remains, modern dead or contested, and a sample of 200 that were not flagged |

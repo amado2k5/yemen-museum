@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
 | Needs | Y-01; E-10; E-11; the harvest as far as “What stands, and what does not yet” of the README says |
-| May run beside | Y-02 to Y-07; all write `ingest/order.json` (“Files that several orders write”) |
+| May run beside | Y-09a, and Y-02 to Y-07; all write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | estimated: 50 to 200 books and articles, from the list “What the orders of Yemen need” of this folder's README; inscriptions: Wikipedia counts about 12,000 Ancient South Arabian ones, 6,500 of them Sabaic (“Sheba”, revision 1390679506); how many are open is the harvest's number |
 | Second reader | no |

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09; Y-30b |
+| Needs | Y-09; Y-09a; Y-30b |
 | May run beside | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 4 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (13 communities) |
@@ -15,7 +15,7 @@ The Mahris and the Soqotris have pages in which their own languages stand first.
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, sections 2.17, 2.24 and 2.32; `docs/engineering/02-journeys.md`, section 2.7.
 
@@ -41,19 +41,26 @@ The Mahris and the Soqotris have pages in which their own languages stand first.
    | memoirs, songs and interviews in print by people who say that they are of the north, or of the south | the people of the north; the people of the south | yes, each for its own side |
    | the articles Q3375759 and Q16699315; the census figures of the two republics | nobody | no: core and academic view |
 
-- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. Only “opened” is in hand: its text was read or can be read today. “Found, not opened” is known by its number or title alone and counts as missing, like “none known” and “closed to programs”. `proof.py sources` counts from this table; `docs/work-orders/accounts-found.md` of Y-09a comes after it.
 
    | Page | Label | Needed or wished | Document | State |
    |---|---|---|---|---|
-   | the Mahris | `The Mahris' own account` | needed | the poems, with the names of their poets, that Liebhaber prints in “Mahri Oral Poetry and Arabic Nabaṭī Poetry”, 2015, `10.4000/cy.2973` | found, not opened |
-   | the Mahris | `Academic consensus` or `Academic debate` | needed | Watson, *The Structure of Mehri*, 2014, `10.2307/j.ctvc16p1b` | found, not opened |
-   | the Soqotris | `The Soqotris' own account` | needed | the tales, with the names of their tellers, in *Corpus of Soqotri Oral Literature*, 2015, `10.1163/9789004278400`, and its second volume, 2018, `10.1163/9789004376205` | found, not opened |
-   | the Soqotris | `Academic consensus` or `Academic debate` | needed | the notes of the editors in the same two volumes | found, not opened |
-   | the north | `The people of the north's own account` | needed | none | none known |
-   | the north; the south | `Academic consensus` or `Academic debate` | needed | Willis, *Unmaking North and South*, 2013, `10.1093/acprof:oso/9780199327003.001.0001`; Day, *Regionalism and Rebellion in Yemen*, 2012, `10.1017/cbo9781139135443` | found, not opened |
-   | the south | `The people of the south's own account` | needed | Ali Nasser Muhammad, *Dhakirat watan: ʿAdan wa-l-wahda al-yamaniyya*, in Arabic: a book by a former president of the south, who was himself a party in January 1986; the page says so | found, not opened |
+   | `group/mahris` | `The Mahris' own account` | needed | the poems, with the names of their poets, that Liebhaber prints in “Mahri Oral Poetry and Arabic Nabaṭī Poetry”, 2015, `10.4000/cy.2973` | found, not opened |
+   | `group/mahris` | `Academic consensus` or `Academic debate` | needed | Susanne Dahlgren, “The Saudis Bring War to Yemen’s East”, MERIP, 2019, `https://www.merip.org/2019/03/the-saudis-bring-war-to-yemens-east/`: on the people of al-Mahra and their protest. Also, when it can be read: Watson, *The Structure of Mehri*, 2014, `10.2307/j.ctvc16p1b` | opened |
+   | `group/soqotris` | `The Soqotris' own account` | needed | the tales, with the names of their tellers, in *Corpus of Soqotri Oral Literature*, 2015, `10.1163/9789004278400`, and its second volume, 2018, `10.1163/9789004376205` | found, not opened |
+   | `group/soqotris` | `Academic consensus` or `Academic debate` | needed | Nathalie Peutz, “Revolution in Socotra”, MERIP, 2012, `https://www.merip.org/2012/05/revolution-in-socotra/`. Also, when it can be read: the notes of the editors in the same two volumes | opened |
+   | `group/people-of-the-north` | `The people of the north's own account` | needed | none | none known |
+   | `group/people-of-the-north` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Willis, *Unmaking North and South*, 2013, `10.1093/acprof:oso/9780199327003.001.0001`; Day, *Regionalism and Rebellion in Yemen*, 2012, `10.1017/cbo9781139135443` | found, not opened |
+   | `group/people-of-the-south` | `Academic consensus` or `Academic debate` | needed | Susanne Dahlgren, “The Snake with a Thousand Heads”, MERIP, 2010, `https://www.merip.org/2010/09/the-snake-with-a-thousand-heads/`. Also, when it can be read: Willis, *Unmaking North and South*, 2013, `10.1093/acprof:oso/9780199327003.001.0001`; Day, *Regionalism and Rebellion in Yemen*, 2012, `10.1017/cbo9781139135443` | opened |
+   | `group/people-of-the-south` | `The people of the south's own account` | needed | Ali Nasser Muhammad, *Dhakirat watan: ʿAdan wa-l-wahda al-yamaniyya*, in Arabic: a book by a former president of the south, who was himself a party in January 1986; the page says so | found, not opened |
 
-   **What is missing today:** a text by an author who speaks as one of the people of the north. **Waits today: `group/people-of-the-north`.** The page of the south goes in without it, and says in its closing part that the page of the north is not written yet. This is a warning and no decision: the search of step 1 may fill it.
+   **What is not in hand today,** by `proof.py sources`; a warning and no decision, because Y-09a and step 1 look first:
+   - `group/mahris` **waits**: `The Mahris' own account`.
+   - `group/soqotris` **waits**: `The Soqotris' own account`.
+   - `group/people-of-the-north` **waits**: `The people of the north's own account`, the academic account.
+   - `group/people-of-the-south` **waits**: `The people of the south's own account`.
+
+   When the page of the south goes in before that of the north, its closing part says that the page of the north is not written yet.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is. A page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
 - **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json` (Y-30a wrote its step); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
@@ -81,7 +88,7 @@ The Mahris and the Soqotris have pages in which their own languages stand first.
    | `group/people-of-the-south` | `community` | `people-of-the-north-and-the-south` | The people of the land that was the People's Democratic Republic of Yemen until 1990. | "separatist", "secessionist" | `area/aden-and-its-coast` |
 
 4. **The text of each page:** the agreed facts (“Where they live and lived”, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic view beside it; the names that others gave, with who used them; the way out.
-5. **When no source of the community's own can be read,** the page waits, as “A framed page”, step 4, says, and nothing of it is committed; the record keeps `"flags":["below-floor"]`, and `contested` where it has it; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of this order are merged without it. Look for it before anything is written, for each account that the table has as “none known” or “closed to programs”, and name in the hand-back where you looked, in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
+5. **When no source of the community's own can be read,** the page waits, as “A framed page”, step 4, says, and nothing of it is committed; the record keeps `"flags":["below-floor"]`, and `contested` where it has it; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of this order are merged without it. Look for it before anything is written, first in `docs/work-orders/accounts-found.md` of Y-09a, then for each account that is not “opened” in the table, and name in the hand-back where you looked, in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order

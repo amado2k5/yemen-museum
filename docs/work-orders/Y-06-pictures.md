@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
 | Needs | Y-05; E-14; the harvest as far as “What stands, and what does not yet” of the README says |
-| May run beside | Y-07 and Y-08; all three write `ingest/order.json` (“Files that several orders write”) |
+| May run beside | Y-09a, and Y-07 and Y-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | estimated: 500 to 5,000 pictures, from the plan of the ground work for the sister museum of Pakistan (13,745 files at most); the slice has no picture |
 | Second reader | yes: an independent reader for a sample of 300 pictures that passed; two readers where the rule asks for two |

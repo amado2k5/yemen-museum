@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09 |
+| Needs | Y-09; Y-09a |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `site/data/pages.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 5 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
@@ -15,7 +15,7 @@ The schools and paths of Islam in this land are told with the sources of each, S
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, section 2.24.
 
@@ -49,30 +49,37 @@ The schools and paths of Islam in this land are told with the sources of each, S
    | Umara; al-Khazraji; Ibn Kathir; statements of Sunni scholars on the leaves | Sunni tradition | yes |
    | Kay and Redhouse in their own notes; the studies; the articles | nobody | no: academic view |
 
-- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. Only “opened” is in hand: its text was read or can be read today. “Found, not opened” is known by its number or title alone and counts as missing, like “none known” and “closed to programs”. `proof.py sources` counts from this table; `docs/work-orders/accounts-found.md` of Y-09a comes after it.
 
    | Page | Label | Needed or wished | Document | State |
    |---|---|---|---|---|
-   | the imams; the two schools | `As Sunni tradition tells it` | wished | Umara, in Kay 1892, `yamanitsearlymed00umar`; al-Khazraji, in the *Pearl-Strings* of Redhouse | found, not opened |
-   | the imams | `Academic consensus` or `Academic debate` | needed | Haider, “How to Make a Zaydi Iman”, 2024, `10.7817/jaos.144.1.2024.a001`; Haykel, *Revival and Reform in Islam*, 2003 | found, not opened |
-   | the two schools | `Academic consensus` or `Academic debate` | needed | Haykel 2003; Messick, *The Calligraphic State*, 1993, `10.1525/9780520917828` | found, not opened |
-   | the imams; the two schools | `The Zaydis' own account` | needed | *Sirat al-Hadi ila al-Haqq Yahya ibn al-Husayn*, by Ali ibn Muhammad ibn Ubayd Allah, printed in 1972 and again in 1981, in Arabic | found, not opened |
-   | the Ismaili states | `As Sunni tradition tells it` | wished | Umara, in Kay 1892, `yamanitsearlymed00umar` | found, not opened |
-   | the Ismaili states | `Academic consensus` or `Academic debate` | needed | Daftary, *A Short History of the Ismailis*, 1998, `10.3366/edinburgh/9780748609048.001.0001` | found, not opened |
-   | the Ismaili states | `The Ismailis' own account` | needed | Idris Imad al-Din, *ʿUyun al-akhbar*, volume 7, as *The Fatimids and their Successors in Yaman*, ed. Ayman Fu'ad Sayyid, 2002, in Arabic with an English summary | found, not opened |
-   | the Sufis | `As Sunni tradition tells it` | wished | none | none known |
-   | the Sufis | `Academic consensus` or `Academic debate` | needed | Ho, *The Graves of Tarim*, `10.1525/9780520938694`; Knysh 1997, `10.1163/9789004491946_017` | found, not opened |
-   | the Sufis | `The Hadramis' own account` | needed | Abd Allah ibn Alawi al-Haddad, *The Book of Assistance*, 1989, `bookofassistance0000ibna` | found, not opened |
-   | the leaves | `As Sunni tradition tells it` | needed | M. M. al-Azami, *The History of the Qur'anic Text*, 2003, which answers on the leaves of Sana'a | found, not opened |
-   | the leaves | `Academic consensus` or `Academic debate` | needed | Sadeghi and Goudarzi, “Ṣan‘ā’ 1 and the Origins of the Qur’ān”, 2012, `10.1515/islam-2011-0025`; Sadeghi and Bergmann, 2010, `10.1163/157005810x504518`; Hilali, 2015, `10.1163/9789004289765_003` | found, not opened |
+   | `topic/the-zaydi-imams`, `topic/shafii-and-zaydi` | `As Sunni tradition tells it` | wished | Umara, in Kay 1892, `yamanitsearlymed00umar`; al-Khazraji, in the *Pearl-Strings* of Redhouse | found, not opened |
+   | `topic/the-zaydi-imams` | `Academic consensus` or `Academic debate` | needed | Eagle, a thesis of the University of Durham on the life and times of al-Hadi Yahya ibn al-Husayn, in the open repository `https://etheses.durham.ac.uk`; its address is found there. Also, when it can be read: Haider, “How to Make a Zaydi Iman”, 2024, `10.7817/jaos.144.1.2024.a001`; Haykel, *Revival and Reform in Islam*, 2003 | found, not opened |
+   | `topic/shafii-and-zaydi` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Haykel 2003; Messick, *The Calligraphic State*, 1993, `10.1525/9780520917828` | found, not opened |
+   | `topic/the-zaydi-imams`, `topic/shafii-and-zaydi` | `The Zaydis' own account` | needed | *Sirat al-Hadi ila al-Haqq Yahya ibn al-Husayn*, by Ali ibn Muhammad ibn Ubayd Allah, printed in 1972 and again in 1981, in Arabic | found, not opened |
+   | `topic/the-ismaili-states` | `As Sunni tradition tells it` | wished | Umara, in Kay 1892, `yamanitsearlymed00umar` | found, not opened |
+   | `topic/the-ismaili-states` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Daftary, *A Short History of the Ismailis*, 1998, `10.3366/edinburgh/9780748609048.001.0001` | found, not opened |
+   | `topic/the-ismaili-states` | `The Ismailis' own account` | needed | Idris Imad al-Din, *ʿUyun al-akhbar*, volume 7, as *The Fatimids and their Successors in Yaman*, ed. Ayman Fu'ad Sayyid, 2002, in Arabic with an English summary | found, not opened |
+   | `topic/the-sufis-of-hadramawt` | `As Sunni tradition tells it` | wished | none | none known |
+   | `topic/the-sufis-of-hadramawt` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Ho, *The Graves of Tarim*, `10.1525/9780520938694`; Knysh 1997, `10.1163/9789004491946_017` | found, not opened |
+   | `topic/the-sufis-of-hadramawt` | `The Hadramis' own account` | needed | Abd Allah ibn Alawi al-Haddad, *The Book of Assistance*, 1989, `bookofassistance0000ibna` | found, not opened |
+   | `topic/the-early-leaves-of-the-great-mosque` | `As Sunni tradition tells it` | needed | M. M. al-Azami, *The History of the Qur'anic Text*, 2003, which answers on the leaves of Sana'a | found, not opened |
+   | `topic/the-early-leaves-of-the-great-mosque` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Sadeghi and Goudarzi, “Ṣan‘ā’ 1 and the Origins of the Qur’ān”, 2012, `10.1515/islam-2011-0025`; Sadeghi and Bergmann, 2010, `10.1163/157005810x504518`; Hilali, 2015, `10.1163/9789004289765_003` | found, not opened |
 
-   **What is missing today:** a Sunni account of the Sufis of Hadramawt: it is wished, so its label stays out and the closing part says so. No document of this table was opened yet. **No page waits today.** This is a warning and no decision: the search of step 1 may fill it.
+   **What is not in hand today,** by `proof.py sources`; a warning and no decision, because Y-09a and step 1 look first:
+   - `topic/the-zaydi-imams` **waits**: the academic account, `The Zaydis' own account`.
+   - `topic/shafii-and-zaydi` **waits**: the academic account, `The Zaydis' own account`.
+   - `topic/the-ismaili-states` **waits**: the academic account, `The Ismailis' own account`.
+   - `topic/the-sufis-of-hadramawt` **waits**: the academic account, `The Hadramis' own account`.
+   - `topic/the-early-leaves-of-the-great-mosque` **waits**: `As Sunni tradition tells it`, the academic account.
+
+   Wished and not there: a Sunni account of the Sufis of Hadramawt; its label stays out, and the closing part says so.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/imams-schools-sufis-and-leaves.json` with the step `{ "name": "imams-schools-sufis-and-leaves", "run": "selected", "stage": "library", "list": "imams-schools-sufis-and-leaves" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-54b-imams-schools-sufis-and-leaves` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
+1. Branch `wo/Y-54b-imams-schools-sufis-and-leaves` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account that is not “opened”,** first in `docs/work-orders/accounts-found.md` of Y-09a, before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |

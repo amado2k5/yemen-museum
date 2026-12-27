@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-05; Y-09; Y-31 for the way out of one page |
+| Needs | Y-05; Y-09; Y-09a; Y-31 for the way out of one page |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `site/data/pages.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
@@ -15,7 +15,7 @@ A visitor can follow the bronzes, the inscriptions and the grave finds of the hi
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, section 2.24.
 
@@ -41,24 +41,30 @@ A visitor can follow the bronzes, the inscriptions and the grave finds of the hi
    | Yemen's letters to UNESCO | requests for return | the government's own published statements | none was found |
 
    No page waits for a paper; what each page has and lacks stands in the next table.
-- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. Only “opened” is in hand: its text was read or can be read today. “Found, not opened” is known by its number or title alone and counts as missing, like “none known” and “closed to programs”. `proof.py sources` counts from this table; `docs/work-orders/accounts-found.md` of Y-09a comes after it.
 
    | Page | Label | Needed or wished | Document | State |
    |---|---|---|---|---|
-   | all four pages | `Official position of Yemen` | needed | Request of the Republic of Yemen to the United States under Article 9 of the convention of 1970, public summary, 2019: `https://2012-2025.eca.state.gov/files/bureau/yemen_public_summary_final.pdf`. It asks for the protection of statues, vessels, inscriptions and human remains | opened |
-   | the bronzes | `Academic consensus` or `Academic debate` | needed | *Queen of Sheba: Treasures from Ancient Yemen*, ed. Simpson, 2002 | found, not opened |
-   | the inscriptions | `Academic consensus` or `Academic debate` | needed | Renfroe, “South Arabian Inscriptions in the Yale Babylonian Collection”, 1990, `10.2143/mus.103.1.2006110`; Blume on the collection of Eduard Glaser, 1968, `10.5840/philhist196811135` | found, not opened |
-   | the looting | `Finding of UNESCO` | wished | none that is open | none known |
-   | the looting | `Academic consensus` or `Academic debate` | needed | Khalidi, “The Destruction of Yemen and Its Cultural Heritage”, 2017, `10.1017/S0020743817000691` | found, not opened |
-   | the bodies | `Academic consensus` or `Academic debate` | needed | “The Yemeni Mummies: A Brief Report and Comprehensive Bibliography”, 2025, `https://archaeopresspublishing.com/ojs/index.php/PSAS/article/view/2630`; its page was opened, the article not yet read; Buckley and others, *Proceedings of the Seminar for Arabian Studies* 37, 2007, 37–41 | found, not opened |
+   | `topic/the-bronzes-of-the-highlands`, `topic/inscriptions-of-yemen-abroad`, `topic/looting-since-2011`, `topic/the-preserved-bodies-of-the-rock-tombs` | `Official position of Yemen` | needed | Request of the Republic of Yemen to the United States under Article 9 of the convention of 1970, public summary, 2019: `https://2012-2025.eca.state.gov/files/bureau/yemen_public_summary_final.pdf`. It asks for the protection of statues, vessels, inscriptions and human remains | opened |
+   | `topic/the-bronzes-of-the-highlands` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: *Queen of Sheba: Treasures from Ancient Yemen*, ed. Simpson, 2002 | found, not opened |
+   | `topic/inscriptions-of-yemen-abroad` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Renfroe, “South Arabian Inscriptions in the Yale Babylonian Collection”, 1990, `10.2143/mus.103.1.2006110`; Blume on the collection of Eduard Glaser, 1968, `10.5840/philhist196811135` | found, not opened |
+   | `topic/looting-since-2011` | `Finding of UNESCO` | wished | none that is open | none known |
+   | `topic/looting-since-2011` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Khalidi, “The Destruction of Yemen and Its Cultural Heritage”, 2017, `10.1017/S0020743817000691` | found, not opened |
+   | `topic/the-preserved-bodies-of-the-rock-tombs` | `Academic consensus` or `Academic debate` | needed | “The Yemeni Mummies: A Brief Report and Comprehensive Bibliography”, 2025, `https://archaeopresspublishing.com/ojs/index.php/PSAS/article/view/2630`: its page was opened, the article not yet. Also, when it can be read: Buckley and others, *Proceedings of the Seminar for Arabian Studies* 37, 2007, 37–41 | found, not opened |
 
-   **What is missing today:** a paper of UNESCO; a statement of the National Museum in Sana'a and of the Smithsonian, whose page refuses our programs: both are told in the core when they come. **No page waits today.** This is a warning and no decision: the search of step 1 may fill it.
+   **What is not in hand today,** by `proof.py sources`; a warning and no decision, because Y-09a and step 1 look first:
+   - `topic/the-bronzes-of-the-highlands` **waits**: the academic account.
+   - `topic/inscriptions-of-yemen-abroad` **waits**: the academic account.
+   - `topic/looting-since-2011` **waits**: the academic account.
+   - `topic/the-preserved-bodies-of-the-rock-tombs` **waits**: the academic account.
+
+   Wished and not there: a paper of UNESCO; a statement of the National Museum in Sana'a and of the Smithsonian, whose page refuses our programs: both are told in the core when they come.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/bronzes-inscriptions-and-bodies.json` with the step `{ "name": "bronzes-inscriptions-and-bodies", "run": "selected", "stage": "library", "list": "bronzes-inscriptions-and-bodies" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-55-bronzes-inscriptions-and-bodies` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
+1. Branch `wo/Y-55-bronzes-inscriptions-and-bodies` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account that is not “opened”,** first in `docs/work-orders/accounts-found.md` of Y-09a, before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |

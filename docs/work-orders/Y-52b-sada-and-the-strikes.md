@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09; Y-52a for the form of the pages of kind C |
+| Needs | Y-09; Y-09a; Y-52a for the form of the pages of kind C |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `site/data/pages.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 3 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
@@ -15,7 +15,7 @@ Three subjects on which little may be said are told exactly: when, where, what a
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, section 2.24.
 
@@ -48,26 +48,29 @@ Three subjects on which little may be said are told exactly: when, where, what a
    | the reports of the Panel of Experts, S/2016/73 and later | the towns that armed groups held | the towns that an academic study names, with its years | look at securitycouncilreport.org by the number |
 
    No page has the label of a UN body today. **Judgments of courts are told in the core,** each with its outcome: the Supreme Court of the United States, *Republic of Sudan v. Harrison*, No. 16-1094, 26 March 2019, `https://www.law.cornell.edu/supremecourt/text/16-1094`, opened, which reversed a judgment against Sudan over the attack on a ship in Aden on 12 October 2000, because of the way the papers were served; the Federal Constitutional Court of Germany, 2 BvR 508/21, 15 July 2025, `https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/2025/07/rs20250715_2bvr050821en.html`, found and not opened, on strikes in Yemen: read it to its outcome before a word is written.
-- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. Only “opened” is in hand: its text was read or can be read today. “Found, not opened” is known by its number or title alone and counts as missing, like “none known” and “closed to programs”. `proof.py sources` counts from this table; `docs/work-orders/accounts-found.md` of Y-09a comes after it.
 
    | Page | Label | Needed or wished | Document | State |
    |---|---|---|---|---|
-   | Sa'da | `Academic consensus` or `Academic debate` | needed | Boucek, “War in Saada”, in *Yemen on the Brink*, 2010, `10.2307/j.ctt6wpjfk.7` | found, not opened |
-   | Sa'da | `Official position of Yemen` | needed | none | none known |
-   | strikes | `Official position of the United States` | needed | President Obama at the National Defense University, 23 May 2013, `https://obamawhitehouse.archives.gov/the-press-office/2013/05/23/remarks-president-national-defense-university`; its names of groups are told in the words of the museum | opened |
-   | strikes | `Academic consensus` or `Academic debate` | needed | Regan, “Civilian Casualties from US Targeted Strikes”, 2022, `10.1007/978-3-030-91119-5_9`. Look first what it says of Yemen | found, not opened |
-   | strikes | `Official position of Yemen` | needed | none; a speech of President Hadi in Washington of 28 September 2012 is known only by a report of its hosts, `https://www.atlanticcouncil.org/commentary/event-recap/yemens-transition-the-way-forward/`, which the core may cite as that | none known |
-   | attacks | `Finding of the UN Security Council` | wished | none that is open | none known |
-   | attacks | `Academic consensus` or `Academic debate` | needed | none | none known |
-   | attacks | `Official position of the United States` and `Official position of Yemen` | needed | none | none known |
+   | `event/six-rounds-of-war-in-sada` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Boucek, “War in Saada”, in *Yemen on the Brink*, 2010, `10.2307/j.ctt6wpjfk.7` | found, not opened |
+   | `event/six-rounds-of-war-in-sada` | `Official position of Yemen` | needed | none | none known |
+   | `topic/strikes-by-unmanned-aircraft-since-2002` | `Official position of the United States` | needed | President Obama at the National Defense University, 23 May 2013, `https://obamawhitehouse.archives.gov/the-press-office/2013/05/23/remarks-president-national-defense-university`; its names of groups are told in the words of the museum | opened |
+   | `topic/strikes-by-unmanned-aircraft-since-2002` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Regan, “Civilian Casualties from US Targeted Strikes”, 2022, `10.1007/978-3-030-91119-5_9`. Look first what it says of Yemen | found, not opened |
+   | `topic/strikes-by-unmanned-aircraft-since-2002` | `Official position of Yemen` | needed | none; a speech of President Hadi in Washington of 28 September 2012 is known only by a report of its hosts, `https://www.atlanticcouncil.org/commentary/event-recap/yemens-transition-the-way-forward/`, which the core may cite as that | none known |
+   | `topic/attacks-by-armed-groups-on-ships-hotels-and-embassies` | `Finding of the UN Security Council` | wished | none that is open | none known |
+   | `topic/attacks-by-armed-groups-on-ships-hotels-and-embassies` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a) | none known |
+   | `topic/attacks-by-armed-groups-on-ships-hotels-and-embassies` | `Official position of the United States` and `Official position of Yemen` | needed | none | none known |
 
-   **What is missing today:** the position of the government on Sa'da and on the strikes; a study and the two official positions on the attacks. **Wait today: `event/six-rounds-of-war-in-sada`,** which has one account with a source, **and `topic/attacks-by-armed-groups-on-ships-hotels-and-embassies`,** which has none. The page on the strikes goes in with one stated gap. This is a warning and no decision: the search of step 1 may fill it.
+   **What is not in hand today,** by `proof.py sources`; a warning and no decision, because Y-09a and step 1 look first:
+   - `event/six-rounds-of-war-in-sada` **waits**: the academic account, `Official position of Yemen`.
+   - `topic/strikes-by-unmanned-aircraft-since-2002` **waits**: the academic account, `Official position of Yemen`.
+   - `topic/attacks-by-armed-groups-on-ships-hotels-and-embassies` **waits**: the academic account, `Official position of the United States`, `Official position of Yemen`.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/sada-and-the-strikes.json` with the step `{ "name": "sada-and-the-strikes", "run": "selected", "stage": "library", "list": "sada-and-the-strikes" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-52b-sada-and-the-strikes` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
+1. Branch `wo/Y-52b-sada-and-the-strikes` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account that is not “opened”,** first in `docs/work-orders/accounts-found.md` of Y-09a, before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |

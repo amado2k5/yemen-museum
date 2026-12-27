@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09 |
+| Needs | Y-09; Y-09a |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `site/data/pages.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
@@ -15,7 +15,7 @@ The union of 1990 and what came before and after it can be read from both sides.
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, section 2.24.
 
@@ -64,34 +64,40 @@ The union of 1990 and what came before and after it can be read from both sides.
    | A/HRC/18/21 (2011), the report of the UN human rights office on its mission | findings on the protests of 2011 | the academic account; the label of the office is left out | look at ohchr.org by the number |
 
    No page waits for the other papers; what each page has and lacks stands in the next table.
-- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. Only “opened” is in hand: its text was read or can be read today. “Found, not opened” is known by its number or title alone and counts as missing, like “none known” and “closed to programs”. `proof.py sources` counts from this table; `docs/work-orders/accounts-found.md` of Y-09a comes after it.
 
    | Page | Label | Needed or wished | Document | State |
    |---|---|---|---|---|
-   | 1990 | `Academic consensus` or `Academic debate` | needed | Day, *Regionalism and Rebellion in Yemen*, 2012, `10.1017/cbo9781139135443` | found, not opened |
-   | 1990 | `Official position of the Yemen Arab Republic` and `Official position of the People's Democratic Republic of Yemen` | needed | the agreement of Sana'a, 22 April 1990, which both republics signed: `https://al-bab.com/unification-yemen-sanaa-accord-1990`. Each account tells what that republic signed | opened |
-   | 1990 | `The people of the north's own account` | wished | none | none known |
-   | 1990 | `The people of the south's own account` | wished | Ali Nasser Muhammad, *Dhakirat watan: ʿAdan wa-l-wahda al-yamaniyya*, in Arabic: a book by a former president of the south, who was himself a party in January 1986; the page says so | found, not opened |
-   | January 1986 | `Academic consensus` or `Academic debate` | needed | Halliday, *Revolution and Foreign Policy: The Case of South Yemen*, 1990, `10.1017/cbo9780511622366`; “The Last Days of Ali Nasir”, MERIP, 1986, `https://www.merip.org/1986/07/the-last-days-of-ali-nasir.md`, which was opened | found, not opened |
-   | January 1986 | `Official position of the People's Democratic Republic of Yemen` | needed | none | none known |
-   | January 1986 | `The people of the south's own account` | needed | Ali Nasser Muhammad, *Dhakirat watan: ʿAdan wa-l-wahda al-yamaniyya*, in Arabic: a book by a former president of the south, who was himself a party in January 1986; the page says so | found, not opened |
-   | 1994 | `Finding of the UN Security Council` | wished | S/RES/924 of 1 June 1994 and S/RES/931 of 29 June 1994, printed at `https://al-bab.com/united-nations-security-council-resolution-924` and `https://al-bab.com/united-nations-security-council-resolution-931` | opened |
-   | 1994 | `Academic consensus` or `Academic debate` | needed | Day, *Regionalism and Rebellion in Yemen*, 2012, `10.1017/cbo9781139135443` | found, not opened |
-   | 1994 | `Official position of Yemen` | needed | none that is open; S/1994/642, S/1994/685 and S/1994/761 are its letters of that summer, by the ground work | none known |
-   | 1994 | `The people of the north's own account` | wished | none | none known |
-   | 1994 | `The people of the south's own account` | needed | the proclamation of the Democratic Republic of Yemen, Aden, 21 May 1994, `https://al-bab.com/proclamation-democratic-republic-yemen`: the words of leaders in Aden, and the account says that it is they who speak | opened |
-   | 2011 | `Finding of the UN Security Council` | wished | S/RES/2014 of 21 October 2011, printed at `https://al-bab.com/documents-section/yemen-un-security-council-resolution-2014` | opened |
-   | 2011 | `Finding of the UN human rights office` | wished | A/HRC/18/21, by the table of papers | not looked for yet |
-   | 2011 | `Academic consensus` or `Academic debate` | needed | Lackner, “The Role of the United Nations in the Yemen Crisis”, 2020, `10.1007/978-3-030-35578-4_2` | found, not opened |
-   | 2011 | `Official position of Yemen` | needed | President Hadi before parliament, 25 February 2012, by the state agency Saba, `https://al-bab.com/node/2260` | opened |
+   | `event/the-union-of-1990` | `Academic consensus` or `Academic debate` | needed | Sheila Carapico, “The Economic Dimension of Yemeni Unity”, MERIP, 1993, `https://www.merip.org/1993/09/the-economic-dimension-of-yemeni-unity/`. Also, when it can be read: Day, *Regionalism and Rebellion in Yemen*, 2012, `10.1017/cbo9781139135443` | opened |
+   | `event/the-union-of-1990` | `Official position of the Yemen Arab Republic` and `Official position of the People's Democratic Republic of Yemen` | needed | the agreement of Sana'a, 22 April 1990, which both republics signed: `https://al-bab.com/unification-yemen-sanaa-accord-1990`. Each account tells what that republic signed | opened |
+   | `event/the-union-of-1990` | `The people of the north's own account` | wished | none | none known |
+   | `event/the-union-of-1990` | `The people of the south's own account` | wished | Ali Nasser Muhammad, *Dhakirat watan: ʿAdan wa-l-wahda al-yamaniyya*, in Arabic: a book by a former president of the south, who was himself a party in January 1986; the page says so | found, not opened |
+   | `event/january-1986-in-aden` | `Academic consensus` or `Academic debate` | needed | Fred Halliday, “Catastrophe in South Yemen”, MERIP, 1986, `https://www.merip.org/1986/03/catastrophe-in-south-yemen/`; “The Last Days of Ali Nasir”, the same journal, 1986, `https://www.merip.org/1986/07/the-last-days-of-ali-nasir.md`. Also, when it can be read: Halliday, *Revolution and Foreign Policy: The Case of South Yemen*, 1990, `10.1017/cbo9780511622366` | opened |
+   | `event/january-1986-in-aden` | `Official position of the People's Democratic Republic of Yemen` | needed | none | none known |
+   | `event/january-1986-in-aden` | `The people of the south's own account` | needed | Ali Nasser Muhammad, *Dhakirat watan: ʿAdan wa-l-wahda al-yamaniyya*, in Arabic: a book by a former president of the south, who was himself a party in January 1986; the page says so | found, not opened |
+   | `event/the-war-of-1994` | `Finding of the UN Security Council` | wished | S/RES/924 of 1 June 1994 and S/RES/931 of 29 June 1994, printed at `https://al-bab.com/united-nations-security-council-resolution-924` and `https://al-bab.com/united-nations-security-council-resolution-931` | opened |
+   | `event/the-war-of-1994` | `Academic consensus` or `Academic debate` | needed | Susanne Dahlgren, “The Snake with a Thousand Heads”, MERIP, 2010, `https://www.merip.org/2010/09/the-snake-with-a-thousand-heads/`, on the war, on what the south names as its reasons, and on what followed. Also, when it can be read: Day, *Regionalism and Rebellion in Yemen*, 2012, `10.1017/cbo9781139135443` | opened |
+   | `event/the-war-of-1994` | `Official position of Yemen` | needed | none that is open; S/1994/642, S/1994/685 and S/1994/761 are its letters of that summer, by the ground work | none known |
+   | `event/the-war-of-1994` | `The people of the north's own account` | wished | none | none known |
+   | `event/the-war-of-1994` | `The people of the south's own account` | needed | the proclamation of the Democratic Republic of Yemen, Aden, 21 May 1994, `https://al-bab.com/proclamation-democratic-republic-yemen`: the words of leaders in Aden, and the account says that it is they who speak | opened |
+   | `event/2011-and-the-transition` | `Finding of the UN Security Council` | wished | S/RES/2014 of 21 October 2011, printed at `https://al-bab.com/documents-section/yemen-un-security-council-resolution-2014` | opened |
+   | `event/2011-and-the-transition` | `Finding of the UN human rights office` | wished | A/HRC/18/21, by the table of papers | not looked for yet |
+   | `event/2011-and-the-transition` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Lackner, “The Role of the United Nations in the Yemen Crisis”, 2020, `10.1007/978-3-030-35578-4_2` | found, not opened |
+   | `event/2011-and-the-transition` | `Official position of Yemen` | needed | President Hadi before parliament, 25 February 2012, by the state agency Saba, `https://al-bab.com/node/2260` | opened |
 
-   **What is missing today:** an own account of the people of the north, for both pages that wish for one; the position of the People's Democratic Republic on January 1986; an open letter of the government of 1994. **No page waits today:** January 1986 and 1994 each have one stated gap. If the book of Ali Nasser Muhammad cannot be read, January 1986 waits. This is a warning and no decision: the search of step 1 may fill it.
+   **What is not in hand today,** by `proof.py sources`; a warning and no decision, because Y-09a and step 1 look first:
+   - `event/the-union-of-1990` has every needed account.
+   - `event/january-1986-in-aden` **waits**: `Official position of the People's Democratic Republic of Yemen`, `The people of the south's own account`.
+   - `event/the-war-of-1994` goes in with one stated gap: `Official position of Yemen`.
+   - `event/2011-and-the-transition` goes in with one stated gap: the academic account.
+
+   Wished and not there: an own account of the people of the north, for both pages that wish for one.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-union-and-after.json` with the step `{ "name": "the-union-and-after", "run": "selected", "stage": "library", "list": "the-union-and-after" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-50b-the-union-and-after` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
+1. Branch `wo/Y-50b-the-union-and-after` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account that is not “opened”,** first in `docs/work-orders/accounts-found.md` of Y-09a, before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |

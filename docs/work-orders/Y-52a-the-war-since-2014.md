@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09; Y-32 for the way out of one page |
+| Needs | Y-09; Y-09a; Y-32 for the way out of one page |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `site/data/pages.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 4 pages and 1 card; 12 states and Yemen, 13 communities; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
@@ -15,7 +15,7 @@ The war of these years can be read in the neutral words that the founder decided
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, section 2.24.
 
@@ -69,37 +69,43 @@ The war of these years can be read in the neutral words that the founder decided
    | the decisions of the World Heritage Committee of 2015 on Sana'a and Shibam | the two entries on the List in Danger | sentence 10 as an open study prints it; else it stays out, and the label `Finding of UNESCO` with it | none was found |
 
    **What the studies under the academic label are,** found on 26 December 2026 by their number and to be read before they are cited: Camacho and others, “Cholera epidemic in Yemen, 2016–18”, 2018, `10.1016/S2214-109X(18)30230-4`; El Bcheraoui and others, “Health in Yemen: losing ground in war time”, 2018, `10.1186/s12992-018-0354-9`, CC BY; Dureab and others on malnutrition and food insecurity among children, 2019, `10.3390/children6060077`, CC BY; Weill and others on the origin of the cholera, 2019, `10.1038/s41586-018-0818-3`.
-- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. Only “opened” is in hand: its text was read or can be read today. “Found, not opened” is known by its number or title alone and counts as missing, like “none known” and “closed to programs”. `proof.py sources` counts from this table; `docs/work-orders/accounts-found.md` of Y-09a comes after it.
 
    | Page | Label | Needed or wished | Document | State |
    |---|---|---|---|---|
-   | the old city; the damage | `Finding of UNESCO` | wished | none that is open | none known |
-   | the old city; the damage | `Academic consensus` or `Academic debate` | needed | Khalidi, “The Destruction of Yemen and Its Cultural Heritage”, 2017, `10.1017/S0020743817000691` | found, not opened |
-   | the old city; the damage | `Official position of Yemen` | needed | Request of the Republic of Yemen to the United States under Article 9 of the convention of 1970, public summary, 2019: `https://2012-2025.eca.state.gov/files/bureau/yemen_public_summary_final.pdf`. It speaks of the Old City of Sana'a, Shibam and Zabid on the List in Danger, and of pillage | opened |
-   | the war | `Finding of the UN Security Council` | wished | S/RES/2216 of 14 April 2015, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_res_2216.pdf` | opened |
-   | the war; the hunger | `Finding of the UN Group of Eminent Experts` | needed | A/HRC/39/43, by the table of papers: the core rests on it | opened |
-   | the war | `Academic consensus` or `Academic debate` | needed | Lackner, “The Role of the United Nations in the Yemen Crisis”, 2020, `10.1007/978-3-030-35578-4_2`; for the forces that seek a separate south: Day, “The Role of Hirak and the Southern Transitional Council”, 2020, `10.1007/978-3-030-35578-4_16` | found, not opened |
-   | the war | `Official position of Yemen` | needed | the letter of President Hadi of 24 March 2015, in the letters of 26 March 2015, S/2015/217, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf` | opened |
-   | the war | `Official position of Saudi Arabia`, `Official position of the United Arab Emirates` | needed | the joint statement of five states in the letters of 26 March 2015, S/2015/217, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf` | opened |
-   | the war | the same for Bahrain, Kuwait, Qatar | wished | the same joint statement, in one short account each | opened |
-   | the war | `Official position of Iran` | wished | letter of the foreign minister, S/2015/263, 17 April 2015, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_263.pdf` | opened |
-   | the war | `Official position of the United Kingdom` | wished | the Foreign Secretary before parliament, 19 December 2018, `https://www.gov.uk/government/speeches/foreign-secretary-statement-to-parliament-on-yemen` | opened |
-   | the war | `Official position of the United States` | wished | the spokesperson of the National Security Council, 25 March 2015, `https://obamawhitehouse.archives.gov/the-press-office/2015/03/25/statement-nsc-spokesperson-bernadette-meehan-situation-yemen` | opened |
-   | the war | the same for Egypt, Jordan, Morocco, Senegal, Sudan | wished | none | none known |
-   | the war | `The Muhamasheen's own account` | needed | Aisha al-Warraq, “The Muhammasheen: Mobilization Among Yemen's Most Marginalized Community”, Arab Reform Initiative, April 2024, `https://www.arab-reform.net/publication/the-muhammasheen-mobilization-among-yemens-most-marginalized-community/`: two members speak in it with their names, Muhammad al-Qairaei and Ismail al-Najjar. A passage that names a blocked organisation is not cited | opened |
-   | the war | the twelve other communities of step 4 | wished, and needed for each that the page names as a victim | none | none known |
-   | the hunger | `Finding of the World Health Organization` | wished | none that is open | none known |
-   | the hunger | `Academic consensus` or `Academic debate` | needed | Camacho 2018, El Bcheraoui 2018, Dureab 2019 and Weill 2019, by their numbers above | found, not opened |
-   | the hunger | `Official position of Yemen` | needed | none | none known |
-   | the hunger | the states of the coalition, as one account | needed | the United Arab Emirates before the Security Council, 14 May 2022, `https://uaeun.org/statement/uae-unsc-yemen-14may22/`: it speaks of the hunger and of the aid that it and Saudi Arabia pledged | opened |
+   | `topic/the-old-city-of-sanaa-since-2015`, `topic/the-damage-to-the-old-cities` | `Finding of UNESCO` | wished | none that is open | none known |
+   | `topic/the-old-city-of-sanaa-since-2015`, `topic/the-damage-to-the-old-cities` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Khalidi, “The Destruction of Yemen and Its Cultural Heritage”, 2017, `10.1017/S0020743817000691` | found, not opened |
+   | `topic/the-old-city-of-sanaa-since-2015`, `topic/the-damage-to-the-old-cities` | `Official position of Yemen` | needed | Request of the Republic of Yemen to the United States under Article 9 of the convention of 1970, public summary, 2019: `https://2012-2025.eca.state.gov/files/bureau/yemen_public_summary_final.pdf`. It speaks of the Old City of Sana'a, Shibam and Zabid on the List in Danger, and of pillage | opened |
+   | `event/the-war-in-yemen-since-2014` | `Finding of the UN Security Council` | wished | S/RES/2216 of 14 April 2015, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_res_2216.pdf` | opened |
+   | `event/the-war-in-yemen-since-2014`, `topic/the-hunger-and-the-cholera` | `Finding of the UN Group of Eminent Experts` | needed | A/HRC/39/43, by the table of papers: the core rests on it | opened |
+   | `event/the-war-in-yemen-since-2014` | `Academic consensus` or `Academic debate` | needed | Anne-Linda Amira Augustin and Susanne Dahlgren, “The Multiple Wars in Yemen”, MERIP, 2015, `https://www.merip.org/2015/06/the-multiple-wars-in-yemen/`; Dahlgren, on the forces that seek a separate south, MERIP, 2018, `https://www.merip.org/2018/04/the-southern-transitional-council-and-the-war-in-yemen/`. Also, when it can be read: Lackner, “The Role of the United Nations in the Yemen Crisis”, 2020, `10.1007/978-3-030-35578-4_2`; for the forces that seek a separate south: Day, “The Role of Hirak and the Southern Transitional Council”, 2020, `10.1007/978-3-030-35578-4_16` | opened |
+   | `event/the-war-in-yemen-since-2014` | `Official position of Yemen` | needed | the letter of President Hadi of 24 March 2015, in the letters of 26 March 2015, S/2015/217, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf` | opened |
+   | `event/the-war-in-yemen-since-2014` | `Official position of Saudi Arabia`, `Official position of the United Arab Emirates` | needed | the joint statement of five states in the letters of 26 March 2015, S/2015/217, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_217.pdf` | opened |
+   | `event/the-war-in-yemen-since-2014` | the same for Bahrain, Kuwait, Qatar | wished | the same joint statement, in one short account each | opened |
+   | `event/the-war-in-yemen-since-2014` | `Official position of Iran` | wished | letter of the foreign minister, S/2015/263, 17 April 2015, `https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/s_2015_263.pdf` | opened |
+   | `event/the-war-in-yemen-since-2014` | `Official position of the United Kingdom` | wished | the Foreign Secretary before parliament, 19 December 2018, `https://www.gov.uk/government/speeches/foreign-secretary-statement-to-parliament-on-yemen` | opened |
+   | `event/the-war-in-yemen-since-2014` | `Official position of the United States` | wished | the spokesperson of the National Security Council, 25 March 2015, `https://obamawhitehouse.archives.gov/the-press-office/2015/03/25/statement-nsc-spokesperson-bernadette-meehan-situation-yemen` | opened |
+   | `event/the-war-in-yemen-since-2014` | the same for Egypt, Jordan, Morocco, Senegal, Sudan | wished | none | none known |
+   | `event/the-war-in-yemen-since-2014` | `The Muhamasheen's own account` | needed | Aisha al-Warraq, “The Muhammasheen: Mobilization Among Yemen's Most Marginalized Community”, Arab Reform Initiative, April 2024, `https://www.arab-reform.net/publication/the-muhammasheen-mobilization-among-yemens-most-marginalized-community/`: two members speak in it with their names, Muhammad al-Qairaei and Ismail al-Najjar. A passage that names a blocked organisation is not cited | opened |
+   | `event/the-war-in-yemen-since-2014` | the twelve other communities of step 4 | wished, and needed for each that the page names as a victim | none | none known |
+   | `topic/the-hunger-and-the-cholera` | `Finding of the World Health Organization` | wished | none that is open | none known |
+   | `topic/the-hunger-and-the-cholera` | `Academic consensus` or `Academic debate` | needed | Jeannie Sowers, “The Saudi Coalition’s Food War on Yemen”, MERIP, 2019, `https://www.merip.org/2019/03/the-saudi-coalitions-food-war-on-yemen/`; for the counts of cholera. Also, when it can be read: Camacho 2018, El Bcheraoui 2018, Dureab 2019 and Weill 2019, by their numbers above | opened |
+   | `topic/the-hunger-and-the-cholera` | `Official position of Yemen` | needed | none | none known |
+   | `topic/the-hunger-and-the-cholera` | `Official position of the United Arab Emirates`, for the states of the coalition as one account | needed | the United Arab Emirates before the Security Council, 14 May 2022, `https://uaeun.org/statement/uae-unsc-yemen-14may22/`: it speaks of the hunger and of the aid that it and Saudi Arabia pledged | opened |
 
-   **What is missing today:** the position of the government on the hunger; statements of Egypt, Jordan, Morocco, Senegal and Sudan; own accounts of twelve communities; UNESCO's and the World Health Organization's papers; a second counter of the dead. **No page waits today; the card `how-many-have-died-since-2014` waits,** because only one counter has a paper that is open. **The authorities in Sana'a have no label,** and no statement of theirs is looked for or cited: what a UN body reports of them stands under its label. **The Southern Transitional Council has no label either,** and none is added: its acts are told in the core, in the words “forces that seek a separate south”, by the study above or a UN paper. This is a warning and no decision: the search of step 1 may fill it.
+   **What is not in hand today,** by `proof.py sources`; a warning and no decision, because Y-09a and step 1 look first:
+   - `topic/the-old-city-of-sanaa-since-2015` **waits**: the academic account.
+   - `topic/the-damage-to-the-old-cities` **waits**: the academic account.
+   - `event/the-war-in-yemen-since-2014` has every needed account.
+   - `topic/the-hunger-and-the-cholera` goes in with one stated gap: `Official position of Yemen`.
+
+   Wished and not there: statements of Egypt, Jordan, Morocco, Senegal and Sudan; own accounts of twelve communities; UNESCO's and the World Health Organization's papers. **The card `how-many-have-died-since-2014` waits too,** because only one counter has a paper that is open. **The authorities in Sana'a have no label,** and no statement of theirs is looked for or cited: what a UN body reports of them stands under its label. **The Southern Transitional Council has no label either,** and none is added: its acts are told in the core, in the words “forces that seek a separate south”, by the study above or a UN paper.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-war-since-2014.json` with the step `{ "name": "the-war-since-2014", "run": "selected", "stage": "library", "list": "the-war-since-2014" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-52a-the-war-since-2014` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
+1. Branch `wo/Y-52a-the-war-since-2014` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account that is not “opened”,** first in `docs/work-orders/accounts-found.md` of Y-09a, before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |

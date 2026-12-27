@@ -1,12 +1,12 @@
 # The work orders of The Terraces, the museum of Yemen
 
-59 orders turn the thin slice of this museum into the whole museum: 9 of the foundation (group A), 45 of content and of the museum's own pages (group B), 5 that end the work (group C). 33 of them end with
+60 orders turn the thin slice of this museum into the whole museum: 10 of the foundation (group A), 45 of content and of the museum's own pages (group B), 5 that end the work (group C). 34 of them end with
 a second reader. Each order is one branch and one pull request, and an agent that has read nothing else can do it: it reads the engine's
 `docs/work-orders/README.md` (the rules of every order), the order, and the passages of this file that the order names.
 
 Written on 26 December 2026 by Claude Opus 5.6, from the museum's documents, the slice on `main` at `2eecef1`, the engine's `main`, and single articles that
 were read that day. **Of the harvest only the first part stands** (27 December 2026): the extract of Wikidata, the check lists and the extract of OpenStreetMap. Their numbers stand under “What stands, and what does not yet”; every other size
-says “estimated” and from what. Y-01 can be done at once; Y-02 to Y-09 begin as that part says.
+says “estimated” and from what. Y-01 and after it Y-09a can be done at once; Y-02 to Y-09 begin as that part says.
 
 `STATE.md` has one line for each order; `QUESTIONS.md` takes what an order cannot decide; `proof.py` and `waiting.mjs` hold the proofs that no command of the engine gives.
 
@@ -15,14 +15,15 @@ says “estimated” and from what. Y-01 can be done at once; Y-02 to Y-09 begin
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
 | Y-01 | [The base lists](Y-01-base-lists.md) | the thin slice (merged as pull request 12) | nothing: every other order of this folder waits for it | Sonnet | no | 13 eras, 8 heights, 14 holders, 25 sources, 22 governorates; 20 files of the slice (counted with `wc -l … |
-| Y-02 | [Places: the gazetteer, and the metres of every height](Y-02-places.md) | Y-01; E-01 with its step for heights; E-09 for the outline; the harvest as far as “What stands, and what does not yet” of the README says; the manifest lines for `index/` | Y-08 | Sonnet | no | estimated: 4,000 to 12,000 records, from the four countries of the engine's `contracts/places.md`, section 8. Wikipedia … |
-| Y-03 | [islam.museum's records of this land](Y-03-islam-museum-records.md) | Y-02; E-02; the harvest as far as “What stands, and what does not yet” of the README says | Y-08 | Haiku | no | estimated: 100 to 1,100 records, from the four counts of `contracts/im.md`, section 8 (472, 1,085, 709 and 98). Yemen … |
-| Y-04 | [States, rulers, persons, events and works](Y-04-states-rulers-persons.md) | Y-03; E-03; the harvest as far as “What stands, and what does not yet” of the README says; the manifest lines for `index/` | Y-08 | Sonnet | yes | estimated: 5,000 to 30,000 records, from `contracts/wikidata.md`, with `max_records` 80000; 33 states and dynasties in … |
-| Y-05 | [Objects from the open collections](Y-05-objects.md) | Y-04; E-13; the harvest as far as “What stands, and what does not yet” of the README says | Y-08 | Sonnet | yes | estimated: 150 to 1,000 records, from the numbers of the sister museum of Pakistan (500 to 1,000). The slice has four … |
-| Y-06 | [Pictures](Y-06-pictures.md) | Y-05; E-14; the harvest as far as “What stands, and what does not yet” of the README says | Y-07 and Y-08 | Sonnet for the import; Opus for every look | yes | estimated: 500 to 5,000 pictures, from the plan of the ground work for the sister museum of Pakistan (13,745 files at … |
-| Y-07 | [Roads and sea roads](Y-07-routes.md) | Y-02; E-12 | Y-03 to Y-06 | Sonnet | no | 10 roads by hand (the table of “Steps”); how many Itiner-e or another data set adds is counted on the day |
-| Y-08 | [The library: books, articles, inscriptions](Y-08-library.md) | Y-01; E-10; E-11; the harvest as far as “What stands, and what does not yet” of the README says | Y-02 to Y-07 | Sonnet | no | estimated: 50 to 200 books and articles, from the list “What the orders of Yemen need” of this folder's README; … |
-| Y-09 | [Flags, gaps, and the sharing out of the accounts](Y-09-flags-and-gaps.md) | Y-03; Y-04; Y-05; Y-06; Y-07; Y-08 | nothing: it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 10,000 to 40,000 after Y-04. The slice has 24 … |
+| Y-02 | [Places: the gazetteer, and the metres of every height](Y-02-places.md) | Y-01; E-01 with its step for heights; E-09 for the outline; the harvest as far as “What stands, and what does not yet” of the README says; the manifest lines for `index/` | Y-09a, and Y-08 | Sonnet | no | estimated: 4,000 to 12,000 records, from the four countries of the engine's `contracts/places.md`, section 8. Wikipedia … |
+| Y-03 | [islam.museum's records of this land](Y-03-islam-museum-records.md) | Y-02; E-02; the harvest as far as “What stands, and what does not yet” of the README says | Y-09a, and Y-08 | Haiku | no | estimated: 100 to 1,100 records, from the four counts of `contracts/im.md`, section 8 (472, 1,085, 709 and 98). Yemen … |
+| Y-04 | [States, rulers, persons, events and works](Y-04-states-rulers-persons.md) | Y-03; E-03; the harvest as far as “What stands, and what does not yet” of the README says; the manifest lines for `index/` | Y-09a, and Y-08 | Sonnet | yes | estimated: 5,000 to 30,000 records, from `contracts/wikidata.md`, with `max_records` 80000; 33 states and dynasties in … |
+| Y-05 | [Objects from the open collections](Y-05-objects.md) | Y-04; E-13; the harvest as far as “What stands, and what does not yet” of the README says | Y-09a, and Y-08 | Sonnet | yes | estimated: 150 to 1,000 records, from the numbers of the sister museum of Pakistan (500 to 1,000). The slice has four … |
+| Y-06 | [Pictures](Y-06-pictures.md) | Y-05; E-14; the harvest as far as “What stands, and what does not yet” of the README says | Y-09a, and Y-07 and Y-08 | Sonnet for the import; Opus for every look | yes | estimated: 500 to 5,000 pictures, from the plan of the ground work for the sister museum of Pakistan (13,745 files at … |
+| Y-07 | [Roads and sea roads](Y-07-routes.md) | Y-02; E-12 | Y-09a, and Y-03 to Y-06 | Sonnet | no | 10 roads by hand (the table of “Steps”); how many Itiner-e or another data set adds is counted on the day |
+| Y-08 | [The library: books, articles, inscriptions](Y-08-library.md) | Y-01; E-10; E-11; the harvest as far as “What stands, and what does not yet” of the README says | Y-09a, and Y-02 to Y-07 | Sonnet | no | estimated: 50 to 200 books and articles, from the list “What the orders of Yemen need” of this folder's README; … |
+| Y-09 | [Flags, gaps, and the sharing out of the accounts](Y-09-flags-and-gaps.md) | Y-03; Y-04; Y-05; Y-06; Y-07; Y-08 | Y-09a, which touches no record; no other: it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 10,000 to 40,000 after Y-04. The slice has 24 … |
+| Y-09a | [Open sources for the framed pages](Y-09a-open-sources-for-the-framed-pages.md) | Y-01 | every other order of group A: it reads the harvest and the web, and changes no record. It shares … | Opus | yes | 45 pages with 75 needed accounts that are not in hand; at most 20 minutes a page, so 15 hours at the most. Counted from … |
 | Y-10 | [Era 1: The first people and the first farmers](Y-10-the-first-people.md) | Y-09 | every other order of group B | Opus | no | estimated: 5 to 12 accounts, because few sites of this era have an item. The exact number of accounts is the row count … |
 | Y-11 | [Era 2: The caravan kingdoms: Saba, Ma'in, Qataban, Hadramawt, Awsan](Y-11-the-caravan-kingdoms.md) | Y-09 | every other order of group B | Opus | no | estimated: 20 to 40 accounts, from the 19 items (Q numbers) of “Steps”. The exact number of accounts is the row count … |
 | Y-12 | [Era 3: Himyar](Y-12-himyar.md) | Y-09 | every other order of group B | Opus | yes | estimated: 12 to 25 accounts, from the 7 items (Q numbers) of “Steps” and the kings of the check lists. The exact … |
@@ -44,24 +45,24 @@ says “estimated” and from what. Y-01 can be done at once; Y-02 to Y-09 begin
 | Y-25 | [The height Hadramawt](Y-25-hadramawt.md) | Y-09 | every other order of group B | Opus | no | estimated: 15 to 35 accounts of places. The exact number of accounts is the row count of this order in … |
 | Y-26 | [The height Mahra](Y-26-mahra.md) | Y-09 | every other order of group B | Opus | no | estimated: 5 to 12 accounts of places. The exact number of accounts is the row count of this order in … |
 | Y-27 | [The height the islands](Y-27-islands.md) | Y-09 | every other order of group B | Opus | no | estimated: 8 to 18 accounts of places. The exact number of accounts is the row count of this order in … |
-| Y-30a | [Peoples: the Muhamasheen, the Tihamis, the Hadramis, the Hadramis abroad](Y-30a-muhamasheen-tihami-hadrami.md) | Y-09 | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write … | Opus; both readers Opus | yes | 4 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames … |
-| Y-30b | [Peoples: the Zaydis, the Shafi'is, the Ismailis, the Jews of Yemen, the Baha'is](Y-30b-the-faiths.md) | Y-09; Y-30a | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write … | Opus; both readers Opus | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames … |
-| Y-30c | [Peoples: the Mahris, the Soqotris, the people of the north, the people of the south](Y-30c-mahri-soqotri-north-south.md) | Y-09; Y-30b | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write … | Opus; both readers Opus | yes | 4 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames … |
+| Y-30a | [Peoples: the Muhamasheen, the Tihamis, the Hadramis, the Hadramis abroad](Y-30a-muhamasheen-tihami-hadrami.md) | Y-09; Y-09a | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write … | Opus; both readers Opus | yes | 4 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames … |
+| Y-30b | [Peoples: the Zaydis, the Shafi'is, the Ismailis, the Jews of Yemen, the Baha'is](Y-30b-the-faiths.md) | Y-09; Y-09a; Y-30a | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write … | Opus; both readers Opus | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames … |
+| Y-30c | [Peoples: the Mahris, the Soqotris, the people of the north, the people of the south](Y-30c-mahri-soqotri-north-south.md) | Y-09; Y-09a; Y-30b | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write … | Opus; both readers Opus | yes | 4 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames … |
 | Y-31 | [Scripts and languages](Y-31-scripts-and-languages.md) | Y-08; Y-09 | every other order of group B | Opus for the texts; Sonnet for the records | no; each text in a script is compared with its source letter by letter by a second run of the writer | 9 languages and 5 scripts: 13 texts and 1 short record. Counted from the concept, section 6, the page type of the … |
 | Y-32 | [The trades: incense, coffee, the roads, the crops, and the works of hands](Y-32-the-trades.md) | Y-07; Y-09 | every other order of group B | Opus; the readers of the card Opus | yes | 6 pages of 400 to 700 words, 1 short record and 1 card. Counted from section 2.19 of the information architecture (five … |
 | Y-40 | [Stories: the first walk, and the choice of the next nineteen](Y-40-stories.md) | Y-09; Y-07 for the roads | every other order of group B | Opus | no | 1 story and a list of 30 candidates; the floor of `museum.json` is 20 stories, so 19 are chosen |
 | Y-40a | [Stories 1 to 6](Y-40a-stories-1-to-6.md) | Y-40 | every other order of group B, the other two orders of stories among them | Opus | no | Six stories of 600 to 1,200 words, each with five to eight parts |
 | Y-40b | [Stories 7 to 12](Y-40b-stories-7-to-12.md) | Y-40 | every other order of group B, the other two orders of stories among them | Opus | no | Six stories of 600 to 1,200 words, each with five to eight parts |
 | Y-40c | [Stories 13 to 19](Y-40c-stories-13-to-19.md) | Y-40 | every other order of group B, the other two orders of stories among them | Opus | no | Seven stories of 600 to 1,200 words, each with five to eight parts |
-| Y-50a | [The airlift of 1949, Aden before 1967, the year 1962, and slavery](Y-50a-jews-aden-1962-slavery.md) | Y-09; Y-32 for the way out of two pages | every other order of group B | Opus; both readers Opus | yes | 5 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
-| Y-50b | [The union of 1990, January 1986, the war of 1994, and 2011](Y-50b-the-union-and-after.md) | Y-09 | every other order of group B | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
-| Y-51 | [The borders with Saudi Arabia and Oman, and the islands of the Red Sea](Y-51-borders-and-islands.md) | Y-09 | every other order of group B | Opus; both readers Opus | yes | 4 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the … |
-| Y-52a | [The war since 2014, the hunger, the damage, and the old city of Sana'a](Y-52a-the-war-since-2014.md) | Y-09; Y-32 for the way out of one page | every other order of group B | Opus; both readers Opus | yes | 4 pages and 1 card; 12 states and Yemen, 13 communities; the core of each page 400 to 600 words, each account 100 to … |
-| Y-52b | [The six rounds of war in Sa'da, the strikes, and the attacks](Y-52b-sada-and-the-strikes.md) | Y-09; Y-52a for the form of the pages of kind C | every other order of group B | Opus; both readers Opus | yes | 3 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the … |
-| Y-53 | [Peoples for whom the museum has no label yet](Y-53-peoples-without-a-label.md) | Y-30a; Y-30b; Y-30c | every other order of group B | Opus; both readers Opus | yes | estimated: 5 to 15 peoples as records, and a page for each that has a published source of its own; the list of step 1 … |
-| Y-54a | [The Queen of Saba, the dam, the People of the Ditch, the Elephant, and the grave of Hud](Y-54a-what-is-told-of-saba.md) | Y-09 | every other order of group B | Opus; both readers Opus | yes | 5 pages and 2 cards; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
-| Y-54b | [The Zaydi imams, the schools, the Ismaili states, the Sufis, and the leaves of the Great Mosque](Y-54b-imams-schools-sufis-and-leaves.md) | Y-09 | every other order of group B | Opus; both readers Opus | yes | 5 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
-| Y-55 | [Inscriptions and bronzes abroad, looting, and the preserved bodies](Y-55-bronzes-inscriptions-and-bodies.md) | Y-05; Y-09; Y-31 for the way out of one page | every other order of group B | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
+| Y-50a | [The airlift of 1949, Aden before 1967, the year 1962, and slavery](Y-50a-jews-aden-1962-slavery.md) | Y-09; Y-09a; Y-32 for the way out of two pages | every other order of group B | Opus; both readers Opus | yes | 5 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
+| Y-50b | [The union of 1990, January 1986, the war of 1994, and 2011](Y-50b-the-union-and-after.md) | Y-09; Y-09a | every other order of group B | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
+| Y-51 | [The borders with Saudi Arabia and Oman, and the islands of the Red Sea](Y-51-borders-and-islands.md) | Y-09; Y-09a | every other order of group B | Opus; both readers Opus | yes | 4 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the … |
+| Y-52a | [The war since 2014, the hunger, the damage, and the old city of Sana'a](Y-52a-the-war-since-2014.md) | Y-09; Y-09a; Y-32 for the way out of one page | every other order of group B | Opus; both readers Opus | yes | 4 pages and 1 card; 12 states and Yemen, 13 communities; the core of each page 400 to 600 words, each account 100 to … |
+| Y-52b | [The six rounds of war in Sa'da, the strikes, and the attacks](Y-52b-sada-and-the-strikes.md) | Y-09; Y-09a; Y-52a for the form of the pages of kind C | every other order of group B | Opus; both readers Opus | yes | 3 pages; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the … |
+| Y-53 | [Peoples for whom the museum has no label yet](Y-53-peoples-without-a-label.md) | Y-09a; Y-30a; Y-30b; Y-30c | every other order of group B | Opus; both readers Opus | yes | estimated: 5 to 15 peoples as records, and a page for each that has a published source of its own; the list of step 1 … |
+| Y-54a | [The Queen of Saba, the dam, the People of the Ditch, the Elephant, and the grave of Hud](Y-54a-what-is-told-of-saba.md) | Y-09; Y-09a | every other order of group B | Opus; both readers Opus | yes | 5 pages and 2 cards; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
+| Y-54b | [The Zaydi imams, the schools, the Ismaili states, the Sufis, and the leaves of the Great Mosque](Y-54b-imams-schools-sufis-and-leaves.md) | Y-09; Y-09a | every other order of group B | Opus; both readers Opus | yes | 5 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
+| Y-55 | [Inscriptions and bronzes abroad, looting, and the preserved bodies](Y-55-bronzes-inscriptions-and-bodies.md) | Y-05; Y-09; Y-09a; Y-31 for the way out of one page | every other order of group B | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 … |
 | Y-60 | [The maps](Y-60-maps.md) | Y-02 for the outline; Y-09, so that every place has its record and its importance; E-09; E-15; the extract of OpenStreetMap and the terrain in the harvest | every order of group B; it changes no record. It shares `site/templates/tools.ts` with Y-62 and Y-64, each … | Sonnet; the reader Opus | yes | frame `[41.5, 11.5, 55, 19.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from the plan of the builder. … |
 | Y-61 | [Search](Y-61-search.md) | Y-09; Y-31 for the names of languages | every other order of group B; it changes `schema/search.json` and `schema/search-guides.json`, which no other … | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of 200 questions |
 | Y-62 | [The graph and the stair](Y-62-graph.md) | Y-09 | every other order of group B | Haiku; Sonnet for the template of step 4 | no | the number of records after Y-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). The floor … |
@@ -77,6 +78,8 @@ says “estimated” and from what. Y-01 can be done at once; Y-02 to Y-09 begin
 ## What can run at the same time
 
 - **Y-01 first, alone.** Then Y-02 to Y-05 one after the other; Y-06 after Y-05; Y-07 after Y-02; Y-08 beside any of them. Y-09 closes group A.
+- **Y-09a needs Y-01 alone and runs beside all the others of group A.** It searches and touches no record. The orders with framed pages (Y-30a to Y-30c, Y-50a to Y-55, Y-53) wait for it.
+  **The framed pages today,** counted from the tables of the orders by `python3 -I docs/work-orders/proof.py sources`: **47 pages; 2 have every needed account in hand; 5 have one gap; 40 would wait.** 75 accounts on 45 pages are to be looked for. This is a warning and no decision: Y-09a searches first, and then the order of the page.
 - **Group B after Y-09:** up to six orders at the same time. Orders that share a file merge one after the other (“Files that several orders write”).
 - **First in group B:** the example pages, because later orders take their form: Y-51 (kind B), Y-30a (D) and Y-54a (E) at once; Y-50a (A) and Y-52a (C) after Y-32; Y-55 (G) after Y-31. The page of kind F is there.
 - **One after the other:** Y-30a, Y-30b, Y-30c, then Y-53. Y-32 before Y-50a and Y-52a (the way out of three pages). Y-52a before Y-52b.
@@ -103,7 +106,7 @@ What has come since 26 December 2026 stands under “What stands, and what does 
 
 | What | For which orders | Note |
 |---|---|---|
-| **First of all:** manifest lines of the kind `index` for `index/wikidata/`, `index/must-not-miss/` and `index/gazetteer/`. The files stand but for the last; without the lines the importers stop | Y-02, Y-04, Y-09 | without them group A does not go beyond its settings |
+| **First of all:** manifest lines for the files of `index/`. All of them stand; without the lines the importers stop. The exact list is row 1 of `QUESTIONS.md` | Y-02, Y-04, Y-09 | without them group A does not go beyond its settings |
 | Items that the orders name and the extract lacks: 70, above all the Hamdanids of Sana'a Q1573264, Turan-Shah Q1400207, the Queen of Saba Q159888, the airlift Q113016, the year of the Elephant Q1265281; the years and fathers of the Rasulid sultans | Y-04, Y-15, Y-16, Y-50a, Y-54a | the orders make by hand what does not come |
 | The 21 governorates, the capital city and the 333 districts: items, outlines, licence; an outline of the country | Y-02 makes the file; Y-03, Y-60 and Y-65 read it | an outline that has Socotra as its own governorate |
 | Pleiades, al-Thurayya, Copernicus heights, ESA WorldCover, Natural Earth, the extract of OpenStreetMap | Y-02, Y-60 | frame 41.5 to 55 east, 11.5 to 19.5 north |
@@ -123,7 +126,7 @@ What has come since 26 December 2026 stands under “What stands, and what does 
 | Three typefaces as files with their licence: Noto Sans Old South Arabian, Noto Serif Hebrew, Noto Serif Ethiopic (each under the SIL Open Font License 1.1) | Y-31, Y-11 to Y-13 | the museum has no file of them; until they are there the pages give the signs in words and in Latin letters |
 | Census figures of 1986, 1988, 1994 and 2004; speakers by language, with counter and year | Y-20 to Y-27, Y-30c, Y-31 | |
 | Papers that are closed to our programs or not found, for the list that the founder saves by hand: S/1994/642, S/1994/685 and S/1994/761, letters of the government of Yemen; S/2018/618, a letter of the United Arab Emirates; the agreement of 1 October 1992 between Yemen and Oman, in the treaty series of the United Nations; the awards of 1998 and 1999 and Yemen's pleadings, case 81 at pca-cpa.org; the report of the Red Cross on Yemen of 1967 at casebook.icrc.org; the statements of the Baha'i International Community on Yemen at bic.org; the release of the National Museum of Asian Art of February 2023 | Y-30b, Y-50a, Y-50b, Y-51, Y-52a, Y-55 | these sites answer our programs with a refusal, and no order tries to get past it |
-| Accounts that were looked for on 26 and 27 December 2026 and not found: the position of Israel on the airlift; of Yemen on the airlift, on January 1986 (the People's Democratic Republic), on the war of 1994, on Sa'da, on the strikes, on the hunger and on the border with Oman; a Zaydi account of 1962; an own account of the people of the north, of the Tihamis, and of the Jews of Yemen on Mawza; a study on the attacks | Y-30a, Y-30c, Y-50a to Y-52b | each framed order names them under “What is missing today” |
+| Accounts that were looked for on 26 and 27 December 2026 and not found: the position of Israel on the airlift; of Yemen on the airlift, on January 1986 (the People's Democratic Republic), on the war of 1994, on Sa'da, on the strikes, on the hunger and on the border with Oman; a Zaydi account of 1962; an own account of the people of the north, of the Tihamis, and of the Jews of Yemen on Mawza; a study on the attacks | Y-09a, Y-30a, Y-30c, Y-50a to Y-52b | Y-09a searches for them again, and each framed order names them under “What is not in hand today” |
 
 ## Passages that several orders share
 
@@ -139,6 +142,28 @@ It fetches the version of the engine that `museum.json` names into `.engine`. Th
 `node .engine/bin/museum.ts <command>`. The pin in `museum.json` (`engine.ref`, `engine.sha`) is moved by the lead for all museums together: no order changes it.
 
 An order after Y-09 that imports runs `private:check` and `flags:lock`.
+
+### Where an open source is looked for
+
+Y-09a goes this way for every framed page, and each framed order after it for what is still missing. The places, in this order:
+
+1. The harvest and `own/`: `grep -il <word> "$MUSEUM_RAW"/manifests/*.jsonl`, `ls "$MUSEUM_OWN_RAW"`.
+2. **Open studies:** DOAJ, OAPEN, DOAB, OpenEdition, the repositories and theses of universities, and the open issues of a journal. Search the subject in English, French, German and Arabic.
+3. The community's own associations, mosques, synagogues, foundations, archives and newspapers, in its own language too.
+4. Ministries, the state's news agency, the official journals and the debates of parliaments.
+5. Wikisource and the Internet Archive, for texts out of copyright alone (“A book that is not in the harvest”).
+
+The rules, for each of them:
+
+- **`robots.txt` first,** in a command of its own; look at the answer; the page comes in a later command, and with a pause between two pages.
+- **Look where an address leads before you open it.** A DOI, a short link and a link in a study lead elsewhere: `curl -sI <address>` without `-L`, read `location:`, and ask again at that host's `robots.txt`. When it names a closed host, stop there. On 26 December 2026 two links of an open site led to the closed documents of the United Nations.
+- No login, no form, no way around a bot check or a pay wall, no mirror of a book in copyright. The hosts of `schema/closed-sites.json` stay closed; so do the document sites of the United Nations and of UNESCO, and Persée.
+- **What was found on 27 December 2026:** `www.merip.org`, `www.arab-reform.net`, `quran.com`, `www.sefaria.org`, `en.wikisource.org`, `library.oapen.org`, `directory.doabooks.org`, `doaj.org`, `archive.org`, `brill.com` and `www.iis.ac.uk` let us in by their `robots.txt`; OAPEN, DOAB and DOAJ close their pages of search, so go by the address of the work. `www.iranicaonline.org` asks
+  for twenty seconds between two pages. **OpenEdition** allows us in its `robots.txt` and then answers with a bot check: nothing was read there, and nobody goes around it. `dash.harvard.edu` answered with an empty page of the code 202, and `link.springer.com` and `bmcpublichealth.biomedcentral.com` with the code 503. Read each again on the day: it can change.
+- **The academic account never rests on a book in copyright alone.** The first document that a page cites for it is one that anyone can open; a book in copyright stands beside it when you could read it.
+- **A page that is read is saved** to `MUSEUM_OWN_RAW`, with its line in `ingest/own-manifest.jsonl`, only when it is out of copyright or its licence is CC0, CC BY or CC BY-SA. Everything else is read and cited: the address, the day and the place in the text are noted, and no copy is kept.
+- A summary by a search engine or by another program is no reading. Whoever writes a row has opened the text and stands at the place.
+- A source whose title or address the hard block stops is not cited, and it is not written down anywhere.
 
 ### Shared subjects
 
@@ -182,7 +207,7 @@ The items were read on 26 December 2026. A record whose `tie` no source gives is
 
 ### Papers of the United Nations and of UNESCO
 
-The document sites `documents.un.org`, `docs.un.org`, `un.org` with all its hosts, `undocs.org` and `whc.unesco.org` are closed to our programs. No order opens them, not even one page. The founder saves the
+The document sites `documents.un.org`, `docs.un.org`, `un.org` with all its hosts, `undocs.org` and `whc.unesco.org` are closed to our programs. No order opens them, not even one page. **An open address can lead there:** a link of another site often sends the reader on to one of them. So look where an address leads before you open it: `curl -sI <address>` without `-L`, read `location:`, and stop when it names a closed host; never let a program follow by itself (`-L`). The founder saves the
 papers by hand from a list that the ground work keeps. So:
 
 1. The order names each paper by its document number, and one message to `ground-work` asks for all of them (“Ask the ground work”). Look first whether a paper has come: `grep -l "<number>" "$MUSEUM_RAW"/manifests/*.jsonl`.
@@ -241,10 +266,11 @@ Looked at on 27 December 2026, read only. Paths are below `/Volumes/LaCie/yemen-
 | The items of Wikidata | `wikidata/entities/`, `wikidata/entities-extra/`, with lines in `manifests/harvest_manifest-wikidata.jsonl` | 203 files |
 | The short form of all items | `index/wikidata/compact.jsonl.gz`, with `compact-summary.json` | 100,970 items; 30,146 with a label in English, 90,231 in Arabic; 59,648 with a position |
 | Among them | the same file, by `instance_of` | 22 governorates; 338 districts, 336 with a position; 2,281 sub-districts; 18,758 villages, 306 with a position; 18,311 other settlements; 9,604 quarters; 4,619 valleys; 4,060 mountains; 36,779 mosques, of which 79 have an article in Arabic |
+| The names of places | `index/gazetteer/yemen-places.jsonl`, with `yemen-summary.json` | 117,556 places from Wikidata and OpenStreetMap: 84,930 with a position, 107,041 with a name in Arabic; none from GeoNames. Its file of divisions is empty |
 | The check lists | `index/must-not-miss/`, sizes in `summary.json` | 66 states and dynasties; 910 rows of rulers under 12 states; 1,431 people; 1,000 places, 763 with a position; 800 buildings and sites; 117 events; 46 works |
 | The extract of OpenStreetMap | `/Volumes/LaCie/country-museums/osm/extracts/yemen.osm.pbf`, with its line in `manifests/harvest_manifest-osm.jsonl` | 71,268,971 bytes, of the planet file of 21 December 2026 |
 
-**Not there yet:** manifest lines for `index/`; the names of places (`index/gazetteer/` is empty: no Pleiades, no al-Thurayya); the heights of Copernicus; the land cover; Natural Earth; an outline of the country and its units; the open collections of the holders; the inscriptions; the books and articles;
+**Not there yet:** manifest lines for `index/` (`QUESTIONS.md`, row 1); Pleiades and al-Thurayya; the heights of Copernicus; the land cover; Natural Earth; an outline of the country and its units; the open collections of the holders; the inscriptions; the books and articles;
 the pictures of Wikimedia Commons.
 
 **What each order of group A can do now:**
@@ -259,6 +285,7 @@ the pictures of Wikimedia Commons.
 | Y-07 | the roads by hand, after Y-02 | a data set of roads costs nothing when it is missing |
 | Y-08 | nothing | books, articles, inscriptions |
 | Y-09 | nothing | Y-02 to Y-08 |
+| Y-09a | all of it, after Y-01 | nothing |
 
 A setting that is written before its source stands is no import: the pull request says so, and the order stays `taken` until it has run whole.
 
@@ -390,7 +417,9 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | File | Orders | Rule |
 |---|---|---|
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | Y-02 to Y-09, Y-30a to Y-30c, Y-31, Y-32, Y-50a to Y-55, Y-53, Y-65, Y-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last two files are never merged by hand |
-| `ingest/own-manifest.jsonl` | Y-01, and every order that opens a page outside the harvest: Y-07, Y-10 to Y-27, Y-30a to Y-32, Y-40a to Y-40c, Y-50a to Y-55 | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
+| `docs/work-orders/accounts-found.md` | Y-09a writes it; Y-30a to Y-30c, Y-50a to Y-55 and Y-53 read it | a later order that finds an account adds its row at the end of the first table |
+| `schema/closed-sites.json` | Y-09a, and an order that meets a host whose `robots.txt` refuses us | add a row, change no other row |
+| `ingest/own-manifest.jsonl` | Y-01, Y-09a, and every order that opens a page outside the harvest: Y-07, Y-10 to Y-27, Y-30a to Y-32, Y-40a to Y-40c, Y-50a to Y-55 | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `ingest/reports/private-lists.json` | every order that changes `content/`, `data/`, `schema/`, `ingest/` or `site/` | never merged by hand: merge `main`, then `private:check --on <today>` |
 | `schema/sources.json`, `data/source/`, with `ingest/stamps.json` and `ingest/state.json` | Y-01, Y-08, and every order that cites a source without a record: Y-07, Y-10 to Y-27, Y-30a to Y-32, Y-40a to Y-40c, Y-50a to Y-55, Y-65 | add rows. After `main` is merged in, `museum.ts ingest base --on <today>` runs again and settles them |
 | `ingest/frames.json` | Y-30a to Y-30c, Y-50a to Y-55, Y-53 | add one row for each framed page on a record that an importer made; change no other row |
@@ -451,7 +480,7 @@ place in a source that the museum has. **Each record says what binds it to this 
 area, or an edge to a place. A person, an object, a monument, an event, a work, a group, a topic or a route that has none of these gets no page, whatever
 text is written for it, and no check says so (the engine's `site/lib/floor.ts`). A stop of a route and an edge to a person do not count. So every order looks that
 `dist/<class>/<slug>/index.html` is there for each page that it writes. A page that was opened alone gets its line in `ingest/own-manifest.jsonl` and its
-file in `MUSEUM_OWN_RAW`; its host's `robots.txt` is read first. The hosts of `schema/closed-sites.json` and the document sites of the United Nations and of UNESCO are closed to us. No identifier is typed: it is read from the file that stands beside it.
+file in `MUSEUM_OWN_RAW`; its host's `robots.txt` is read first, and so is where the address leads (`curl -sI` without `-L`): a page that sends you on to a closed host is not opened. The hosts of `schema/closed-sites.json` and the document sites of the United Nations and of UNESCO are closed to us. No identifier is typed: it is read from the file that stands beside it.
 
 **A record by hand is complete:** `id`, `kind`, `label`, `desc`, `src` and what binds it to the land; a framed page also `x.frame` and its row in `frames`. The order gives them in
 its tables.
@@ -565,7 +594,9 @@ The orders Y-30a to Y-30c, Y-53 and Y-50a to Y-55 make pages of type 2.24 (`docs
    - **Needed** are three: the academic view; the official position of the state whose act or claim the page tells; the own account of each people that suffered it. A finding of a court, a commission or a body of the UN is needed when the core has no
      other source. Every other label is **wished**: a third state, a second community, a holder, a neighbour.
    - **An official position rests on a dated paper of that state,** opened and read: its ministry of foreign affairs or its head, a law, a treaty that it signed, a white paper, a speech before its parliament. What another reports of it is none.
-   - **Look first.** Before anything is written, the writer looks for each needed account that has no paper yet: the community's own associations, foundations, newspapers and archives; the site of the ministry and the official journal; open books and theses;
+   - **Only what was opened is in hand.** A book that is known by its title, a paper that was asked for and an address that nobody opened count as missing. The framed order takes its documents from its own table first, then from `docs/work-orders/accounts-found.md` of Y-09a;
+     when both have one for the same account, the open one that speaks most directly on the subject comes first, and both may be cited.
+   - **Look first,** as “Where an open source is looked for” says and where Y-09a did not look. Before anything is written, the writer looks for each needed account that is not in hand, the academic one too: the community's own associations, foundations, newspapers and archives; the site of the ministry and the official journal; open books and theses;
      each after its `robots.txt`. The hand-back names where. A text that the engine's screen (`check safety`) stops is left out without a word.
    - **One needed account without a source** may stand under its label with this one sentence: “The museum has found no published text of <holder> on this subject.”, with `{cite:yemen-museum search of <day>}`. The first eight words stand letter by letter: the
      engine and `proof.py` know them. The readers then answer `gap-stated`, and `docs/work-orders/QUESTIONS.md` names the source that is wanted.

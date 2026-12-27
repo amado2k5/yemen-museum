@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
 | Needs | Y-02; E-12 |
-| May run beside | Y-03 to Y-06; all write `ingest/order.json` (“Files that several orders write”) |
+| May run beside | Y-09a, and Y-03 to Y-06; all write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | 10 roads by hand (the table of “Steps”); how many Itiner-e or another data set adds is counted on the day |
 | Second reader | no |

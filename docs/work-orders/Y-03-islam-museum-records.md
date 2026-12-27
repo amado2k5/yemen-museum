@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
 | Needs | Y-02; E-02; the harvest as far as “What stands, and what does not yet” of the README says |
-| May run beside | Y-08; both write `ingest/order.json` (“Files that several orders write”) |
+| May run beside | Y-09a, and Y-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Haiku |
 | Size | estimated: 100 to 1,100 records, from the four counts of `contracts/im.md`, section 8 (472, 1,085, 709 and 98). Yemen was not counted: the plan of step 3 gives the number |
 | Second reader | no |

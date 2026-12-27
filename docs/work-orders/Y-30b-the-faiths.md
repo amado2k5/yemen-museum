@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09; Y-30a |
+| Needs | Y-09; Y-09a; Y-30a |
 | May run beside | every other order of group B but Y-30a to Y-30c: these three run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (13 communities) |
@@ -15,7 +15,7 @@ Five communities of faith of this land have their pages, each with its own voice
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, sections 2.17, 2.24 and 2.32; `docs/engineering/02-journeys.md`, section 2.7.
 
@@ -51,22 +51,29 @@ Five communities of faith of this land have their pages, each with its own voice
    | A/HRC/39/43 and the other reports of the UN | nobody | no: core |
    | the articles Q144333, Q82245, Q4120303, Q7676642, Q657993, Q64580539 | nobody | no: they name studies |
 
-- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. Only “opened” is in hand: its text was read or can be read today. “Found, not opened” is known by its number or title alone and counts as missing, like “none known” and “closed to programs”. `proof.py sources` counts from this table; `docs/work-orders/accounts-found.md` of Y-09a comes after it.
 
    | Page | Label | Needed or wished | Document | State |
    |---|---|---|---|---|
-   | the Jews of Yemen | `The Jews of Yemen's own account` | needed | the memoirs that `10.2307/jj.18427141.7` prints or names, each with its author; Yosef Qafih's own books, in an edition that the writer finds | found, not opened |
-   | the Jews of Yemen | `Academic consensus` or `Academic debate` | needed | Tobi 1999, `10.1163/9789004497184`; Parfitt, *The Road to Redemption*, 1996, `10.1163/9789004679191` | found, not opened |
-   | the Zaydis | `The Zaydis' own account` | needed | *Sirat al-Hadi ila al-Haqq Yahya ibn al-Husayn*, by Ali ibn Muhammad ibn Ubayd Allah, printed in 1972 and again in 1981, in Arabic | found, not opened |
-   | the Zaydis | `Academic consensus` or `Academic debate` | needed | Haider 2024, `10.7817/jaos.144.1.2024.a001`; Haykel, *Revival and Reform in Islam*, 2003 | found, not opened |
-   | the Shafi'is | `The Shafi'is' own account` | needed | Umara, in Kay 1892, `yamanitsearlymed00umar`: his own words, not Kay's notes | found, not opened |
-   | the Shafi'is | `Academic consensus` or `Academic debate` | needed | Messick, *The Calligraphic State*, 1993, `10.1525/9780520917828` | found, not opened |
-   | the Ismailis | `The Ismailis' own account` | needed | Idris Imad al-Din, in *The Fatimids and their Successors in Yaman*, ed. Ayman Fu'ad Sayyid, 2002, for the Tayyibi branch; for the Sulaymani branch none is known, and the page says so | found, not opened |
-   | the Ismailis | `Academic consensus` or `Academic debate` | needed | Daftary 1998, `10.3366/edinburgh/9780748609048.001.0001` | found, not opened |
-   | the Baha'is | `The Baha'is' own account` | needed | the statements of the Baha'i International Community on Yemen; its site refuses our programs, so `ground-work` asks the founder | closed to programs |
-   | the Baha'is | `Academic consensus` or `Academic debate` | needed | none | none known |
+   | `group/jews-of-yemen` | `The Jews of Yemen's own account` | needed | the memoirs that `10.2307/jj.18427141.7` prints or names, each with its author; Yosef Qafih's own books, in an edition that the writer finds | found, not opened |
+   | `group/jews-of-yemen` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Tobi 1999, `10.1163/9789004497184`; Parfitt, *The Road to Redemption*, 1996, `10.1163/9789004679191` | found, not opened |
+   | `group/zaydis` | `The Zaydis' own account` | needed | *Sirat al-Hadi ila al-Haqq Yahya ibn al-Husayn*, by Ali ibn Muhammad ibn Ubayd Allah, printed in 1972 and again in 1981, in Arabic | found, not opened |
+   | `group/zaydis` | `Academic consensus` or `Academic debate` | needed | Eagle's thesis of Durham, as in Y-54b. Also, when it can be read: Haider 2024, `10.7817/jaos.144.1.2024.a001`; Haykel, *Revival and Reform in Islam*, 2003 | found, not opened |
+   | `group/shafiis-of-yemen` | `The Shafi'is' own account` | needed | Umara, in Kay 1892, `yamanitsearlymed00umar`: his own words, not Kay's notes | found, not opened |
+   | `group/shafiis-of-yemen` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Messick, *The Calligraphic State*, 1993, `10.1525/9780520917828` | found, not opened |
+   | `group/ismailis-of-yemen` | `The Ismailis' own account` | needed | Idris Imad al-Din, in *The Fatimids and their Successors in Yaman*, ed. Ayman Fu'ad Sayyid, 2002, for the Tayyibi branch; for the Sulaymani branch none is known, and the page says so | found, not opened |
+   | `group/ismailis-of-yemen` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Daftary 1998, `10.3366/edinburgh/9780748609048.001.0001` | found, not opened |
+   | `group/bahais-of-yemen` | `The Baha'is' own account` | needed | the statements of the Baha'i International Community on Yemen; its site refuses our programs, so `ground-work` asks the founder | closed to programs |
+   | `group/bahais-of-yemen` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a) | none known |
 
-   **What is missing today:** a statement of the Baha'i International Community that we may read, and a study on the Baha'is of Yemen; a text of the Sulaymani branch. **Waits today: `group/bahais-of-yemen`.** This is a warning and no decision: the search of step 1 may fill it.
+   **What is not in hand today,** by `proof.py sources`; a warning and no decision, because Y-09a and step 1 look first:
+   - `group/jews-of-yemen` **waits**: `The Jews of Yemen's own account`, the academic account.
+   - `group/zaydis` **waits**: `The Zaydis' own account`, the academic account.
+   - `group/shafiis-of-yemen` **waits**: `The Shafi'is' own account`, the academic account.
+   - `group/ismailis-of-yemen` **waits**: `The Ismailis' own account`, the academic account.
+   - `group/bahais-of-yemen` **waits**: `The Baha'is' own account`, the academic account.
+
+   For the Sulaymani branch of the Ismailis no text is known, and the page says so.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is. A page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
 - **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that Y-04 did not make, by “Records by hand”, in `ingest/selected/communities.json` (Y-30a wrote its step); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `site/addresses.lock`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
@@ -96,7 +103,7 @@ Five communities of faith of this land have their pages, each with its own voice
    | `group/bahais-of-yemen` | `religious-community` | `communities-of-yemen` | The Baha'is of Yemen. | "sect", "heretic" | `place/sanaa` |
 
 4. **The text of each page:** the agreed facts (“Where they live and lived”, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic view beside it; the names that others gave, with who used them; the way out.
-5. **When no source of the community's own can be read,** the page waits, as “A framed page”, step 4, says, and nothing of it is committed; the record keeps `"flags":["below-floor"]`, and `contested` where it has it; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of this order are merged without it. Look for it before anything is written, for each account that the table has as “none known” or “closed to programs”, and name in the hand-back where you looked, in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
+5. **When no source of the community's own can be read,** the page waits, as “A framed page”, step 4, says, and nothing of it is committed; the record keeps `"flags":["below-floor"]`, and `contested` where it has it; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of this order are merged without it. Look for it before anything is written, first in `docs/work-orders/accounts-found.md` of Y-09a, then for each account that is not “opened” in the table, and name in the hand-back where you looked, in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book or a recorded interview by a member. Send what is missing to `ground-work`. The page `/peoples/` then prints “Its page is not written yet.” behind the name.
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order

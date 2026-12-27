@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Terraces, the museum of Yemen (`amado2k5/yemen-museum`) |
-| Needs | Y-09 |
+| Needs | Y-09; Y-09a |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `site/data/pages.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 5 pages and 2 cards; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
@@ -15,7 +15,7 @@ Five subjects of belief can be read with the inscriptions and the places on one 
 
 ## Read
 
-- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- “A framed page”, “Where an open source is looked for”, “A text and its citations” and “The proof of a content order” of this folder's README.
 - `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
 - `docs/engineering/03-information-architecture.md`, section 2.24.
 
@@ -41,31 +41,37 @@ Five subjects of belief can be read with the inscriptions and the places on one 
    | a text on the visit to the grave of Hud by an author of Hadramawt | the Hadramis | yes: al-Sabban, in the table of documents |
    | the inscriptions; the studies; the articles | nobody | no: core and academic view |
 
-- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. “Opened” is read already; “found, not opened” is known by its number or title, and is read before a word of it is cited; “none known” is looked for in step 1.
+- **The document of each account** (“A framed page”, steps 3 and 4), as it stood on 27 December 2026. Only “opened” is in hand: its text was read or can be read today. “Found, not opened” is known by its number or title alone and counts as missing, like “none known” and “closed to programs”. `proof.py sources` counts from this table; `docs/work-orders/accounts-found.md` of Y-09a comes after it.
 
    | Page | Label | Needed or wished | Document | State |
    |---|---|---|---|---|
-   | the queen | `Academic consensus` or `Academic debate` | needed | *Queen of Sheba: Treasures from Ancient Yemen*, ed. Simpson, 2002; Lassner, *Demonizing the Queen of Sheba*, 1993 | found, not opened |
-   | the queen | `As Christian tradition tells it` | needed | Budge 1922, `queenofshebahero00budgrich`, by chapter | found, not opened |
-   | the queen | `As Jewish tradition tells it` | needed | 1 Kings 10:1–13; the Targum Sheni to Esther in a translation that the writer names | found, not opened |
-   | the queen; the dam | `As Sunni tradition tells it` | needed | the Qur'an, 27:20–44 and 34:15–19, with al-Tabari or Ibn Kathir on the verses | found, not opened |
-   | the dam | `Academic consensus` or `Academic debate` | needed | the inscription of Abraha of 548 in the edition of Y-08; Ganchikov and Munavvarov, “The Marib dam (History and the present time)”, 1991, `10.1007/bf01423644` | found, not opened |
-   | the Ditch | `Academic consensus` or `Academic debate` | needed | Beaucamp, Briquel-Chatonnet and Robin, 1999, `10.2143/aram.11.1.504451`; Robin, *Najrān en Arabie*, 2025, `10.1163/9789004706316` | found, not opened |
-   | the Ditch | `As Christian tradition tells it` | needed | Shahid, *The Martyrs of Najran: New Documents*, 1971, `martyrsofnajrann0000shah`, for the letters; Moberg, *The Book of the Himyarites*, 1924 | found, not opened |
-   | the Ditch | `As Sunni tradition tells it` | needed | the Qur'an, 85:4–8, with a commentary on the verses | found, not opened |
-   | the Elephant | `Academic consensus` or `Academic debate` | needed | Sayed, “The Murayghan Inscription Ascribed to Abraha”, 1990, `10.4197/art.3-1.4`; al-Bariqi and Robin, 2025, `10.1484/j.sec.5.152651` | found, not opened |
-   | the Elephant | `As Sunni tradition tells it` | needed | the Qur'an, 105, with a commentary | found, not opened |
-   | Hud | `Academic consensus` or `Academic debate` | needed | Knysh, “The Cult of Saints and Religious Reformism in Hadhramaut”, 1997, `10.1163/9789004491946_017` | found, not opened |
-   | Hud | `As Sunni tradition tells it` | wished | the Qur'an, 7:65–72 and 11:50–60, with a commentary | found, not opened |
-   | Hud | `The Hadramis' own account` | needed | Abd al-Qadir al-Sabban, *Visits and Customs: The Visit to the Tomb of the Prophet Hud*, by an author of Hadramawt, in Arabic with an English translation | found, not opened |
+   | `person/queen-of-saba` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: *Queen of Sheba: Treasures from Ancient Yemen*, ed. Simpson, 2002; Lassner, *Demonizing the Queen of Sheba*, 1993 | found, not opened |
+   | `person/queen-of-saba` | `As Christian tradition tells it` | needed | Budge 1922, `queenofshebahero00budgrich`, by chapter | found, not opened |
+   | `person/queen-of-saba` | `As Jewish tradition tells it` | needed | 1 Kings 10:1–13, in the translation of the Jewish Publication Society, `https://www.sefaria.org/I_Kings.10`; the text came at `https://www.sefaria.org/api/texts/I_Kings.10?context=0`. Also, when it can be read: the Targum Sheni to Esther, chapter 1, on the same site, where the writer finds the place on the queen | opened |
+   | `person/queen-of-saba` | `As Sunni tradition tells it` | needed | the Qur'an, 27:20–44. The commentary of Ibn Kathir, a Sunni scholar, in English, abridged; read and cited, no copy: `https://quran.com/an-naml/22/tafsirs/en-tafisr-ibn-kathir` | opened |
+   | `event/the-breaking-of-the-dam-of-marib` | `As Sunni tradition tells it` | needed | the Qur'an, 34:15–19. The same commentary: `https://quran.com/saba/15/tafsirs/en-tafisr-ibn-kathir` | opened |
+   | `event/the-breaking-of-the-dam-of-marib` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: the inscription of Abraha of 548 in the edition of Y-08; Ganchikov and Munavvarov, “The Marib dam (History and the present time)”, 1991, `10.1007/bf01423644` | found, not opened |
+   | `topic/the-people-of-the-ditch` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Beaucamp, Briquel-Chatonnet and Robin, 1999, `10.2143/aram.11.1.504451`; Robin, *Najrān en Arabie*, 2025, `10.1163/9789004706316` | found, not opened |
+   | `topic/the-people-of-the-ditch` | `As Christian tradition tells it` | needed | Shahid, *The Martyrs of Najran: New Documents*, 1971, `martyrsofnajrann0000shah`, for the letters; Moberg, *The Book of the Himyarites*, 1924 | found, not opened |
+   | `topic/the-people-of-the-ditch` | `As Sunni tradition tells it` | needed | the Qur'an, 85:4–8. The commentary of Ibn Kathir: `https://quran.com/al-buruj/4/tafsirs/en-tafisr-ibn-kathir` | opened |
+   | `event/the-year-of-the-elephant` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Sayed, “The Murayghan Inscription Ascribed to Abraha”, 1990, `10.4197/art.3-1.4`; al-Bariqi and Robin, 2025, `10.1484/j.sec.5.152651` | found, not opened |
+   | `event/the-year-of-the-elephant` | `As Sunni tradition tells it` | needed | the Qur'an, 105. The commentary of Ibn Kathir: `https://quran.com/al-fil/1/tafsirs/en-tafisr-ibn-kathir` | opened |
+   | `monument/the-grave-of-hud` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (Y-09a). Also, when it can be read: Knysh, “The Cult of Saints and Religious Reformism in Hadhramaut”, 1997, `10.1163/9789004491946_017` | found, not opened |
+   | `monument/the-grave-of-hud` | `As Sunni tradition tells it` | wished | the Qur'an, 7:65–72 and 11:50–60. The commentary of Ibn Kathir: `https://quran.com/hud/50/tafsirs/en-tafisr-ibn-kathir`: on Hud and his people; look whether it says where they lived | opened |
+   | `monument/the-grave-of-hud` | `The Hadramis' own account` | needed | Abd al-Qadir al-Sabban, *Visits and Customs: The Visit to the Tomb of the Prophet Hud*, by an author of Hadramawt, in Arabic with an English translation | found, not opened |
 
-   **What is missing today:** nothing by name: every needed account has a document, but none was opened yet. **No page waits today.** If the book of al-Sabban cannot be read, the page on the grave of Hud states that gap. This is a warning and no decision: the search of step 1 may fill it.
+   **What is not in hand today,** by `proof.py sources`; a warning and no decision, because Y-09a and step 1 look first:
+   - `person/queen-of-saba` **waits**: the academic account, `As Christian tradition tells it`.
+   - `event/the-breaking-of-the-dam-of-marib` **waits**: the academic account.
+   - `topic/the-people-of-the-ditch` **waits**: the academic account, `As Christian tradition tells it`.
+   - `event/the-year-of-the-elephant` **waits**: the academic account.
+   - `monument/the-grave-of-hud` **waits**: the academic account, `The Hadramis' own account`.
 - **Finished example:** `content/en/topic/rasulid-sultans-and-the-schools-of-zabid.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/origin-of-the-house-of-rasul.json`, its lines in `content/reviews/pages.json`. It is a page of kind F, and two readers passed it. It shows the form and is no measure of length: `proof.py views` is.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `cards` of `site/data/pages.json`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/what-is-told-of-saba.json` with the step `{ "name": "what-is-told-of-saba", "run": "selected", "stage": "library", "list": "what-is-told-of-saba" }` at the end of `ingest/order.json`. Beside these, one row in `ingest/frames.json` for each framed record that an importer made; `schema/sources.json` with `data/source/` for a new source (“Records by hand”); and `ingest/reports/private-lists.json`.
 
 ## Steps
 
-1. Branch `wo/Y-54a-what-is-told-of-saba` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account whose state is “none known” or “closed to programs”,** before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
+1. Branch `wo/Y-54a-what-is-told-of-saba` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. **Then look for each needed account that is not “opened”,** first in `docs/work-orders/accounts-found.md` of Y-09a, before anything is written, as “A framed page”, step 4, says; the hand-back names where you looked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Kind, `order` | Labels, in this order | Way out |
