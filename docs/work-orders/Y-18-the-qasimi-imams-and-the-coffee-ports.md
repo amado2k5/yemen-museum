@@ -6,7 +6,7 @@
 | Needs | Y-09 |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `schema/record-fixes.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
-| Size | estimated: 18 to 35 accounts, from the 16 names of “Steps”. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
+| Size | estimated: 18 to 35 accounts, from the 14 items (Q numbers) of “Steps”. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: the sentences on Mawza, on the Jews of Yemen and on enslaved people |
 
 ## Goal

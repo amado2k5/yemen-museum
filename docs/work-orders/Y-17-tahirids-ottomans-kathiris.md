@@ -6,7 +6,7 @@
 | Needs | Y-09 |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `schema/record-fixes.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
-| Size | estimated: 12 to 25 accounts, from the ten names of “Steps”. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
+| Size | estimated: 12 to 25 accounts, from the 11 items (Q numbers) of “Steps”. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
 
 ## Goal

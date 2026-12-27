@@ -6,7 +6,7 @@
 | Needs | Y-09 |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `schema/record-fixes.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
-| Size | estimated: 25 to 45 accounts, from the 23 names of “Steps” and the rulers of ten houses. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
+| Size | estimated: 25 to 45 accounts, from the 23 items (Q numbers) of “Steps” and the rulers of ten houses. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: the paragraphs on the first imams and on the Ismaili call |
 
 ## Goal

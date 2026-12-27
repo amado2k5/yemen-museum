@@ -6,7 +6,7 @@
 | Needs | Y-09; Y-19 for the form of the two columns; Y-50a and Y-51 for the links, which wait until those pages are read |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `schema/record-fixes.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
-| Size | estimated: 18 to 35 accounts, from the 15 names of “Steps”. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
+| Size | estimated: 18 to 35 accounts, from the 14 items (Q numbers) of “Steps”. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: whether the two columns have like weight, and every sentence on a frame |
 
 ## Goal

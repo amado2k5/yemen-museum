@@ -6,7 +6,7 @@
 | Needs | Y-09 |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `schema/record-fixes.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
-| Size | estimated: 12 to 25 accounts, from the nine names of “Steps” and the kings of the check lists. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
+| Size | estimated: 12 to 25 accounts, from the 8 items (Q numbers) of “Steps” and the kings of the check lists. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: the part on the kings and their faith, and on Najran |
 
 ## Goal
