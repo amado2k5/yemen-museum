@@ -710,9 +710,8 @@ titles in the museum's own voice.
   4. The note about borders.
   5. "The same places as a list": every height with its best-known places and the link to the rest.
   6. The next step: the profile.
-- **The note about borders,** under every map of the museum: "This map draws no border yet. It shows no front line and
-  says nothing about who holds a place." Once the map draws the border lines, each with its source, the first sentence
-  says: "Borders are drawn as the treaties and the awards named on the page about the borders set them."
+- **The note about borders,** under every map of the museum: "This map draws no border. It shows no front line and
+  says nothing about who holds a place." No map draws a border line (decision E30 of the engine).
 - **Data:** the `geo` of places and monuments, written by the build as a file; `areaView` for the list.
 - **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
   `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
@@ -1034,7 +1033,6 @@ The number of heights and the number of eras are never written in a sentence. Ea
 | The exact eras, above all for the local dynasties | 1, 4, 5, 6 |
 | Which trades get a page at the start | 9, 19 |
 | Which craft the escarpment, the desert rim and the coast of Aden carry | 3, 4, 10, 11 |
-| Which border lines there are, each with its source; until then the map draws none and shows its note | 26 |
 | Which scripts have inscriptions to show | 7, 13, 29 |
 | Pictures: the thin slice has no harvested picture | 1, 2, 3, 10 to 22; they are built without pictures first |
 

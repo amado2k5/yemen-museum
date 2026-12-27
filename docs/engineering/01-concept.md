@@ -151,7 +151,6 @@ shown.
 - Which trades get a page at the start: decided from the first import.
 - Which building craft the escarpment, the desert rim and the coast of Aden carry: decided when the first import shows
   their buildings. Until then their pages have a plain rule.
-- Which border lines the map can draw, each with its source: decided from the first import.
 - Which scripts have inscriptions to show: decided from the first import. A script without a text is not listed.
 - The slice below has no harvested picture. The harvest requests for it are sent to the ground-work session.
 

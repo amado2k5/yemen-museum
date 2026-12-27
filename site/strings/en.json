@@ -154,7 +154,7 @@
  "map.title": "The map",
  "map.sentence": "Every place with a sure position, labelled with its height.",
  "map.noscript": "The map needs a script. The list below holds the same places.",
- "map.borders": "This map draws no border yet. It shows no front line and says nothing about who holds a place.",
+ "map.borders": "This map draws no border. It shows no front line and says nothing about who holds a place.",
  "map.list": "The same places as a list",
  "map.rest": "All places, A to Z",
  "map.one": "{0} place in view.",
