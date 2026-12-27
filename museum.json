@@ -7,8 +7,14 @@
   "iso": "YE"
  },
  "engine": {
-  "ref": "v0.1.3",
-  "sha": "778cf943d3217517acda237d193da7b170b1fc67"
+  "ref": "v0.1.4",
+  "sha": "03c4d5e758b49150684ebe17cedb3b9a68a3011f"
+ },
+ "opening": {
+  "state": "filling",
+  "since": "2026-12-27",
+  "decided_by": "the founder",
+  "robots": "open"
  },
  "lang": "en",
  "title": "The Terraces",

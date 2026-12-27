@@ -2,14 +2,14 @@ name: Media
 on:
   workflow_dispatch:
     inputs:
-      environment: { type: choice, options: [uat, production], default: uat, description: "Where the media go" }
+      environment: { type: choice, options: [production], default: production, description: "Where the media go" }
       plan_only: { type: boolean, default: false, description: "Plan only: print what a run would write, and change nothing" }
       max_writes: { type: string, default: "", description: "Most R2 Class A operations. Empty: floors.max_writes of museum.json" }
 permissions:
   contents: read
 jobs:
   media:
-    uses: amado2k5/museum-engine/.github/workflows/media.yml@v0.1.3
+    uses: amado2k5/museum-engine/.github/workflows/media.yml@v0.1.4
     with:
       environment: ${{ inputs.environment }}
       plan_only: ${{ inputs.plan_only }}
