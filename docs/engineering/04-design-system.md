@@ -242,7 +242,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - From 1600 px up the base size grows by the steps of section 2.2, because a large screen is read from further away.
 - Nothing depends on a pointer: every control can be reached and used with the keys of a keyboard or a remote,
   in the order of the page.
-- A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
+- A phone on its side has little height. No bar stays fixed.
 
 ## 6. Controls and states
 
@@ -266,7 +266,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 ## 8. The quiet page
 
-A page about painful history carries `data-tone="quiet"`. On it:
+A page about painful history carries `data-tone="quiet"`; a framed page with the usual look carries
+`data-look="ordinary"` too, and the rules below do not hold for it. On a quiet page:
 
 - No brick header: the heading stands on the reading ground.
 - No glass colours, no craft of a land, no half-round picture, no Musnad band.

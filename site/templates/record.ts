@@ -42,7 +42,7 @@ function standingOf(store: Store, v: RecordView): Standing {
       const made = r.facts?.find((f) => f.k === 'made in')?.v;
       return or(placed(at), made === country().name ? [[t('standing.country', country().name)]] : [], era, list);
     }
-    case 'person': return or(placed(store.byId.get(first(r, 'lived_in') ?? first(r, 'worked_at') ?? '')), era, list);
+    case 'person': return or(placed(store.byId.get(first(r, 'lived_in') ?? first(r, 'worked_in') ?? '')), era, list);
     case 'state': return or(placed(store.byId.get(first(r, 'seat_at') ?? first(r, 'capital_of') ?? '')), era, list);
     case 'holder': { const f = (k: string) => r.facts?.find((x) => x.k === k)?.v; return or(placed(store.byId.get(first(r, 'located_in') ?? '')), [f('city'), f('country')].filter((x): x is string => typeof x === 'string').map((x) => [x] as const), list); }
     case 'topic': { const places = (r.rel ?? []).filter((e) => e[0] === 'about').map((e) => store.byId.get(e[1])).filter((x): x is R => x?.cls === 'place'); return or(places.length === 1 ? placed(places[0]) : [], era, list); }

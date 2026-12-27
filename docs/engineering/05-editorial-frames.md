@@ -24,8 +24,9 @@ The closed list for `schema/perspectives.json`:
   before 1990, `Official position of the Yemen Arab Republic` and `of the People's Democratic Republic of Yemen`
 - `Official position of <another state>`: Saudi Arabia, the United Arab Emirates, Iran, the United Kingdom, the
   United States, Egypt, Oman, Israel, where that state has published one on the subject
-- `Finding of <body>`: the UN Security Council and its Panel of Experts on Yemen; the UN Group of Eminent Experts;
-  the UN human rights office; UN agencies, each named; UNESCO; the International Committee of the Red Cross
+- `Finding of <body>`: the UN Security Council and its Panel of Experts on Yemen; the UN Group of Eminent Experts; the
+  UN human rights office; UN agencies, each named; UNESCO; the International Committee of the Red Cross; the arbitral
+  tribunal of 1998 and 1999 on the islands of the Red Sea
 - `<Community>'s own account`: Zaydi, Shafi'i, Ismaili (Sulaymani and Tayyibi), Jewish, Baha'i, the Muhamasheen,
   Hadrami, Mahri, Soqotri, Tihami, the people of the north, the people of the south, the Hadramis abroad
 - `As <tradition> tells it`: Sunni, Zaydi, Ismaili, Jewish, Christian tradition
@@ -34,6 +35,8 @@ There is no label for the authorities in Sana'a since 2014. Their statements are
 a UN body reports that they did or said, is told under that UN body's label.
 
 ## 2. The frames
+Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
+(decision E28 of the engine); the second letter says only which further accounts are collected.
 
 | Subject | Kind | The agreed core is taken from | Perspectives, in this order | The museum's own words | Left to those who use them |
 |---|---|---|---|---|---|
@@ -43,18 +46,18 @@ a UN body reports that they did or said, is told under that UN body's label.
 | The six rounds of war in Sa'da, 2004 to 2010 | C | Academic studies; UN reports | Academic consensus; Official position of Yemen at the time | "six rounds of war between the army and an armed movement of the northern highlands" | the movement's name; its slogan; "rebellion" |
 | 2011 and the transition | A | The agreement signed in Riyadh in November 2011; the documents of the National Dialogue | Findings of UN bodies; Academic consensus; Official position of Yemen | protested, were shot, resigned, handed over | "revolution" and "crisis", each under the label of who uses it |
 | The war of 1994 | A | Security Council resolutions 924 and 931; counts with who counted | Academic consensus; Official position of Yemen; accounts of the people of the north and of the people of the south | "the war of 1994 between the forces of the north and of the south" | "war of secession"; "war of unity"; "occupation" |
-| The union of 1990; the two republics before it; January 1986 in Aden | A | Constitutions; the agreements of union; counts with who counted | Academic consensus; Official positions of the two republics; accounts of the north and the south | united, ruled, killed, fled | "reunification" as a settled fact; "the events" as a name |
-| The end of the imamate in 1962 and the war to 1970 | A and F | Proclamations; UN mission records; Red Cross reports on the use of poison gas | Finding of the Red Cross; Academic consensus; Official positions of Egypt, Saudi Arabia and Yemen; Zaydi account | "the officers overthrew the imam on 26 September 1962"; "republicans" and "royalists" | "revolution" and "coup", each under the label of who uses it; "reactionary"; "backward" |
+| The union of 1990; the two republics before it; January 1986 in Aden | A | Constitutions; the agreements of union; counts with who counted | Academic consensus or debate; Official positions of the two republics; accounts of the north and the south | united, ruled, killed, fled | "reunification" as a settled fact; "the events" as a name |
+| The end of the imamate in 1962 and the war to 1970 | A and F | Proclamations; UN mission records; Red Cross reports on the use of poison gas | Finding of the Red Cross; Academic consensus or debate; Official positions of Egypt, Saudi Arabia and Yemen; Zaydi account | "the officers overthrew the imam on 26 September 1962"; "republicans" and "royalists" | "revolution" and "coup", each under the label of who uses it; "reactionary"; "backward" |
 | Aden and the protectorates, 1839 to 1967 | A | British and Yemeni official records; counts with who counted | Academic consensus; Official positions of the United Kingdom and Yemen; account of the people of the south | "British rule in Aden"; "the armed struggle from October 1963"; the front that became the government in 1967 is named | "Aden Emergency"; "terrorists"; "liberation" in the museum's voice |
-| The borders with Saudi Arabia and Oman; the islands of the Red Sea | B | The treaties of 1934 (Ta'if), 1992 (with Oman) and 2000 (Jeddah); the arbitration awards of 1998 and 1999 on the islands of the Red Sea | Finding of the tribunal; Academic consensus; Official positions of the states | "the border agreed in the treaty of <year>" | "lost provinces"; "occupied" |
-| The Jews of Yemen and their leaving | A and D | Official records; counts of the people flown out in 1949 and 1950; the reports on the last families | Jewish account; Academic consensus; Official positions of Israel and Yemen | "the airlift of 1949 and 1950", with the name Israel gave it stated as Israel's; left, were flown, stayed | "rescue"; "exodus"; "expulsion" unless a cited scholar uses it |
+| The borders with Saudi Arabia and Oman; the islands of the Red Sea | B | The treaties of 1934 (Ta'if), 1992 (with Oman) and 2000 (Jeddah); the arbitration awards of 1998 and 1999 on the islands of the Red Sea | Finding of the arbitral tribunal; Academic consensus; Official positions of the states | "the border agreed in the treaty of <year>" | "lost provinces"; "occupied" |
+| The Jews of Yemen and their leaving | A and D | Official records; counts of the people flown out in 1949 and 1950; the reports on the last families | On the leaving (A): Academic consensus; Official positions of Israel and Yemen; Jewish account. On the page about the community (D): Jewish account; Academic consensus | "the airlift of 1949 and 1950", with the name Israel gave it stated as Israel's; left, were flown, stayed | "rescue"; "exodus"; "expulsion" unless a cited scholar uses it |
 | The Muhamasheen | D | the community's own published sources; UN reports | The community's own account first; Academic consensus | "the Muhamasheen", the name the community uses | the older name that means "servants" |
 | The Baha'is; the Ismailis; the people of Socotra and of al-Mahra | D | each community's own published sources; UN reports on arrests and trials | The community's own account first; Academic consensus; findings of UN bodies stand in the agreed core, dated | the name the community uses for itself; arrested, tried, expelled, by "the authorities in Sana'a" as a UN body reports | names given by others; "sect"; "heretic"; "dialect" for a language |
 | Slavery and its end; the strata of descent | A and D | Laws; travellers' and official records | Academic consensus; accounts of the communities concerned | enslaved, freed, the law of <year> | words of rank used as praise or insult |
 | Strikes by unmanned aircraft since 2002; attacks by armed groups on ships, hotels and embassies | C | Official statements; UN reports; court judgments | Findings of UN bodies and courts; Official positions of the United States and Yemen | "a strike by an unmanned United States aircraft killed <number> people at <place>"; "militants attacked" | the names of the groups; "terrorist" in the museum's voice |
 | The Zaydi imams; Shafi'i and Zaydi; the Ismaili states; the Sufis of Hadramawt | F | dated events from the chronicles | Sunni sources first; Academic consensus; Zaydi account; Ismaili account | ruled, taught, built, fought | "sect"; "heresy"; "Zaydi" or "Shafi'i" as the name of a party to a modern war |
 | The Queen of Saba; the breaking of the dam of Marib; the People of the Ditch; the year of the Elephant; the grave of Hud | E | the inscriptions; what stands at the place | Academic consensus on the inscriptions and the sites; As each tradition tells it | "is told", "the inscription says", "pilgrims visit" | "myth", "really", "proved" |
-| The early Qur'an leaves found in the Great Mosque of Sana'a | E and F | the published studies of the leaves | Sunni sources first; Academic consensus or debate | "leaves of parchment written twice"; no reading of the text is typed | "version"; "variant Qur'an"; "original" |
+| The early Qur'an leaves found in the Great Mosque of Sana'a | F and E | the published studies of the leaves | Sunni sources first; Academic consensus or debate | "leaves of parchment written twice"; no reading of the text is typed | "version"; "variant Qur'an"; "original" |
 | Inscriptions and bronzes abroad; looting since 2011; preserved bodies from the rock tombs | G | each holder's statement; UNESCO and police records of seizures and returns | Holder's statement, in the agreed core; Academic consensus; Official position of Yemen | bought, excavated, exported, looted, seized, returned, held in safekeeping | "gift"; "rescued"; "saved" |
 
 ## 3. The hard block in this museum
@@ -117,7 +120,7 @@ sources are filled in from cited UN documents.
 
 | Card | Readings |
 |---|---|
-| What to call 26 September 1962 | Official position of Yemen; Zaydi account; Academic consensus |
+| What to call 26 September 1962 | Official position of Yemen; Zaydi account; Academic consensus or debate |
 | Was 1990 a union of equals | Official position of Yemen; account of the people of the south; Academic debate |
 | How many have died since 2014 | each count with who counted and how |
 | Who was the Queen of Saba | as Islamic, Jewish and Ethiopian Christian tradition each tell it; Academic consensus on the inscriptions |

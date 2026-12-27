@@ -42,8 +42,8 @@ A visitor who reads no more than this knows where the place lies, how high it st
 
 - **In the chat,** the link shows a title, one sentence and a card. A record with an open picture shows that
   picture. A record under a frame, or with a caution flag, shows the museum's own text card and no picture.
-- **On the page,** the first screen is the one of section 1.2. A shared link to a part of a page (`#era-by-era`)
-  opens at that part, and the skip link still leads to the top of the content.
+- **On the page,** the first screen is the one of section 1.2. A shared link to a part of a page (`#h-eras`) opens at
+  that part, and the skip link still leads to the top of the content.
 - **An old or wrong address** opens the 404 page. It says "No step here" and gives the field, the profile as a list
   and the link "Names, A to Z".
 
@@ -55,7 +55,7 @@ A visitor who reads no more than this knows where the place lies, how high it st
 the home page.
 
 1. `/` The child sees the steps and presses the one named **the valley and coast of Hadramawt**.
-2. `/height/<slug>/` One picture and one sentence open the page. The child reads the block "Houses and crops".
+2. `/height/<slug>/` One picture and one sentence open the page. The child reads the block "Crops and houses".
 3. The child presses **Shibam** in the block "Towns on this step".
 4. `/place/<slug>/` The page says how high the town stands and what its houses are made of.
 5. The child presses **Climb** in "The next step". The page of a place on a higher step opens.
@@ -320,8 +320,7 @@ authorities in Sana'a", "the internationally recognised government", "a coalitio
 "forces that seek a separate south" and "an armed group". It uses no school of law and no family as the name of a
 side. Where a visitor may ask why a name is missing, the page gives this statement:
 
-> "This museum does not name armed groups of the modern period that an official list holds.
-> It tells what was done, where, when and to whom."
+> "This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom."
 
 ### 4.3 What the visitor does not see
 
@@ -334,8 +333,8 @@ side. Where a visitor may ask why a name is missing, the page gives this stateme
 The last line is the way out. It names one calmer page, for example: "From here you can go to the terraces of the
 escarpment." It is one link. The page offers no second painful page at its end.
 
-A page under a frame exists only after a second reader has read it. The pages on the war since 2014 also wait until
-the founder has seen the sentences in section 4 of the frames.
+A page under a frame exists only after a second reader has read it. The founder decided the sentences in section 4 of
+the frames on 26 December 2026; the pages on the war since 2014 use them.
 
 ## 5. Journeys between museums
 

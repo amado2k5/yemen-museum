@@ -324,7 +324,8 @@ No other page type has a part that a script fills. The subsections below say "Sc
      or "both" beside a record, if the record states it.
   8. Sources and citing this page.
   9. The next step: "Further along the line: <next era>" and "Back along the line: <era before>".
-- **Data:** `chapterView` (`record`, `areas`, `groups`, `earlier`, `later`); `under_state` for block 4.
+- **Data:** `chapterView` (`record`, `areas`, `groups`, `earlier`, `later`); `reached` or `under_state` of a state for
+  block 4.
 - **Fields:** `start`, `end`, `desc`; the edges `under_state` and `ruler_of`; the side of a record (section 8).
 - **An era that holds a framed subject** gives one line for it in the list of events, with the title of that page.
 - **An era whose own subject is framed** (the years since 1990, for example) keeps its account to what the frame
@@ -623,19 +624,19 @@ No other page type has a part that a script fills. The subsections below say "Sc
   and the arbitration awards of 1998 and 1999 on the islands of the Red Sea.
 - **Aden since 2015** is told in the form of the frames, section 4: "In the south, forces that sought a separate south
   held Aden from <year> to <year, or 'today'> (<UN document>)."
-- **When it exists:** only after a second reader has read it (`content/reviews/<page>.json`). The reader is an AI
-  model with no part in writing the page, and the page says so. A frame of kind C also waits until the founder has
-  seen section 4 of the frames.
+- **When it exists:** only after a second reader has read it (its line in `content/reviews/pages.json`). The reader is
+  an AI model with no part in writing the page, and the page says so. The founder decided section 4 of the frames on
+  26 December 2026, so a frame of kind C waits for nothing more.
 
 **The public sentence about names.** On the pages of frames 1, 4 and 15, and on "How we know", this stands after
 block 7, word for word:
 
-> "This museum does not name armed groups of the modern period that an official list holds.
-> It tells what was done, where, when and to whom."
+> "This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom."
 
 **Two looks, one order.** Every page under a frame has the blocks above in this order, a second reader and the text
 card. The quiet look is for painful history. A framed page on belief, a school of law, a community or a collection
-keeps the ordinary look of its class, unless its own page tells of killing, enslavement, flight or human remains.
+keeps the ordinary look of its class, unless its own page tells of killing, enslavement, flight or human remains. Such
+a page carries `data-look="ordinary"` beside `data-tone="quiet"`.
 
 | No. | The page's subject | Kind | Look | The way out leads to |
 |---|---|---|---|---|
@@ -656,7 +657,7 @@ keeps the ordinary look of its class, unless its own page tells of killing, ensl
 | 15 | Unmanned strikes; attacks by armed groups | C | quiet | the height of the place concerned |
 | 16 | The Zaydi imams, the schools, the Sufis | F | ordinary | the state or the place concerned |
 | 17 | The Queen of Saba, the dam, the grave of Hud | E | ordinary | `/monument/<the dam of Marib>/` |
-| 18 | The early leaves of the Great Mosque of Sana'a | E, F | ordinary | `/monument/<the Great Mosque>/` |
+| 18 | The early leaves of the Great Mosque of Sana'a | F, E | ordinary | `/monument/<the Great Mosque>/` |
 | 19 | Inscriptions and bronzes abroad; looting | G | ordinary | `/inscriptions/` |
 
 One row of the frames may give several pages. Row 13 gives one page for each community. The titles above are working
@@ -664,7 +665,7 @@ titles in the museum's own voice.
 
 ### 2.25 The results of the field
 
-- **Address:** `/search/`. The words come as `?q=<words>`. **Family:** `search`.
+- **Address:** `/search/`. The words come as `#q=<words>`, which never reaches a server. **Family:** `search`.
 - **For:** finding a record by name.
 - **Blocks, in order:**
   1. Heading "Find a town or a village". The field, filled with the visitor's words. The button "Find".
@@ -709,8 +710,9 @@ titles in the museum's own voice.
   4. The note about borders.
   5. "The same places as a list": every height with its best-known places and the link to the rest.
   6. The next step: the profile.
-- **The note about borders,** under every map of the museum: "Borders are drawn as the treaties and the awards named
-  on the page about the borders set them. The map shows no front line and says nothing about who holds a place."
+- **The note about borders,** under every map of the museum: "This map draws no border yet. It shows no front line and
+  says nothing about who holds a place." Once the map draws the border lines, each with its source, the first sentence
+  says: "Borders are drawn as the treaties and the awards named on the page about the borders set them."
 - **Data:** the `geo` of places and monuments, written by the build as a file; `areaView` for the list.
 - **Fields:** `geo`, `geop`, `area`, `elevation`. A place with a doubtful position is in the list and not on the map.
 - **Without scripts:** the map's space is not drawn. The words are: "The map needs a script. The list below holds the
@@ -918,7 +920,7 @@ A record without a place and without an era takes `way` of `recordView`: the nex
 
 - **The skip link** is the first element of the page: "Go to the text". It leads to `#main`.
 - **The theme switch** stands in the footer of every page. It says the theme that it gives: "Dark theme" or "Light
-  theme". The page follows the device until the visitor chooses. The script `theme.js` shows the switch.
+  theme". The page follows the device until the visitor chooses. The script `site.js` shows the switch.
 - **The language switch** will stand in the header, after the field. The museum is in English only now, so
   nothing stands there and no space is kept.
 
@@ -1023,7 +1025,6 @@ The number of heights and the number of eras are never written in a sentence. Ea
 | Which border lines there are, each with its source; until then the map draws none and shows its note | 26 |
 | Which scripts have inscriptions to show | 7, 13, 29 |
 | Pictures: the thin slice has no harvested picture | 1, 2, 3, 10 to 22; they are built without pictures first |
-| The founder's answers on section 4 of the frames | 24 (frames 1, 4 and 15), 6 |
 
 The thin slice needs page types 1 to 10, 13, 14, 15, 21, 23 and 25 to 32, because the header and the footer lead to
 them. Its content is Zabid, the Tihama, the Rasulid sultans, one ruler and one work. The page on the Rasulid
@@ -1057,8 +1058,6 @@ sultans and the schools of Zabid is under frame 16, so it has the order of secti
   link colour. This document follows `design.json`.
 - The frames name the front that became the government of the south in 1967. The naming test of the method
   (section 6) allows it, because the front became a state's government. Pages follow the frames.
-- The public sentence speaks of groups "that an official list holds". The sentence is kept word for word, as the
-  brief says.
 - The frames put the official position of Yemen before those of the other states. The method puts all states in
   alphabetical order. The frames' order is followed, as the brief says.
 - For a community, the method and the frames put its own account first. The brief puts the agreed facts first on every
@@ -1066,16 +1065,12 @@ sultans and the schools of Zabid is under frame 16, so it has the order of secti
 
 **Known gaps of the engine that these pages need closed**
 
-- Redirects from a class address to an own address (`standsFor`), for the eras and the heights.
-- `tensionView`, `schema/perspectives.json` and the check `reviewed`, for the quiet page.
 - Overlapping eras: a record states its era itself, because a year in two eras goes to the shorter one.
 - `cardOf` gives a `contested` record a card with a picture.
 
 **Data that the engine does not have yet**
 
-- `climb` and `down` of a height, in `schema/areas.json`.
 - The side of a record between 1839 and 1990 (north, south or both). The museum's `derive` reads it from the edge
   `under_state`. A record without it is listed without a side.
-- `way_out` and the number of the frame, on a record under a frame.
 - The country of a holder, for the objects held abroad.
 - The names of the figures in section 6, for the check `claims`.
