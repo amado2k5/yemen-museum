@@ -39,7 +39,7 @@ left, the next to the right, "as the ox ploughs".
 | The profile (home) | `/` | The steps from west to east, as a drawing and as a list, with the field "Find a town or a village". Under it, the ploughed line of the eras. |
 | A height | `/height/<slug>/` | One step: its land, its water, its crops and houses, its towns, its eras. |
 | An era | `/era/<slug>/` | One stretch of the ploughed line: who ruled where. From 1839 to 1990 the north and the south stand as two columns. |
-| A place | `/place/<slug>/` | A town, a village, a dam, a temple, a port. |
+| A place | `/place/<slug>/` | A town, a village, a port. |
 | An inscription or a book | `/work/<slug>/` | A text: its script as text, its reading, where it stands or is kept. |
 | An object | `/object/<slug>/` | The thing, where it was made or found, and where it is kept. |
 | A person, a state, a monument, an event | `/<class>/<slug>/` | Record pages. |
