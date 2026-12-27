@@ -22,8 +22,9 @@ The closed list for `schema/perspectives.json`:
 - `Academic consensus`, `Academic debate`
 - `Official position of Yemen`: the government that the United Nations recognises, with its date; for the years
   before 1990, `Official position of the Yemen Arab Republic` and `of the People's Democratic Republic of Yemen`
-- `Official position of <another state>`: Saudi Arabia, the United Arab Emirates, Iran, the United Kingdom, the
-  United States, Egypt, Oman, Israel, where that state has published one on the subject
+- `Official position of <another state>`: Saudi Arabia, the United Arab Emirates, Iran, the United Kingdom, the United
+  States, Egypt, Oman, Israel, Bahrain, Jordan, Kuwait, Morocco, Qatar, Senegal, Sudan, where that state has published
+  one on the subject
 - `Finding of <body>`: the UN Security Council and its Panel of Experts on Yemen; the UN Group of Eminent Experts; the
   UN human rights office; UN agencies, each named; UNESCO; the International Committee of the Red Cross; the arbitral
   tribunal of 1998 and 1999 on the islands of the Red Sea
