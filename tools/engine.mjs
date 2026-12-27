@@ -2,7 +2,7 @@
 //   node tools/engine.mjs
 // The same file in every museum. When .engine is a symbolic link, somebody works on both at once: it is left alone.
 import { execFileSync } from 'node:child_process';
-import { existsSync, lstatSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, lstatSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -18,20 +18,30 @@ if (present?.isSymbolicLink()) {
   process.exit(0);
 }
 const { ref, sha } = JSON.parse(readFileSync(join(ROOT, 'museum.json'), 'utf8')).engine ?? {};
-if (!/^v\d+\.\d+\.\d+$/.test(ref ?? '')) stop('museum.json: engine.ref must be a version like v1.2.3.');
-if (!/^[0-9a-f]{40}$/.test(sha ?? '')) stop('museum.json: engine.sha must be the full commit of that version.');
+const commit = /^[0-9a-f]{40}$/;
+if (!/^v\d+\.\d+\.\d+$/.test(ref ?? '') && !commit.test(ref ?? '')) stop('museum.json: engine.ref must be a version like v1.2.3, or a full commit.');
+if (!commit.test(sha ?? '')) stop('museum.json: engine.sha must be the full commit of that version.');
+if (commit.test(ref) && ref !== sha) stop('museum.json: engine.ref is a commit, and engine.sha names another one.');
 
 if (present && !existsSync(join(DIR, '.git'))) stop('.engine is there and is not a checkout of the engine: look at it, then move it away.');
 if (present && git('-C', DIR, 'status', '--porcelain')) stop('.engine has changes that are not committed: nothing was touched.');
 if (!present || git('-C', DIR, 'rev-parse', 'HEAD') !== sha) {
   if (present) rmSync(DIR, { recursive: true });
-  git('-c', 'advice.detachedHead=false', 'clone', '--quiet', '--depth', '1', '--branch', ref, FROM, DIR);
+  mkdirSync(DIR);
+  git('-C', DIR, 'init', '--quiet');
+  git('-C', DIR, 'remote', 'add', 'origin', FROM);
+  // A version is a tag, and never a branch of the same name.
+  try { git('-C', DIR, 'fetch', '--quiet', '--no-tags', '--depth', '1', 'origin', commit.test(ref) ? ref : `refs/tags/${ref}`); } catch {
+    rmSync(DIR, { recursive: true });
+    stop(`The engine has no ${commit.test(ref) ? 'commit' : 'version'} ${ref}, or it cannot be reached (${FROM}). Nothing was installed.`);
+  }
+  git('-C', DIR, '-c', 'advice.detachedHead=false', 'checkout', '--quiet', 'FETCH_HEAD');
   const got = git('-C', DIR, 'rev-parse', 'HEAD');
   if (got !== sha) {
     rmSync(DIR, { recursive: true });
-    stop(`The version ${ref} of the engine is the commit ${got}, and museum.json names ${sha}. Nothing was installed.`);
+    stop(`The engine at ${ref} is the commit ${got}, and museum.json names ${sha}. Nothing was installed.`);
   }
 }
 if (process.argv.includes('--no-install')) process.exit(0);
 execFileSync('npm', ['ci', '--no-audit', '--no-fund'], { cwd: DIR, stdio: 'inherit' });
-console.log(`.engine is ${ref} (${sha.slice(0, 7)}).`);
+console.log(commit.test(ref) ? `.engine is the commit ${ref.slice(0, 7)}.` : `.engine is ${ref} (${sha.slice(0, 7)}).`);
