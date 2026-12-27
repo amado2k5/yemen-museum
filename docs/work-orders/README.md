@@ -1,6 +1,6 @@
 # The work orders of The Terraces, the museum of Yemen
 
-60 orders turn the thin slice of this museum into the whole museum: 10 of the foundation (group A), 45 of content and of the museum's own pages (group B), 5 that end the work (group C). 34 of them end with
+61 orders turn the thin slice of this museum into the whole museum: 10 of the foundation (group A), 46 of content and of the museum's own pages (group B), 5 that end the work (group C). 35 of them end with
 a second reader. Each order is one branch and one pull request, and an agent that has read nothing else can do it: it reads the engine's
 `docs/work-orders/README.md` (the rules of every order), the order, and the passages of this file that the order names.
 
@@ -66,7 +66,8 @@ says “estimated” and from what. Y-01 and after it Y-09a can be done at once;
 | Y-60 | [The maps](Y-60-maps.md) | Y-02 for the outline; Y-09, so that every place has its record and its importance; E-09; E-15; the extract of OpenStreetMap and the terrain in the harvest | every order of group B; it changes no record. It shares `site/templates/tools.ts` with Y-62 and Y-64, each … | Sonnet; the reader Opus | yes | frame `[41.5, 11.5, 55, 19.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from the plan of the builder. … |
 | Y-61 | [Search](Y-61-search.md) | Y-09; Y-31 for the names of languages | every other order of group B; it changes `schema/search.json` and `schema/search-guides.json`, which no other … | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of 200 questions |
 | Y-62 | [The graph and the stair](Y-62-graph.md) | Y-09 | every other order of group B | Haiku; Sonnet for the template of step 4 | no | the number of records after Y-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). The floor … |
-| Y-63 | [The landing pages and the profile](Y-63-landing-pages-and-home.md) | Y-10, Y-11, Y-12, Y-13, Y-14, Y-15, Y-16, Y-17, Y-18, Y-19, Y-19a, Y-19b, Y-19c; Y-20, Y-21, Y-22, Y-23, Y-24, Y-25, Y-26, Y-27; Y-32 | Y-50a to Y-55, Y-61, Y-62 | Opus for the words; Sonnet for the templates | no; a fresh reader comes in Y-71 | the landing pages of `docs/engineering/03-information-architecture.md`, sections 2.1, 2.2, 2.5, 2.7, 2.8, 2.9, 2.23, … |
+| Y-62a | [The profile, drawn from the heights of the land](Y-62a-the-profile-from-the-land.md) | Y-02 for the districts of each height; Y-08 for the records of sources; Y-09 | every other order of group B but Y-19 and Y-63 | Opus for the sources; Sonnet for the drawing; the reader Opus | yes | 8 heights, counted from `areas` of `schema/areas.json`; for each a lowest and a highest number of metres, so 16 … |
+| Y-63 | [The landing pages and the profile](Y-63-landing-pages-and-home.md) | Y-10, Y-11, Y-12, Y-13, Y-14, Y-15, Y-16, Y-17, Y-18, Y-19, Y-19a, Y-19b, Y-19c; Y-20, Y-21, Y-22, Y-23, Y-24, Y-25, Y-26, Y-27; Y-32; Y-62a for the drawing of the profile | Y-50a to Y-55, Y-61, Y-62 | Opus for the words; Sonnet for the templates | no; a fresh reader comes in Y-71 | the landing pages of `docs/engineering/03-information-architecture.md`, sections 2.1, 2.2, 2.5, 2.7, 2.8, 2.9, 2.23, … |
 | Y-64 | [The pages about the museum](Y-64-pages-about-the-museum.md) | Y-06; Y-08; Y-09; Y-60 for the credits of the maps | every other order of group B; no other order writes `aboutPages` in `site/templates/tools.ts` | Opus; the reader Opus | yes | 7 pages, counted from section 2.30 of the information architecture; their texts stand in `site/templates/tools.ts`, … |
 | Y-65 | [The lines of the governorates](Y-65-the-lines-of-the-governorates.md) | Y-05; Y-09 | every other order of group B; no other order of this group writes `ingest/unit-lines.json` | Opus; the reader Sonnet | yes | 22 units (21 governorates and the capital city) by 13 eras: 286 entries, counted from `units` of `schema/admin.json` … |
 | Y-70 | [Every screen and every reader](Y-70-every-screen-and-every-reader.md) | all of group B: Y-10 to Y-19c, Y-20 to Y-27, Y-30a to Y-30c, Y-31, Y-32, Y-40 to Y-40c, Y-50a to Y-55, Y-60 to Y-65 | nothing: it reads and repairs the whole site | Sonnet; Opus for what a screen reader hears | no | six screens by two themes by 30 kinds of pages: 360 looks, and the whole site by `check:browser` |
@@ -85,7 +86,7 @@ says “estimated” and from what. Y-01 and after it Y-09a can be done at once;
 - **One after the other:** Y-30a, Y-30b, Y-30c, then Y-53. Y-32 before Y-50a and Y-52a (the way out of three pages). Y-52a before Y-52b.
 - **The eras with two columns:** Y-19 before Y-19a and Y-19b. The last era, Y-19c, after Y-50b, Y-51, Y-52a and Y-52b.
 - **Y-60 as soon as** E-15 is there: it needs no text of group B. **Y-40 before** Y-40a, Y-40b and Y-40c, which run beside each other.
-- **Y-63 after** all eras, all heights and Y-32. Y-65 after Y-05 and Y-09, best when most accounts are written.
+- **Y-62a as soon as** Y-09 is merged: its sources need time, and the home page waits for it. **Y-63 after** all eras, all heights, Y-32 and Y-62a. Y-65 after Y-05 and Y-09, best when most accounts are written.
 - **Group C one after the other:** Y-70, Y-71, the founder's deploy, Y-72. Y-80 runs on the day the harvest is FINAL, wherever the others stand. Y-81 waits for question 1.
 
 ## Open for the founder
@@ -124,6 +125,7 @@ What has come since 26 December 2026 stands under “What stands, and what does 
 | Sunni, Zaydi and Ismaili chronicles and biographies in open editions; al-Khazraji in Arabic beside Redhouse; statements of Sunni scholars on the leaves of Sana'a | Y-15, Y-16, Y-54b | an Arabic book of 1931 or later is a citation only |
 | Statements of holders on their South Arabian things: British Museum, Louvre, Kunsthistorisches Museum, National Museum of Yemen; seizures and returns by court or customs papers | Y-55 | |
 | Three typefaces as files with their licence: Noto Sans Old South Arabian, Noto Serif Hebrew, Noto Serif Ethiopic (each under the SIL Open Font License 1.1) | Y-31, Y-11 to Y-13 | the museum has no file of them; until they are there the pages give the signs in words and in Latin letters |
+| The heights of the land, step by step: a geological survey on the landforms; a national report with the zones of the land and their metres; an atlas or a gazetteer for Mahra and the islands | Y-62a | by page; no website was opened for this row, and no title is known yet |
 | Census figures of 1986, 1988, 1994 and 2004; speakers by language, with counter and year | Y-20 to Y-27, Y-30c, Y-31 | |
 | Papers that are closed to our programs or not found, for the list that the founder saves by hand: S/1994/642, S/1994/685 and S/1994/761, letters of the government of Yemen; S/2018/618, a letter of the United Arab Emirates; the agreement of 1 October 1992 between Yemen and Oman, in the treaty series of the United Nations; the awards of 1998 and 1999 and Yemen's pleadings, case 81 at pca-cpa.org; the report of the Red Cross on Yemen of 1967 at casebook.icrc.org; the statements of the Baha'i International Community on Yemen at bic.org; the release of the National Museum of Asian Art of February 2023 | Y-30b, Y-50a, Y-50b, Y-51, Y-52a, Y-55 | these sites answer our programs with a refusal, and no order tries to get past it |
 | Accounts that were looked for on 26 and 27 December 2026 and not found: the position of Israel on the airlift; of Yemen on the airlift, on January 1986 (the People's Democratic Republic), on the war of 1994, on Sa'da, on the strikes, on the hunger and on the border with Oman; a Zaydi account of 1962; an own account of the people of the north, of the Tihamis, and of the Jews of Yemen on Mawza; a study on the attacks | Y-09a, Y-30a, Y-30c, Y-50a to Y-52b | Y-09a searches for them again, and each framed order names them under “What is not in hand today” |
@@ -434,9 +436,9 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | Y-02 to Y-09, Y-30a to Y-30c, Y-31, Y-32, Y-50a to Y-55, Y-53, Y-65, Y-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last two files are never merged by hand |
 | `docs/work-orders/accounts-found.md` | Y-09a writes it; Y-30a to Y-30c, Y-50a to Y-55 and Y-53 read it | a later order that finds an account adds its row at the end of the first table |
 | `schema/closed-sites.json` | Y-09a, and an order that meets a host whose `robots.txt` refuses us | add a row, change no other row |
-| `ingest/own-manifest.jsonl` | Y-01, Y-09a, and every order that opens a page outside the harvest: Y-07, Y-10 to Y-27, Y-30a to Y-32, Y-40a to Y-40c, Y-50a to Y-55 | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
+| `ingest/own-manifest.jsonl` | Y-01, Y-09a, and every order that opens a page outside the harvest: Y-07, Y-10 to Y-27, Y-30a to Y-32, Y-40a to Y-40c, Y-50a to Y-55, Y-62a | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `ingest/reports/private-lists.json` | every order that changes `content/`, `data/`, `schema/`, `ingest/` or `site/` | never merged by hand: merge `main`, then `private:check --on <today>` |
-| `schema/sources.json`, `data/source/`, with `ingest/stamps.json` and `ingest/state.json` | Y-01, Y-08, and every order that cites a source without a record: Y-07, Y-10 to Y-27, Y-30a to Y-32, Y-40a to Y-40c, Y-50a to Y-55, Y-65 | add rows. After `main` is merged in, `museum.ts ingest base --on <today>` runs again and settles them |
+| `schema/sources.json`, `data/source/`, with `ingest/stamps.json` and `ingest/state.json` | Y-01, Y-08, and every order that cites a source without a record: Y-07, Y-10 to Y-27, Y-30a to Y-32, Y-40a to Y-40c, Y-50a to Y-55, Y-62a, Y-65 | add rows. After `main` is merged in, `museum.ts ingest base --on <today>` runs again and settles them |
 | `ingest/frames.json` | Y-30a to Y-30c, Y-50a to Y-55, Y-53 | add one row for each framed page on a record that an importer made; change no other row |
 | `schema/former.json` | Y-01, Y-05, Y-80 | add rows, after the import, because the import writes rows of its own; no row is ever taken out |
 | `ingest/selected/communities.json`, `data/group/` | Y-30a, Y-30b, Y-30c | one after the other, in this order |
@@ -449,11 +451,11 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | `schema/first-rank.json`, `schema/picture-links.json` | Y-01, Y-04, Y-06 | one after the other |
 | `schema/perspectives.json`, `content/reviews/pages.json` | Y-30a to Y-30c, Y-32, Y-50a to Y-55, Y-53 | add rows, change no other row |
 | `site/data/pages.json` | Y-01 makes it; Y-16, Y-32, Y-50a to Y-55, Y-62 | add rows |
-| `site/templates/axes.ts` | Y-19, Y-63 | one after the other |
+| `site/templates/axes.ts` | Y-19, Y-62a (`profile`), Y-63 | one after the other |
 | `site/templates/tools.ts` | Y-60 (`mapPage`), Y-62 (`stairPage`), Y-64 (`aboutPages`) | each its own function |
 | `site/scripts/map.js` and `site/scripts/map-address.js`, `derived/tiles/tiles.json`, `mapped` and `mapList` in `site/templates/land.ts`, the link to the map in `site/templates/record.ts` | Y-60 | no other order writes them |
 | `site/addresses.lock` | every order that makes a page | never merged by hand: merge `main`, build, `addresses:lock` |
-| `site/strings/en.json`, `site/check-pages.json` | Y-01, Y-19, Y-60, Y-62, Y-63, Y-64, Y-70 | add lines |
+| `site/strings/en.json`, `site/check-pages.json` | Y-01, Y-19, Y-60, Y-62, Y-62a (the strings alone), Y-63, Y-64, Y-70 | add lines |
 | `docs/work-orders/STATE.md`, `docs/work-orders/QUESTIONS.md` | every order | its own line or row |
 
 ### The proofs that no command of the engine gives

@@ -169,7 +169,8 @@ body[data-craft="highlands"] .rows li[data-glass="red"]::before { background: va
   .profile li[data-level="4"]::before { height: 128px; }
   .profile .step { border-bottom: 0; }
 }
-@media (min-width: 1280px) { .profile { grid-template-columns: repeat(8, 1fr); } }
+/* Eight steps side by side: 24 px part two names, so that a long name does not run into the next one. */
+@media (min-width: 1280px) { .profile { grid-template-columns: repeat(8, 1fr); column-gap: 24px; } }
 
 /* The ploughed line: one column on an upright phone, rows that turn at their end on wider screens. */
 .line { list-style: none; padding: 0; display: grid; gap: 0; max-width: none; }
