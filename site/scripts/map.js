@@ -51,7 +51,9 @@ function lift() {
   ring.setAttribute('y', y);
   ring.setAttribute('width', Math.ceil(Math.max(d.x + d.width, w.x + w.width) - x) + 5);
   ring.setAttribute('height', Math.ceil(Math.max(d.y + d.height, w.y + w.height) - y) + 5);
-  over.replaceChildren(...[...mark.children].map((kid) => kid.cloneNode(true)));
+  // Draw the focused mark above the other places, using the same rounded bounds as its outline.
+  const copy = [...mark.children].map((kid) => kid.cloneNode(true));
+  over.replaceChildren(...copy);
 }
 marks.addEventListener('focusin', lift);
 marks.addEventListener('focusout', () => over.replaceChildren());
