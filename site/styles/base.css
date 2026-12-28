@@ -151,7 +151,7 @@ th { font-size: var(--s-1); }
 .rows { list-style: none; padding: 0; }
 .rows li { padding: 8px 0; border-top: 1px solid var(--rule); }
 .rows a, .rows .plain { font-size: var(--s1); font-weight: 700; }
-.terrace[aria-labelledby="h-list"] .rows a { display: inline-block; max-width: 100%; padding-block: 4px; overflow-wrap: anywhere; }
+.terrace[aria-labelledby="h-list"] .rows a { display: inline-block; max-width: 100%; padding: 6px; overflow-wrap: anywhere; outline-offset: -3px; }
 .meta, .desc { display: block; }
 .meta { font-size: var(--s-1); }
 .count { font-size: var(--s-1); font-weight: 400; color: var(--ink2); }
