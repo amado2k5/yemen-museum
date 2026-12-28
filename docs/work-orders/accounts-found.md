@@ -4,7 +4,7 @@ Each entry identifies the account, the document and the passage examined.
 
 Before: 47 pages; 2 have every needed account in hand; 5 have one gap; 40 would wait.
 
-After: 47 pages; 35 have every needed account in hand; 2 have one gap; 10 would wait.
+After: 47 pages; 36 have every needed account in hand; 2 have one gap; 9 would wait.
 
 These are the checker’s counts. The research on the Muhamasheen still needs academic corroboration. A single study does not establish a consensus.
 
@@ -75,6 +75,7 @@ These are the checker’s counts. The research on the Muhamasheen still needs ac
 | `topic/strikes-by-unmanned-aircraft-since-2002` | `Official position of Yemen` | needed | Saba News, House of Representatives votes to prohibit drones from flying over Yemeni airspace, 15 December 2013. Translation by Kevin Moore, Edinburgh Arabic Initiative. | https://edinburgharabicinitiative.wordpress.com/2013/12/15/edinburgh-arabic-initiative-house-of-representatives-votes-to-prohibit-drones-from-flying-over-yemeni-airspace/ | No licence stated. Read and cited. | The Yemeni state news agency reports the parliamentary session. The translated report gives 15 December, while the page title says 15 November. The publication date is 15 December. | Members voted to bar drones from Yemeni airspace and called for civilian protection and respect for airspace sovereignty. The report describes a vote. | 2026-12-28 |
 | `topic/the-islands-of-the-red-sea-and-the-awards` | `Official position of Yemen` | needed | Abdul-Qader Ba-Jammal, address to the UN General Assembly, 30 September 1999, A/54/PV.19, pp. 22–23 | https://digitallibrary.un.org/nanna/record/286467/files/A_54_PV.19-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=23 | UN meeting record, cited without a copy | Yemen’s Deputy Prime Minister and Foreign Minister spoke for the Republic. | Ba-Jammal described Yemen’s unconditional acceptance of the Greater Hanish ruling and presented arbitration as a way to settle maritime disputes peacefully. His speech preceded the December 1999 delimitation award. | 2026-12-28 |
 | `topic/the-hunger-and-the-cholera` | `Official position of Yemen` | needed | Khaled Alyemany, statement to the UN Security Council, 12 July 2017, S/PV.7999, pp. 10–11 | https://documents.un.org/api/symbol/access?l=en&s=S/PV.7999&t=pdf | UN meeting record, cited without a copy | The representative of Yemen set out his government’s position. | Alyemany reported a nationwide outbreak and said that the UN response plan had received 33.3 per cent of its funding. He asked donors to fulfil their Geneva pledges to help address cholera and famine. | 2026-12-28 |
+| `topic/the-ismaili-states` | `The Ismailis' own account` | needed | The Dawoodi Bohras, The Legendary Queen of Yemen: Al-Hurra al-Malika Arwa Bint Ahmed | https://www.thedawoodibohras.com/the-legendary-queen-of-yemen-al-hurra-al-malika-arwa-bint-ahmed/ | no licence printed: read and cited, no copy | Yes. The Dawoodi Bohra community’s account identifies the origins of its religious institutions in Arwa’s reign. | Who Was Queen Arwa al-Sulayhi? and Political Role in the Sulayhid Kingdom. The community describes Arwa’s move to Dhu Jibla, her gradual assumption of government and her authority over the religious mission. | 2026-12-28 |
 
 ## Searched for and not found
 

@@ -13,7 +13,7 @@ One line for each order. The agent that does the order changes its own line in i
 | Y-07 | open | | |
 | Y-08 | open | | |
 | Y-09 | open | | |
-| Y-09a | in progress, ChatGPT, 28 December 2026 | | 63 entries on 60 accounts. Fifteen accounts and independent review remain open. |
+| Y-09a | in progress, ChatGPT, 28 December 2026 | | 64 entries on 61 accounts. Fourteen accounts and independent review remain open. |
 | Y-10 | open | | |
 | Y-11 | open | | |
 | Y-12 | open | | |
