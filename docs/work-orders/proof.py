@@ -589,6 +589,14 @@ CHROME_READ = {
 }
 
 
+# The UN meeting records below were read through the web reader on 28 December.
+# The browser did not show the relevant passages. Only these exact addresses qualify.
+WEB_READ = {
+    'https://digitallibrary.un.org/nanna/record/286467/files/A_54_PV.19-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=23',
+    'https://documents.un.org/api/symbol/access?l=en&s=S/PV.7999&t=pdf',
+}
+
+
 def same(label):
     """The two academic labels are one account."""
     return 'Academic' if label.startswith('Academic ') else label
@@ -675,7 +683,7 @@ def c_sources(args):
                 bad.append(f'{kind}, row {i}: no such page or label in the orders')
             elif not re.fullmatch(r'\d{4}-\d\d-\d\d', r[-1]) or r[2] not in ('needed', 'wished'):
                 bad.append(f'{kind}, row {i}: the day, or needed or wished')
-            elif n == 9 and CLOSED.search(r[4]) and r[4] not in CHROME_READ:
+            elif n == 9 and CLOSED.search(r[4]) and r[4] not in CHROME_READ and r[4] not in WEB_READ:
                 bad.append(f'{kind}, row {i}: its address is on a closed host')
             else:
                 asked_for[page].add(label)
