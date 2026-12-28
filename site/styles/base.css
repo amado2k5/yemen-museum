@@ -243,6 +243,9 @@ html:not([data-js]) #stair-answer { display: none; }
 .map-box a:focus-visible { outline: none; }
 .map-box .ring { display: none; fill: var(--ground2); stroke: var(--focus); stroke-width: 3; }
 .map-box a:focus-visible .ring, .map-box .over .ring { display: inline; }
+/* Leave the opaque backing to the topmost copy. The source mark keeps its outline. */
+.map-box a:focus-visible .ring { fill: none; }
+.map-box svg:has(a:focus-visible) a:not(:focus-visible) { opacity: .35; }
 .map-tools { display: flex; flex-wrap: wrap; gap: 8px; }
 html:not([data-js]) .map-box, html:not([data-js]) .map-tools, html:not([data-js]) .needs-script, html[data-broken] .map-tools { display: none; }
 .stair-form { display: grid; gap: 8px 16px; }
