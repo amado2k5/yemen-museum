@@ -27,10 +27,10 @@
    "no_second_source": 14
   },
   "monument": {
-   "records": 1,
-   "no_date": 1,
+   "records": 2,
+   "no_date": 2,
    "no_place": 0,
-   "no_picture": 1,
+   "no_picture": 2,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -51,28 +51,28 @@
    "no_second_source": 0
   },
   "person": {
-   "records": 14,
-   "no_date": 13,
-   "no_place": 12,
-   "no_picture": 14,
+   "records": 115,
+   "no_date": 44,
+   "no_place": 80,
+   "no_picture": 115,
    "no_licence": 0,
-   "no_second_source": 11
+   "no_second_source": 12
   },
   "place": {
-   "records": 3333,
-   "no_date": 3296,
+   "records": 3335,
+   "no_date": 3298,
    "no_place": 37,
-   "no_picture": 3333,
+   "no_picture": 3335,
    "no_licence": 0,
    "no_second_source": 2508
   },
   "source": {
-   "records": 45,
-   "no_date": 45,
-   "no_place": 45,
-   "no_picture": 45,
+   "records": 123,
+   "no_date": 123,
+   "no_place": 123,
+   "no_picture": 123,
    "no_licence": 0,
-   "no_second_source": 45
+   "no_second_source": 123
   },
   "state": {
    "records": 1,
@@ -91,12 +91,12 @@
    "no_second_source": 0
   },
   "work": {
-   "records": 1,
-   "no_date": 1,
+   "records": 6,
+   "no_date": 6,
    "no_place": 1,
-   "no_picture": 1,
+   "no_picture": 6,
    "no_licence": 0,
-   "no_second_source": 0
+   "no_second_source": 2
   }
  }
 }

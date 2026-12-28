@@ -572,6 +572,16 @@
    "url": "https://data.humdata.org/",
    "publisher": "UN Office for the Coordination of Humanitarian Affairs",
    "terms": "Each set has its own licence. Facts and links alone; a set under “CC BY-IGO” without a version is not copied"
+  },
+  {
+   "id": "source/islam-museum",
+   "kind": "reference",
+   "label": "islam.museum",
+   "desc": "The records of islam.museum that belong to this land",
+   "lic": "cc-by-sa",
+   "url": "https://islam.museum/",
+   "publisher": "islam.museum",
+   "terms": "CC BY-SA 4.0"
   }
  ]
 }

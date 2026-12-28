@@ -78,7 +78,7 @@ const GLASS: Readonly<Record<string, string>> = { place: 'teal', monument: 'teal
 export function rowItem(row: Row, extra: Raw | string = '', id = ''): Raw {
   const meta = join([row.kind, row.where, row.when, row.doubt].filter(Boolean), ' · ');
   const glass = GLASS[row.r.cls];
-  return h`<li${id ? raw(` id="${id}"`) : ''}${glass ? raw(` data-glass="${glass}"`) : ''}>${row.url ? h`<a href="${row.url}">${row.label}</a>` : h`<span class="plain">${row.label}</span>`}${row.names.map((n) => h` ${name(n.text, n.lang)}`)}${meta.s ? h` <span class="meta">${meta}</span>` : ''}${row.desc ? h` <span class="desc">${row.desc}</span>` : ''}${extra ? h` <span class="desc">${extra}</span>` : ''}</li>`;
+  return h`<li${id ? raw(` id="${id}"`) : ''}${glass ? raw(` data-glass="${glass}"`) : ''}>${row.url ? h`<a href="${row.url}">${row.label}</a>` : h`<span class="plain">${row.label}</span>`}${row.names.map((n) => h` ${name(n.text, n.lang)}`)}${meta.s ? h` <span class="meta">· ${meta}</span>` : ''}${row.desc ? h` <span class="desc">${row.desc}</span>` : ''}${extra ? h` <span class="desc">${extra}</span>` : ''}</li>`;
 }
 export const rowsOf = (store: Store, list: readonly R[], o: RowOpts = {}, extra?: (r: R) => string): Raw | '' =>
   (list.length ? h`<ul class="rows">${list.map((r) => rowItem(rowOf(store, r, o), extra?.(r) ?? ''))}</ul>` : '');

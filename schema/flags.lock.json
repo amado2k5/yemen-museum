@@ -4,12 +4,24 @@
  "flags": {
   "contested": [
    "event/the-border-treaty-of-2000",
-   "topic/the-old-city-of-sanaa-since-2015"
+   "person/quzman",
+   "topic/the-old-city-of-sanaa-since-2015",
+   "work/ahmed-el-sayed-seerah-2026-ep20",
+   "work/ahmed-el-sayed-seerah-lilmuslihin-ep09",
+   "work/ahmed-el-sayed-seerah-lilmuslihin-ep13"
   ],
   "human-remains": [],
   "image-withheld": [],
   "modern-dead": [],
-  "no-depiction": [],
+  "no-depiction": [
+   "person/abu-amir-al-ashari",
+   "person/amr-ibn-madikarib",
+   "person/layla-bint-al-khatim",
+   "person/lut",
+   "person/muadh-ibn-jabal",
+   "person/muqbil-ibn-hadi-al-wadii",
+   "person/umm-ruman"
+  ],
   "prophet-depiction": []
  }
 }

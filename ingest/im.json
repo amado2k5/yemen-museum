@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "commit": "dd36d8908e15967c3c6641aad2968990a322bd81",
+ "review": [
+  "published"
+ ],
+ "lived_in": true,
+ "max_records": 5000,
+ "keep": [],
+ "leave_out": [],
+ "expect": {
+  "records": 110,
+  "within": 0.15
+ }
+}
