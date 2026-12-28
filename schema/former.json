@@ -1,6 +1,7 @@
 {
  "former": {
   "period/rasulid-sultans": "period/ayyubids-and-rasulids",
+  "source/copernicus-dem": "source",
   "source/met-open-access": "source/met"
  },
  "gone": {},

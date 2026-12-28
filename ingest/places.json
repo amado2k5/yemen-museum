@@ -1,0 +1,102 @@
+{
+ "v": 1,
+ "floor": "A",
+ "max_records": 20000,
+ "nature_wikipedias": 5,
+ "pleiades_only": true,
+ "join_km": {
+  "pleiades": 25,
+  "thurayya": 10,
+  "same_name": 3
+ },
+ "units": null,
+ "name_languages": {
+  "en": [
+   "Latn"
+  ],
+  "ar": [
+   "Arab"
+  ],
+  "xsa": [
+   "Sarb"
+  ],
+  "gez": [
+   "Ethi"
+  ],
+  "he": [
+   "Hebr"
+  ],
+  "gdq": [
+   "Arab",
+   "Latn"
+  ],
+  "sqt": [
+   "Arab",
+   "Latn"
+  ]
+ },
+ "hold_types": [],
+ "contested": [],
+ "keep": [],
+ "leave_out": [
+  [
+   "Q5945323",
+   "Dhofar Mountains",
+   "The point is in Oman, outside the outline."
+  ],
+  [
+   "Q2466169",
+   "Sarawat Mountains",
+   "The source point lies in Saudi Arabia, outside the outline."
+  ],
+  [
+   "Q208299",
+   "Arabian Desert",
+   "The source point lies in Saudi Arabia, outside the outline."
+  ],
+  [
+   "Q143487",
+   "Arab world",
+   "The region exceeds the country and the source point lies in Africa."
+  ],
+  [
+   "Q5667075",
+   "Media",
+   "The source point is in Pennsylvania."
+  ],
+  [
+   "Q5704405",
+   "Aqan",
+   "The source point lies in Anatolia."
+  ],
+  [
+   "Q5709620",
+   "Venus",
+   "The source point is in Texas."
+  ],
+  [
+   "Q5710624",
+   "Bijan",
+   "The source point lies outside Yemen at 39.21 N."
+  ],
+  [
+   "Q16045278",
+   "Hayes",
+   "The source point lies in France."
+  ]
+ ],
+ "expect": {
+  "records": 3210,
+  "within": 0.15
+ },
+ "hold_points": [
+  [
+   "Q32130189",
+   "The governorate shares the point of the capital."
+  ],
+  [
+   "Q388291",
+   "The governorate shares the point of the capital."
+  ]
+ ]
+}

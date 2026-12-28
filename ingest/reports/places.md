@@ -1,0 +1,1017 @@
+# Places: what came in, and what a person must look at
+
+Written by the importer of places (contracts/places.md, section 9). A name in it is as the source writes it.
+
+## Records
+
+- in the country: 3201
+- abroad, named by a record: 98
+- from Pleiades alone: 34
+
+## Records in the country by rule of the floor (one place can pass several)
+
+- a: 2233
+- b: 89
+- c: 20
+- d: 890
+- e: 243
+- f: 27
+
+## Records by kind
+
+- subdistrict: 1871
+- settlement: 818
+- district: 334
+- city: 134
+- ancient-place: 34
+- mountain: 27
+- village: 23
+- governorate: 22
+- town: 22
+- region: 10
+- ancient-city: 9
+- island: 8
+- peninsula: 3
+- river: 3
+- valley: 3
+- desert: 2
+- quarter: 2
+- strait: 2
+- wadi: 2
+- bay: 1
+- cave: 1
+- plain: 1
+- sea: 1
+
+## Items in the country that are left out, by kind and reason
+
+- village: below the floor: 18529
+- settlement: below the floor: 17374
+- wadi: below the floor: 4617
+- mountain: below the floor: 3824
+- subdistrict: no name in Latin letters: 398
+- hill: below the floor: 294
+- island: below the floor: 227
+- valley: below the floor: 225
+- pass: below the floor: 211
+- plain: below the floor: 98
+- city: no name in Latin letters: 91
+- settlement: no name in Latin letters: 85
+- bay: below the floor: 53
+- village: no name in Latin letters: 27
+- river: below the floor: 13
+- reef: below the floor: 12
+- quarter: below the floor: 7
+- region: below the floor: 6
+- city: named under "leave_out": 5
+- cave: below the floor: 4
+- protected-area: below the floor: 4
+- desert: below the floor: 2
+- district: no name in Latin letters: 2
+- lake: below the floor: 2
+- mountain: named under "leave_out": 2
+- peninsula: below the floor: 2
+- city: its names are held back: 1
+- desert: named under "leave_out": 1
+- mountain: no name in Latin letters: 1
+- quarter: no name in Latin letters: 1
+- region: named under "leave_out": 1
+- spring: below the floor: 1
+- strait: below the floor: 1
+- subdistrict: its names are held back: 1
+
+## The gazetteer of the ground work
+
+- items: 44604
+- with a record: 2788
+- left out: 36770
+
+## Types that are in no table, of items in the country
+
+- Q7551933 "mahalla": 4209
+- Q12206807 "block": 1356
+- Q55463514 "no label": 604
+- Q12357920 "no label": 354
+- Q28372019 "neighborhood of Yemen": 225
+- Q24529780 "no label": 158
+- Q21141250 "no label": 139
+- Q102356 "no label": 71
+- Q2042028 "no label": 50
+- Q510177 "no label": 46
+- Q2914485 "no label": 35
+- Q75520 "no label": 34
+- Q1400565 "no label": 32
+- Q74817647 "no label": 32
+- Q190429 "no label": 27
+- Q2385804 "no label": 22
+- Q3917681 "no label": 21
+- Q83307 "minister": 20
+- Q1616075 "no label": 18
+- Q5015574 "Cabinet of Yemen": 17
+- Q79913 "no label": 17
+- Q43229 "no label": 16
+- Q25391 "no label": 15
+- Q12284 "no label": 14
+- Q34379419 "no label": 13
+- Q163740 "no label": 12
+- Q17018380 "no label": 10
+- Q2001305 "no label": 10
+- Q28077 "no label": 10
+- Q618123 "no label": 10
+- Q16917 "no label": 9
+- Q17633526 "no label": 9
+- Q186117 "no label": 9
+- Q176799 "no label": 8
+- Q2380335 "no label": 8
+- Q3914 "no label": 8
+- Q193622 "no label": 7
+- Q12413618 "no label": 6
+- Q13406554 "no label": 6
+- Q180958 "no label": 6
+- Q6617741 "no label": 6
+- Q695850 "no label": 6
+- Q740445 "no label": 6
+- Q891854 "no label": 6
+- Q22687 "no label": 5
+- Q23413 "no label": 5
+- Q3089219 "no label": 5
+- Q464780 "no label": 5
+- Q4671277 "no label": 5
+- Q494230 "no label": 5
+
+## Types without a label
+
+- Q309: 1
+- Q2095: 1
+- Q3914: 8
+- Q4421: 2
+- Q5084: 2
+- Q6235: 1
+- Q6256: 1
+- Q7188: 2
+- Q7257: 1
+- Q7275: 1
+- Q7937: 1
+- Q7944: 5
+- Q8065: 2
+- Q8070: 1
+- Q8072: 5
+- Q8142: 1
+- Q8434: 1
+- Q8436: 4
+- Q8473: 1
+- Q9259: 1
+- Q11371: 1
+- Q12143: 1
+- Q12284: 14
+- Q14296: 1
+- Q14350: 2
+- Q16917: 9
+- Q17898: 1
+- Q22687: 5
+- Q23413: 5
+- Q23498: 1
+- Q25391: 15
+- Q27973: 1
+- Q28077: 10
+- Q28108: 1
+- Q28337: 4
+- Q31566: 1
+- Q33829: 2
+- Q33837: 2
+- Q34038: 1
+- Q34172: 1
+- Q34442: 4
+- Q34876: 1
+- Q35127: 1
+- Q38723: 1
+- Q39825: 2
+- Q40050: 1
+- Q40080: 1
+- Q40357: 4
+- Q41253: 2
+- Q42195: 1
+- Q43229: 16
+- Q43483: 1
+- Q45382: 1
+- Q47913: 1
+- Q48356: 1
+- Q49371: 1
+- Q53060: 1
+- Q56019: 1
+- Q56061: 5
+- Q59281: 2
+- Q60186: 1
+- Q62447: 5
+- Q66344: 1
+- Q75520: 34
+- Q79602: 1
+- Q79913: 17
+- Q81672: 1
+- Q82821: 2
+- Q94951: 1
+- Q102356: 71
+- Q107390: 1
+- Q124964: 1
+- Q133346: 4
+- Q138775: 1
+- Q149621: 1
+- Q153936: 1
+- Q154015: 1
+- Q155271: 1
+- Q157031: 1
+- Q158454: 2
+- Q163740: 12
+- Q164142: 2
+- Q167037: 1
+- Q173907: 1
+- Q176799: 8
+- Q177380: 2
+- Q177634: 1
+- Q177716: 1
+- Q178706: 1
+- Q178790: 1
+- Q179057: 1
+- Q180684: 2
+- Q180958: 6
+- Q182250: 1
+- Q182290: 1
+- Q183288: 1
+- Q183366: 2
+- Q185113: 1
+- Q186117: 9
+- Q188451: 2
+- Q189004: 2
+- Q190429: 27
+- Q191110: 1
+- Q191830: 1
+- Q191992: 1
+- Q192283: 1
+- Q193622: 7
+- Q208383: 1
+- Q209465: 1
+- Q209928: 1
+- Q211748: 1
+- Q214609: 1
+- Q215680: 1
+- Q220505: 1
+- Q234497: 1
+- Q245016: 1
+- Q273976: 1
+- Q295469: 3
+- Q318296: 2
+- Q336473: 2
+- Q337912: 1
+- Q343546: 2
+- Q350604: 2
+- Q352842: 1
+- Q355304: 3
+- Q355567: 1
+- Q358078: 1
+- Q372690: 1
+- Q381072: 2
+- Q464780: 5
+- Q473935: 1
+- Q480242: 1
+- Q483242: 1
+- Q484652: 3
+- Q491713: 2
+- Q494230: 5
+- Q510177: 46
+- Q511866: 1
+- Q528892: 1
+- Q580112: 1
+- Q598041: 2
+- Q610018: 1
+- Q618123: 10
+- Q620045: 1
+- Q620615: 1
+- Q622499: 1
+- Q637600: 1
+- Q640506: 2
+- Q652812: 1
+- Q694554: 1
+- Q695850: 6
+- Q708676: 1
+- Q736917: 1
+- Q740445: 6
+- Q750215: 1
+- Q757292: 3
+- Q778575: 1
+- Q783794: 3
+- Q792425: 1
+- Q811683: 1
+- Q820655: 3
+- Q828812: 1
+- Q838858: 1
+- Q842402: 1
+- Q843941: 1
+- Q853854: 1
+- Q858439: 4
+- Q864113: 1
+- Q872181: 1
+- Q878223: 1
+- Q891854: 6
+- Q917182: 2
+- Q955824: 1
+- Q959265: 1
+- Q971045: 1
+- Q1049757: 1
+- Q1079693: 1
+- Q1088552: 1
+- Q1092499: 1
+- Q1140229: 1
+- Q1143635: 4
+- Q1154710: 1
+- Q1156854: 1
+- Q1161185: 2
+- Q1168287: 1
+- Q1172284: 1
+- Q1174599: 3
+- Q1174791: 2
+- Q1186609: 1
+- Q1210950: 3
+- Q1245089: 1
+- Q1262090: 1
+- Q1292279: 1
+- Q1314535: 1
+- Q1321960: 2
+- Q1322134: 1
+- Q1323212: 1
+- Q1336920: 1
+- Q1349255: 1
+- Q1353040: 1
+
+## Points withheld by the museum
+
+- Q32130189: 15.35, 44.2 — The governorate shares the point of the capital.
+- Q388291: 15.35, 44.2 — The governorate shares the point of the capital.
+
+## Places without an area
+
+- place/abin: the chain reaches no unit of an area
+- place/abisama: Pleiades alone, without a Wikidata unit chain
+- place/abs-city: the chain reaches no unit of an area
+- place/abs: the chain leads to more than one area
+- place/abu-dhabi: abroad, named by another record
+- place/achoma: Pleiades alone, without a Wikidata unit chain
+- place/adana: Pleiades alone, without a Wikidata unit chain
+- place/aghrab-beni-awad: the chain reaches no unit of an area
+- place/ahmedabad: abroad, named by another record
+- place/ailou-kome: Pleiades alone, without a Wikidata unit chain
+- place/al-ahsa-city: abroad, named by another record
+- place/al-ghanim-subdistrict: the chain reaches no unit of an area
+- place/al-hasa: the chain reaches no unit of an area
+- place/al-hawtah: the chain leads to more than one area
+- place/al-mahabischa: the chain reaches no unit of an area
+- place/al-noor-city: the chain reaches no unit of an area
+- place/al-qasha: the chain reaches no unit of an area
+- place/al-salihiyah: abroad, named by another record
+- place/al-sawafir-al-shamaliyya: abroad, named by another record
+- place/al-zahir: the chain reaches no unit of an area
+- place/alexandria: abroad, named by another record
+- place/almarawieuh: the chain reaches no unit of an area
+- place/amman: abroad, named by another record
+- place/amnestum: Pleiades alone, without a Wikidata unit chain
+- place/ar-rass: abroad, named by another record
+- place/arabia-felix: the chain reaches no unit of an area
+- place/arabian-peninsula: the chain reaches no unit of an area
+- place/are: Pleiades alone, without a Wikidata unit chain
+- place/as-salamiyah: the chain reaches no unit of an area
+- place/athens: abroad, named by another record
+- place/atlanta: abroad, named by another record
+- place/atlit: abroad, named by another record
+- place/ausara: Pleiades alone, without a Wikidata unit chain
+- place/awam: Pleiades alone, without a Wikidata unit chain
+- place/azzan: the chain reaches no unit of an area
+- place/bab-el-mandeb: the chain reaches no unit of an area
+- place/bab-iskender: the chain reaches no unit of an area
+- place/badeo: Pleiades alone, without a Wikidata unit chain
+- place/baghdad: abroad, named by another record
+- place/basra: abroad, named by another record
+- place/batavia: abroad, named by another record
+- place/beirut: abroad, named by another record
+- place/bengal: abroad, named by another record
+- place/bordeaux: abroad, named by another record
+- place/cairo: abroad, named by another record
+- place/cardava: Pleiades alone, without a Wikidata unit chain
+- place/caripeta: Pleiades alone, without a Wikidata unit chain
+- place/cheikh-said: the chain reaches no unit of an area
+- place/chichester: abroad, named by another record
+- place/colombo: abroad, named by another record
+- place/cultra: abroad, named by another record
+- place/damascus: abroad, named by another record
+- place/debre-berhan: abroad, named by another record
+- place/dela: Pleiades alone, without a Wikidata unit chain
+- place/denver: abroad, named by another record
+- place/dimanat-chador: the chain reaches no unit of an area
+- place/dimnat-chadir: the chain reaches no unit of an area
+- place/doha: abroad, named by another record
+- place/dubai: abroad, named by another record
+- place/dublin: abroad, named by another record
+- place/dumbarton: abroad, named by another record
+- place/edinburgh: abroad, named by another record
+- place/el-fustat: abroad, named by another record
+- place/el-mahalla-el-kubra: abroad, named by another record
+- place/frankfurt: abroad, named by another record
+- place/gaza-city: abroad, named by another record
+- place/geneva: abroad, named by another record
+- place/habrot: the chain reaches no unit of an area
+- place/hadhramaut: the chain reaches no unit of an area
+- place/hais-yemen: the chain reaches no unit of an area
+- place/hajar-bin-humeid: Pleiades alone, without a Wikidata unit chain
+- place/hajarin: the chain reaches no unit of an area
+- place/hajhir-mountains: the chain reaches no unit of an area
+- place/hajra: the chain reaches no unit of an area
+- place/hama: abroad, named by another record
+- place/harad-city: the chain reaches no unit of an area
+- place/hargeisa: abroad, named by another record
+- place/harra-es-sawad: the chain reaches no unit of an area
+- place/harra-of-arhab: the chain reaches no unit of an area
+- place/harras-of-dhamar: the chain reaches no unit of an area
+- place/hebron: abroad, named by another record
+- place/hejaz: abroad, named by another record
+- place/helsinki: abroad, named by another record
+- place/holon: abroad, named by another record
+- place/homs: abroad, named by another record
+- place/ioula: Pleiades alone, without a Wikidata unit chain
+- place/israel: abroad, named by another record
+- place/istanbul: abroad, named by another record
+- place/jabal-al-awd: the chain reaches no unit of an area
+- place/jabal-haraz: the chain reaches no unit of an area
+- place/jabal-kanin: the chain reaches no unit of an area
+- place/jabal-nuqm: the chain reaches no unit of an area
+- place/jeddah: abroad, named by another record
+- place/jerusalem: abroad, named by another record
+- place/johor-bahru: abroad, named by another record
+- place/kafr-ad-dik: abroad, named by another record
+- place/kahatowita: abroad, named by another record
+- place/kaminahu: the chain reaches no unit of an area
+- place/kane: Pleiades alone, without a Wikidata unit chain
+- place/karbala: abroad, named by another record
+- place/karna: Pleiades alone, without a Wikidata unit chain
+- place/kashgar: abroad, named by another record
+- place/khan-yunis: abroad, named by another record
+- place/khartoum: abroad, named by another record
+- place/khmer: the chain reaches no unit of an area
+- place/kufa: abroad, named by another record
+- place/kuhal: the chain reaches no unit of an area
+- place/kuwait-city: abroad, named by another record
+- place/kyzylorda: abroad, named by another record
+- place/labaetia: Pleiades alone, without a Wikidata unit chain
+- place/laupas: Pleiades alone, without a Wikidata unit chain
+- place/leiden: abroad, named by another record
+- place/london: abroad, named by another record
+- place/madar: the chain reaches no unit of an area
+- place/mahwa-aser: the chain reaches no unit of an area
+- place/maipha: Pleiades alone, without a Wikidata unit chain
+- place/mambaram: abroad, named by another record
+- place/marimatha: Pleiades alone, without a Wikidata unit chain
+- place/masnaat-mariya: the chain reaches no unit of an area
+- place/mecca: abroad, named by another record
+- place/meda: Pleiades alone, without a Wikidata unit chain
+- place/medina: abroad, named by another record
+- place/mesala: Pleiades alone, without a Wikidata unit chain
+- place/middle-east: the chain reaches no unit of an area
+- place/mirbat: abroad, named by another record
+- place/mokha: Pleiades alone, without a Wikidata unit chain
+- place/moscow: abroad, named by another record
+- place/mosul: abroad, named by another record
+- place/muza: the chain reaches no unit of an area
+- place/muzdalifah: abroad, named by another record
+- place/mytilene: abroad, named by another record
+- place/nador: abroad, named by another record
+- place/nagia: Pleiades alone, without a Wikidata unit chain
+- place/naham: abroad, named by another record
+- place/nascus: Pleiades alone, without a Wikidata unit chain
+- place/nashaq: the chain reaches no unit of an area
+- place/nazir: the chain reaches no unit of an area
+- place/neogilla: Pleiades alone, without a Wikidata unit chain
+- place/nestus: Pleiades alone, without a Wikidata unit chain
+- place/new-york-city: abroad, named by another record
+- place/nimes: abroad, named by another record
+- place/north-yemen: the chain reaches no unit of an area
+- place/nossa: Pleiades alone, without a Wikidata unit chain
+- place/nouakchott: abroad, named by another record
+- place/ocelis: the chain reaches no unit of an area
+- place/offenbach-am-main: abroad, named by another record
+- place/panvel: abroad, named by another record
+- place/paris: abroad, named by another record
+- place/petah-tikva: abroad, named by another record
+- place/poznan: abroad, named by another record
+- place/qarnawu: the chain reaches no unit of an area
+- place/qurh-yemen: the chain reaches no unit of an area
+- place/qurtubah: abroad, named by another record
+- place/rada: the chain reaches no unit of an area
+- place/rahmaniya: abroad, named by another record
+- place/raida: Pleiades alone, without a Wikidata unit chain
+- place/ramlat-al-sabatayn: the chain reaches no unit of an area
+- place/ray: abroad, named by another record
+- place/red-sea: the chain reaches no unit of an area
+- place/riyadh: abroad, named by another record
+- place/rosh-haayin: abroad, named by another record
+- place/rub-al-khali: the chain reaches no unit of an area
+- place/sabat-h-a: Pleiades alone, without a Wikidata unit chain
+- place/saidiya: the chain reaches no unit of an area
+- place/sanah: the chain reaches no unit of an area
+- place/sanina: the chain reaches no unit of an area
+- place/saraka: Pleiades alone, without a Wikidata unit chain
+- place/sarat-ubaida: abroad, named by another record
+- place/sarouon: Pleiades alone, without a Wikidata unit chain
+- place/save: Pleiades alone, without a Wikidata unit chain
+- place/sehun: the chain reaches no unit of an area
+- place/shayan: the chain reaches no unit of an area
+- place/sheikh-saeed: the chain reaches no unit of an area
+- place/sihut: the chain reaches no unit of an area
+- place/silat-al-harithiya: abroad, named by another record
+- place/singapore: abroad, named by another record
+- place/south-arabia: the chain reaches no unit of an area
+- place/south-buffalo: abroad, named by another record
+- place/stockholm: abroad, named by another record
+- place/tabuk: abroad, named by another record
+- place/taftanaz: abroad, named by another record
+- place/taif: abroad, named by another record
+- place/tel-aviv: abroad, named by another record
+- place/thialemath: Pleiades alone, without a Wikidata unit chain
+- place/thula: the chain reaches no unit of an area
+- place/timna: the chain reaches no unit of an area
+- place/tirana: abroad, named by another record
+- place/tiyab: the chain reaches no unit of an area
+- place/tripoli: abroad, named by another record
+- place/tulkarm: abroad, named by another record
+- place/uppsala: abroad, named by another record
+- place/vatakara: abroad, named by another record
+- place/vester-skerninge: abroad, named by another record
+- place/wadi-al-aqiq: abroad, named by another record
+- place/wadi-lajab: abroad, named by another record
+- place/warsaw: abroad, named by another record
+- place/yefars: the chain reaches no unit of an area
+- place/yekli: the chain reaches no unit of an area
+- place/yemen-region: the chain reaches no unit of an area
+- place/yirim: the chain reaches no unit of an area
+- place/zaidiyeh: the chain reaches no unit of an area
+
+## What is missing
+
+- without a position: 391
+- without a name beside the label: 268
+- without a unit: 188
+- in the country without an area: 69
+- relations to a place without a record: 56
+- a population without a year, left out: 16
+
+## Heights
+
+- from Wikidata with a source: 15
+- from Wikidata without a source: 2145
+- none: 1139
+- with a unit that the table does not have: 0
+
+## Places whose units lead to two areas
+
+- Q428823 "Al-Hawtah": area/desert-rim, area/hadramawt
+- Q20416014 "Abs": area/escarpment, area/tihama
+
+## Tests with the outline of the country
+
+- points more than 5 km outside, left out: 1
+- Q83318 "Bab-el-Mandeb": 12.58333, 43.33333
+
+## Joins
+
+- Pleiades: 40
+- al-Thurayya: 34
+- the list of units: 0
+
+## Joins that were refused
+
+- Pleiades 912809 and Q31945 "Arabian Peninsula": the item is joined to 29475 already
+- al-Thurayya ZABID_433E142N_S_YEME and Q138986 "Zabid", Q4117562 "Zabid District", Q12226692 "Zabīd": 3 places answer
+- al-Thurayya SADA_437E169N_S_YEME and Q991395 "Saada", Q12226779 "Şa‘ḑah": 2 places answer
+- al-Thurayya RAYDA_440E158N_S_YEME and Q985467 "Raydah", Q12226683 "Raydah": 2 places answer
+- al-Thurayya KHAYWAN_440E162N_R_YEME and Q12211033 "Khaywan", Q12226590 "Khaywān": 2 places answer
+- al-Thurayya KHAYWAN_440E162N_S_YEME and Q12211033 "Khaywan", Q12226590 "Khaywān": 2 places answer
+- al-Thurayya JANAD_441E136N_R_YEME and Q12185761 "no label": the item answers to a second place of the list
+- al-Thurayya JANAD_441E136N_S_YEME and Q12185761 "no label": the item answers to a second place of the list
+- al-Thurayya SANA_442E153N_S_YEME and Q2471 "Sanaa", Q388291 "Sanaa Governorate": 2 places answer
+- al-Thurayya DHIMAR_443E145N_R_YEME and Q328193 "Dhamar Governorate", Q955523 "Dhamar", Q10754970 "Dhamar City District": 3 places answer
+- al-Thurayya DHIMAR_443E145N_S_YEME and Q328193 "Dhamar Governorate", Q955523 "Dhamar", Q10754970 "Dhamar City District": 3 places answer
+- al-Thurayya SHIBAM_485E159N_S_YEME and Q192518 "Shibam", Q4117552 "Shibam District": 2 places answer
+
+## Places of Pleiades with the name of a place within 3 km: neither joined nor written
+
+- Pleiades 39270 "Adedou Kome" and `place/al-hudaydah`
+- Pleiades 39423 "Ẓafār" and `place/zafar`
+- Pleiades 39439 "Zabida" and `place/zabid`
+- Pleiades 282851782 "Ṣaʿda" and `place/saada`
+
+## Places abroad without the fact "country"
+
+- Q71 "Geneva": Q39 has no label
+- Q90 "Paris": Q142 has no label
+- Q268 "Poznań": Q36 has no label
+- Q270 "Warsaw": Q36 has no label
+- Q406 "Istanbul": Q43 has no label
+- Q612 "Dubai": Q878 has no label
+- Q649 "Moscow": Q159 has no label
+- Q1070 "Ahmedabad": Q668 has no label
+- Q1218 "Jerusalem": its item names 2 countries
+- Q1479 "Bordeaux": Q142 has no label
+- Q1519 "Abu Dhabi": Q878 has no label
+- Q1524 "Athens": Q41 has no label
+- Q1754 "Stockholm": Q34 has no label
+- Q1757 "Helsinki": Q33 has no label
+- Q1761 "Dublin": Q27 has no label
+- Q3688 "Nouakchott": Q1025 has no label
+- Q3766 "Damascus": Q858 has no label
+- Q3805 "Amman": Q810 has no label
+- Q3861 "Doha": Q846 has no label
+- Q19689 "Tirana": Q222 has no label
+- Q25286 "Uppsala": Q34 has no label
+- Q35381 "Colombo": Q854 has no label
+- Q42807 "Nîmes": Q142 has no label
+- Q47492 "Gaza City": Q219060 has no label
+- Q80338 "Bengal": its item names 2 countries
+- Q131301 "Homs": Q858 has no label
+- Q168225 "Hebron": Q219060 has no label
+- Q168652 "Hargeisa": Q34754 has no label
+- Q170521 "Kashgar": Q148 has no label
+- Q173545 "Hama": Q858 has no label
+- Q189059 "Mytilene": Q41 has no label
+- Q231318 "Johor Bahru": Q833 has no label
+- Q297511 "Panvel": Q668 has no label
+- Q309348 "Khan Yunis": Q219060 has no label
+- Q491123 "Kyzylorda": Q232 has no label
+- Q636188 "Ray": Q794 has no label
+- Q757398 "Atlit": its item names 2 countries
+- Q824594 "Nador": Q1028 has no label
+- Q844598 "Taftanaz": Q858 has no label
+- Q985531 "Tulkarm": Q219060 has no label
+- Q1199713 "Batavia": Q188161 has no label
+- Q2283340 "Vatakara": Q668 has no label
+- Q2898808 "Silat al-Harithiya": Q219060 has no label
+- Q3386709 "Vester Skerninge": Q35 has no label
+- Q3572795 "Kahatowita": Q854 has no label
+- Q4120560 "Al-Salihiyah": Q858 has no label
+- Q4310794 "Mambaram": Q668 has no label
+- Q4703197 "Al-Sawafir al-Shamaliyya": Q193714 has no label
+- Q12060929 "Kafr ad-Dik": Q219060 has no label
+- Q25528561 "Qurṭubah": its item names no country
+- Q26199139 "Mirbat": Q842 has no label
+
+## Labels from a published spelling, because the item has none in Latin letters
+
+- Q98122782 "Hijrat Alzahrawin": spelling as at Wikidata (fr)
+- Q116977184 "Madīnat Ḩajjah": spelling as at Wikidata (en)
+
+## Places without a published name in Latin letters
+
+- 605: they are listed in places-without-a-label.md
+
+## Aliases that are left out, for a person
+
+- 3217 in all; the first 200:
+- Q60 "New York City": the en alias "NYC" is not like a label
+- Q60 "New York City": the en alias "NY" is not like a label
+- Q60 "New York City": the en alias "N.Y." is no plain name
+- Q60 "New York City": the en alias "N.Y.C." is no plain name
+- Q60 "New York City": the en alias "N. Y. C." is no plain name
+- Q60 "New York City": the en alias "N. Y." is no plain name
+- Q60 "New York City": the en alias "Big Apple" is not like a label
+- Q60 "New York City": the en alias "New York, New York" is not like a label
+- Q60 "New York City": the en alias "the five boroughs" is not like a label
+- Q60 "New York City": the en alias "NY City" is not like a label
+- Q60 "New York City": the en alias "New York City, New York" is no plain name
+- Q60 "New York City": the en alias "New York, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, NY" is not like a label
+- Q60 "New York City": the en alias "Capital of the World" is not like a label
+- Q60 "New York City": the en alias "New York City (NYC)" is not like a label
+- Q60 "New York City": the en alias "Center of the Universe" is not like a label
+- Q60 "New York City": the en alias "New York City, USA" is not like a label
+- Q60 "New York City": the en alias "New York City, United States of America" is no plain name
+- Q60 "New York City": the en alias "New York, New York, USA" is no plain name
+- Q60 "New York City": the en alias "New York (NY)" is not like a label
+- Q60 "New York City": the en alias "New York, N.Y." is no plain name
+- Q60 "New York City": the en alias "NY, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, United States" is no plain name
+- Q60 "New York City": the en alias "N. Y., N. Y." is no plain name
+- Q60 "New York City": the en alias "New York City, New York, United States" is no plain name
+- Q60 "New York City": the en alias "Empire City" is not like a label
+- Q60 "New York City": the ar alias "نيورك" is not like a label
+- Q60 "New York City": the he alias "התפוח הגדול" is not like a label
+- Q60 "New York City": the he alias "ניו יורק סיטי" is not like a label
+- Q71 "Geneva": the en alias "Geneva GE" is not like a label
+- Q71 "Geneva": the en alias "Genf" is not like a label
+- Q84 "London": the en alias "London, UK" is not like a label
+- Q84 "London": the en alias "London, United Kingdom" is not like a label
+- Q84 "London": the en alias "London, England" is not like a label
+- Q84 "London": the en alias "London UK" is not like a label
+- Q84 "London": the en alias "London U.K." is no plain name
+- Q84 "London": the en alias "Londinium" is not like a label
+- Q84 "London": the en alias "Loñ" is not like a label
+- Q84 "London": the en alias "Lundenwic" is not like a label
+- Q84 "London": the en alias "Londiniensium" is not like a label
+- Q84 "London": the en alias "Augusta" is not like a label
+- Q84 "London": the en alias "Trinovantum" is not like a label
+- Q84 "London": the en alias "Kaerlud" is not like a label
+- Q84 "London": the en alias "Karelundein" is not like a label
+- Q84 "London": the en alias "Big Smoke" is not like a label
+- Q84 "London": the en alias "the Big Smoke" is not like a label
+- Q84 "London": the en alias "Lundenburh" is not like a label
+- Q84 "London": the en alias "Lundenburgh" is not like a label
+- Q84 "London": the en alias "Loniniensi" is not like a label
+- Q84 "London": the en alias "Lon." is no plain name
+- Q84 "London": the en alias "Loñ." is no plain name
+- Q84 "London": the en alias "Lond." is no plain name
+- Q84 "London": the en alias "LDN" is not like a label
+- Q85 "Cairo": the en alias "Cairo, Egypt" is not like a label
+- Q85 "Cairo": the ar alias "قاهرة المعز" is not like a label
+- Q85 "Cairo": the ar alias "مدينة الالف مئذنة" is not like a label
+- Q87 "Alexandria": the en alias "Mediterranean's Bride" is not like a label
+- Q87 "Alexandria": the en alias "Pearl of the Mediterranean" is not like a label
+- Q87 "Alexandria": the en alias "Alexandria, Egypt" is not like a label
+- Q87 "Alexandria": the ar alias "عروس البحر الأبيض المتوسط" is not like a label
+- Q90 "Paris": the en alias "City of Light" is not like a label
+- Q90 "Paris": the en alias "City of Love" is not like a label
+- Q90 "Paris": the en alias "Lutetia" is not like a label
+- Q90 "Paris": the he alias "פריס" is not like a label
+- Q268 "Poznań": the en alias "Posen" is not like a label
+- Q268 "Poznań": the en alias "Posnania" is not like a label
+- Q270 "Warsaw": the en alias "Warszawa" is not like a label
+- Q270 "Warsaw": the ar alias "فرصوفيا" is not like a label
+- Q270 "Warsaw": the ar alias "فرصوفية" is not like a label
+- Q270 "Warsaw": the he alias "ווארשא" is not like a label
+- Q270 "Warsaw": the he alias "וארשה" is not like a label
+- Q270 "Warsaw": the he alias "ורשא" is not like a label
+- Q334 "Singapore": the en alias "SG" is not like a label
+- Q334 "Singapore": the en alias "SGP" is not like a label
+- Q334 "Singapore": the en alias "SIN" is not like a label
+- Q334 "Singapore": the en alias "sg" is not like a label
+- Q334 "Singapore": the en alias "Singapore City" is not like a label
+- Q334 "Singapore": the en alias "Lion City" is not like a label
+- Q334 "Singapore": the en alias "Garden City" is not like a label
+- Q334 "Singapore": the en alias "S'pore" is not like a label
+- Q406 "Istanbul": the ar alias "بيزنطة" is not like a label
+- Q406 "Istanbul": the ar alias "الأسِتانة" is not like a label
+- Q406 "Istanbul": the ar alias "إسلامبول" is not like a label
+- Q406 "Istanbul": the ar alias "إسطمبول" is not like a label
+- Q406 "Istanbul": the ar alias "اسطمبول" is not like a label
+- Q406 "Istanbul": the ar alias "إستانبول" is not like a label
+- Q406 "Istanbul": the ar alias "استانبول" is not like a label
+- Q406 "Istanbul": the he alias "קושטא" is not like a label
+- Q612 "Dubai": the en alias "Dubai (city)" is not like a label
+- Q612 "Dubai": the en alias "Dubai city" is not like a label
+- Q612 "Dubai": the en alias "Dubai, Emirate of Dubai" is not like a label
+- Q612 "Dubai": the en alias "Dubai, United Arab Emirates" is not like a label
+- Q612 "Dubai": the ar alias "إمارة دبي" is not like a label
+- Q649 "Moscow": the en alias "Moskva" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russia" is not like a label
+- Q649 "Moscow": the en alias "Moskva Federal City, Russia" is not like a label
+- Q649 "Moscow": the en alias "Moscow, USSR" is not like a label
+- Q649 "Moscow": the en alias "Moskva, Russia" is not like a label
+- Q649 "Moscow": the en alias "City of Moscow" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russian Federation" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Soviet Union" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russian SFSR" is not like a label
+- Q649 "Moscow": the en alias "Moskva, Rossiya" is not like a label
+- Q649 "Moscow": the en alias "Mosky" is not like a label
+- Q649 "Moscow": the en alias "Moskovĭ" is not like a label
+- Q649 "Moscow": the en alias "Moskvi" is not like a label
+- Q649 "Moscow": the en alias "Moskve" is not like a label
+- Q649 "Moscow": the en alias "Moskvë" is not like a label
+- Q649 "Moscow": the he alias "מוסקווה" is not like a label
+- Q801 "Israel": the en alias "IL" is not like a label
+- Q801 "Israel": the en alias "ISR" is not like a label
+- Q801 "Israel": the en alias "State of Israel" is not like a label
+- Q801 "Israel": the en alias "il" is not like a label
+- Q801 "Israel": the en alias "Yisrael" is not like a label
+- Q801 "Israel": the ar alias "الدولة العبرية" is not like a label
+- Q801 "Israel": the ar alias "الكيان الصهيوني" is not like a label
+- Q801 "Israel": the he alias "מדינת ישראל" is not like a label
+- Q1070 "Ahmedabad": the en alias "Manchester of the East" is not like a label
+- Q1070 "Ahmedabad": the en alias "Amdavad" is not like a label
+- Q1070 "Ahmedabad": the en alias "Karnavati" is not like a label
+- Q1070 "Ahmedabad": the en alias "Ashaval" is not like a label
+- Q1218 "Jerusalem": the en alias "J'lem" is not like a label
+- Q1218 "Jerusalem": the en alias "Mint of Aelia Capitolina" is not like a label
+- Q1218 "Jerusalem": the ar alias "أولى القبلتين" is not like a label
+- Q1218 "Jerusalem": the ar alias "أورسالم" is not like a label
+- Q1218 "Jerusalem": the ar alias "أورشليم القدس" is not like a label
+- Q1218 "Jerusalem": the he alias "יְרוּשָׁלַיִם" is not like a label
+- Q1218 "Jerusalem": the he alias "ירושלם" is not like a label
+- Q1218 "Jerusalem": the he alias "הר המוריה" is not like a label
+- Q1218 "Jerusalem": the he alias "י-ם" is not like a label
+- Q1218 "Jerusalem": the he alias "ציון" is not like a label
+- Q1218 "Jerusalem": the he alias "אריאל" is not like a label
+- Q1218 "Jerusalem": the he alias "עיר הקודש" is not like a label
+- Q1479 "Bordeaux": the en alias "Bordèu" is not like a label
+- Q1479 "Bordeaux": the en alias "Bordele" is not like a label
+- Q1479 "Bordeaux": the en alias "Bordeu" is not like a label
+- Q1479 "Bordeaux": the en alias "Commune-Franklin" is not like a label
+- Q1519 "Abu Dhabi": the ar alias "بوظبي" is not like a label
+- Q1524 "Athens": the en alias "Athens city" is not like a label
+- Q1524 "Athens": the en alias "Athenae" is not like a label
+- Q1530 "Baghdad": the en alias "Bagdat" is not like a label
+- Q1530 "Baghdad": the ar alias "مدينة السلام" is not like a label
+- Q1530 "Baghdad": the ar alias "بغداد الرشيد" is not like a label
+- Q1530 "Baghdad": the he alias "בגדד" is not like a label
+- Q1754 "Stockholm": the en alias "Sthlm" is not like a label
+- Q1754 "Stockholm": the en alias "STHLM" is not like a label
+- Q1754 "Stockholm": the he alias "שטוקהולם" is not like a label
+- Q1757 "Helsinki": the en alias "Helsingfors" is not like a label
+- Q1757 "Helsinki": the en alias "Helsingia" is not like a label
+- Q1757 "Helsinki": the en alias "Helsingin kaupunki" is not like a label
+- Q1757 "Helsinki": the en alias "Stadi" is not like a label
+- Q1757 "Helsinki": the en alias "Hesa" is not like a label
+- Q1761 "Dublin": the en alias "Baile Átha Cliath" is not like a label
+- Q1761 "Dublin": the en alias "Dublin city" is not like a label
+- Q1761 "Dublin": the en alias "City of Dublin" is not like a label
+- Q1761 "Dublin": the en alias "Dublin, Ireland" is not like a label
+- Q1761 "Dublin": the ar alias "دوبلن" is not like a label
+- Q1761 "Dublin": the he alias "בלה קלייה" is not like a label
+- Q1794 "Frankfurt": the en alias "Frankfurt/Main" is not like a label
+- Q1794 "Frankfurt": the en alias "Frankfurt (Main)" is not like a label
+- Q1794 "Frankfurt": the en alias "Frankfort-on-the-Main" is not like a label
+- Q1794 "Frankfurt": the en alias "Kreisfreie Stadt Frankfurt am Main" is no plain name
+- Q1794 "Frankfurt": the en alias "Frankfurt, Germany" is not like a label
+- Q1794 "Frankfurt": the en alias "Frankfurt am Main, Germany" is not like a label
+- Q1794 "Frankfurt": the en alias "Francfort" is not like a label
+- Q1794 "Frankfurt": the en alias "Frankfurt am Main" is not like a label
+- Q1794 "Frankfurt": the he alias "פרַנקפורט דמיין" is not like a label
+- Q1794 "Frankfurt": the he alias "פפדַ"ם" is not like a label
+- Q1794 "Frankfurt": the he alias "פרנקפורט על הנהר מיין" is not like a label
+- Q1794 "Frankfurt": the he alias "פרנקפורט" is not like a label
+- Q1963 "Khartoum": the he alias "חרטום" is not like a label
+- Q3042 "Offenbach am Main": the en alias "Offenbach/Main" is not like a label
+- Q3042 "Offenbach am Main": the en alias "Offenbach" is not like a label
+- Q3042 "Offenbach am Main": the he alias "אפענבאך" is not like a label
+- Q3042 "Offenbach am Main": the he alias "אפנבך" is not like a label
+- Q3042 "Offenbach am Main": the he alias "אופיבאך" is not like a label
+- Q3688 "Nouakchott": the en alias "Nouakchott, Mauritania" is not like a label
+- Q3688 "Nouakchott": the en alias "Nawākshūṭ" is not like a label
+- Q3688 "Nouakchott": the en alias "Nawakshut" is not like a label
+- Q3688 "Nouakchott": the en alias "Capital of Mauritania" is not like a label
+- Q3688 "Nouakchott": the en alias "Nuwākshūṭ" is not like a label
+- Q3688 "Nouakchott": the ar alias "انواكشوط" is not like a label
+- Q3688 "Nouakchott": the ar alias "نواقشط" is not like a label
+- Q3688 "Nouakchott": the ar alias "نواكشط" is not like a label
+- Q3688 "Nouakchott": the ar alias "نوق الشط" is not like a label
+- Q3688 "Nouakchott": the ar alias "نواقشوط" is not like a label
+- Q3688 "Nouakchott": the ar alias "عاصمة موريتانيا" is not like a label
+- Q3692 "Riyadh": the ar alias "عاصمة السعودية" is not like a label
+- Q3692 "Riyadh": the ar alias "العاصمة السعودية" is not like a label
+- Q3692 "Riyadh": the ar alias "اليمامة" is not like a label
+- Q3766 "Damascus": the en alias "Sham city" is not like a label
+- Q3766 "Damascus": the en alias "Jasmine city" is not like a label
+- Q3766 "Damascus": the en alias "Mint of Damascus" is not like a label
+- Q3766 "Damascus": the ar alias "الشام" is not like a label
+- Q3766 "Damascus": the ar alias "مدينة الياسمين" is not like a label
+- Q3805 "Amman": the en alias "Amman, Jordan" is not like a label
+- Q3805 "Amman": the en alias "Philadelphia" is not like a label
+- Q3805 "Amman": the en alias "Mint of Philadelphia" is not like a label
+- Q3805 "Amman": the ar alias "عمّون" is not like a label
+- Q3805 "Amman": the he alias "רבת עמון" is not like a label
+
+## Dates that are left out, for a person
+
+- Q84 "London": founded in 47
+- Q87 "Alexandria": founded in -331
+- Q90 "Paris": founded in -300
+- Q1218 "Jerusalem": founded in -4000
+- Q1479 "Bordeaux": founded in -500
+- Q1524 "Athens": founded in -7000
+- Q1794 "Frankfurt": founded in 100
+- Q3766 "Damascus": founded in -2000
+- Q35484 "Medina": founded in -900
+- Q47492 "Gaza City": founded in -1500
+- Q131301 "Homs": founded in -2000
+- Q182640 "Ta'if": founded in 501
+- Q985531 "Tulkarm": founded in -3000
+
+## Must not miss: the items of the list without a place record
+
+- 110 of 1000
+- Q791823 "Temple of Awwam": is a monument
+- Q16120623 "Barran Temple": is a monument
+- Q119047189 "Ancient Dam of Ma’rib": is a monument
+- a line that the content-safety rule holds back (entry 3)
+- Q12209799 "no label": no name in Latin letters
+- Q20191045 "Al-Masajid": is a monument
+- Q12184544 "no label": no name in Latin letters
+- Q12185761 "no label": no name in Latin letters
+- Q12186298 "no label": no name in Latin letters
+- Q12187366 "no label": no name in Latin letters
+- Q12188610 "no label": no name in Latin letters
+- Q12189023 "no label": no name in Latin letters
+- Q12192403 "no label": no name in Latin letters
+- Q12211900 "no label": no name in Latin letters
+- Q12233434 "no label": no name in Latin letters
+- Q20415469 "no label": no name in Latin letters
+- Q29871702 "Jabal Dihrān": below the floor
+- Q29872939 "Jabal Fiddah": below the floor
+- Q5673995 "no label": no name in Latin letters
+- Q5700508 "no label": no name in Latin letters
+- Q7440528 "no label": no name in Latin letters
+- Q12183128 "no label": no name in Latin letters
+- Q12183499 "no label": no name in Latin letters
+- Q12184098 "no label": no name in Latin letters
+- Q12184750 "no label": no name in Latin letters
+- Q12184877 "no label": no name in Latin letters
+- Q12184927 "no label": no name in Latin letters
+- Q12185386 "no label": no name in Latin letters
+- Q12185451 "no label": no name in Latin letters
+- Q12185463 "no label": no name in Latin letters
+- Q12185507 "no label": no name in Latin letters
+- Q12186058 "no label": no name in Latin letters
+- Q12186163 "no label": no name in Latin letters
+- Q12186199 "no label": no name in Latin letters
+- Q12186296 "no label": no name in Latin letters
+- Q12186331 "no label": no name in Latin letters
+- Q12186477 "no label": no name in Latin letters
+- Q12186483 "no label": no name in Latin letters
+- Q12186485 "no label": no name in Latin letters
+- Q12186493 "no label": no name in Latin letters
+- Q12186505 "no label": no name in Latin letters
+- Q12186787 "no label": no name in Latin letters
+- Q12186921 "no label": no name in Latin letters
+- Q12186928 "no label": no name in Latin letters
+- Q12186944 "no label": no name in Latin letters
+- Q12186987 "no label": no name in Latin letters
+- Q12187127 "no label": no name in Latin letters
+- Q12187186 "no label": no name in Latin letters
+- Q12187194 "no label": no name in Latin letters
+- Q12187525 "no label": no name in Latin letters
+- Q12187558 "no label": no name in Latin letters
+- Q12187624 "no label": no name in Latin letters
+- Q12187680 "no label": no name in Latin letters
+- Q12187714 "no label": no name in Latin letters
+- Q12187751 "no label": no name in Latin letters
+- Q12187797 "no label": no name in Latin letters
+- Q12187799 "no label": no name in Latin letters
+- Q12187953 "no label": no name in Latin letters
+- Q12187954 "no label": no name in Latin letters
+- Q12188030 "no label": no name in Latin letters
+- Q12188088 "no label": no name in Latin letters
+- Q12188319 "no label": no name in Latin letters
+- Q12188674 "no label": no name in Latin letters
+- Q12188869 "no label": no name in Latin letters
+- Q12188974 "no label": no name in Latin letters
+- Q12188987 "no label": no name in Latin letters
+- Q12189422 "no label": no name in Latin letters
+- Q12189449 "no label": no name in Latin letters
+- Q12189530 "no label": no name in Latin letters
+- Q12189556 "no label": no name in Latin letters
+- Q12189601 "no label": no name in Latin letters
+- Q12189776 "no label": no name in Latin letters
+- Q12189868 "no label": no name in Latin letters
+- Q12189878 "no label": no name in Latin letters
+- Q12189883 "no label": no name in Latin letters
+- Q12190000 "no label": no name in Latin letters
+- Q12190071 "no label": no name in Latin letters
+- Q12190078 "no label": no name in Latin letters
+- Q12190227 "no label": no name in Latin letters
+- Q12190237 "no label": no name in Latin letters
+- Q12190338 "no label": no name in Latin letters
+- Q12190468 "no label": no name in Latin letters
+- Q12190515 "no label": no name in Latin letters
+- Q12190542 "no label": no name in Latin letters
+- Q12190547 "no label": no name in Latin letters
+- Q12190631 "no label": no name in Latin letters
+- Q12190696 "no label": no name in Latin letters
+- Q12190793 "no label": no name in Latin letters
+- Q12190910 "no label": no name in Latin letters
+- Q12190915 "no label": no name in Latin letters
+- Q12191282 "no label": no name in Latin letters
+- Q12191320 "no label": no name in Latin letters
+- Q12191343 "no label": no name in Latin letters
+- Q12191358 "no label": no name in Latin letters
+- Q12191400 "no label": no name in Latin letters
+- Q12191414 "no label": no name in Latin letters
+- Q12191415 "no label": no name in Latin letters
+- Q12191422 "no label": no name in Latin letters
+- Q12191447 "no label": no name in Latin letters
+- Q12191480 "no label": no name in Latin letters
+- Q12191689 "no label": no name in Latin letters
+- Q12192260 "no label": no name in Latin letters
+- Q12192404 "no label": no name in Latin letters
+- Q12192449 "no label": no name in Latin letters
+- Q12192543 "no label": no name in Latin letters
+- Q12192588 "no label": no name in Latin letters
+- Q12192676 "no label": no name in Latin letters
+- Q12192696 "no label": no name in Latin letters
+- Q12192719 "no label": no name in Latin letters
+- Q12192728 "no label": no name in Latin letters
+
+## Height model
+
+- 775 read
+- 13 with a sourced number at Wikidata
+- 2465 excluded
+- 89 without a square
+
+## Places already in a selected list
+
+- Q138986: place/zabid
+- Q2471: place/sanaa
+- Q275755: place/al-hudaydah-governorate; its selected record gives its own position and no in_area relation
+- Q466216: place/taizz

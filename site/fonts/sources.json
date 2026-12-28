@@ -1,126 +1,6 @@
 {
- "about": "The faces of The Terraces, as the packages @fontsource/alegreya, @fontsource/alegreya-sans, @fontsource/markazi-text and @fontsource/scheherazade-new (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. Of Scheherazade New the museum serves one sign alone, U+FDFA, and `museum fonts:subset` cuts the served files from them. The licence of each face stands beside its files in site/fonts/src/.",
+ "about": "The full Alegreya, Alegreya Sans and Markazi Text source faces from Google Fonts. The original licences stand beside the files. The Arabic honorific and Hebrew faces keep their own licences.",
  "faces": [
-  {
-   "family": "Alegreya",
-   "file": "alegreya/alegreya-latin-400-italic.woff2",
-   "weight": "400",
-   "style": "italic",
-   "subsets": [
-    "latin"
-   ],
-   "licence": "alegreya/LICENSE"
-  },
-  {
-   "family": "Alegreya",
-   "file": "alegreya/alegreya-latin-400-normal.woff2",
-   "weight": "400",
-   "style": "normal",
-   "subsets": [
-    "latin"
-   ],
-   "licence": "alegreya/LICENSE"
-  },
-  {
-   "family": "Alegreya",
-   "file": "alegreya/alegreya-latin-700-normal.woff2",
-   "weight": "700",
-   "style": "normal",
-   "subsets": [
-    "latin"
-   ],
-   "licence": "alegreya/LICENSE"
-  },
-  {
-   "family": "Alegreya",
-   "file": "alegreya/alegreya-latin-ext-400-italic.woff2",
-   "weight": "400",
-   "style": "italic",
-   "subsets": [
-    "latin-ext"
-   ],
-   "licence": "alegreya/LICENSE"
-  },
-  {
-   "family": "Alegreya",
-   "file": "alegreya/alegreya-latin-ext-400-normal.woff2",
-   "weight": "400",
-   "style": "normal",
-   "subsets": [
-    "latin-ext"
-   ],
-   "licence": "alegreya/LICENSE"
-  },
-  {
-   "family": "Alegreya",
-   "file": "alegreya/alegreya-latin-ext-700-normal.woff2",
-   "weight": "700",
-   "style": "normal",
-   "subsets": [
-    "latin-ext"
-   ],
-   "licence": "alegreya/LICENSE"
-  },
-  {
-   "family": "Alegreya Sans",
-   "file": "alegreya-sans/alegreya-sans-latin-400-normal.woff2",
-   "weight": "400",
-   "style": "normal",
-   "subsets": [
-    "latin"
-   ],
-   "licence": "alegreya-sans/LICENSE"
-  },
-  {
-   "family": "Alegreya Sans",
-   "file": "alegreya-sans/alegreya-sans-latin-700-normal.woff2",
-   "weight": "700",
-   "style": "normal",
-   "subsets": [
-    "latin"
-   ],
-   "licence": "alegreya-sans/LICENSE"
-  },
-  {
-   "family": "Alegreya Sans",
-   "file": "alegreya-sans/alegreya-sans-latin-ext-400-normal.woff2",
-   "weight": "400",
-   "style": "normal",
-   "subsets": [
-    "latin-ext"
-   ],
-   "licence": "alegreya-sans/LICENSE"
-  },
-  {
-   "family": "Alegreya Sans",
-   "file": "alegreya-sans/alegreya-sans-latin-ext-700-normal.woff2",
-   "weight": "700",
-   "style": "normal",
-   "subsets": [
-    "latin-ext"
-   ],
-   "licence": "alegreya-sans/LICENSE"
-  },
-  {
-   "family": "Markazi Text",
-   "file": "markazi-text/markazi-text-arabic-400-normal.woff2",
-   "weight": "400",
-   "style": "normal",
-   "subsets": [
-    "arab"
-   ],
-   "licence": "markazi-text/LICENSE"
-  },
-  {
-   "family": "Markazi Text",
-   "file": "markazi-text/markazi-text-arabic-700-normal.woff2",
-   "weight": "700",
-   "style": "normal",
-   "subsets": [
-    "arab"
-   ],
-   "licence": "markazi-text/LICENSE"
-  },
   {
    "family": "Scheherazade New",
    "file": "scheherazade-new/scheherazade-new-arabic-400-normal.woff2",
@@ -130,6 +10,117 @@
     "arab"
    ],
    "licence": "scheherazade-new/LICENSE"
+  },
+  {
+   "family": "Noto Sans Hebrew",
+   "file": "NotoSansHebrew.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "hebr"
+   ],
+   "licence": "noto-sans-hebrew-LICENSE.txt",
+   "axes": {
+    "wght": 400,
+    "wdth": 100
+   }
+  },
+  {
+   "family": "Alegreya",
+   "file": "alegreya/Alegreya[wght].ttf",
+   "weight": "400",
+   "style": "normal",
+   "licence": "alegreya/OFL.txt",
+   "axes": {
+    "wght": 400
+   }
+  },
+  {
+   "family": "Alegreya",
+   "file": "alegreya/Alegreya[wght].ttf",
+   "weight": "700",
+   "style": "normal",
+   "licence": "alegreya/OFL.txt",
+   "axes": {
+    "wght": 700
+   }
+  },
+  {
+   "family": "Alegreya",
+   "file": "alegreya/Alegreya-Italic[wght].ttf",
+   "weight": "400",
+   "style": "italic",
+   "licence": "alegreya/OFL.txt",
+   "axes": {
+    "wght": 400
+   }
+  },
+  {
+   "family": "Alegreya Sans",
+   "file": "alegreyasans/AlegreyaSans-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "licence": "alegreyasans/OFL.txt"
+  },
+  {
+   "family": "Alegreya Sans",
+   "file": "alegreyasans/AlegreyaSans-Bold.ttf",
+   "weight": "700",
+   "style": "normal",
+   "licence": "alegreyasans/OFL.txt"
+  },
+  {
+   "family": "Markazi Text",
+   "file": "markazitext/MarkaziText[wght].ttf",
+   "weight": "400",
+   "style": "normal",
+   "licence": "markazitext/OFL.txt",
+   "axes": {
+    "wght": 400
+   }
+  },
+  {
+   "family": "Markazi Text",
+   "file": "markazitext/MarkaziText[wght].ttf",
+   "weight": "700",
+   "style": "normal",
+   "licence": "markazitext/OFL.txt",
+   "axes": {
+    "wght": 700
+   }
+  },
+  {
+   "family": "Libertinus Serif",
+   "file": "LibertinusSerif-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "latin",
+    "latin-ext"
+   ],
+   "licence": "libertinus-serif-LICENSE.txt"
+  },
+  {
+   "family": "Libertinus Serif",
+   "file": "LibertinusSerif-Italic.ttf",
+   "weight": "400",
+   "style": "italic",
+   "subsets": [
+    "latin",
+    "latin-ext"
+   ],
+   "licence": "libertinus-serif-LICENSE.txt"
+  },
+  {
+   "family": "Libertinus Serif",
+   "file": "LibertinusSerif-Bold.ttf",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "latin",
+    "latin-ext"
+   ],
+   "licence": "libertinus-serif-LICENSE.txt"
   }
  ]
 }

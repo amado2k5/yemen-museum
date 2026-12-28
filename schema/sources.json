@@ -514,7 +514,7 @@
    "terms": "Generally not subject to copyright in the United States; a picture by a third party is not used"
   },
   {
-   "id": "source/copernicus-dem",
+   "id": "source/copernicus-dem-glo30",
    "kind": "dataset",
    "label": "Copernicus DEM GLO-30",
    "desc": "A height model of the land",

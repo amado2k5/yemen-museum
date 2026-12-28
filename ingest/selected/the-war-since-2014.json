@@ -33,8 +33,12 @@
    "x": {
     "s": {
      "desc": 1,
-     "geo": 0
-    }
+     "geo": 0,
+     "ext": {
+      "wikidata": 0
+     }
+    },
+    "unit": "sanaa-city"
    },
    "src": [
     {
@@ -52,7 +56,13 @@
      "loc": "the heights of the museum",
      "note": "The step on which a place stands is a choice of the museum."
     }
-   ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q2471",
+     "line": "wikidata/Q2471.json"
+    }
+   }
   },
   {
    "id": "monument/great-mosque-of-sanaa",

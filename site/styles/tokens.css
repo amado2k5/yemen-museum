@@ -7,8 +7,8 @@
 :root {
   --s-1: .79rem; --s0: 1rem; --s1: 1.25rem; --s2: 1.5625rem; --s3: 1.953rem; --s4: 2.441rem; --s5: 3.052rem;
   --step: 0px; --column: 44rem;
-  --reading: "Alegreya", "Alegreya fallback", serif;
-  --interface: "Alegreya Sans", "Alegreya", "Alegreya Sans fallback", sans-serif;
+  --reading: "Alegreya", "Libertinus Serif", "Alegreya fallback", serif;
+  --interface: "Alegreya Sans", "Alegreya", "Libertinus Serif", "Alegreya Sans fallback", sans-serif;
 }
 html { font-size: 118.75%; }
 @media (min-width: 1600px) { html { font-size: 128.125%; } }
