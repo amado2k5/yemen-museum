@@ -18,3 +18,12 @@
 - `place/wadi-dhaba`: 1 name(s) dropped by the name guard
 - `place/wadi-sirr`: 1 name(s) dropped by the name guard
 - `place/waraf`: 1 name(s) dropped by the name guard
+
+## im
+
+- `person/abd-al-rahim-al-burai`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-al-ulayf`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+
+## What waits for a record
+
+- 248 edge(s) lead to a Wikidata number that no record of the museum has yet; they are written when a step makes the record
