@@ -589,9 +589,11 @@ CHROME_READ = {
 }
 
 
-# The UN meeting records below were read through the web reader on 28 December.
+# These UN records were read through the web reader on 28 December.
 # The browser did not show the relevant passages. Only these exact addresses qualify.
 WEB_READ = {
+    'https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf',
+    'https://legal.un.org/riaa/cases/vol_XXII/335-410.pdf',
     'https://digitallibrary.un.org/nanna/record/286467/files/A_54_PV.19-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=23',
     'https://documents.un.org/api/symbol/access?l=en&s=S/PV.7999&t=pdf',
 }
