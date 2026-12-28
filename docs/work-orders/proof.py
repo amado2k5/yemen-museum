@@ -583,7 +583,10 @@ CLOSED = re.compile(r'(?<![/\w])https?://([a-z0-9-]+\.)*(un\.org|undocs\.org|une
 
 # The 27 December browser rule permits sources read in Chrome. Keep the
 # closed-host check for all other addresses and future unverified documents.
-CHROME_READ = {'https://www.bic.org/situation-in-yemen/background'}
+CHROME_READ = {
+    'https://www.bic.org/situation-in-yemen/background',
+    'https://www.un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/OMN-YEM1992IB.PDF',
+}
 
 
 def same(label):
