@@ -4,7 +4,7 @@ Each entry identifies the account, the document and the passage examined.
 
 Before: 47 pages; 2 have every needed account in hand; 5 have one gap; 40 would wait.
 
-After: 47 pages; 27 have every needed account in hand; 6 have one gap; 14 would wait.
+After: 47 pages; 28 have every needed account in hand; 6 have one gap; 13 would wait.
 
 These are the checker’s counts. The research on the Muhamasheen still needs academic corroboration. A single study does not establish a consensus.
 
@@ -66,6 +66,7 @@ These are the checker’s counts. The research on the Muhamasheen still needs ac
 | `monument/the-grave-of-hud` | `The Hadramis' own account` | needed | Masoud Amshush, Annual visits in Hadramawt, Al-Rai Press, 22 December 2018 | https://alraipress.net/news49972.html | Copyright reserved, read and cited | Yes. The author identifies Sayun in Hadramawt as his birthplace at https://amshoosh.wordpress.com/about/. | Opening paragraphs and discussion of the annual commemorations. Amshush distinguishes the visit to Hud from commemorations held on the anniversary of a scholar’s death. | 2026-12-28 |
 | `event/the-airlift-of-1949-and-1950` | `Official position of Israel` | needed | Ministry of Defense and IDF Archive, Operation Magic Carpet, exhibition, 8 September 2015 | https://archives.mod.gov.il/FocusOn/Pages/080915.aspx | no licence printed: read and cited, no copy | Yes. The Israeli Ministry of Defense archive presents the operation in its own exhibition. | Opening and closing paragraphs. The archive describes flights from Aden and gives separate estimates for passengers from Yemen, Aden, Djibouti and Eritrea. | 2026-12-28 |
 | `event/the-airlift-of-1949-and-1950` | `The Jews of Yemen's own account` | needed | Simon Adawi, testimony on Yosef and Turkiya (Zabib) Adawi, Amram, undated | https://edut-amram.org/en/testimonies/yosef-turkia-adawi/ | All rights reserved to Amram | Yes. Adawi gives his family’s account in his own words. | Under The parents, Adawi describes the family’s departure from Thula in 1949, the journey on foot to the camp outside Aden and the flight to Israel. | 2026-12-28 |
+| `event/the-exile-to-mawza` | `The Jews of Yemen's own account` | needed | Amram Qorah, Saarat Teman, Jerusalem, 1954, Project Ben-Yehuda | https://benyehuda.org/read/44681 | Public domain, as marked by Project Ben-Yehuda. Qorah died in 1952 | Yes. The title page identifies Qorah as the last chief rabbi of the Jewish community in Yemen. He recounts the exile and cites a prayer book copied in 1710. | Passage at notes 11–13. Qorah describes the order to leave for Mawza, the loss of family records and the marginal testimony in a prayer book. | 2026-12-28 |
 
 ## Searched for and not found
 
