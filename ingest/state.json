@@ -1,0 +1,2475 @@
+{
+ "v": 1,
+ "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
+ "shards": {
+  "im": "im",
+  "places": "places",
+  "schema": "base",
+  "selected-borders-and-islands": "borders-and-islands",
+  "selected-first": "first-records",
+  "selected-the-war-since-2014": "the-war-since-2014"
+ },
+ "heirs": {},
+ "open": {
+  "person/abd-al-rahim-al-burai": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abd-al-wahhab-ibn-dawud-yemen": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-al-ghayth-ibn-jamil": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-al-khattab-abd-al-ala-al-maafiri": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low"
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-amir-al-ashari": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q805",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "died_in",
+      "wikidata:Q4830138",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ahmad-ibn-abdallah-al-asabi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-akwa-muhammad-ibn-ali": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-firuzabadi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q794",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q721060",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "author_of",
+      "wikidata:Q6404694",
+      {
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-janadari-ahmad-ibn-abd-allah": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-kawkabani-1756": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-malik-al-masud-ibn-al-kamil": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "child_of",
+      "wikidata:Q293464",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-qadi-al-rashid-al-aswani": {
+   "rel": [
+    [
+     0,
+     [
+      "travelled_to",
+      "wikidata:Q805",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-qaqa-ibn-amr": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q3494688",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-shawkani": {
+   "rel": [
+    [
+     2,
+     [
+      "author_of",
+      "wikidata:Q12230295",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "author_of",
+      "wikidata:Q16284306",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "author_of",
+      "wikidata:Q19455173",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "author_of",
+      "wikidata:Q25461769",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "author_of",
+      "wikidata:Q25461778",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "author_of",
+      "wikidata:Q6833126",
+      {
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-zahir-yahya-rasulid": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ali-ibn-ahmad-al-asbahi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ali-ibn-rasul": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/amir-ibn-muhammad-yemen": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/asad-ibn-yafar": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "cert": "medium",
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ashraf-umar-rasulid": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/asma-bint-shihab-al-sulayhiyya": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/bakhraq-muhammad-ibn-umar": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/husam-al-din-al-abiwardi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/husayn-ibn-abd-al-rahman-al-ahdal": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-ulayf": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-hayy-al-tujibi-al-hasan-ibn-muhammad": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q805",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/idris-ibn-abdallah": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q178663",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/layla-bint-al-khatim": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q425144",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/malik-al-ashtar": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q735876",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mansur-umar-ibn-ali-rasuli": {
+   "rel": [
+    [
+     2,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muadh-ibn-jabal": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q2291435",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q425144",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "participated_in",
+      "wikidata:Q486124",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "travelled_to",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "from": 631,
+       "circa": true,
+       "to": 632,
+       "note": "to by tradition",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muayyad-dawud-rasulid": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-ibn-ibrahim-al-sahuli": {
+   "rel": [
+    [
+     3,
+     [
+      "buried_in",
+      "wikidata:Q42004",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-ibn-najah": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muzaffar-yusuf-rasulid": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/nashwan-al-himyari": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/nasrallah-ibn-qalaqis": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/quzman": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q488278",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/shaykh-ibn-abdallah-aydarus": {
+   "rel": [
+    [
+     0,
+     [
+      "teacher_of",
+      "wikidata:Q3147445",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sultan-kenadid": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/tawakkol-karman": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/tawus-ibn-kaysan": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q805",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/umar-bin-hafiz": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/umar-ibn-al-muzaffar-al-ashraf": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/umm-ruman": {
+   "rel": [
+    [
+     2,
+     [
+      "spouse_of",
+      "wikidata:Q334923",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/wasif-al-turki": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q170047",
+      {
+       "cert": "medium",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "place/al-ara": {
+   "rel": [
+    [
+     0,
+     [
+      "located_in",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "place/damuna": {
+   "rel": [
+    [
+     0,
+     [
+      "located_in",
+      "wikidata:Q203299",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "work/ahmed-el-sayed-seerah-2026-ep20": {
+   "rel": [
+    [
+     0,
+     [
+      "about",
+      "wikidata:Q2121486"
+     ]
+    ],
+    [
+     1,
+     [
+      "about",
+      "wikidata:Q7216266"
+     ]
+    ],
+    [
+     2,
+     [
+      "about",
+      "wikidata:Q12187913"
+     ]
+    ],
+    [
+     3,
+     [
+      "about",
+      "wikidata:Q4703267"
+     ]
+    ],
+    [
+     4,
+     [
+      "about",
+      "wikidata:Q293554"
+     ]
+    ],
+    [
+     5,
+     [
+      "about",
+      "wikidata:Q461096"
+     ]
+    ],
+    [
+     6,
+     [
+      "about",
+      "wikidata:Q1110702"
+     ]
+    ],
+    [
+     7,
+     [
+      "about",
+      "wikidata:Q314781"
+     ]
+    ],
+    [
+     8,
+     [
+      "about",
+      "wikidata:Q1147498"
+     ]
+    ],
+    [
+     9,
+     [
+      "about",
+      "wikidata:Q334923"
+     ]
+    ],
+    [
+     11,
+     [
+      "about",
+      "wikidata:Q888904"
+     ]
+    ],
+    [
+     12,
+     [
+      "about",
+      "wikidata:Q12228523"
+     ]
+    ],
+    [
+     13,
+     [
+      "about",
+      "wikidata:Q6541274"
+     ]
+    ],
+    [
+     14,
+     [
+      "about",
+      "wikidata:Q22688930"
+     ]
+    ],
+    [
+     15,
+     [
+      "about",
+      "wikidata:Q37731"
+     ]
+    ],
+    [
+     16,
+     [
+      "about",
+      "wikidata:Q1607512"
+     ]
+    ],
+    [
+     17,
+     [
+      "about",
+      "wikidata:Q307630"
+     ]
+    ],
+    [
+     18,
+     [
+      "about",
+      "wikidata:Q293565"
+     ]
+    ],
+    [
+     19,
+     [
+      "about",
+      "wikidata:Q8467"
+     ]
+    ],
+    [
+     20,
+     [
+      "about",
+      "wikidata:Q1647162"
+     ]
+    ],
+    [
+     21,
+     [
+      "about",
+      "wikidata:Q486124"
+     ]
+    ],
+    [
+     22,
+     [
+      "about",
+      "wikidata:Q805"
+     ]
+    ],
+    [
+     23,
+     [
+      "about",
+      "wikidata:Q5951105"
+     ]
+    ],
+    [
+     24,
+     [
+      "about",
+      "wikidata:Q334847"
+     ]
+    ],
+    [
+     25,
+     [
+      "about",
+      "wikidata:Q1110653"
+     ]
+    ],
+    [
+     26,
+     [
+      "about",
+      "wikidata:Q2739346"
+     ]
+    ],
+    [
+     27,
+     [
+      "about",
+      "wikidata:Q2138599"
+     ]
+    ],
+    [
+     28,
+     [
+      "about",
+      "wikidata:Q12217763"
+     ]
+    ],
+    [
+     29,
+     [
+      "about",
+      "wikidata:Q1110826"
+     ]
+    ],
+    [
+     30,
+     [
+      "about",
+      "wikidata:Q335170"
+     ]
+    ],
+    [
+     31,
+     [
+      "about",
+      "wikidata:Q1145321"
+     ]
+    ],
+    [
+     32,
+     [
+      "about",
+      "wikidata:Q1110691"
+     ]
+    ],
+    [
+     33,
+     [
+      "about",
+      "wikidata:Q6399717"
+     ]
+    ],
+    [
+     34,
+     [
+      "about",
+      "wikidata:Q1647771"
+     ]
+    ],
+    [
+     35,
+     [
+      "about",
+      "wikidata:Q12222356"
+     ]
+    ],
+    [
+     36,
+     [
+      "about",
+      "wikidata:Q380184"
+     ]
+    ],
+    [
+     37,
+     [
+      "about",
+      "wikidata:Q423557"
+     ]
+    ],
+    [
+     38,
+     [
+      "about",
+      "wikidata:Q1112728"
+     ]
+    ],
+    [
+     39,
+     [
+      "about",
+      "wikidata:Q335355"
+     ]
+    ],
+    [
+     40,
+     [
+      "about",
+      "wikidata:Q42104"
+     ]
+    ],
+    [
+     41,
+     [
+      "about",
+      "wikidata:Q7487697"
+     ]
+    ],
+    [
+     42,
+     [
+      "about",
+      "wikidata:Q16151319"
+     ]
+    ],
+    [
+     43,
+     [
+      "about",
+      "wikidata:Q485732"
+     ]
+    ],
+    [
+     44,
+     [
+      "about",
+      "wikidata:Q488278"
+     ]
+    ],
+    [
+     45,
+     [
+      "about",
+      "wikidata:Q42034"
+     ]
+    ],
+    [
+     46,
+     [
+      "about",
+      "wikidata:Q1647787"
+     ]
+    ],
+    [
+     47,
+     [
+      "about",
+      "wikidata:Q334995"
+     ]
+    ],
+    [
+     48,
+     [
+      "about",
+      "wikidata:Q2415791"
+     ]
+    ],
+    [
+     49,
+     [
+      "about",
+      "wikidata:Q312299"
+     ]
+    ],
+    [
+     50,
+     [
+      "about",
+      "wikidata:Q423774"
+     ]
+    ],
+    [
+     51,
+     [
+      "about",
+      "wikidata:Q4115160"
+     ]
+    ],
+    [
+     52,
+     [
+      "about",
+      "wikidata:Q12177895"
+     ]
+    ],
+    [
+     53,
+     [
+      "about",
+      "wikidata:Q76330"
+     ]
+    ],
+    [
+     54,
+     [
+      "about",
+      "wikidata:Q263791"
+     ]
+    ],
+    [
+     55,
+     [
+      "about",
+      "wikidata:Q676801"
+     ]
+    ],
+    [
+     56,
+     [
+      "about",
+      "wikidata:Q1023470"
+     ]
+    ],
+    [
+     57,
+     [
+      "about",
+      "wikidata:Q826083"
+     ]
+    ],
+    [
+     58,
+     [
+      "about",
+      "wikidata:Q297913"
+     ]
+    ],
+    [
+     59,
+     [
+      "about",
+      "wikidata:Q12193319"
+     ]
+    ],
+    [
+     60,
+     [
+      "about",
+      "wikidata:Q9458"
+     ]
+    ],
+    [
+     61,
+     [
+      "about",
+      "wikidata:Q565661"
+     ]
+    ],
+    [
+     62,
+     [
+      "about",
+      "wikidata:Q1639459"
+     ]
+    ],
+    [
+     63,
+     [
+      "about",
+      "wikidata:Q51664"
+     ]
+    ],
+    [
+     64,
+     [
+      "about",
+      "wikidata:Q194226"
+     ]
+    ]
+   ]
+  },
+  "work/ahmed-el-sayed-seerah-lilmuslihin-ep06": {
+   "rel": [
+    [
+     0,
+     [
+      "about",
+      "wikidata:Q9458",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "about",
+      "wikidata:Q37731",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "about",
+      "wikidata:Q1147498",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "about",
+      "wikidata:Q42034",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "about",
+      "wikidata:Q334923",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "about",
+      "wikidata:Q39619",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "about",
+      "wikidata:Q34418",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "about",
+      "wikidata:Q380184",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "about",
+      "wikidata:Q1647787",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "about",
+      "wikidata:Q293565",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "about",
+      "wikidata:Q493136",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "about",
+      "wikidata:Q1147560",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "about",
+      "wikidata:Q1110653",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     13,
+     [
+      "about",
+      "wikidata:Q1112992",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     14,
+     [
+      "about",
+      "wikidata:Q335355",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     15,
+     [
+      "about",
+      "wikidata:Q1607512",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     16,
+     [
+      "about",
+      "wikidata:Q307630",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     17,
+     [
+      "about",
+      "wikidata:Q287317",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     18,
+     [
+      "about",
+      "wikidata:Q1110702",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     19,
+     [
+      "about",
+      "wikidata:Q662348",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     20,
+     [
+      "about",
+      "wikidata:Q770033",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     21,
+     [
+      "about",
+      "wikidata:Q486124",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     22,
+     [
+      "about",
+      "wikidata:Q42104",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     23,
+     [
+      "about",
+      "wikidata:Q488278",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     24,
+     [
+      "about",
+      "wikidata:Q1111158",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     25,
+     [
+      "about",
+      "wikidata:Q1110691",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     27,
+     [
+      "about",
+      "wikidata:Q335170",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     28,
+     [
+      "about",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     29,
+     [
+      "about",
+      "wikidata:Q1111042",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     30,
+     [
+      "about",
+      "wikidata:Q1639459",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     31,
+     [
+      "about",
+      "wikidata:Q1647771",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     32,
+     [
+      "about",
+      "wikidata:Q565661",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     33,
+     [
+      "about",
+      "wikidata:Q4730963",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     34,
+     [
+      "about",
+      "wikidata:Q747731",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     35,
+     [
+      "about",
+      "wikidata:Q398",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     36,
+     [
+      "about",
+      "wikidata:Q12206896",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     37,
+     [
+      "about",
+      "wikidata:Q2739346",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     38,
+     [
+      "about",
+      "wikidata:Q8467",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     40,
+     [
+      "about",
+      "wikidata:Q1050575",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "work/ahmed-el-sayed-seerah-lilmuslihin-ep08": {
+   "rel": [
+    [
+     0,
+     [
+      "about",
+      "wikidata:Q9458"
+     ]
+    ],
+    [
+     2,
+     [
+      "about",
+      "wikidata:Q334923"
+     ]
+    ],
+    [
+     3,
+     [
+      "about",
+      "wikidata:Q2736992"
+     ]
+    ],
+    [
+     4,
+     [
+      "about",
+      "wikidata:Q1147560"
+     ]
+    ],
+    [
+     7,
+     [
+      "about",
+      "wikidata:Q7396324"
+     ]
+    ],
+    [
+     8,
+     [
+      "about",
+      "wikidata:Q423557"
+     ]
+    ],
+    [
+     9,
+     [
+      "about",
+      "wikidata:Q334995"
+     ]
+    ],
+    [
+     10,
+     [
+      "about",
+      "wikidata:Q4120630"
+     ]
+    ],
+    [
+     11,
+     [
+      "about",
+      "wikidata:Q180123"
+     ]
+    ],
+    [
+     12,
+     [
+      "about",
+      "wikidata:Q3457432"
+     ]
+    ],
+    [
+     13,
+     [
+      "about",
+      "wikidata:Q7881225"
+     ]
+    ],
+    [
+     14,
+     [
+      "about",
+      "wikidata:Q27256"
+     ]
+    ],
+    [
+     15,
+     [
+      "about",
+      "wikidata:Q486124"
+     ]
+    ],
+    [
+     16,
+     [
+      "about",
+      "wikidata:Q69326"
+     ]
+    ],
+    [
+     17,
+     [
+      "about",
+      "wikidata:Q423774"
+     ]
+    ],
+    [
+     18,
+     [
+      "about",
+      "wikidata:Q2815298"
+     ]
+    ],
+    [
+     19,
+     [
+      "about",
+      "wikidata:Q297913"
+     ]
+    ],
+    [
+     20,
+     [
+      "about",
+      "wikidata:Q37731"
+     ]
+    ],
+    [
+     21,
+     [
+      "about",
+      "wikidata:Q4730963"
+     ]
+    ],
+    [
+     22,
+     [
+      "about",
+      "wikidata:Q42034"
+     ]
+    ]
+   ]
+  },
+  "work/ahmed-el-sayed-seerah-lilmuslihin-ep09": {
+   "rel": [
+    [
+     0,
+     [
+      "about",
+      "wikidata:Q9458",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "about",
+      "wikidata:Q174495",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "about",
+      "wikidata:Q334923",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "about",
+      "wikidata:Q219228",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "about",
+      "wikidata:Q17032468",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "about",
+      "wikidata:Q2300129",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "about",
+      "wikidata:Q37731",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "about",
+      "wikidata:Q335355",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "about",
+      "wikidata:Q42104",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "about",
+      "wikidata:Q423557",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "about",
+      "wikidata:Q1147498",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     13,
+     [
+      "about",
+      "wikidata:Q486124",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     14,
+     [
+      "about",
+      "wikidata:Q565661",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     15,
+     [
+      "about",
+      "wikidata:Q335170",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     16,
+     [
+      "about",
+      "wikidata:Q2739346",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     17,
+     [
+      "about",
+      "wikidata:Q676801",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     18,
+     [
+      "about",
+      "wikidata:Q263791",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     19,
+     [
+      "about",
+      "wikidata:Q8467",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     20,
+     [
+      "about",
+      "wikidata:Q805",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     21,
+     [
+      "about",
+      "wikidata:Q1639459",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     22,
+     [
+      "about",
+      "wikidata:Q314781",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     23,
+     [
+      "about",
+      "wikidata:Q293565",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     24,
+     [
+      "about",
+      "wikidata:Q4730963",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     25,
+     [
+      "about",
+      "wikidata:Q2138599",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     26,
+     [
+      "about",
+      "wikidata:Q770033",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     27,
+     [
+      "about",
+      "wikidata:Q423774",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     28,
+     [
+      "about",
+      "wikidata:Q1023470",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     29,
+     [
+      "about",
+      "wikidata:Q886659",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     30,
+     [
+      "about",
+      "wikidata:Q1145757",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     31,
+     [
+      "about",
+      "wikidata:Q2046261",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "work/ahmed-el-sayed-seerah-lilmuslihin-ep13": {
+   "rel": [
+    [
+     0,
+     [
+      "about",
+      "wikidata:Q9458",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "about",
+      "wikidata:Q3457432",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "about",
+      "wikidata:Q180226",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "about",
+      "wikidata:Q381240",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "about",
+      "wikidata:Q59706",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "about",
+      "wikidata:Q12193319",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "about",
+      "wikidata:Q334847",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "about",
+      "wikidata:Q3634445",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "about",
+      "wikidata:Q425144",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "about",
+      "wikidata:Q581780",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "about",
+      "wikidata:Q777586",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     13,
+     [
+      "about",
+      "wikidata:Q2303666",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     15,
+     [
+      "about",
+      "wikidata:Q12234969",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     16,
+     [
+      "about",
+      "wikidata:Q486124",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     17,
+     [
+      "about",
+      "wikidata:Q2088170",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     18,
+     [
+      "about",
+      "wikidata:Q12184325",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     19,
+     [
+      "about",
+      "wikidata:Q293599",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     20,
+     [
+      "about",
+      "wikidata:Q12223557",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     21,
+     [
+      "about",
+      "wikidata:Q4115264",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     22,
+     [
+      "about",
+      "wikidata:Q6851010",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     23,
+     [
+      "about",
+      "wikidata:Q4166500",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     24,
+     [
+      "about",
+      "wikidata:Q334923",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     25,
+     [
+      "about",
+      "wikidata:Q1108701",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     26,
+     [
+      "about",
+      "wikidata:Q8467",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     27,
+     [
+      "about",
+      "wikidata:Q488278",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     28,
+     [
+      "about",
+      "wikidata:Q2002479",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     29,
+     [
+      "about",
+      "wikidata:Q1110691",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     30,
+     [
+      "about",
+      "wikidata:Q1111158",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  }
+ }
+}

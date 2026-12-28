@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "about": "Written by \"museum flags:lock\": every record with each protective flag that it carries. The file only grows. A flag of this file leaves a record only with a line of two readers in content/reviews/flags.json. \"closed\" counts what left without a word; \"museum ingest\" writes it.",
+ "flags": {
+  "contested": [
+   "event/the-border-treaty-of-2000",
+   "person/quzman",
+   "topic/the-old-city-of-sanaa-since-2015",
+   "work/ahmed-el-sayed-seerah-2026-ep20",
+   "work/ahmed-el-sayed-seerah-lilmuslihin-ep09",
+   "work/ahmed-el-sayed-seerah-lilmuslihin-ep13"
+  ],
+  "human-remains": [],
+  "image-withheld": [],
+  "modern-dead": [],
+  "no-depiction": [
+   "person/abu-amir-al-ashari",
+   "person/amr-ibn-madikarib",
+   "person/layla-bint-al-khatim",
+   "person/lut",
+   "person/muadh-ibn-jabal",
+   "person/muqbil-ibn-hadi-al-wadii",
+   "person/umm-ruman"
+  ],
+  "prophet-depiction": []
+ }
+}

@@ -1,0 +1,6980 @@
+{
+ "heights": {
+  "place/abis": {
+   "cell": 30,
+   "geo": [
+    14.52083,
+    45.375
+   ],
+   "m": 2020,
+   "square": "N14 E045"
+  },
+  "place/abisama": {
+   "cell": 30,
+   "geo": [
+    13.53864,
+    46.50991
+   ],
+   "m": 120,
+   "square": "N13 E046"
+  },
+  "place/abs": {
+   "cell": 30,
+   "geo": [
+    16.00285,
+    43.19668
+   ],
+   "m": 190,
+   "square": "N16 E043"
+  },
+  "place/abs-city": {
+   "cell": 30,
+   "geo": [
+    16.01911,
+    43.04846
+   ],
+   "m": 100,
+   "square": "N16 E043"
+  },
+  "place/abu-amir": {
+   "cell": 30,
+   "geo": [
+    13.38639,
+    45.41306
+   ],
+   "m": 230,
+   "square": "N13 E045"
+  },
+  "place/abu-diyan": {
+   "cell": 30,
+   "geo": [
+    15.83444,
+    48.6675
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/achoma": {
+   "cell": 30,
+   "geo": [
+    13.81732,
+    43.84113
+   ],
+   "m": 940,
+   "square": "N13 E043"
+  },
+  "place/ad-dabbat": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.36667
+   ],
+   "m": 2340,
+   "square": "N15 E044"
+  },
+  "place/ad-dabr": {
+   "cell": 30,
+   "geo": [
+    15.13333,
+    44.26667
+   ],
+   "m": 2400,
+   "square": "N15 E044"
+  },
+  "place/ad-dafa": {
+   "cell": 30,
+   "geo": [
+    15.17944,
+    43.82361
+   ],
+   "m": 1250,
+   "square": "N15 E043"
+  },
+  "place/ad-dahrah": {
+   "cell": 30,
+   "geo": [
+    14.932,
+    43.867
+   ],
+   "m": 1250,
+   "square": "N14 E043"
+  },
+  "place/ad-dair": {
+   "cell": 30,
+   "geo": [
+    15.07389,
+    43.84583
+   ],
+   "m": 1540,
+   "square": "N15 E043"
+  },
+  "place/ad-dali": {
+   "cell": 30,
+   "geo": [
+    13.69667,
+    44.73083
+   ],
+   "m": 1510,
+   "square": "N13 E044"
+  },
+  "place/ad-dar-al-bayda": {
+   "cell": 30,
+   "geo": [
+    15.13333,
+    44.21667
+   ],
+   "m": 2440,
+   "square": "N15 E044"
+  },
+  "place/ad-dil": {
+   "cell": 30,
+   "geo": [
+    14.66667,
+    43.81667
+   ],
+   "m": 1920,
+   "square": "N14 E043"
+  },
+  "place/ad-dirah": {
+   "cell": 30,
+   "geo": [
+    16.08139,
+    49.12222
+   ],
+   "m": 590,
+   "square": "N16 E049"
+  },
+  "place/ad-dis": {
+   "cell": 30,
+   "geo": [
+    14.91,
+    49.992
+   ],
+   "m": 90,
+   "square": "N14 E049"
+  },
+  "place/ad-diyyu": {
+   "cell": 30,
+   "geo": [
+    13.15,
+    45.31667
+   ],
+   "m": 40,
+   "square": "N13 E045"
+  },
+  "place/ad-dummam": {
+   "cell": 30,
+   "geo": [
+    15.4,
+    44.03333
+   ],
+   "m": 2630,
+   "square": "N15 E044"
+  },
+  "place/ad-durayhimi": {
+   "cell": 30,
+   "geo": [
+    14.63702,
+    43.05505
+   ],
+   "m": 20,
+   "square": "N14 E043"
+  },
+  "place/ad-duru": {
+   "cell": 30,
+   "geo": [
+    14.78333,
+    49.35
+   ],
+   "m": 90,
+   "square": "N14 E049"
+  },
+  "place/ad-durub": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    44.08333
+   ],
+   "m": 2170,
+   "square": "N15 E044"
+  },
+  "place/adab": {
+   "cell": 30,
+   "geo": [
+    15.6167,
+    48.3167
+   ],
+   "m": 740,
+   "square": "N15 E048"
+  },
+  "place/adana": {
+   "cell": 30,
+   "geo": [
+    13.95853,
+    43.98788
+   ],
+   "m": 1180,
+   "square": "N13 E043"
+  },
+  "place/adar": {
+   "cell": 30,
+   "geo": [
+    14.9667,
+    44.2167
+   ],
+   "m": 2760,
+   "square": "N14 E044"
+  },
+  "place/aden": {
+   "cell": 30,
+   "geo": [
+    12.8,
+    45.03333
+   ],
+   "m": 0,
+   "square": "N12 E045"
+  },
+  "place/afish": {
+   "cell": 30,
+   "geo": [
+    15.0833,
+    44.2333
+   ],
+   "m": 2250,
+   "square": "N15 E044"
+  },
+  "place/ahl-fashshash": {
+   "cell": 30,
+   "geo": [
+    13.81667,
+    46.1
+   ],
+   "m": 770,
+   "square": "N13 E046"
+  },
+  "place/ahl-fulays": {
+   "cell": 30,
+   "geo": [
+    13.3,
+    45.33333
+   ],
+   "m": 120,
+   "square": "N13 E045"
+  },
+  "place/ahmad-ash-shaykh": {
+   "cell": 30,
+   "geo": [
+    13.8,
+    46
+   ],
+   "m": 830,
+   "square": "N13 E046"
+  },
+  "place/ahwar": {
+   "cell": 30,
+   "geo": [
+    13.51667,
+    46.7
+   ],
+   "m": 40,
+   "square": "N13 E046"
+  },
+  "place/ailou-kome": {
+   "cell": 30,
+   "geo": [
+    13.87101,
+    43.37661
+   ],
+   "m": 100,
+   "square": "N13 E043"
+  },
+  "place/ajlaniyah": {
+   "cell": 30,
+   "geo": [
+    15.8,
+    48.3167
+   ],
+   "m": 700,
+   "square": "N15 E048"
+  },
+  "place/al-abr": {
+   "cell": 30,
+   "geo": [
+    16.13333,
+    47.23333
+   ],
+   "m": 950,
+   "square": "N16 E047"
+  },
+  "place/al-alam": {
+   "cell": 30,
+   "geo": [
+    13.88333,
+    45.75
+   ],
+   "m": 1870,
+   "square": "N13 E045"
+  },
+  "place/al-aljam": {
+   "cell": 30,
+   "geo": [
+    15.15,
+    44.23333
+   ],
+   "m": 2380,
+   "square": "N15 E044"
+  },
+  "place/al-anan": {
+   "cell": 30,
+   "geo": [
+    16.72167,
+    44.3125
+   ],
+   "m": 2130,
+   "square": "N16 E044"
+  },
+  "place/al-arashi": {
+   "cell": 30,
+   "geo": [
+    15.48333,
+    44.05
+   ],
+   "m": 2580,
+   "square": "N15 E044"
+  },
+  "place/al-aysar": {
+   "cell": 30,
+   "geo": [
+    15.05,
+    44.21667
+   ],
+   "m": 1940,
+   "square": "N15 E044"
+  },
+  "place/al-bahitah": {
+   "cell": 30,
+   "geo": [
+    13.2,
+    45.41667
+   ],
+   "m": 30,
+   "square": "N13 E045"
+  },
+  "place/al-bahiyah": {
+   "cell": 30,
+   "geo": [
+    12.63806,
+    43.95722
+   ],
+   "m": 10,
+   "square": "N12 E043"
+  },
+  "place/al-bahth": {
+   "cell": 30,
+   "geo": [
+    14.53333,
+    48.75
+   ],
+   "m": 530,
+   "square": "N14 E048"
+  },
+  "place/al-barh": {
+   "cell": 30,
+   "geo": [
+    13.44065,
+    43.70338
+   ],
+   "m": 510,
+   "square": "N13 E043"
+  },
+  "place/al-bashawil": {
+   "cell": 30,
+   "geo": [
+    15.03333,
+    43.76667
+   ],
+   "m": 1820,
+   "square": "N15 E043"
+  },
+  "place/al-baslan": {
+   "cell": 30,
+   "geo": [
+    15.98333,
+    43.98333
+   ],
+   "m": 2440,
+   "square": "N15 E043"
+  },
+  "place/al-batinah": {
+   "cell": 30,
+   "geo": [
+    15.81667,
+    48.4
+   ],
+   "m": 690,
+   "square": "N15 E048"
+  },
+  "place/al-bayda": {
+   "cell": 30,
+   "geo": [
+    13.98139,
+    45.57333
+   ],
+   "m": 2000,
+   "square": "N13 E045"
+  },
+  "place/al-buhayrah": {
+   "cell": 30,
+   "geo": [
+    15.96083,
+    48.7175
+   ],
+   "m": 650,
+   "square": "N15 E048"
+  },
+  "place/al-buqayrayn": {
+   "cell": 30,
+   "geo": [
+    14.55,
+    49.13333
+   ],
+   "m": 20,
+   "square": "N14 E049"
+  },
+  "place/al-far": {
+   "cell": 30,
+   "geo": [
+    17.29414,
+    44.1309
+   ],
+   "m": 1880,
+   "square": "N17 E044"
+  },
+  "place/al-fardah": {
+   "cell": 30,
+   "geo": [
+    14.85,
+    48.43333
+   ],
+   "m": 1540,
+   "square": "N14 E048"
+  },
+  "place/al-fisirah": {
+   "cell": 30,
+   "geo": [
+    16,
+    43.91667
+   ],
+   "m": 2260,
+   "square": "N15 E043"
+  },
+  "place/al-ghalil": {
+   "cell": 30,
+   "geo": [
+    15.13333,
+    43.83333
+   ],
+   "m": 1360,
+   "square": "N15 E043"
+  },
+  "place/al-gharah": {
+   "cell": 30,
+   "geo": [
+    14.78333,
+    49.38333
+   ],
+   "m": 80,
+   "square": "N14 E049"
+  },
+  "place/al-ghaydah": {
+   "cell": 30,
+   "geo": [
+    16.2,
+    52.16667
+   ],
+   "m": 30,
+   "square": "N16 E052"
+  },
+  "place/al-ghaydah-al-khadra": {
+   "cell": 30,
+   "geo": [
+    14.21667,
+    48.8
+   ],
+   "m": 110,
+   "square": "N14 E048"
+  },
+  "place/al-ghiras": {
+   "cell": 30,
+   "geo": [
+    15.51667,
+    44.33333
+   ],
+   "m": 2230,
+   "square": "N15 E044"
+  },
+  "place/al-ghurfah": {
+   "cell": 30,
+   "geo": [
+    15.91667,
+    48.73333
+   ],
+   "m": 670,
+   "square": "N15 E048"
+  },
+  "place/al-ghuwayr": {
+   "cell": 30,
+   "geo": [
+    15.01667,
+    48.16667
+   ],
+   "m": 1350,
+   "square": "N15 E048"
+  },
+  "place/al-ghuyaydah": {
+   "cell": 30,
+   "geo": [
+    16.206,
+    52.18
+   ],
+   "m": 20,
+   "square": "N16 E052"
+  },
+  "place/al-hadah": {
+   "cell": 30,
+   "geo": [
+    16.05,
+    48.35
+   ],
+   "m": 750,
+   "square": "N16 E048"
+  },
+  "place/al-hadiyah": {
+   "cell": 30,
+   "geo": [
+    14.526,
+    43.569
+   ],
+   "m": 670,
+   "square": "N14 E043"
+  },
+  "place/al-hajarayn": {
+   "cell": 30,
+   "geo": [
+    15.48333,
+    48.33333
+   ],
+   "m": 790,
+   "square": "N15 E048"
+  },
+  "place/al-hajib": {
+   "cell": 30,
+   "geo": [
+    15.44889,
+    44.14056
+   ],
+   "m": 2230,
+   "square": "N15 E044"
+  },
+  "place/al-hajjarah": {
+   "cell": 30,
+   "geo": [
+    15.0675,
+    43.71722
+   ],
+   "m": 2370,
+   "square": "N15 E043"
+  },
+  "place/al-hajz": {
+   "cell": 30,
+   "geo": [
+    15.65,
+    43.88333
+   ],
+   "m": 2280,
+   "square": "N15 E043"
+  },
+  "place/al-hamam": {
+   "cell": 30,
+   "geo": [
+    13.88333,
+    46.18333
+   ],
+   "m": 840,
+   "square": "N13 E046"
+  },
+  "place/al-hamid-hadhramaut": {
+   "cell": 30,
+   "geo": [
+    15.81667,
+    48.66667
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/al-hanajir": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.06667
+   ],
+   "m": 2570,
+   "square": "N15 E044"
+  },
+  "place/al-harrah": {
+   "cell": 30,
+   "geo": [
+    15.55,
+    44.38333
+   ],
+   "m": 2220,
+   "square": "N15 E044"
+  },
+  "place/al-harshiyat": {
+   "cell": 30,
+   "geo": [
+    14.6,
+    49.16667
+   ],
+   "m": 90,
+   "square": "N14 E049"
+  },
+  "place/al-hashishiyah": {
+   "cell": 30,
+   "geo": [
+    15.45,
+    44.21667
+   ],
+   "m": 2210,
+   "square": "N15 E044"
+  },
+  "place/al-hashwah": {
+   "cell": 30,
+   "geo": [
+    16.88833,
+    44.27361
+   ],
+   "m": 1550,
+   "square": "N16 E044"
+  },
+  "place/al-hatab": {
+   "cell": 30,
+   "geo": [
+    14.53333,
+    44.96667
+   ],
+   "m": 1990,
+   "square": "N14 E044"
+  },
+  "place/al-hatabah": {
+   "cell": 30,
+   "geo": [
+    15.9,
+    44.43333
+   ],
+   "m": 1740,
+   "square": "N15 E044"
+  },
+  "place/al-hatarish": {
+   "cell": 30,
+   "geo": [
+    15.53333,
+    44.26667
+   ],
+   "m": 2170,
+   "square": "N15 E044"
+  },
+  "place/al-haun": {
+   "cell": 30,
+   "geo": [
+    15.45944,
+    44.16056
+   ],
+   "m": 2220,
+   "square": "N15 E044"
+  },
+  "place/al-hawatiyiah": {
+   "cell": 30,
+   "geo": [
+    15.8,
+    49.63333
+   ],
+   "m": 730,
+   "square": "N15 E049"
+  },
+  "place/al-hawi-hadhramaut": {
+   "cell": 30,
+   "geo": [
+    15.917,
+    48.671
+   ],
+   "m": 660,
+   "square": "N15 E048"
+  },
+  "place/al-hawiri": {
+   "cell": 30,
+   "geo": [
+    15.51667,
+    44.13333
+   ],
+   "m": 2240,
+   "square": "N15 E044"
+  },
+  "place/al-hawtah": {
+   "cell": 30,
+   "geo": [
+    14.42778,
+    46.15139
+   ],
+   "m": 1180,
+   "square": "N14 E046"
+  },
+  "place/al-hawwa": {
+   "cell": 30,
+   "geo": [
+    14.83333,
+    49.51667
+   ],
+   "m": 90,
+   "square": "N14 E049"
+  },
+  "place/al-haylah": {
+   "cell": 30,
+   "geo": [
+    14.11667,
+    48.66667
+   ],
+   "m": 30,
+   "square": "N14 E048"
+  },
+  "place/al-hazm": {
+   "cell": 30,
+   "geo": [
+    16.16417,
+    44.77667
+   ],
+   "m": 1110,
+   "square": "N16 E044"
+  },
+  "place/al-hijlah": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    44.53333
+   ],
+   "m": 2160,
+   "square": "N15 E044"
+  },
+  "place/al-hijrah": {
+   "cell": 30,
+   "geo": [
+    15.24083,
+    43.89056
+   ],
+   "m": 1980,
+   "square": "N15 E043"
+  },
+  "place/al-hisn": {
+   "cell": 30,
+   "geo": [
+    13.29314,
+    45.29501
+   ],
+   "m": 120,
+   "square": "N13 E045"
+  },
+  "place/al-hudaydah": {
+   "cell": 30,
+   "geo": [
+    14.80222,
+    42.95111
+   ],
+   "m": 10,
+   "square": "N14 E042"
+  },
+  "place/al-hudhi": {
+   "cell": 30,
+   "geo": [
+    15.21528,
+    43.07083
+   ],
+   "m": 80,
+   "square": "N15 E043"
+  },
+  "place/al-huraydah": {
+   "cell": 30,
+   "geo": [
+    15.6,
+    48.18333
+   ],
+   "m": 780,
+   "square": "N15 E048"
+  },
+  "place/al-husaisa": {
+   "cell": 30,
+   "geo": [
+    15.9854,
+    48.8715
+   ],
+   "m": 640,
+   "square": "N15 E048"
+  },
+  "place/al-huwaylah": {
+   "cell": 30,
+   "geo": [
+    15.48333,
+    48.33333
+   ],
+   "m": 790,
+   "square": "N15 E048"
+  },
+  "place/al-idiz": {
+   "cell": 30,
+   "geo": [
+    15.16667,
+    43.8
+   ],
+   "m": 1250,
+   "square": "N15 E043"
+  },
+  "place/al-irrah": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    44.16667
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/al-jabin": {
+   "cell": 30,
+   "geo": [
+    14.67306,
+    43.58778
+   ],
+   "m": 1150,
+   "square": "N14 E043"
+  },
+  "place/al-jaby": {
+   "cell": 30,
+   "geo": [
+    14.7,
+    43.6
+   ],
+   "m": 2310,
+   "square": "N14 E043"
+  },
+  "place/al-jahiliyah-sana": {
+   "cell": 30,
+   "geo": [
+    15.55,
+    44.2
+   ],
+   "m": 2180,
+   "square": "N15 E044"
+  },
+  "place/al-jaif": {
+   "cell": 30,
+   "geo": [
+    15.63333,
+    44.06667
+   ],
+   "m": 2550,
+   "square": "N15 E044"
+  },
+  "place/al-jalb": {
+   "cell": 30,
+   "geo": [
+    15.33333,
+    43.9
+   ],
+   "m": 2490,
+   "square": "N15 E043"
+  },
+  "place/al-janadib": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    44.25
+   ],
+   "m": 2460,
+   "square": "N15 E044"
+  },
+  "place/al-jannat": {
+   "cell": 30,
+   "geo": [
+    15.68333,
+    43.95
+   ],
+   "m": 2220,
+   "square": "N15 E043"
+  },
+  "place/al-jawl": {
+   "cell": 30,
+   "geo": [
+    13.16139,
+    45.33861
+   ],
+   "m": 40,
+   "square": "N13 E045"
+  },
+  "place/al-jawwah": {
+   "cell": 30,
+   "geo": [
+    15.455,
+    44.145
+   ],
+   "m": 2220,
+   "square": "N15 E044"
+  },
+  "place/al-jayrif": {
+   "cell": 30,
+   "geo": [
+    15.13333,
+    44.3
+   ],
+   "m": 2450,
+   "square": "N15 E044"
+  },
+  "place/al-jiraf": {
+   "cell": 30,
+   "geo": [
+    15.40236,
+    44.20807
+   ],
+   "m": 2230,
+   "square": "N15 E044"
+  },
+  "place/al-jirah": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    44.26667
+   ],
+   "m": 2430,
+   "square": "N15 E044"
+  },
+  "place/al-jirmah": {
+   "cell": 30,
+   "geo": [
+    15.05,
+    43.78333
+   ],
+   "m": 2150,
+   "square": "N15 E043"
+  },
+  "place/al-jirwah": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    43.63333
+   ],
+   "m": 1670,
+   "square": "N15 E043"
+  },
+  "place/al-juhayl": {
+   "cell": 30,
+   "geo": [
+    16.05,
+    49.05
+   ],
+   "m": 600,
+   "square": "N16 E049"
+  },
+  "place/al-jurn": {
+   "cell": 30,
+   "geo": [
+    15.25,
+    44.01667
+   ],
+   "m": 2800,
+   "square": "N15 E044"
+  },
+  "place/al-juwadah": {
+   "cell": 30,
+   "geo": [
+    15.91667,
+    48.51667
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/al-kawd": {
+   "cell": 30,
+   "geo": [
+    13.08861,
+    45.36472
+   ],
+   "m": 10,
+   "square": "N13 E045"
+  },
+  "place/al-khabr": {
+   "cell": 30,
+   "geo": [
+    14.13861,
+    47.0625
+   ],
+   "m": 850,
+   "square": "N14 E047"
+  },
+  "place/al-khalaf": {
+   "cell": 30,
+   "geo": [
+    14.51667,
+    49.15
+   ],
+   "m": 0,
+   "square": "N14 E049"
+  },
+  "place/al-kharifi": {
+   "cell": 30,
+   "geo": [
+    15.16667,
+    43.91667
+   ],
+   "m": 1820,
+   "square": "N15 E043"
+  },
+  "place/al-khasamah": {
+   "cell": 30,
+   "geo": [
+    15.31667,
+    44.1
+   ],
+   "m": 2630,
+   "square": "N15 E044"
+  },
+  "place/al-khawr": {
+   "cell": 30,
+   "geo": [
+    13.2333,
+    45.35
+   ],
+   "m": 60,
+   "square": "N13 E045"
+  },
+  "place/al-khirah": {
+   "cell": 30,
+   "geo": [
+    15.13333,
+    44.31667
+   ],
+   "m": 2500,
+   "square": "N15 E044"
+  },
+  "place/al-khirbah": {
+   "cell": 30,
+   "geo": [
+    14.51667,
+    48.96667
+   ],
+   "m": 190,
+   "square": "N14 E048"
+  },
+  "place/al-lakamah": {
+   "cell": 30,
+   "geo": [
+    15.41861,
+    43.95806
+   ],
+   "m": 2750,
+   "square": "N15 E043"
+  },
+  "place/al-lisb": {
+   "cell": 30,
+   "geo": [
+    14.68333,
+    49.11667
+   ],
+   "m": 230,
+   "square": "N14 E049"
+  },
+  "place/al-luhayyah": {
+   "cell": 30,
+   "geo": [
+    15.70389,
+    42.69194
+   ],
+   "m": 10,
+   "square": "N15 E042"
+  },
+  "place/al-lumi": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    43.88333
+   ],
+   "m": 2650,
+   "square": "N15 E043"
+  },
+  "place/al-madawir": {
+   "cell": 30,
+   "geo": [
+    15.35,
+    44.06667
+   ],
+   "m": 2570,
+   "square": "N15 E044"
+  },
+  "place/al-madlaah": {
+   "cell": 30,
+   "geo": [
+    15.7,
+    43.9
+   ],
+   "m": 2540,
+   "square": "N15 E043"
+  },
+  "place/al-madudah": {
+   "cell": 30,
+   "geo": [
+    15.98333,
+    48.75
+   ],
+   "m": 660,
+   "square": "N15 E048"
+  },
+  "place/al-mahadhi": {
+   "cell": 30,
+   "geo": [
+    16,
+    44.03333
+   ],
+   "m": 2520,
+   "square": "N15 E044"
+  },
+  "place/al-mahal": {
+   "cell": 30,
+   "geo": [
+    13.13333,
+    45.36667
+   ],
+   "m": 20,
+   "square": "N13 E045"
+  },
+  "place/al-mahaqirah": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    44.26667
+   ],
+   "m": 2440,
+   "square": "N15 E044"
+  },
+  "place/al-mahlaj": {
+   "cell": 30,
+   "geo": [
+    13.08333,
+    45.35
+   ],
+   "m": 10,
+   "square": "N13 E045"
+  },
+  "place/al-mahwit": {
+   "cell": 30,
+   "geo": [
+    15.46944,
+    43.54528
+   ],
+   "m": 2120,
+   "square": "N15 E043"
+  },
+  "place/al-mainah": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    43.96667
+   ],
+   "m": 2820,
+   "square": "N15 E043"
+  },
+  "place/al-makarib": {
+   "cell": 30,
+   "geo": [
+    15.65,
+    44.2
+   ],
+   "m": 2310,
+   "square": "N15 E044"
+  },
+  "place/al-makhadh": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    43.91667
+   ],
+   "m": 2110,
+   "square": "N15 E043"
+  },
+  "place/al-makhzan-al-fawqi": {
+   "cell": 30,
+   "geo": [
+    13.18333,
+    45.31667
+   ],
+   "m": 40,
+   "square": "N13 E045"
+  },
+  "place/al-makhzan-al-qai": {
+   "cell": 30,
+   "geo": [
+    13.18333,
+    45.31667
+   ],
+   "m": 40,
+   "square": "N13 E045"
+  },
+  "place/al-mamar": {
+   "cell": 30,
+   "geo": [
+    15.52639,
+    44.11028
+   ],
+   "m": 2260,
+   "square": "N15 E044"
+  },
+  "place/al-manar-sana": {
+   "cell": 30,
+   "geo": [
+    15.16667,
+    43.96667
+   ],
+   "m": 2560,
+   "square": "N15 E043"
+  },
+  "place/al-mansoura": {
+   "cell": 30,
+   "geo": [
+    12.85306,
+    44.97222
+   ],
+   "m": 10,
+   "square": "N12 E044"
+  },
+  "place/al-mantar": {
+   "cell": 30,
+   "geo": [
+    15.98333,
+    44.28333
+   ],
+   "m": 2060,
+   "square": "N15 E044"
+  },
+  "place/al-maqtu": {
+   "cell": 30,
+   "geo": [
+    15.11667,
+    44.5
+   ],
+   "m": 2330,
+   "square": "N15 E044"
+  },
+  "place/al-marahidah": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    44.18333
+   ],
+   "m": 2700,
+   "square": "N15 E044"
+  },
+  "place/al-marasib": {
+   "cell": 30,
+   "geo": [
+    15.38333,
+    43.93333
+   ],
+   "m": 2520,
+   "square": "N15 E043"
+  },
+  "place/al-marawiah": {
+   "cell": 30,
+   "geo": [
+    14.83069,
+    43.15391
+   ],
+   "m": 80,
+   "square": "N14 E043"
+  },
+  "place/al-marqab": {
+   "cell": 30,
+   "geo": [
+    14.51639,
+    44.06028
+   ],
+   "m": 2490,
+   "square": "N14 E044"
+  },
+  "place/al-marzamah": {
+   "cell": 30,
+   "geo": [
+    15.05,
+    43.63333
+   ],
+   "m": 1730,
+   "square": "N15 E043"
+  },
+  "place/al-masajid": {
+   "cell": 30,
+   "geo": [
+    15.30975,
+    44.07734
+   ],
+   "m": 2600,
+   "square": "N15 E044"
+  },
+  "place/al-masani-hadhramaut": {
+   "cell": 30,
+   "geo": [
+    13.78917,
+    44.32778
+   ],
+   "m": 1760,
+   "square": "N13 E044"
+  },
+  "place/al-mashhad": {
+   "cell": 30,
+   "geo": [
+    16.37977,
+    43.72317
+   ],
+   "m": 1440,
+   "square": "N16 E043"
+  },
+  "place/al-mashur": {
+   "cell": 30,
+   "geo": [
+    14.81667,
+    43.48333
+   ],
+   "m": 370,
+   "square": "N14 E043"
+  },
+  "place/al-masilah": {
+   "cell": 30,
+   "geo": [
+    15.96667,
+    49
+   ],
+   "m": 630,
+   "square": "N15 E049"
+  },
+  "place/al-masinah": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    44.33333
+   ],
+   "m": 2430,
+   "square": "N15 E044"
+  },
+  "place/al-mawsaf": {
+   "cell": 30,
+   "geo": [
+    16.08333,
+    48.28333
+   ],
+   "m": 990,
+   "square": "N16 E048"
+  },
+  "place/al-miqash": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    44.21667
+   ],
+   "m": 2440,
+   "square": "N15 E044"
+  },
+  "place/al-miqyadah": {
+   "cell": 30,
+   "geo": [
+    15.7,
+    43.75
+   ],
+   "m": 2770,
+   "square": "N15 E043"
+  },
+  "place/al-mishraf": {
+   "cell": 30,
+   "geo": [
+    15.96667,
+    44.36667
+   ],
+   "m": 1970,
+   "square": "N15 E044"
+  },
+  "place/al-misrakh": {
+   "cell": 30,
+   "geo": [
+    13.47,
+    44.0375
+   ],
+   "m": 1510,
+   "square": "N13 E044"
+  },
+  "place/al-mukhtabiah": {
+   "cell": 30,
+   "geo": [
+    14.76667,
+    49.35
+   ],
+   "m": 80,
+   "square": "N14 E049"
+  },
+  "place/al-munaqqab": {
+   "cell": 30,
+   "geo": [
+    15.48333,
+    44.01667
+   ],
+   "m": 2620,
+   "square": "N15 E044"
+  },
+  "place/al-mutaywil": {
+   "cell": 30,
+   "geo": [
+    16,
+    48.8
+   ],
+   "m": 960,
+   "square": "N15 E048"
+  },
+  "place/al-qadhaf": {
+   "cell": 30,
+   "geo": [
+    15.25,
+    44.01667
+   ],
+   "m": 2800,
+   "square": "N15 E044"
+  },
+  "place/al-qaflah": {
+   "cell": 30,
+   "geo": [
+    16.31932,
+    43.61216
+   ],
+   "m": 1240,
+   "square": "N16 E043"
+  },
+  "place/al-qalis": {
+   "cell": 30,
+   "geo": [
+    15.24505,
+    43.98211
+   ],
+   "m": 2930,
+   "square": "N15 E043"
+  },
+  "place/al-qasha": {
+   "cell": 30,
+   "geo": [
+    13.468,
+    44.656
+   ],
+   "m": 860,
+   "square": "N13 E044"
+  },
+  "place/al-qashabah": {
+   "cell": 30,
+   "geo": [
+    13.9,
+    46.05
+   ],
+   "m": 840,
+   "square": "N13 E046"
+  },
+  "place/al-qasim-sana": {
+   "cell": 30,
+   "geo": [
+    16.13333,
+    43.93333
+   ],
+   "m": 2040,
+   "square": "N16 E043"
+  },
+  "place/al-qasr": {
+   "cell": 30,
+   "geo": [
+    15.96667,
+    44.03333
+   ],
+   "m": 2490,
+   "square": "N15 E044"
+  },
+  "place/al-qatn": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    48.45
+   ],
+   "m": 940,
+   "square": "N15 E048"
+  },
+  "place/al-qaudah": {
+   "cell": 30,
+   "geo": [
+    15.76667,
+    48.26667
+   ],
+   "m": 760,
+   "square": "N15 E048"
+  },
+  "place/al-qirran": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    44.23333
+   ],
+   "m": 2430,
+   "square": "N15 E044"
+  },
+  "place/al-qulad": {
+   "cell": 30,
+   "geo": [
+    15.3,
+    44.05
+   ],
+   "m": 2720,
+   "square": "N15 E044"
+  },
+  "place/al-qurshah": {
+   "cell": 30,
+   "geo": [
+    16.74639,
+    44.43333
+   ],
+   "m": 2030,
+   "square": "N16 E044"
+  },
+  "place/al-quzah": {
+   "cell": 30,
+   "geo": [
+    15.1,
+    49.11667
+   ],
+   "m": 1120,
+   "square": "N15 E049"
+  },
+  "place/al-sahul": {
+   "cell": 30,
+   "geo": [
+    14.08833,
+    44.17651
+   ],
+   "m": 1550,
+   "square": "N14 E044"
+  },
+  "place/al-shabatayn": {
+   "cell": 30,
+   "geo": [
+    13.73343,
+    44.63767
+   ],
+   "m": 1900,
+   "square": "N13 E044"
+  },
+  "place/al-shihr": {
+   "cell": 30,
+   "geo": [
+    14.76083,
+    49.60694
+   ],
+   "m": 20,
+   "square": "N14 E049"
+  },
+  "place/al-sudah": {
+   "cell": 30,
+   "geo": [
+    15.95861,
+    43.78083
+   ],
+   "m": 2040,
+   "square": "N15 E043"
+  },
+  "place/al-ulliyah": {
+   "cell": 30,
+   "geo": [
+    14.78333,
+    43.48333
+   ],
+   "m": 340,
+   "square": "N14 E043"
+  },
+  "place/al-uqaymah": {
+   "cell": 30,
+   "geo": [
+    14.48333,
+    48.23333
+   ],
+   "m": 390,
+   "square": "N14 E048"
+  },
+  "place/al-urayn": {
+   "cell": 30,
+   "geo": [
+    16.75111,
+    44.48472
+   ],
+   "m": 2010,
+   "square": "N16 E044"
+  },
+  "place/al-uruq": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    44.25
+   ],
+   "m": 2180,
+   "square": "N15 E044"
+  },
+  "place/al-waqf": {
+   "cell": 30,
+   "geo": [
+    15.15,
+    43.65
+   ],
+   "m": 1210,
+   "square": "N15 E043"
+  },
+  "place/al-yaabir": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    43.75
+   ],
+   "m": 2160,
+   "square": "N15 E043"
+  },
+  "place/al-yaar": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    43.91667
+   ],
+   "m": 2110,
+   "square": "N15 E043"
+  },
+  "place/ali-hadi": {
+   "cell": 30,
+   "geo": [
+    13.8833,
+    46.1833
+   ],
+   "m": 840,
+   "square": "N13 E046"
+  },
+  "place/alman": {
+   "cell": 30,
+   "geo": [
+    15.4667,
+    44.15
+   ],
+   "m": 2230,
+   "square": "N15 E044"
+  },
+  "place/alotna": {
+   "cell": 30,
+   "geo": [
+    15.16667,
+    43.46667
+   ],
+   "m": 830,
+   "square": "N15 E043"
+  },
+  "place/am-juhar": {
+   "cell": 30,
+   "geo": [
+    12.69583,
+    44.28833
+   ],
+   "m": 50,
+   "square": "N12 E044"
+  },
+  "place/ambaq": {
+   "cell": 30,
+   "geo": [
+    15.75,
+    44.0167
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/amnestum": {
+   "cell": 30,
+   "geo": [
+    16.69949,
+    44.79306
+   ],
+   "m": 1590,
+   "square": "N16 E044"
+  },
+  "place/amran": {
+   "cell": 30,
+   "geo": [
+    15.65,
+    43.93333
+   ],
+   "m": 2240,
+   "square": "N15 E043"
+  },
+  "place/amri": {
+   "cell": 30,
+   "geo": [
+    15.7667,
+    43.9333
+   ],
+   "m": 2580,
+   "square": "N15 E043"
+  },
+  "place/amudiyah": {
+   "cell": 30,
+   "geo": [
+    13.1333,
+    45.3667
+   ],
+   "m": 20,
+   "square": "N13 E045"
+  },
+  "place/amum": {
+   "cell": 30,
+   "geo": [
+    15.1333,
+    49.1333
+   ],
+   "m": 1090,
+   "square": "N15 E049"
+  },
+  "place/an-najil": {
+   "cell": 30,
+   "geo": [
+    14.6,
+    49.21667
+   ],
+   "m": 10,
+   "square": "N14 E049"
+  },
+  "place/anaq": {
+   "cell": 30,
+   "geo": [
+    15.35,
+    48.0167
+   ],
+   "m": 1070,
+   "square": "N15 E048"
+  },
+  "place/anib": {
+   "cell": 30,
+   "geo": [
+    15.73333,
+    44.31667
+   ],
+   "m": 2300,
+   "square": "N15 E044"
+  },
+  "place/anqorah": {
+   "cell": 30,
+   "geo": [
+    15.58333,
+    48.86667
+   ],
+   "m": 930,
+   "square": "N15 E048"
+  },
+  "place/aqlar": {
+   "cell": 30,
+   "geo": [
+    15.7167,
+    43.8
+   ],
+   "m": 2720,
+   "square": "N15 E043"
+  },
+  "place/ar-rabam": {
+   "cell": 30,
+   "geo": [
+    15.81667,
+    44.28333
+   ],
+   "m": 2510,
+   "square": "N15 E044"
+  },
+  "place/ar-rabwah": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    49.01667
+   ],
+   "m": 650,
+   "square": "N15 E049"
+  },
+  "place/ar-rahidah": {
+   "cell": 30,
+   "geo": [
+    13.37806,
+    44.30389
+   ],
+   "m": 1050,
+   "square": "N13 E044"
+  },
+  "place/ar-ramad": {
+   "cell": 30,
+   "geo": [
+    14.63333,
+    43.5
+   ],
+   "m": 290,
+   "square": "N14 E043"
+  },
+  "place/ar-ramlah": {
+   "cell": 30,
+   "geo": [
+    16.03707,
+    49.00819
+   ],
+   "m": 610,
+   "square": "N16 E049"
+  },
+  "place/ar-rawdah-city": {
+   "cell": 30,
+   "geo": [
+    14.48,
+    47.27
+   ],
+   "m": 820,
+   "square": "N14 E047"
+  },
+  "place/ar-rawdah-sana": {
+   "cell": 30,
+   "geo": [
+    15.43251,
+    44.22399
+   ],
+   "m": 2220,
+   "square": "N15 E044"
+  },
+  "place/ar-rawnah": {
+   "cell": 30,
+   "geo": [
+    15.93333,
+    44.06667
+   ],
+   "m": 2340,
+   "square": "N15 E044"
+  },
+  "place/ar-rawuk": {
+   "cell": 30,
+   "geo": [
+    15.7,
+    48.88333
+   ],
+   "m": 720,
+   "square": "N15 E048"
+  },
+  "place/ar-rawwa": {
+   "cell": 30,
+   "geo": [
+    13.28333,
+    45.28333
+   ],
+   "m": 110,
+   "square": "N13 E045"
+  },
+  "place/ar-ridah-ash-sharqiyiah": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    50.28333
+   ],
+   "m": 180,
+   "square": "N15 E050"
+  },
+  "place/ar-rihabi": {
+   "cell": 30,
+   "geo": [
+    15.08333,
+    43.83333
+   ],
+   "m": 1460,
+   "square": "N15 E043"
+  },
+  "place/ar-rihib": {
+   "cell": 30,
+   "geo": [
+    15.4,
+    48.03333
+   ],
+   "m": 910,
+   "square": "N15 E048"
+  },
+  "place/ar-riyan": {
+   "cell": 30,
+   "geo": [
+    14.65,
+    49.33333
+   ],
+   "m": 20,
+   "square": "N14 E049"
+  },
+  "place/ar-rujaydah": {
+   "cell": 30,
+   "geo": [
+    16.01667,
+    48.85
+   ],
+   "m": 630,
+   "square": "N16 E048"
+  },
+  "place/ar-rukayb": {
+   "cell": 30,
+   "geo": [
+    14.56667,
+    49.21667
+   ],
+   "m": 0,
+   "square": "N14 E049"
+  },
+  "place/ar-ruways": {
+   "cell": 30,
+   "geo": [
+    17.25472,
+    43.28333
+   ],
+   "m": 970,
+   "square": "N17 E043"
+  },
+  "place/ar-ujaydah": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    50.28333
+   ],
+   "m": 180,
+   "square": "N15 E050"
+  },
+  "place/ard-abd-allah": {
+   "cell": 30,
+   "geo": [
+    16.0333,
+    48.8833
+   ],
+   "m": 640,
+   "square": "N16 E048"
+  },
+  "place/ard-ar-raydah": {
+   "cell": 30,
+   "geo": [
+    15.66667,
+    48.86667
+   ],
+   "m": 910,
+   "square": "N15 E048"
+  },
+  "place/ard-as-suqayr": {
+   "cell": 30,
+   "geo": [
+    15.9833,
+    48.7667
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/are": {
+   "cell": 30,
+   "geo": [
+    15.9414,
+    48.7335
+   ],
+   "m": 650,
+   "square": "N15 E048"
+  },
+  "place/artam": {
+   "cell": 30,
+   "geo": [
+    16.0833,
+    44.0667
+   ],
+   "m": 2140,
+   "square": "N16 E044"
+  },
+  "place/artil": {
+   "cell": 30,
+   "geo": [
+    15.25,
+    44.2
+   ],
+   "m": 2380,
+   "square": "N15 E044"
+  },
+  "place/aryab": {
+   "cell": 30,
+   "geo": [
+    13.9333,
+    45.7
+   ],
+   "m": 2220,
+   "square": "N13 E045"
+  },
+  "place/as-sabikhat": {
+   "cell": 30,
+   "geo": [
+    14.6,
+    49.16667
+   ],
+   "m": 90,
+   "square": "N14 E049"
+  },
+  "place/as-sadarah": {
+   "cell": 30,
+   "geo": [
+    14.5,
+    48.08333
+   ],
+   "m": 450,
+   "square": "N14 E048"
+  },
+  "place/as-safiyah": {
+   "cell": 30,
+   "geo": [
+    14.01167,
+    45.56694
+   ],
+   "m": 1970,
+   "square": "N14 E045"
+  },
+  "place/as-salahi": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    44.45
+   ],
+   "m": 2350,
+   "square": "N15 E044"
+  },
+  "place/as-salif": {
+   "cell": 30,
+   "geo": [
+    15.31083,
+    42.67306
+   ],
+   "m": 10,
+   "square": "N15 E042"
+  },
+  "place/as-samn": {
+   "cell": 30,
+   "geo": [
+    13.45,
+    45.48333
+   ],
+   "m": 320,
+   "square": "N13 E045"
+  },
+  "place/as-sawadayn": {
+   "cell": 30,
+   "geo": [
+    15.75,
+    43.96667
+   ],
+   "m": 2210,
+   "square": "N15 E043"
+  },
+  "place/as-sihib": {
+   "cell": 30,
+   "geo": [
+    15.45,
+    49.08333
+   ],
+   "m": 930,
+   "square": "N15 E049"
+  },
+  "place/as-simah": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    48.41667
+   ],
+   "m": 920,
+   "square": "N15 E048"
+  },
+  "place/as-sirrayn": {
+   "cell": 30,
+   "geo": [
+    14.81667,
+    48.38333
+   ],
+   "m": 1660,
+   "square": "N14 E048"
+  },
+  "place/as-sufal": {
+   "cell": 30,
+   "geo": [
+    14.11338,
+    48.70742
+   ],
+   "m": 20,
+   "square": "N14 E048"
+  },
+  "place/as-sunnatayn": {
+   "cell": 30,
+   "geo": [
+    15.96667,
+    43.96667
+   ],
+   "m": 2540,
+   "square": "N15 E043"
+  },
+  "place/as-suqayyan": {
+   "cell": 30,
+   "geo": [
+    12.75194,
+    43.59667
+   ],
+   "m": 0,
+   "square": "N12 E043"
+  },
+  "place/as-suwayri": {
+   "cell": 30,
+   "geo": [
+    15.98333,
+    49.01667
+   ],
+   "m": 620,
+   "square": "N15 E049"
+  },
+  "place/asadi-al-faya": {
+   "cell": 30,
+   "geo": [
+    14.95,
+    50.26667
+   ],
+   "m": 10,
+   "square": "N14 E050"
+  },
+  "place/asal": {
+   "cell": 30,
+   "geo": [
+    15.13333,
+    44.53333
+   ],
+   "m": 2170,
+   "square": "N15 E044"
+  },
+  "place/asam": {
+   "cell": 30,
+   "geo": [
+    16.1391,
+    49.35231
+   ],
+   "m": 560,
+   "square": "N16 E049"
+  },
+  "place/asdas": {
+   "cell": 30,
+   "geo": [
+    15.76667,
+    45.08333
+   ],
+   "m": 1090,
+   "square": "N15 E045"
+  },
+  "place/asfal-al-ayn": {
+   "cell": 30,
+   "geo": [
+    14.68333,
+    48.85
+   ],
+   "m": 1080,
+   "square": "N14 E048"
+  },
+  "place/ash-shahar-hadhramaut": {
+   "cell": 30,
+   "geo": [
+    14.76667,
+    49.6
+   ],
+   "m": 20,
+   "square": "N14 E049"
+  },
+  "place/ash-shajar": {
+   "cell": 30,
+   "geo": [
+    14.7,
+    49.33333
+   ],
+   "m": 70,
+   "square": "N14 E049"
+  },
+  "place/ash-shib-al-aswad": {
+   "cell": 30,
+   "geo": [
+    15.31667,
+    44.63333
+   ],
+   "m": 2310,
+   "square": "N15 E044"
+  },
+  "place/ash-shutbah": {
+   "cell": 30,
+   "geo": [
+    15.96667,
+    44.05
+   ],
+   "m": 2480,
+   "square": "N15 E044"
+  },
+  "place/ashib": {
+   "cell": 30,
+   "geo": [
+    15.7,
+    44.0833
+   ],
+   "m": 2560,
+   "square": "N15 E044"
+  },
+  "place/aslan": {
+   "cell": 30,
+   "geo": [
+    13.1667,
+    45.35
+   ],
+   "m": 30,
+   "square": "N13 E045"
+  },
+  "place/asnaf": {
+   "cell": 30,
+   "geo": [
+    15.2205,
+    44.4233
+   ],
+   "m": 2340,
+   "square": "N15 E044"
+  },
+  "place/at-tariyah": {
+   "cell": 30,
+   "geo": [
+    13.22056,
+    45.41028
+   ],
+   "m": 30,
+   "square": "N13 E045"
+  },
+  "place/at-turbah": {
+   "cell": 30,
+   "geo": [
+    13.2128,
+    44.1242
+   ],
+   "m": 1880,
+   "square": "N13 E044"
+  },
+  "place/ataq": {
+   "cell": 30,
+   "geo": [
+    14.53639,
+    46.83306
+   ],
+   "m": 1140,
+   "square": "N14 E046"
+  },
+  "place/ath-thalib": {
+   "cell": 30,
+   "geo": [
+    13.83333,
+    46.05
+   ],
+   "m": 780,
+   "square": "N13 E046"
+  },
+  "place/ath-thaqafi": {
+   "cell": 30,
+   "geo": [
+    13.98944,
+    45.57694
+   ],
+   "m": 2000,
+   "square": "N13 E045"
+  },
+  "place/attan": {
+   "cell": 30,
+   "geo": [
+    15.3167,
+    44.1833
+   ],
+   "m": 2310,
+   "square": "N15 E044"
+  },
+  "place/atud": {
+   "cell": 30,
+   "geo": [
+    14.8833,
+    48.15
+   ],
+   "m": 1590,
+   "square": "N14 E048"
+  },
+  "place/ausara": {
+   "cell": 30,
+   "geo": [
+    16.33209,
+    52.09803
+   ],
+   "m": 100,
+   "square": "N16 E052"
+  },
+  "place/awam": {
+   "cell": 30,
+   "geo": [
+    15.40424,
+    45.35599
+   ],
+   "m": 1100,
+   "square": "N15 E045"
+  },
+  "place/awmarah": {
+   "cell": 30,
+   "geo": [
+    15.6167,
+    44.2333
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/awrumah": {
+   "cell": 30,
+   "geo": [
+    13.9167,
+    46.1167
+   ],
+   "m": 810,
+   "square": "N13 E046"
+  },
+  "place/ayn-barad": {
+   "cell": 30,
+   "geo": [
+    14.4833,
+    48.1333
+   ],
+   "m": 410,
+   "square": "N14 E048"
+  },
+  "place/aynat": {
+   "cell": 30,
+   "geo": [
+    16.0667,
+    49.15
+   ],
+   "m": 590,
+   "square": "N16 E049"
+  },
+  "place/az-zaby": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    44.23333
+   ],
+   "m": 2370,
+   "square": "N15 E044"
+  },
+  "place/az-zafir": {
+   "cell": 30,
+   "geo": [
+    15.78333,
+    43.66667
+   ],
+   "m": 1480,
+   "square": "N15 E043"
+  },
+  "place/az-zaydiyah": {
+   "cell": 30,
+   "geo": [
+    15.32913,
+    43.0095
+   ],
+   "m": 60,
+   "square": "N15 E043"
+  },
+  "place/az-zuhrah": {
+   "cell": 30,
+   "geo": [
+    15.72377,
+    42.99582
+   ],
+   "m": 70,
+   "square": "N15 E042"
+  },
+  "place/azzan": {
+   "cell": 30,
+   "geo": [
+    14.32678,
+    47.44757
+   ],
+   "m": 560,
+   "square": "N14 E047"
+  },
+  "place/ba-hafar": {
+   "cell": 30,
+   "geo": [
+    16.13333,
+    49.2
+   ],
+   "m": 790,
+   "square": "N16 E049"
+  },
+  "place/ba-tays": {
+   "cell": 30,
+   "geo": [
+    13.33333,
+    45.3
+   ],
+   "m": 160,
+   "square": "N13 E045"
+  },
+  "place/ba-zulayfah": {
+   "cell": 30,
+   "geo": [
+    13.83333,
+    45.8
+   ],
+   "m": 1010,
+   "square": "N13 E045"
+  },
+  "place/badeo": {
+   "cell": 30,
+   "geo": [
+    15.2205,
+    42.98053
+   ],
+   "m": 40,
+   "square": "N15 E042"
+  },
+  "place/bahkah": {
+   "cell": 30,
+   "geo": [
+    15.31667,
+    43.9
+   ],
+   "m": 2310,
+   "square": "N15 E043"
+  },
+  "place/bahlul": {
+   "cell": 30,
+   "geo": [
+    15.26667,
+    44.36667
+   ],
+   "m": 2470,
+   "square": "N15 E044"
+  },
+  "place/bahman": {
+   "cell": 30,
+   "geo": [
+    15.51667,
+    44.45
+   ],
+   "m": 2400,
+   "square": "N15 E044"
+  },
+  "place/bajil": {
+   "cell": 30,
+   "geo": [
+    15.05833,
+    43.285
+   ],
+   "m": 190,
+   "square": "N15 E043"
+  },
+  "place/bakar": {
+   "cell": 30,
+   "geo": [
+    14.98333,
+    44.28333
+   ],
+   "m": 2740,
+   "square": "N14 E044"
+  },
+  "place/balhaf": {
+   "cell": 30,
+   "geo": [
+    13.96667,
+    48.18333
+   ],
+   "m": 0,
+   "square": "N13 E048"
+  },
+  "place/balsanah": {
+   "cell": 30,
+   "geo": [
+    15.26667,
+    44.2
+   ],
+   "m": 2460,
+   "square": "N15 E044"
+  },
+  "place/bani-abbad": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    44.13333
+   ],
+   "m": 2560,
+   "square": "N15 E044"
+  },
+  "place/bani-al-awwam-settlement": {
+   "cell": 30,
+   "geo": [
+    15.58111,
+    43.58722
+   ],
+   "m": 1540,
+   "square": "N15 E043"
+  },
+  "place/bani-az-zubayr": {
+   "cell": 30,
+   "geo": [
+    15.66667,
+    44.03333
+   ],
+   "m": 2420,
+   "square": "N15 E044"
+  },
+  "place/bani-dahman": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    43.95
+   ],
+   "m": 2870,
+   "square": "N15 E043"
+  },
+  "place/bani-dawud": {
+   "cell": 30,
+   "geo": [
+    15.48333,
+    44.5
+   ],
+   "m": 2400,
+   "square": "N15 E044"
+  },
+  "place/bani-hawat": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.23333
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/bani-humi": {
+   "cell": 30,
+   "geo": [
+    16.13333,
+    44.03333
+   ],
+   "m": 2100,
+   "square": "N16 E044"
+  },
+  "place/bani-hutam": {
+   "cell": 30,
+   "geo": [
+    14.26178,
+    43.5949
+   ],
+   "m": 1050,
+   "square": "N14 E043"
+  },
+  "place/bani-jawbah": {
+   "cell": 30,
+   "geo": [
+    15.11667,
+    43.85
+   ],
+   "m": 1360,
+   "square": "N15 E043"
+  },
+  "place/bani-malik": {
+   "cell": 30,
+   "geo": [
+    15.51667,
+    44.41667
+   ],
+   "m": 2390,
+   "square": "N15 E044"
+  },
+  "place/bani-marih": {
+   "cell": 30,
+   "geo": [
+    15.1,
+    43.78333
+   ],
+   "m": 1400,
+   "square": "N15 E043"
+  },
+  "place/bani-maymun": {
+   "cell": 30,
+   "geo": [
+    15.58333,
+    44.03333
+   ],
+   "m": 2640,
+   "square": "N15 E044"
+  },
+  "place/bani-murrah": {
+   "cell": 30,
+   "geo": [
+    15.05,
+    43.75
+   ],
+   "m": 2570,
+   "square": "N15 E043"
+  },
+  "place/bani-nukay": {
+   "cell": 30,
+   "geo": [
+    15.76667,
+    44.33333
+   ],
+   "m": 2290,
+   "square": "N15 E044"
+  },
+  "place/bani-qutran": {
+   "cell": 30,
+   "geo": [
+    15.65,
+    44.4
+   ],
+   "m": 2100,
+   "square": "N15 E044"
+  },
+  "place/bani-sabah": {
+   "cell": 30,
+   "geo": [
+    15.58333,
+    44.15
+   ],
+   "m": 2300,
+   "square": "N15 E044"
+  },
+  "place/bani-shubati": {
+   "cell": 30,
+   "geo": [
+    15.01667,
+    43.73333
+   ],
+   "m": 2470,
+   "square": "N15 E043"
+  },
+  "place/bani-sulayman": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    43.85
+   ],
+   "m": 1480,
+   "square": "N15 E043"
+  },
+  "place/bani-sulih": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    44.71667
+   ],
+   "m": 2000,
+   "square": "N15 E044"
+  },
+  "place/baqim": {
+   "cell": 30,
+   "geo": [
+    17.37806,
+    43.46333
+   ],
+   "m": 2140,
+   "square": "N17 E043"
+  },
+  "place/baraqish": {
+   "cell": 30,
+   "geo": [
+    16,
+    44.8
+   ],
+   "m": 1120,
+   "square": "N15 E044"
+  },
+  "place/barhan": {
+   "cell": 30,
+   "geo": [
+    15.41667,
+    43.93333
+   ],
+   "m": 2790,
+   "square": "N15 E043"
+  },
+  "place/baril": {
+   "cell": 30,
+   "geo": [
+    15.26667,
+    44.05
+   ],
+   "m": 2740,
+   "square": "N15 E044"
+  },
+  "place/barkan": {
+   "cell": 30,
+   "geo": [
+    13.91667,
+    45.73333
+   ],
+   "m": 2250,
+   "square": "N13 E045"
+  },
+  "place/barran": {
+   "cell": 30,
+   "geo": [
+    15.7332,
+    44.573
+   ],
+   "m": 2140,
+   "square": "N15 E044"
+  },
+  "place/barwaj": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    48.43333
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/basrah": {
+   "cell": 30,
+   "geo": [
+    14.68333,
+    49.21667
+   ],
+   "m": 60,
+   "square": "N14 E049"
+  },
+  "place/bathan": {
+   "cell": 30,
+   "geo": [
+    14.08333,
+    45.91667
+   ],
+   "m": 1920,
+   "square": "N14 E045"
+  },
+  "place/bawan": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    43.98333
+   ],
+   "m": 2750,
+   "square": "N15 E043"
+  },
+  "place/bayn-amir": {
+   "cell": 30,
+   "geo": [
+    15.43333,
+    44.05
+   ],
+   "m": 2600,
+   "square": "N15 E044"
+  },
+  "place/bayt-ad-dayl": {
+   "cell": 30,
+   "geo": [
+    15.45,
+    43.95
+   ],
+   "m": 2600,
+   "square": "N15 E043"
+  },
+  "place/bayt-adh-dhafif": {
+   "cell": 30,
+   "geo": [
+    15.55,
+    44.1
+   ],
+   "m": 2360,
+   "square": "N15 E044"
+  },
+  "place/bayt-adh-dhib": {
+   "cell": 30,
+   "geo": [
+    15.61667,
+    43.8
+   ],
+   "m": 3080,
+   "square": "N15 E043"
+  },
+  "place/bayt-adhran": {
+   "cell": 30,
+   "geo": [
+    15.35,
+    44.13333
+   ],
+   "m": 2620,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-ali": {
+   "cell": 30,
+   "geo": [
+    15.06139,
+    43.89972
+   ],
+   "m": 1650,
+   "square": "N15 E043"
+  },
+  "place/bayt-al-bihar": {
+   "cell": 30,
+   "geo": [
+    15.75,
+    44.05
+   ],
+   "m": 2330,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-faqih": {
+   "cell": 30,
+   "geo": [
+    14.51667,
+    43.31667
+   ],
+   "m": 130,
+   "square": "N14 E043"
+  },
+  "place/bayt-al-ghawi": {
+   "cell": 30,
+   "geo": [
+    16.01667,
+    44.01667
+   ],
+   "m": 2450,
+   "square": "N16 E044"
+  },
+  "place/bayt-al-hamra": {
+   "cell": 30,
+   "geo": [
+    15.56667,
+    44.11667
+   ],
+   "m": 2400,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-hamudi": {
+   "cell": 30,
+   "geo": [
+    15.66667,
+    44.08333
+   ],
+   "m": 2580,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-haqr": {
+   "cell": 30,
+   "geo": [
+    15.55,
+    44.16667
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-harithi": {
+   "cell": 30,
+   "geo": [
+    15.78333,
+    43.85
+   ],
+   "m": 2690,
+   "square": "N15 E043"
+  },
+  "place/bayt-al-hawiri": {
+   "cell": 30,
+   "geo": [
+    15.51667,
+    44.15
+   ],
+   "m": 2250,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-hindawana": {
+   "cell": 30,
+   "geo": [
+    15.71667,
+    44.38333
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-huwayt": {
+   "cell": 30,
+   "geo": [
+    15.71667,
+    43.76667
+   ],
+   "m": 2830,
+   "square": "N15 E043"
+  },
+  "place/bayt-al-jiddi": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    43.93333
+   ],
+   "m": 2840,
+   "square": "N15 E043"
+  },
+  "place/bayt-al-mifdal": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    43.98333
+   ],
+   "m": 3000,
+   "square": "N15 E043"
+  },
+  "place/bayt-al-mudi": {
+   "cell": 30,
+   "geo": [
+    15.11667,
+    43.75
+   ],
+   "m": 1590,
+   "square": "N15 E043"
+  },
+  "place/bayt-al-mushriqi": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    43.71667
+   ],
+   "m": 1810,
+   "square": "N15 E043"
+  },
+  "place/bayt-al-qamus": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    43.68333
+   ],
+   "m": 2290,
+   "square": "N15 E043"
+  },
+  "place/bayt-al-qunayyah": {
+   "cell": 30,
+   "geo": [
+    15.51667,
+    44.05
+   ],
+   "m": 2560,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-wishah": {
+   "cell": 30,
+   "geo": [
+    15.56667,
+    44.23333
+   ],
+   "m": 2160,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-yatim": {
+   "cell": 30,
+   "geo": [
+    15.9,
+    44.03333
+   ],
+   "m": 2580,
+   "square": "N15 E044"
+  },
+  "place/bayt-al-yisri": {
+   "cell": 30,
+   "geo": [
+    15.35,
+    43.95
+   ],
+   "m": 2910,
+   "square": "N15 E043"
+  },
+  "place/bayt-an-naam": {
+   "cell": 30,
+   "geo": [
+    15.55,
+    44.1
+   ],
+   "m": 2360,
+   "square": "N15 E044"
+  },
+  "place/bayt-an-nukhayf": {
+   "cell": 30,
+   "geo": [
+    15.48333,
+    44.36667
+   ],
+   "m": 2330,
+   "square": "N15 E044"
+  },
+  "place/bayt-ar-rubui": {
+   "cell": 30,
+   "geo": [
+    15.71667,
+    44.01667
+   ],
+   "m": 2220,
+   "square": "N15 E044"
+  },
+  "place/bayt-ar-rumaym": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    43.93333
+   ],
+   "m": 2410,
+   "square": "N15 E043"
+  },
+  "place/bayt-arhab": {
+   "cell": 30,
+   "geo": [
+    15.7,
+    44.31667
+   ],
+   "m": 2250,
+   "square": "N15 E044"
+  },
+  "place/bayt-as-suwaydi": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    43.95
+   ],
+   "m": 2540,
+   "square": "N15 E043"
+  },
+  "place/bayt-az-zafiq": {
+   "cell": 30,
+   "geo": [
+    15.58333,
+    44.15
+   ],
+   "m": 2300,
+   "square": "N15 E044"
+  },
+  "place/bayt-az-zaydah": {
+   "cell": 30,
+   "geo": [
+    14.96667,
+    44.26667
+   ],
+   "m": 2670,
+   "square": "N14 E044"
+  },
+  "place/bayt-az-zubdani": {
+   "cell": 30,
+   "geo": [
+    15.16667,
+    43.91667
+   ],
+   "m": 1820,
+   "square": "N15 E043"
+  },
+  "place/bayt-dahrah": {
+   "cell": 30,
+   "geo": [
+    15.58333,
+    44.36667
+   ],
+   "m": 2160,
+   "square": "N15 E044"
+  },
+  "place/bayt-dair": {
+   "cell": 30,
+   "geo": [
+    15.85,
+    43.95
+   ],
+   "m": 2630,
+   "square": "N15 E043"
+  },
+  "place/bayt-fashid": {
+   "cell": 30,
+   "geo": [
+    14.96667,
+    44.3
+   ],
+   "m": 2800,
+   "square": "N14 E044"
+  },
+  "place/bayt-ghadir": {
+   "cell": 30,
+   "geo": [
+    15.71667,
+    43.98333
+   ],
+   "m": 2210,
+   "square": "N15 E043"
+  },
+  "place/bayt-ghawbar": {
+   "cell": 30,
+   "geo": [
+    15.15,
+    43.93333
+   ],
+   "m": 2290,
+   "square": "N15 E043"
+  },
+  "place/bayt-habis": {
+   "cell": 30,
+   "geo": [
+    15.31667,
+    43.96667
+   ],
+   "m": 3030,
+   "square": "N15 E043"
+  },
+  "place/bayt-hadir": {
+   "cell": 30,
+   "geo": [
+    15.35,
+    44.33333
+   ],
+   "m": 2430,
+   "square": "N15 E044"
+  },
+  "place/bayt-hanbas": {
+   "cell": 30,
+   "geo": [
+    15.26667,
+    44.15
+   ],
+   "m": 2730,
+   "square": "N15 E044"
+  },
+  "place/bayt-hirash": {
+   "cell": 30,
+   "geo": [
+    15.81667,
+    44.06667
+   ],
+   "m": 2190,
+   "square": "N15 E044"
+  },
+  "place/bayt-idhaqah": {
+   "cell": 30,
+   "geo": [
+    15.61667,
+    43.7
+   ],
+   "m": 2690,
+   "square": "N15 E043"
+  },
+  "place/bayt-juhays": {
+   "cell": 30,
+   "geo": [
+    15.6,
+    44.13333
+   ],
+   "m": 2490,
+   "square": "N15 E044"
+  },
+  "place/bayt-jurayd": {
+   "cell": 30,
+   "geo": [
+    15.03333,
+    43.85
+   ],
+   "m": 1560,
+   "square": "N15 E043"
+  },
+  "place/bayt-kahin": {
+   "cell": 30,
+   "geo": [
+    15.26667,
+    44.03333
+   ],
+   "m": 2760,
+   "square": "N15 E044"
+  },
+  "place/bayt-katmasar": {
+   "cell": 30,
+   "geo": [
+    15.76667,
+    44.01667
+   ],
+   "m": 2190,
+   "square": "N15 E044"
+  },
+  "place/bayt-khulaqah": {
+   "cell": 30,
+   "geo": [
+    15.63333,
+    44.43333
+   ],
+   "m": 2060,
+   "square": "N15 E044"
+  },
+  "place/bayt-mahdam": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    44
+   ],
+   "m": 2810,
+   "square": "N15 E044"
+  },
+  "place/bayt-mahfad": {
+   "cell": 30,
+   "geo": [
+    15.25,
+    44.16667
+   ],
+   "m": 2730,
+   "square": "N15 E044"
+  },
+  "place/bayt-majraz": {
+   "cell": 30,
+   "geo": [
+    15.36667,
+    44.2
+   ],
+   "m": 2250,
+   "square": "N15 E044"
+  },
+  "place/bayt-marran": {
+   "cell": 30,
+   "geo": [
+    15.7,
+    44.2
+   ],
+   "m": 2520,
+   "square": "N15 E044"
+  },
+  "place/bayt-naamah": {
+   "cell": 30,
+   "geo": [
+    15.3,
+    44.1
+   ],
+   "m": 2660,
+   "square": "N15 E044"
+  },
+  "place/bayt-naim": {
+   "cell": 30,
+   "geo": [
+    15.75,
+    43.78333
+   ],
+   "m": 1720,
+   "square": "N15 E043"
+  },
+  "place/bayt-qatir": {
+   "cell": 30,
+   "geo": [
+    15.81667,
+    44.26667
+   ],
+   "m": 2460,
+   "square": "N15 E044"
+  },
+  "place/bayt-qishn": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    48.26667
+   ],
+   "m": 710,
+   "square": "N15 E048"
+  },
+  "place/bayt-radm": {
+   "cell": 30,
+   "geo": [
+    15.28333,
+    44.08333
+   ],
+   "m": 2670,
+   "square": "N15 E044"
+  },
+  "place/bayt-rijal": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    44.11667
+   ],
+   "m": 2700,
+   "square": "N15 E044"
+  },
+  "place/bayt-samnah": {
+   "cell": 30,
+   "geo": [
+    14.01667,
+    45.8
+   ],
+   "m": 2060,
+   "square": "N14 E045"
+  },
+  "place/bayt-shaban": {
+   "cell": 30,
+   "geo": [
+    15.66667,
+    44.38333
+   ],
+   "m": 2150,
+   "square": "N15 E044"
+  },
+  "place/bayt-shmran": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    43.66667
+   ],
+   "m": 1850,
+   "square": "N15 E043"
+  },
+  "place/bayt-shubayl": {
+   "cell": 30,
+   "geo": [
+    15.68333,
+    43.88333
+   ],
+   "m": 2270,
+   "square": "N15 E043"
+  },
+  "place/bayt-suwa": {
+   "cell": 30,
+   "geo": [
+    15.66667,
+    44.25
+   ],
+   "m": 2160,
+   "square": "N15 E044"
+  },
+  "place/bayt-umm-jalli": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    43.93333
+   ],
+   "m": 2470,
+   "square": "N15 E043"
+  },
+  "place/bayt-uqab": {
+   "cell": 30,
+   "geo": [
+    15.35,
+    44.38333
+   ],
+   "m": 2540,
+   "square": "N15 E044"
+  },
+  "place/bayt-zabadan": {
+   "cell": 30,
+   "geo": [
+    15.28333,
+    44.18333
+   ],
+   "m": 2450,
+   "square": "N15 E044"
+  },
+  "place/bayt-zud": {
+   "cell": 30,
+   "geo": [
+    15.93035,
+    44.02673
+   ],
+   "m": 2560,
+   "square": "N15 E044"
+  },
+  "place/beihan": {
+   "cell": 30,
+   "geo": [
+    14.8,
+    45.73333
+   ],
+   "m": 1130,
+   "square": "N14 E045"
+  },
+  "place/bir-al-hudhayl": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    44.21667
+   ],
+   "m": 2390,
+   "square": "N15 E044"
+  },
+  "place/bir-ali": {
+   "cell": 30,
+   "geo": [
+    14.025,
+    48.34194
+   ],
+   "m": 0,
+   "square": "N14 E048"
+  },
+  "place/burum": {
+   "cell": 30,
+   "geo": [
+    14.36667,
+    48.98333
+   ],
+   "m": 10,
+   "square": "N14 E048"
+  },
+  "place/buwaysh": {
+   "cell": 30,
+   "geo": [
+    14.58333,
+    49.21667
+   ],
+   "m": 20,
+   "square": "N14 E049"
+  },
+  "place/cardava": {
+   "cell": 30,
+   "geo": [
+    16.74384,
+    44.70539
+   ],
+   "m": 1710,
+   "square": "N16 E044"
+  },
+  "place/caripeta": {
+   "cell": 30,
+   "geo": [
+    14.893,
+    45.514
+   ],
+   "m": 1180,
+   "square": "N14 E045"
+  },
+  "place/dahyan": {
+   "cell": 30,
+   "geo": [
+    17.06111,
+    43.60389
+   ],
+   "m": 1960,
+   "square": "N17 E043"
+  },
+  "place/dammaj": {
+   "cell": 30,
+   "geo": [
+    16.89389,
+    43.80222
+   ],
+   "m": 1890,
+   "square": "N16 E043"
+  },
+  "place/dammun": {
+   "cell": 30,
+   "geo": [
+    16.0706,
+    49.0117
+   ],
+   "m": 610,
+   "square": "N16 E049"
+  },
+  "place/dawran": {
+   "cell": 30,
+   "geo": [
+    14.7608,
+    44.1904
+   ],
+   "m": 2180,
+   "square": "N14 E044"
+  },
+  "place/dela": {
+   "cell": 30,
+   "geo": [
+    14.105,
+    46.25423
+   ],
+   "m": 1590,
+   "square": "N14 E046"
+  },
+  "place/dhamar": {
+   "cell": 30,
+   "geo": [
+    14.55,
+    44.40167
+   ],
+   "m": 2420,
+   "square": "N14 E044"
+  },
+  "place/dhi-as-sufal": {
+   "cell": 30,
+   "geo": [
+    13.83444,
+    44.11444
+   ],
+   "m": 1870,
+   "square": "N13 E044"
+  },
+  "place/dhi-bin": {
+   "cell": 30,
+   "geo": [
+    15.99,
+    43.95
+   ],
+   "m": 2420,
+   "square": "N15 E043"
+  },
+  "place/dhubab": {
+   "cell": 30,
+   "geo": [
+    12.94484,
+    43.4166
+   ],
+   "m": 10,
+   "square": "N12 E043"
+  },
+  "place/di-asmo": {
+   "cell": 30,
+   "geo": [
+    12.52101,
+    54.04776
+   ],
+   "m": 660,
+   "square": "N12 E054"
+  },
+  "place/diyar-bani-thabit": {
+   "cell": 30,
+   "geo": [
+    15.16667,
+    49.08333
+   ],
+   "m": 1080,
+   "square": "N15 E049"
+  },
+  "place/faris": {
+   "cell": 30,
+   "geo": [
+    14.05,
+    45.9
+   ],
+   "m": 2080,
+   "square": "N14 E045"
+  },
+  "place/fatihat": {
+   "cell": 30,
+   "geo": [
+    15.03333,
+    44.23333
+   ],
+   "m": 2210,
+   "square": "N15 E044"
+  },
+  "place/fayl": {
+   "cell": 30,
+   "geo": [
+    15.3,
+    48.36667
+   ],
+   "m": 1190,
+   "square": "N15 E048"
+  },
+  "place/findah": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    48.28333
+   ],
+   "m": 700,
+   "square": "N15 E048"
+  },
+  "place/fughmah": {
+   "cell": 30,
+   "geo": [
+    16.15,
+    49.43333
+   ],
+   "m": 550,
+   "square": "N16 E049"
+  },
+  "place/furah": {
+   "cell": 30,
+   "geo": [
+    15.2847,
+    42.5514
+   ],
+   "m": 0,
+   "square": "N15 E042"
+  },
+  "place/fuwah": {
+   "cell": 30,
+   "geo": [
+    14.48333,
+    49.03333
+   ],
+   "m": 30,
+   "square": "N14 E049"
+  },
+  "place/ghabir": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    44.18333
+   ],
+   "m": 2700,
+   "square": "N15 E044"
+  },
+  "place/ghadran": {
+   "cell": 30,
+   "geo": [
+    15.48333,
+    44.33333
+   ],
+   "m": 2220,
+   "square": "N15 E044"
+  },
+  "place/ghamr-district": {
+   "cell": 30,
+   "geo": [
+    17.03333,
+    43.45
+   ],
+   "m": 2740,
+   "square": "N17 E043"
+  },
+  "place/ghayl-ba-wazir": {
+   "cell": 30,
+   "geo": [
+    14.77641,
+    49.37451
+   ],
+   "m": 90,
+   "square": "N14 E049"
+  },
+  "place/ghayman": {
+   "cell": 30,
+   "geo": [
+    15.26667,
+    44.35
+   ],
+   "m": 2420,
+   "square": "N15 E044"
+  },
+  "place/ghubbah": {
+   "cell": 30,
+   "geo": [
+    12.6075,
+    53.78444
+   ],
+   "m": 10,
+   "square": "N12 E053"
+  },
+  "place/ghulah-dhayfan": {
+   "cell": 30,
+   "geo": [
+    15.75,
+    44.06667
+   ],
+   "m": 2420,
+   "square": "N15 E044"
+  },
+  "place/ghurib": {
+   "cell": 30,
+   "geo": [
+    15.41667,
+    48.46667
+   ],
+   "m": 1010,
+   "square": "N15 E048"
+  },
+  "place/hababah": {
+   "cell": 30,
+   "geo": [
+    15.54215,
+    43.86785
+   ],
+   "m": 2660,
+   "square": "N15 E043"
+  },
+  "place/habas": {
+   "cell": 30,
+   "geo": [
+    15.9,
+    44.35
+   ],
+   "m": 2050,
+   "square": "N15 E044"
+  },
+  "place/habban": {
+   "cell": 30,
+   "geo": [
+    14.35,
+    47.08
+   ],
+   "m": 960,
+   "square": "N14 E047"
+  },
+  "place/hadbat-as-suqan": {
+   "cell": 30,
+   "geo": [
+    16.05,
+    48.31667
+   ],
+   "m": 830,
+   "square": "N16 E048"
+  },
+  "place/haddah": {
+   "cell": 30,
+   "geo": [
+    15.3,
+    44.16667
+   ],
+   "m": 2370,
+   "square": "N15 E044"
+  },
+  "place/hadibu": {
+   "cell": 30,
+   "geo": [
+    12.65,
+    54.03333
+   ],
+   "m": 20,
+   "square": "N12 E054"
+  },
+  "place/hadir": {
+   "cell": 30,
+   "geo": [
+    15.35,
+    44.33333
+   ],
+   "m": 2430,
+   "square": "N15 E044"
+  },
+  "place/hadrami-sanaa": {
+   "cell": 30,
+   "geo": [
+    15.25,
+    44.28333
+   ],
+   "m": 2350,
+   "square": "N15 E044"
+  },
+  "place/hadun": {
+   "cell": 30,
+   "geo": [
+    15.15,
+    48.33333
+   ],
+   "m": 1030,
+   "square": "N15 E048"
+  },
+  "place/hafat-idris": {
+   "cell": 30,
+   "geo": [
+    15.43333,
+    44.11667
+   ],
+   "m": 2350,
+   "square": "N15 E044"
+  },
+  "place/hafid": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    44.21667
+   ],
+   "m": 2440,
+   "square": "N15 E044"
+  },
+  "place/hais-yemen": {
+   "cell": 30,
+   "geo": [
+    14.00185,
+    44.0001
+   ],
+   "m": 1440,
+   "square": "N14 E044"
+  },
+  "place/hajana": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    44.43333
+   ],
+   "m": 2310,
+   "square": "N15 E044"
+  },
+  "place/hajar-bin-humeid": {
+   "cell": 30,
+   "geo": [
+    14.90827,
+    45.75905
+   ],
+   "m": 1090,
+   "square": "N14 E045"
+  },
+  "place/hajar-said": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    43.95
+   ],
+   "m": 2540,
+   "square": "N15 E043"
+  },
+  "place/hajjah": {
+   "cell": 30,
+   "geo": [
+    15.695,
+    43.5975
+   ],
+   "m": 1660,
+   "square": "N15 E043"
+  },
+  "place/hakam": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    44.3
+   ],
+   "m": 2280,
+   "square": "N15 E044"
+  },
+  "place/hamdani": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    44.31667
+   ],
+   "m": 2430,
+   "square": "N15 E044"
+  },
+  "place/hami": {
+   "cell": 30,
+   "geo": [
+    14.81667,
+    49.83333
+   ],
+   "m": 20,
+   "square": "N14 E049"
+  },
+  "place/hamidah": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    43.96667
+   ],
+   "m": 2210,
+   "square": "N15 E043"
+  },
+  "place/hammar": {
+   "cell": 30,
+   "geo": [
+    15.93333,
+    44.3
+   ],
+   "m": 2120,
+   "square": "N15 E044"
+  },
+  "place/harad-city": {
+   "cell": 30,
+   "geo": [
+    16.41489,
+    43.10772
+   ],
+   "m": 120,
+   "square": "N16 E043"
+  },
+  "place/haram": {
+   "cell": 30,
+   "geo": [
+    16.17444,
+    44.78667
+   ],
+   "m": 1100,
+   "square": "N16 E044"
+  },
+  "place/harrah": {
+   "cell": 30,
+   "geo": [
+    15,
+    50.4
+   ],
+   "m": 20,
+   "square": "N14 E050"
+  },
+  "place/hawra": {
+   "cell": 30,
+   "geo": [
+    15.71185,
+    48.29739
+   ],
+   "m": 730,
+   "square": "N15 E048"
+  },
+  "place/hawtat-as-sadah": {
+   "cell": 30,
+   "geo": [
+    15.9,
+    48.66667
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/haynan": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    48.3
+   ],
+   "m": 700,
+   "square": "N15 E048"
+  },
+  "place/hazm-haynan": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    48.3
+   ],
+   "m": 700,
+   "square": "N15 E048"
+  },
+  "place/hijrat-al-kibs": {
+   "cell": 30,
+   "geo": [
+    15.1,
+    44.43333
+   ],
+   "m": 2310,
+   "square": "N15 E044"
+  },
+  "place/hisn-murad": {
+   "cell": 30,
+   "geo": [
+    12.68111,
+    43.50361
+   ],
+   "m": 0,
+   "square": "N12 E043"
+  },
+  "place/husayn": {
+   "cell": 30,
+   "geo": [
+    16.11667,
+    49.13333
+   ],
+   "m": 590,
+   "square": "N16 E049"
+  },
+  "place/husn-mashmal": {
+   "cell": 30,
+   "geo": [
+    15.05,
+    44.55
+   ],
+   "m": 2100,
+   "square": "N15 E044"
+  },
+  "place/husun-as-salasil": {
+   "cell": 30,
+   "geo": [
+    16.48333,
+    48.83333
+   ],
+   "m": 990,
+   "square": "N16 E048"
+  },
+  "place/husun-as-sufayra": {
+   "cell": 30,
+   "geo": [
+    16.13333,
+    49.13333
+   ],
+   "m": 590,
+   "square": "N16 E049"
+  },
+  "place/husun-bin-humam": {
+   "cell": 30,
+   "geo": [
+    14.78333,
+    49.35
+   ],
+   "m": 90,
+   "square": "N14 E049"
+  },
+  "place/huth": {
+   "cell": 30,
+   "geo": [
+    16.23333,
+    43.96667
+   ],
+   "m": 1870,
+   "square": "N16 E043"
+  },
+  "place/ibb": {
+   "cell": 30,
+   "geo": [
+    13.96667,
+    44.16667
+   ],
+   "m": 1930,
+   "square": "N13 E044"
+  },
+  "place/ibn-hajib": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    44.15
+   ],
+   "m": 2760,
+   "square": "N15 E044"
+  },
+  "place/ilaf": {
+   "cell": 30,
+   "geo": [
+    15.1333,
+    44.25
+   ],
+   "m": 2400,
+   "square": "N15 E044"
+  },
+  "place/iman": {
+   "cell": 30,
+   "geo": [
+    15.2833,
+    44.3
+   ],
+   "m": 2370,
+   "square": "N15 E044"
+  },
+  "place/inad": {
+   "cell": 30,
+   "geo": [
+    15.9333,
+    43.7
+   ],
+   "m": 990,
+   "square": "N15 E043"
+  },
+  "place/ioula": {
+   "cell": 30,
+   "geo": [
+    16.24939,
+    48.56863
+   ],
+   "m": 1050,
+   "square": "N16 E048"
+  },
+  "place/irqa": {
+   "cell": 30,
+   "geo": [
+    13.6485,
+    47.3516
+   ],
+   "m": 10,
+   "square": "N13 E047"
+  },
+  "place/iyal-musa": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    44.2
+   ],
+   "m": 2630,
+   "square": "N15 E044"
+  },
+  "place/jaar": {
+   "cell": 30,
+   "geo": [
+    13.21667,
+    45.3
+   ],
+   "m": 60,
+   "square": "N13 E045"
+  },
+  "place/jaarah": {
+   "cell": 30,
+   "geo": [
+    15.88333,
+    48.63333
+   ],
+   "m": 670,
+   "square": "N15 E048"
+  },
+  "place/jabal-al-mururah": {
+   "cell": 30,
+   "geo": [
+    15.93333,
+    44.35
+   ],
+   "m": 1950,
+   "square": "N15 E044"
+  },
+  "place/jabal-ba-dan": {
+   "cell": 30,
+   "geo": [
+    15.78333,
+    44.08333
+   ],
+   "m": 2240,
+   "square": "N15 E044"
+  },
+  "place/jabal-uras": {
+   "cell": 30,
+   "geo": [
+    15.11667,
+    43.6
+   ],
+   "m": 1330,
+   "square": "N15 E043"
+  },
+  "place/jadar": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.18333
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/jafar-hadhramaut": {
+   "cell": 30,
+   "geo": [
+    15.7528,
+    48.3097
+   ],
+   "m": 710,
+   "square": "N15 E048"
+  },
+  "place/jahrah": {
+   "cell": 30,
+   "geo": [
+    13.68333,
+    45.96667
+   ],
+   "m": 860,
+   "square": "N13 E045"
+  },
+  "place/jaif-hamdan": {
+   "cell": 30,
+   "geo": [
+    15.6,
+    44.06667
+   ],
+   "m": 2530,
+   "square": "N15 E044"
+  },
+  "place/jalal": {
+   "cell": 30,
+   "geo": [
+    15.31667,
+    43.96667
+   ],
+   "m": 3030,
+   "square": "N15 E043"
+  },
+  "place/jarif": {
+   "cell": 30,
+   "geo": [
+    15.24556,
+    48.35278
+   ],
+   "m": 910,
+   "square": "N15 E048"
+  },
+  "place/jarshah": {
+   "cell": 30,
+   "geo": [
+    15.55,
+    48.01667
+   ],
+   "m": 830,
+   "square": "N15 E048"
+  },
+  "place/jawf-umm-maqbabah": {
+   "cell": 30,
+   "geo": [
+    13.83333,
+    45.83333
+   ],
+   "m": 910,
+   "square": "N13 E045"
+  },
+  "place/jibla": {
+   "cell": 30,
+   "geo": [
+    13.91667,
+    44.15
+   ],
+   "m": 2150,
+   "square": "N13 E044"
+  },
+  "place/jiblat-al-faraj": {
+   "cell": 30,
+   "geo": [
+    13.93333,
+    46.08333
+   ],
+   "m": 840,
+   "square": "N13 E046"
+  },
+  "place/jiblat-al-waznah": {
+   "cell": 30,
+   "geo": [
+    13.9,
+    46.11667
+   ],
+   "m": 790,
+   "square": "N13 E046"
+  },
+  "place/jiblat-badr": {
+   "cell": 30,
+   "geo": [
+    13.85,
+    46.06667
+   ],
+   "m": 780,
+   "square": "N13 E046"
+  },
+  "place/jidfaah": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    48.66667
+   ],
+   "m": 890,
+   "square": "N15 E048"
+  },
+  "place/jidr-al-ala": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.18333
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/jidr-al-asfal": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.18333
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/jihanah": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    44.48333
+   ],
+   "m": 2260,
+   "square": "N15 E044"
+  },
+  "place/jiharine": {
+   "cell": 30,
+   "geo": [
+    15.15,
+    44.38333
+   ],
+   "m": 2530,
+   "square": "N15 E044"
+  },
+  "place/jilah": {
+   "cell": 30,
+   "geo": [
+    14.03333,
+    48.13333
+   ],
+   "m": 10,
+   "square": "N14 E048"
+  },
+  "place/jirban": {
+   "cell": 30,
+   "geo": [
+    15.58319,
+    44.0663
+   ],
+   "m": 2590,
+   "square": "N15 E044"
+  },
+  "place/jirshab": {
+   "cell": 30,
+   "geo": [
+    13.91667,
+    46.06667
+   ],
+   "m": 820,
+   "square": "N13 E046"
+  },
+  "place/juaymah": {
+   "cell": 30,
+   "geo": [
+    15.98333,
+    48.66667
+   ],
+   "m": 670,
+   "square": "N15 E048"
+  },
+  "place/juwat-al-al-muhanna": {
+   "cell": 30,
+   "geo": [
+    15.83333,
+    48.36667
+   ],
+   "m": 690,
+   "square": "N15 E048"
+  },
+  "place/kabaran": {
+   "cell": 30,
+   "geo": [
+    13.93333,
+    46.03333
+   ],
+   "m": 860,
+   "square": "N13 E046"
+  },
+  "place/kadamat-al-faysh": {
+   "cell": 30,
+   "geo": [
+    13.08333,
+    45.33333
+   ],
+   "m": 10,
+   "square": "N13 E045"
+  },
+  "place/kaminahu": {
+   "cell": 30,
+   "geo": [
+    16.2025,
+    44.70833
+   ],
+   "m": 1130,
+   "square": "N16 E044"
+  },
+  "place/kane": {
+   "cell": 30,
+   "geo": [
+    13.99223,
+    48.23595
+   ],
+   "m": 170,
+   "square": "N13 E048"
+  },
+  "place/kaninah": {
+   "cell": 30,
+   "geo": [
+    14.5,
+    48.35
+   ],
+   "m": 480,
+   "square": "N14 E048"
+  },
+  "place/karin": {
+   "cell": 30,
+   "geo": [
+    15.85,
+    43.78333
+   ],
+   "m": 1810,
+   "square": "N15 E043"
+  },
+  "place/karna": {
+   "cell": 30,
+   "geo": [
+    16.128,
+    44.814
+   ],
+   "m": 1110,
+   "square": "N16 E044"
+  },
+  "place/kawd-al-abadil": {
+   "cell": 30,
+   "geo": [
+    13.06667,
+    45.36667
+   ],
+   "m": 0,
+   "square": "N13 E045"
+  },
+  "place/kawkab": {
+   "cell": 30,
+   "geo": [
+    13.91667,
+    46.18333
+   ],
+   "m": 820,
+   "square": "N13 E046"
+  },
+  "place/kawkaban": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    43.9
+   ],
+   "m": 2920,
+   "square": "N15 E043"
+  },
+  "place/kaydam-ba-masdus": {
+   "cell": 30,
+   "geo": [
+    15.01667,
+    48.15
+   ],
+   "m": 1380,
+   "square": "N15 E048"
+  },
+  "place/khabarah": {
+   "cell": 30,
+   "geo": [
+    14.36667,
+    48.38333
+   ],
+   "m": 280,
+   "square": "N14 E048"
+  },
+  "place/khabt-al-aslum": {
+   "cell": 30,
+   "geo": [
+    13.13278,
+    45.28389
+   ],
+   "m": 40,
+   "square": "N13 E045"
+  },
+  "place/khadarah": {
+   "cell": 30,
+   "geo": [
+    14.98333,
+    44.25
+   ],
+   "m": 2780,
+   "square": "N14 E044"
+  },
+  "place/khalaqah": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    43.93333
+   ],
+   "m": 2550,
+   "square": "N15 E043"
+  },
+  "place/khamar": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    44.56667
+   ],
+   "m": 2200,
+   "square": "N15 E044"
+  },
+  "place/khamir": {
+   "cell": 30,
+   "geo": [
+    15.99,
+    43.95
+   ],
+   "m": 2420,
+   "square": "N15 E043"
+  },
+  "place/khamr": {
+   "cell": 30,
+   "geo": [
+    15.98333,
+    43.95
+   ],
+   "m": 2440,
+   "square": "N15 E043"
+  },
+  "place/khanfar": {
+   "cell": 30,
+   "geo": [
+    13.21194,
+    45.30556
+   ],
+   "m": 60,
+   "square": "N13 E045"
+  },
+  "place/kharab-as-sanaf": {
+   "cell": 30,
+   "geo": [
+    15.36667,
+    44
+   ],
+   "m": 2780,
+   "square": "N15 E044"
+  },
+  "place/khashamir": {
+   "cell": 30,
+   "geo": [
+    15.9,
+    48.58333
+   ],
+   "m": 940,
+   "square": "N15 E048"
+  },
+  "place/khaywan": {
+   "cell": 30,
+   "geo": [
+    16.27978,
+    44.06591
+   ],
+   "m": 1630,
+   "square": "N16 E044"
+  },
+  "place/khiwan": {
+   "cell": 30,
+   "geo": [
+    16.28333,
+    44.06667
+   ],
+   "m": 1620,
+   "square": "N16 E044"
+  },
+  "place/khuban": {
+   "cell": 30,
+   "geo": [
+    13.18333,
+    45.45
+   ],
+   "m": 10,
+   "square": "N13 E045"
+  },
+  "place/khubayah": {
+   "cell": 30,
+   "geo": [
+    16.03333,
+    49.03333
+   ],
+   "m": 710,
+   "square": "N16 E049"
+  },
+  "place/khudaysh": {
+   "cell": 30,
+   "geo": [
+    15.26667,
+    48.31667
+   ],
+   "m": 1050,
+   "square": "N15 E048"
+  },
+  "place/khumayr": {
+   "cell": 30,
+   "geo": [
+    15.9,
+    48.6
+   ],
+   "m": 670,
+   "square": "N15 E048"
+  },
+  "place/kilmia": {
+   "cell": 30,
+   "geo": [
+    12.18556,
+    52.23306
+   ],
+   "m": 10,
+   "square": "N12 E052"
+  },
+  "place/kuhlan-affar": {
+   "cell": 30,
+   "geo": [
+    15.75528,
+    43.69694
+   ],
+   "m": 2330,
+   "square": "N15 E043"
+  },
+  "place/kuwashi": {
+   "cell": 30,
+   "geo": [
+    14.01667,
+    45.78333
+   ],
+   "m": 2110,
+   "square": "N14 E045"
+  },
+  "place/labaetia": {
+   "cell": 30,
+   "geo": [
+    16.5545,
+    44.55804
+   ],
+   "m": 2070,
+   "square": "N16 E044"
+  },
+  "place/labah": {
+   "cell": 30,
+   "geo": [
+    15.4,
+    48.36667
+   ],
+   "m": 840,
+   "square": "N15 E048"
+  },
+  "place/lahij": {
+   "cell": 30,
+   "geo": [
+    13.05,
+    44.88333
+   ],
+   "m": 130,
+   "square": "N13 E044"
+  },
+  "place/lahmas": {
+   "cell": 30,
+   "geo": [
+    15.7,
+    48.25
+   ],
+   "m": 720,
+   "square": "N15 E048"
+  },
+  "place/lahrum": {
+   "cell": 30,
+   "geo": [
+    15.68333,
+    48.21667
+   ],
+   "m": 910,
+   "square": "N15 E048"
+  },
+  "place/lakamat-al-kuruf": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    43.78333
+   ],
+   "m": 1630,
+   "square": "N15 E043"
+  },
+  "place/lakamat-al-miqab": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    43.75
+   ],
+   "m": 2160,
+   "square": "N15 E043"
+  },
+  "place/larmi": {
+   "cell": 30,
+   "geo": [
+    14.5,
+    48.98333
+   ],
+   "m": 70,
+   "square": "N14 E048"
+  },
+  "place/laupas": {
+   "cell": 30,
+   "geo": [
+    14.17537,
+    43.44588
+   ],
+   "m": 230,
+   "square": "N14 E043"
+  },
+  "place/lawdar": {
+   "cell": 30,
+   "geo": [
+    13.8828,
+    45.8677
+   ],
+   "m": 990,
+   "square": "N13 E045"
+  },
+  "place/libnat-ba-rushayd": {
+   "cell": 30,
+   "geo": [
+    14.78333,
+    48.31667
+   ],
+   "m": 1720,
+   "square": "N14 E048"
+  },
+  "place/lubayb": {
+   "cell": 30,
+   "geo": [
+    14.68333,
+    49.08333
+   ],
+   "m": 150,
+   "square": "N14 E049"
+  },
+  "place/luluwah": {
+   "cell": 30,
+   "geo": [
+    15.38333,
+    44.08333
+   ],
+   "m": 2510,
+   "square": "N15 E044"
+  },
+  "place/luqnah": {
+   "cell": 30,
+   "geo": [
+    15.16667,
+    49.08333
+   ],
+   "m": 1080,
+   "square": "N15 E049"
+  },
+  "place/mabar": {
+   "cell": 30,
+   "geo": [
+    14.79389,
+    44.29361
+   ],
+   "m": 2330,
+   "square": "N14 E044"
+  },
+  "place/madam": {
+   "cell": 30,
+   "geo": [
+    15.4916,
+    44.12392
+   ],
+   "m": 2270,
+   "square": "N15 E044"
+  },
+  "place/madar": {
+   "cell": 30,
+   "geo": [
+    15.78028,
+    44.24028
+   ],
+   "m": 2460,
+   "square": "N15 E044"
+  },
+  "place/madarah": {
+   "cell": 30,
+   "geo": [
+    14.31667,
+    43.68333
+   ],
+   "m": 1250,
+   "square": "N14 E043"
+  },
+  "place/madhbal": {
+   "cell": 30,
+   "geo": [
+    15.36667,
+    44.05
+   ],
+   "m": 2630,
+   "square": "N15 E044"
+  },
+  "place/madid": {
+   "cell": 30,
+   "geo": [
+    15.65,
+    44.46667
+   ],
+   "m": 2070,
+   "square": "N15 E044"
+  },
+  "place/madinat-khayan": {
+   "cell": 30,
+   "geo": [
+    16.28333,
+    44.05
+   ],
+   "m": 1670,
+   "square": "N16 E044"
+  },
+  "place/madwal": {
+   "cell": 30,
+   "geo": [
+    15.08333,
+    43.56667
+   ],
+   "m": 1410,
+   "square": "N15 E043"
+  },
+  "place/mafhaq": {
+   "cell": 30,
+   "geo": [
+    15.1,
+    43.9
+   ],
+   "m": 1670,
+   "square": "N15 E043"
+  },
+  "place/mafud": {
+   "cell": 30,
+   "geo": [
+    15.34411,
+    47.25129
+   ],
+   "m": 1030,
+   "square": "N15 E047"
+  },
+  "place/maghadih": {
+   "cell": 30,
+   "geo": [
+    13.88333,
+    45.83333
+   ],
+   "m": 1050,
+   "square": "N13 E045"
+  },
+  "place/mahajil": {
+   "cell": 30,
+   "geo": [
+    15.51667,
+    44.3
+   ],
+   "m": 2190,
+   "square": "N15 E044"
+  },
+  "place/mahall-rayd": {
+   "cell": 30,
+   "geo": [
+    15.31667,
+    44.11667
+   ],
+   "m": 2760,
+   "square": "N15 E044"
+  },
+  "place/mahaqra": {
+   "cell": 30,
+   "geo": [
+    15.45,
+    44.25
+   ],
+   "m": 2220,
+   "square": "N15 E044"
+  },
+  "place/mahasin": {
+   "cell": 30,
+   "geo": [
+    15.85,
+    48.65
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/mahmidah": {
+   "cell": 30,
+   "geo": [
+    14.46667,
+    48.45
+   ],
+   "m": 490,
+   "square": "N14 E048"
+  },
+  "place/mahwa-aser": {
+   "cell": 30,
+   "geo": [
+    15.3747,
+    44.2067
+   ],
+   "m": 2240,
+   "square": "N15 E044"
+  },
+  "place/mahwash": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    44.41667
+   ],
+   "m": 2340,
+   "square": "N15 E044"
+  },
+  "place/maipha": {
+   "cell": 30,
+   "geo": [
+    14.55581,
+    47.73018
+   ],
+   "m": 1070,
+   "square": "N14 E047"
+  },
+  "place/makram": {
+   "cell": 30,
+   "geo": [
+    15.38333,
+    42.56028
+   ],
+   "m": 0,
+   "square": "N15 E042"
+  },
+  "place/makrarah": {
+   "cell": 30,
+   "geo": [
+    13.83333,
+    45.96667
+   ],
+   "m": 850,
+   "square": "N13 E045"
+  },
+  "place/malikah": {
+   "cell": 30,
+   "geo": [
+    15.45,
+    44.28333
+   ],
+   "m": 2230,
+   "square": "N15 E044"
+  },
+  "place/manakhah": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    43.73333
+   ],
+   "m": 2350,
+   "square": "N15 E043"
+  },
+  "place/manawirah": {
+   "cell": 30,
+   "geo": [
+    14.55,
+    49.11667
+   ],
+   "m": 20,
+   "square": "N14 E049"
+  },
+  "place/mankhar": {
+   "cell": 30,
+   "geo": [
+    15.8,
+    48.38333
+   ],
+   "m": 690,
+   "square": "N15 E048"
+  },
+  "place/mansab": {
+   "cell": 30,
+   "geo": [
+    13.9,
+    45.73333
+   ],
+   "m": 1890,
+   "square": "N13 E045"
+  },
+  "place/maqasir": {
+   "cell": 30,
+   "geo": [
+    13.9,
+    46.18333
+   ],
+   "m": 820,
+   "square": "N13 E046"
+  },
+  "place/maqdah": {
+   "cell": 30,
+   "geo": [
+    13.46667,
+    45.45
+   ],
+   "m": 370,
+   "square": "N13 E045"
+  },
+  "place/marib": {
+   "cell": 30,
+   "geo": [
+    15.46253,
+    45.32581
+   ],
+   "m": 1090,
+   "square": "N15 E045"
+  },
+  "place/marimatha": {
+   "cell": 30,
+   "geo": [
+    14.9425,
+    45.4633
+   ],
+   "m": 1190,
+   "square": "N14 E045"
+  },
+  "place/martaah": {
+   "cell": 30,
+   "geo": [
+    14.1,
+    45.83333
+   ],
+   "m": 2030,
+   "square": "N14 E045"
+  },
+  "place/maryamah": {
+   "cell": 30,
+   "geo": [
+    15.96667,
+    48.83333
+   ],
+   "m": 640,
+   "square": "N15 E048"
+  },
+  "place/masaarde": {
+   "cell": 30,
+   "geo": [
+    15.36667,
+    44.4
+   ],
+   "m": 2530,
+   "square": "N15 E044"
+  },
+  "place/masadiah": {
+   "cell": 30,
+   "geo": [
+    13.21667,
+    45.26667
+   ],
+   "m": 70,
+   "square": "N13 E045"
+  },
+  "place/masham": {
+   "cell": 30,
+   "geo": [
+    15.61667,
+    44.28333
+   ],
+   "m": 2100,
+   "square": "N15 E044"
+  },
+  "place/masnaah": {
+   "cell": 30,
+   "geo": [
+    14.45417,
+    48.27972
+   ],
+   "m": 350,
+   "square": "N14 E048"
+  },
+  "place/masnaat-al-qa": {
+   "cell": 30,
+   "geo": [
+    15.55,
+    48.6
+   ],
+   "m": 1010,
+   "square": "N15 E048"
+  },
+  "place/masnaat-mariya": {
+   "cell": 30,
+   "geo": [
+    14.5,
+    44.25
+   ],
+   "m": 2280,
+   "square": "N14 E044"
+  },
+  "place/masud": {
+   "cell": 30,
+   "geo": [
+    15.1,
+    44.31667
+   ],
+   "m": 2530,
+   "square": "N15 E044"
+  },
+  "place/masur": {
+   "cell": 30,
+   "geo": [
+    15.56667,
+    44.45
+   ],
+   "m": 2650,
+   "square": "N15 E044"
+  },
+  "place/masyab": {
+   "cell": 30,
+   "geo": [
+    15.33333,
+    43.96667
+   ],
+   "m": 2980,
+   "square": "N15 E043"
+  },
+  "place/matnah": {
+   "cell": 30,
+   "geo": [
+    15.25,
+    44.01667
+   ],
+   "m": 2800,
+   "square": "N15 E044"
+  },
+  "place/matwah": {
+   "cell": 30,
+   "geo": [
+    15.06667,
+    43.63333
+   ],
+   "m": 1670,
+   "square": "N15 E043"
+  },
+  "place/mawla-matar": {
+   "cell": 30,
+   "geo": [
+    14.76667,
+    48.8
+   ],
+   "m": 1690,
+   "square": "N14 E048"
+  },
+  "place/mawsanah": {
+   "cell": 30,
+   "geo": [
+    15.1,
+    43.71667
+   ],
+   "m": 1530,
+   "square": "N15 E043"
+  },
+  "place/mawshah": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    48.63333
+   ],
+   "m": 670,
+   "square": "N15 E048"
+  },
+  "place/meda": {
+   "cell": 30,
+   "geo": [
+    13.61502,
+    43.69354
+   ],
+   "m": 760,
+   "square": "N13 E043"
+  },
+  "place/melaba": {
+   "cell": 30,
+   "geo": [
+    15.03333,
+    43.91667
+   ],
+   "m": 1810,
+   "square": "N15 E043"
+  },
+  "place/mesala": {
+   "cell": 30,
+   "geo": [
+    13.14732,
+    45.44054
+   ],
+   "m": 10,
+   "square": "N13 E045"
+  },
+  "place/minwakh": {
+   "cell": 30,
+   "geo": [
+    16.8,
+    48.11667
+   ],
+   "m": 820,
+   "square": "N16 E048"
+  },
+  "place/mishal": {
+   "cell": 30,
+   "geo": [
+    13.65,
+    45.78333
+   ],
+   "m": 930,
+   "square": "N13 E045"
+  },
+  "place/mocha": {
+   "cell": 30,
+   "geo": [
+    13.31667,
+    43.25
+   ],
+   "m": 0,
+   "square": "N13 E043"
+  },
+  "place/mokha": {
+   "cell": 30,
+   "geo": [
+    13.30982,
+    43.23387
+   ],
+   "m": 0,
+   "square": "N13 E043"
+  },
+  "place/mudhaykhirah": {
+   "cell": 30,
+   "geo": [
+    13.8855,
+    43.96717
+   ],
+   "m": 1830,
+   "square": "N13 E043"
+  },
+  "place/mudhaynib": {
+   "cell": 30,
+   "geo": [
+    14.61667,
+    48.8
+   ],
+   "m": 1040,
+   "square": "N14 E048"
+  },
+  "place/mudiyah": {
+   "cell": 30,
+   "geo": [
+    13.93333,
+    46.08333
+   ],
+   "m": 840,
+   "square": "N13 E046"
+  },
+  "place/mughrabi": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.35
+   ],
+   "m": 2320,
+   "square": "N15 E044"
+  },
+  "place/mukalla": {
+   "cell": 30,
+   "geo": [
+    14.53333,
+    49.13333
+   ],
+   "m": 120,
+   "square": "N14 E049"
+  },
+  "place/mukayras": {
+   "cell": 30,
+   "geo": [
+    13.94389,
+    45.67361
+   ],
+   "m": 2150,
+   "square": "N13 E045"
+  },
+  "place/munab": {
+   "cell": 30,
+   "geo": [
+    14.11667,
+    45.9
+   ],
+   "m": 1870,
+   "square": "N14 E045"
+  },
+  "place/murabba-ba-ghamis": {
+   "cell": 30,
+   "geo": [
+    14.96667,
+    48.43333
+   ],
+   "m": 1470,
+   "square": "N14 E048"
+  },
+  "place/musaymir": {
+   "cell": 30,
+   "geo": [
+    13.43333,
+    44.6
+   ],
+   "m": 710,
+   "square": "N13 E044"
+  },
+  "place/muza": {
+   "cell": 30,
+   "geo": [
+    13.26128,
+    43.42148
+   ],
+   "m": 110,
+   "square": "N13 E043"
+  },
+  "place/naat": {
+   "cell": 30,
+   "geo": [
+    15.75,
+    44.1
+   ],
+   "m": 2540,
+   "square": "N15 E044"
+  },
+  "place/nafhun": {
+   "cell": 30,
+   "geo": [
+    15.48333,
+    48.05
+   ],
+   "m": 1040,
+   "square": "N15 E048"
+  },
+  "place/nagia": {
+   "cell": 30,
+   "geo": [
+    15.43064,
+    45.63829
+   ],
+   "m": 1010,
+   "square": "N15 E045"
+  },
+  "place/najr": {
+   "cell": 30,
+   "geo": [
+    15.65,
+    43.96667
+   ],
+   "m": 2300,
+   "square": "N15 E043"
+  },
+  "place/naqal": {
+   "cell": 30,
+   "geo": [
+    13.91667,
+    46.16667
+   ],
+   "m": 810,
+   "square": "N13 E046"
+  },
+  "place/naqi-al-fardah": {
+   "cell": 30,
+   "geo": [
+    15.75,
+    44.6
+   ],
+   "m": 2190,
+   "square": "N15 E044"
+  },
+  "place/naqil-yaslah": {
+   "cell": 30,
+   "geo": [
+    14.98333,
+    44.25
+   ],
+   "m": 2780,
+   "square": "N14 E044"
+  },
+  "place/nascus": {
+   "cell": 30,
+   "geo": [
+    16.55821,
+    44.65199
+   ],
+   "m": 1980,
+   "square": "N16 E044"
+  },
+  "place/nashan": {
+   "cell": 30,
+   "geo": [
+    16.16972,
+    44.75833
+   ],
+   "m": 1110,
+   "square": "N16 E044"
+  },
+  "place/nashaq": {
+   "cell": 30,
+   "geo": [
+    16.17889,
+    44.49417
+   ],
+   "m": 1170,
+   "square": "N16 E044"
+  },
+  "place/neogilla": {
+   "cell": 30,
+   "geo": [
+    16.73069,
+    52.78506
+   ],
+   "m": 1160,
+   "square": "N16 E052"
+  },
+  "place/nestus": {
+   "cell": 30,
+   "geo": [
+    16.56102,
+    44.73158
+   ],
+   "m": 1750,
+   "square": "N16 E044"
+  },
+  "place/niaydah": {
+   "cell": 30,
+   "geo": [
+    15.31667,
+    48.76667
+   ],
+   "m": 1050,
+   "square": "N15 E048"
+  },
+  "place/nisab": {
+   "cell": 30,
+   "geo": [
+    14.5,
+    46.48333
+   ],
+   "m": 1080,
+   "square": "N14 E046"
+  },
+  "place/nossa": {
+   "cell": 30,
+   "geo": [
+    15.13437,
+    45.3254
+   ],
+   "m": 1250,
+   "square": "N15 E045"
+  },
+  "place/nud": {
+   "cell": 30,
+   "geo": [
+    15.08333,
+    44.36667
+   ],
+   "m": 2750,
+   "square": "N15 E044"
+  },
+  "place/nukhr-al-hashidi": {
+   "cell": 30,
+   "geo": [
+    16.05,
+    48.33333
+   ],
+   "m": 760,
+   "square": "N16 E048"
+  },
+  "place/nusayl-zirajah": {
+   "cell": 30,
+   "geo": [
+    15.13333,
+    44.4
+   ],
+   "m": 2460,
+   "square": "N15 E044"
+  },
+  "place/ocelis": {
+   "cell": 30,
+   "geo": [
+    12.7665,
+    43.65096
+   ],
+   "m": 50,
+   "square": "N12 E043"
+  },
+  "place/okrug-washhah": {
+   "cell": 30,
+   "geo": [
+    16.32139,
+    43.37528
+   ],
+   "m": 660,
+   "square": "N16 E043"
+  },
+  "place/old-city-of-taiz": {
+   "cell": 30,
+   "geo": [
+    13.57191,
+    44.01196
+   ],
+   "m": 1300,
+   "square": "N13 E044"
+  },
+  "place/old-sanaa": {
+   "cell": 30,
+   "geo": [
+    15.3551,
+    44.2145
+   ],
+   "m": 2260,
+   "square": "N15 E044"
+  },
+  "place/perim": {
+   "cell": 30,
+   "geo": [
+    12.65972,
+    43.42083
+   ],
+   "m": 30,
+   "square": "N12 E043"
+  },
+  "place/qabr-hanzalah": {
+   "cell": 30,
+   "geo": [
+    16.01667,
+    48.83333
+   ],
+   "m": 650,
+   "square": "N16 E048"
+  },
+  "place/qahazah": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    44.21667
+   ],
+   "m": 2440,
+   "square": "N15 E044"
+  },
+  "place/qahir": {
+   "cell": 30,
+   "geo": [
+    16.06667,
+    49.1
+   ],
+   "m": 590,
+   "square": "N16 E049"
+  },
+  "place/qalansiyah": {
+   "cell": 30,
+   "geo": [
+    12.68917,
+    53.48778
+   ],
+   "m": 10,
+   "square": "N12 E053"
+  },
+  "place/qamlan": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    43.98333
+   ],
+   "m": 3000,
+   "square": "N15 E043"
+  },
+  "place/qamram": {
+   "cell": 30,
+   "geo": [
+    14.81667,
+    48.61667
+   ],
+   "m": 1860,
+   "square": "N14 E048"
+  },
+  "place/qaran": {
+   "cell": 30,
+   "geo": [
+    15.6736,
+    48.2986
+   ],
+   "m": 740,
+   "square": "N15 E048"
+  },
+  "place/qarat-bani-suwar": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    43.98333
+   ],
+   "m": 2930,
+   "square": "N15 E043"
+  },
+  "place/qaratil": {
+   "cell": 30,
+   "geo": [
+    15.425,
+    44.05056
+   ],
+   "m": 2620,
+   "square": "N15 E044"
+  },
+  "place/qarin": {
+   "cell": 30,
+   "geo": [
+    15.68333,
+    43.8
+   ],
+   "m": 2800,
+   "square": "N15 E043"
+  },
+  "place/qarn-al-wadi": {
+   "cell": 30,
+   "geo": [
+    13.78333,
+    45.98333
+   ],
+   "m": 790,
+   "square": "N13 E045"
+  },
+  "place/qarn-bin-adwan": {
+   "cell": 30,
+   "geo": [
+    15.56667,
+    48.06667
+   ],
+   "m": 780,
+   "square": "N15 E048"
+  },
+  "place/qarn-hashim": {
+   "cell": 30,
+   "geo": [
+    15.05,
+    43.63333
+   ],
+   "m": 1730,
+   "square": "N15 E043"
+  },
+  "place/qarnawu": {
+   "cell": 30,
+   "geo": [
+    16.12806,
+    44.81528
+   ],
+   "m": 1110,
+   "square": "N16 E044"
+  },
+  "place/qaru": {
+   "cell": 30,
+   "geo": [
+    15.91667,
+    48.7
+   ],
+   "m": 660,
+   "square": "N15 E048"
+  },
+  "place/qaryat-ahl-hidran": {
+   "cell": 30,
+   "geo": [
+    13.71667,
+    45.93333
+   ],
+   "m": 990,
+   "square": "N13 E045"
+  },
+  "place/qaryat-al-musalli": {
+   "cell": 30,
+   "geo": [
+    15.4,
+    44.11667
+   ],
+   "m": 2380,
+   "square": "N15 E044"
+  },
+  "place/qaryat-al-qabil": {
+   "cell": 30,
+   "geo": [
+    15.45,
+    44.13333
+   ],
+   "m": 2230,
+   "square": "N15 E044"
+  },
+  "place/qaryat-al-urrah-as-sufla": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    44.18333
+   ],
+   "m": 2180,
+   "square": "N15 E044"
+  },
+  "place/qaryat-asr-al-asfal": {
+   "cell": 30,
+   "geo": [
+    15.35,
+    44.16667
+   ],
+   "m": 2330,
+   "square": "N15 E044"
+  },
+  "place/qaryat-husayn-umm-muhammad": {
+   "cell": 30,
+   "geo": [
+    14.01667,
+    45.8
+   ],
+   "m": 2060,
+   "square": "N14 E045"
+  },
+  "place/qasam": {
+   "cell": 30,
+   "geo": [
+    16.13333,
+    49.15
+   ],
+   "m": 580,
+   "square": "N16 E049"
+  },
+  "place/qata": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.33333
+   ],
+   "m": 2350,
+   "square": "N15 E044"
+  },
+  "place/qatabah": {
+   "cell": 30,
+   "geo": [
+    13.85444,
+    44.705
+   ],
+   "m": 1330,
+   "square": "N13 E044"
+  },
+  "place/qawah": {
+   "cell": 30,
+   "geo": [
+    12.67194,
+    44.41667
+   ],
+   "m": 0,
+   "square": "N12 E044"
+  },
+  "place/qaydun": {
+   "cell": 30,
+   "geo": [
+    15.31667,
+    48.31667
+   ],
+   "m": 1180,
+   "square": "N15 E048"
+  },
+  "place/qishn": {
+   "cell": 30,
+   "geo": [
+    15.42278,
+    51.68139
+   ],
+   "m": 10,
+   "square": "N15 E051"
+  },
+  "place/qurh-yemen": {
+   "cell": 30,
+   "geo": [
+    16.71667,
+    51.46667
+   ],
+   "m": 730,
+   "square": "N16 E051"
+  },
+  "place/qusayir": {
+   "cell": 30,
+   "geo": [
+    14.93333,
+    50.33333
+   ],
+   "m": 0,
+   "square": "N14 E050"
+  },
+  "place/qusayr": {
+   "cell": 30,
+   "geo": [
+    15.6,
+    44.31667
+   ],
+   "m": 2190,
+   "square": "N15 E044"
+  },
+  "place/qusays": {
+   "cell": 30,
+   "geo": [
+    15.88333,
+    48.46667
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/quwayrat-al-khazab": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    48.33333
+   ],
+   "m": 1260,
+   "square": "N15 E048"
+  },
+  "place/rabad-ba-suwadih": {
+   "cell": 30,
+   "geo": [
+    15.08333,
+    48.16667
+   ],
+   "m": 1380,
+   "square": "N15 E048"
+  },
+  "place/rada": {
+   "cell": 30,
+   "geo": [
+    14.41433,
+    44.83759
+   ],
+   "m": 2120,
+   "square": "N14 E044"
+  },
+  "place/radaa": {
+   "cell": 30,
+   "geo": [
+    14.41583,
+    44.84222
+   ],
+   "m": 2120,
+   "square": "N14 E044"
+  },
+  "place/radman": {
+   "cell": 30,
+   "geo": [
+    15.35794,
+    43.92177
+   ],
+   "m": 2990,
+   "square": "N15 E043"
+  },
+  "place/rafsaqah": {
+   "cell": 30,
+   "geo": [
+    14.75,
+    49.63333
+   ],
+   "m": 0,
+   "square": "N14 E049"
+  },
+  "place/rahabah": {
+   "cell": 30,
+   "geo": [
+    13.38333,
+    44.15
+   ],
+   "m": 1500,
+   "square": "N13 E044"
+  },
+  "place/rahbah": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    48.91667
+   ],
+   "m": 1020,
+   "square": "N15 E048"
+  },
+  "place/raida": {
+   "cell": 30,
+   "geo": [
+    14.31668,
+    44.41486
+   ],
+   "m": 2800,
+   "square": "N14 E044"
+  },
+  "place/raju": {
+   "cell": 30,
+   "geo": [
+    15.88333,
+    44.21667
+   ],
+   "m": 2600,
+   "square": "N15 E044"
+  },
+  "place/rashid": {
+   "cell": 30,
+   "geo": [
+    15.11667,
+    48.31667
+   ],
+   "m": 1240,
+   "square": "N15 E048"
+  },
+  "place/rashnit": {
+   "cell": 30,
+   "geo": [
+    14.75,
+    49.25
+   ],
+   "m": 130,
+   "square": "N14 E049"
+  },
+  "place/rayan": {
+   "cell": 30,
+   "geo": [
+    15.36616,
+    44.08551
+   ],
+   "m": 2540,
+   "square": "N15 E044"
+  },
+  "place/raydah": {
+   "cell": 30,
+   "geo": [
+    15.82333,
+    44.03861
+   ],
+   "m": 2220,
+   "square": "N15 E044"
+  },
+  "place/raymah": {
+   "cell": 30,
+   "geo": [
+    14.90089,
+    43.54175
+   ],
+   "m": 700,
+   "square": "N14 E043"
+  },
+  "place/rayshan-bani-matar": {
+   "cell": 30,
+   "geo": [
+    15.46667,
+    44.01667
+   ],
+   "m": 2630,
+   "square": "N15 E044"
+  },
+  "place/riham": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    44.2
+   ],
+   "m": 2360,
+   "square": "N15 E044"
+  },
+  "place/rijlat-al-ijlah": {
+   "cell": 30,
+   "geo": [
+    15.61667,
+    48.36667
+   ],
+   "m": 850,
+   "square": "N15 E048"
+  },
+  "place/rohm-as-sufla": {
+   "cell": 30,
+   "geo": [
+    15.4,
+    44.16667
+   ],
+   "m": 2310,
+   "square": "N15 E044"
+  },
+  "place/rudayh": {
+   "cell": 30,
+   "geo": [
+    15.88333,
+    49
+   ],
+   "m": 720,
+   "square": "N15 E049"
+  },
+  "place/ruhayqah": {
+   "cell": 30,
+   "geo": [
+    15.91667,
+    43.75
+   ],
+   "m": 1110,
+   "square": "N15 E043"
+  },
+  "place/ruhm-al-ulya": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    44.23333
+   ],
+   "m": 2400,
+   "square": "N15 E044"
+  },
+  "place/ruhm-as-sufla": {
+   "cell": 30,
+   "geo": [
+    15.18333,
+    44.23333
+   ],
+   "m": 2400,
+   "square": "N15 E044"
+  },
+  "place/ruhub": {
+   "cell": 30,
+   "geo": [
+    16.91667,
+    44.45
+   ],
+   "m": 1850,
+   "square": "N16 E044"
+  },
+  "place/saada": {
+   "cell": 30,
+   "geo": [
+    16.94,
+    43.75917
+   ],
+   "m": 1870,
+   "square": "N16 E043"
+  },
+  "place/sabat-h-a": {
+   "cell": 30,
+   "geo": [
+    15.369,
+    47.026
+   ],
+   "m": 840,
+   "square": "N15 E047"
+  },
+  "place/sah": {
+   "cell": 30,
+   "geo": [
+    15.58333,
+    48.85
+   ],
+   "m": 800,
+   "square": "N15 E048"
+  },
+  "place/sakin-ahl-hidran": {
+   "cell": 30,
+   "geo": [
+    13.7,
+    45.91667
+   ],
+   "m": 870,
+   "square": "N13 E045"
+  },
+  "place/sakin-ahl-mahathith": {
+   "cell": 30,
+   "geo": [
+    13.71667,
+    45.88333
+   ],
+   "m": 920,
+   "square": "N13 E045"
+  },
+  "place/sakin-ahl-sadah": {
+   "cell": 30,
+   "geo": [
+    13.83333,
+    45.93333
+   ],
+   "m": 870,
+   "square": "N13 E045"
+  },
+  "place/sakin-ahl-wuhaysh": {
+   "cell": 30,
+   "geo": [
+    14.13333,
+    45.9
+   ],
+   "m": 1920,
+   "square": "N14 E045"
+  },
+  "place/sakin-wuays": {
+   "cell": 30,
+   "geo": [
+    13.21667,
+    45.28333
+   ],
+   "m": 60,
+   "square": "N13 E045"
+  },
+  "place/salilah": {
+   "cell": 30,
+   "geo": [
+    16,
+    48.81667
+   ],
+   "m": 640,
+   "square": "N15 E048"
+  },
+  "place/sanaf": {
+   "cell": 30,
+   "geo": [
+    15.08333,
+    43.7
+   ],
+   "m": 2070,
+   "square": "N15 E043"
+  },
+  "place/saqayn-settlement": {
+   "cell": 30,
+   "geo": [
+    16.87694,
+    43.52472
+   ],
+   "m": 2270,
+   "square": "N16 E043"
+  },
+  "place/sarab": {
+   "cell": 30,
+   "geo": [
+    14.86667,
+    48.51667
+   ],
+   "m": 1650,
+   "square": "N14 E048"
+  },
+  "place/saraka": {
+   "cell": 30,
+   "geo": [
+    13.43448,
+    43.926
+   ],
+   "m": 1220,
+   "square": "N13 E043"
+  },
+  "place/sarar": {
+   "cell": 30,
+   "geo": [
+    15.01667,
+    50.41667
+   ],
+   "m": 10,
+   "square": "N15 E050"
+  },
+  "place/sarat-ubaida": {
+   "cell": 30,
+   "geo": [
+    18.08732,
+    43.13478
+   ],
+   "m": 2380,
+   "square": "N18 E043"
+  },
+  "place/sarf": {
+   "cell": 30,
+   "geo": [
+    15.43333,
+    44.26667
+   ],
+   "m": 2260,
+   "square": "N15 E044"
+  },
+  "place/sarouon": {
+   "cell": 30,
+   "geo": [
+    14.78588,
+    46.39437
+   ],
+   "m": 1010,
+   "square": "N14 E046"
+  },
+  "place/save": {
+   "cell": 30,
+   "geo": [
+    13.34722,
+    43.925
+   ],
+   "m": 1610,
+   "square": "N13 E043"
+  },
+  "place/sawad": {
+   "cell": 30,
+   "geo": [
+    15.26667,
+    44.23333
+   ],
+   "m": 2300,
+   "square": "N15 E044"
+  },
+  "place/sawan": {
+   "cell": 30,
+   "geo": [
+    15.38333,
+    44.28333
+   ],
+   "m": 2310,
+   "square": "N15 E044"
+  },
+  "place/sayfaf": {
+   "cell": 30,
+   "geo": [
+    15.45,
+    42.63333
+   ],
+   "m": 0,
+   "square": "N15 E042"
+  },
+  "place/sayh": {
+   "cell": 30,
+   "geo": [
+    15.4,
+    43.9
+   ],
+   "m": 2290,
+   "square": "N15 E043"
+  },
+  "place/sayhan": {
+   "cell": 30,
+   "geo": [
+    13.18333,
+    45.28333
+   ],
+   "m": 50,
+   "square": "N13 E045"
+  },
+  "place/sayhut-al-ghamirah": {
+   "cell": 30,
+   "geo": [
+    15.21167,
+    51.25306
+   ],
+   "m": 10,
+   "square": "N15 E051"
+  },
+  "place/sayyan": {
+   "cell": 30,
+   "geo": [
+    15.17167,
+    44.32417
+   ],
+   "m": 2480,
+   "square": "N15 E044"
+  },
+  "place/seiyun": {
+   "cell": 30,
+   "geo": [
+    15.96667,
+    48.78333
+   ],
+   "m": 640,
+   "square": "N15 E048"
+  },
+  "place/sena": {
+   "cell": 30,
+   "geo": [
+    17.81667,
+    51.06667
+   ],
+   "m": 580,
+   "square": "N17 E051"
+  },
+  "place/shabwa": {
+   "cell": 30,
+   "geo": [
+    15.36889,
+    47.02361
+   ],
+   "m": 830,
+   "square": "N15 E047"
+  },
+  "place/shabwah": {
+   "cell": 30,
+   "geo": [
+    16.15306,
+    43.18667
+   ],
+   "m": 150,
+   "square": "N16 E043"
+  },
+  "place/shaharah": {
+   "cell": 30,
+   "geo": [
+    16.1845,
+    43.70273
+   ],
+   "m": 2520,
+   "square": "N16 E043"
+  },
+  "place/shamlan": {
+   "cell": 30,
+   "geo": [
+    15.41667,
+    44.13333
+   ],
+   "m": 2340,
+   "square": "N15 E044"
+  },
+  "place/shams-ad-din": {
+   "cell": 30,
+   "geo": [
+    13.15,
+    45.38333
+   ],
+   "m": 20,
+   "square": "N13 E045"
+  },
+  "place/shararah": {
+   "cell": 30,
+   "geo": [
+    14.98333,
+    44.21667
+   ],
+   "m": 2300,
+   "square": "N14 E044"
+  },
+  "place/sharj-al-az-zu": {
+   "cell": 30,
+   "geo": [
+    15.85,
+    48.4
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/sharj-al-bin-salim": {
+   "cell": 30,
+   "geo": [
+    15.56667,
+    48.21667
+   ],
+   "m": 1020,
+   "square": "N15 E048"
+  },
+  "place/sharj-ba-dan": {
+   "cell": 30,
+   "geo": [
+    14.95,
+    48.06667
+   ],
+   "m": 1510,
+   "square": "N14 E048"
+  },
+  "place/sharj-ba-salim": {
+   "cell": 30,
+   "geo": [
+    14.53333,
+    49.11667
+   ],
+   "m": 20,
+   "square": "N14 E049"
+  },
+  "place/sharj-sharin": {
+   "cell": 30,
+   "geo": [
+    14.96667,
+    48
+   ],
+   "m": 1420,
+   "square": "N14 E048"
+  },
+  "place/sharmah": {
+   "cell": 30,
+   "geo": [
+    15.98333,
+    48.93333
+   ],
+   "m": 670,
+   "square": "N15 E048"
+  },
+  "place/shatbi": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    44.31667
+   ],
+   "m": 2380,
+   "square": "N15 E044"
+  },
+  "place/shaybirah": {
+   "cell": 30,
+   "geo": [
+    15.86667,
+    44.03333
+   ],
+   "m": 2400,
+   "square": "N15 E044"
+  },
+  "place/shaykh-abdallah": {
+   "cell": 30,
+   "geo": [
+    13.06667,
+    45.4
+   ],
+   "m": 0,
+   "square": "N13 E045"
+  },
+  "place/shaykh-salim": {
+   "cell": 30,
+   "geo": [
+    13.18333,
+    45.48333
+   ],
+   "m": 0,
+   "square": "N13 E045"
+  },
+  "place/sheikh-othman": {
+   "cell": 30,
+   "geo": [
+    12.88661,
+    45.02794
+   ],
+   "m": 0,
+   "square": "N12 E045"
+  },
+  "place/shib-an-nur": {
+   "cell": 30,
+   "geo": [
+    14.95,
+    49.5
+   ],
+   "m": 340,
+   "square": "N14 E049"
+  },
+  "place/shibam": {
+   "cell": 30,
+   "geo": [
+    15.92694,
+    48.62667
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/shieb-hud": {
+   "cell": 30,
+   "geo": [
+    16.10353,
+    49.56825
+   ],
+   "m": 530,
+   "square": "N16 E049"
+  },
+  "place/shubram": {
+   "cell": 30,
+   "geo": [
+    13.81667,
+    45.86667
+   ],
+   "m": 880,
+   "square": "N13 E045"
+  },
+  "place/shuhayr": {
+   "cell": 30,
+   "geo": [
+    14.68333,
+    49.4
+   ],
+   "m": 10,
+   "square": "N14 E049"
+  },
+  "place/shuhurah": {
+   "cell": 30,
+   "geo": [
+    14.66667,
+    48.88333
+   ],
+   "m": 840,
+   "square": "N14 E048"
+  },
+  "place/shurjan": {
+   "cell": 30,
+   "geo": [
+    14.01667,
+    45.8
+   ],
+   "m": 2060,
+   "square": "N14 E045"
+  },
+  "place/sif": {
+   "cell": 30,
+   "geo": [
+    15.31389,
+    48.33
+   ],
+   "m": 880,
+   "square": "N15 E048"
+  },
+  "place/sinaf": {
+   "cell": 30,
+   "geo": [
+    14.96667,
+    44.25
+   ],
+   "m": 2760,
+   "square": "N14 E044"
+  },
+  "place/sinan": {
+   "cell": 30,
+   "geo": [
+    15.21667,
+    44.4
+   ],
+   "m": 2380,
+   "square": "N15 E044"
+  },
+  "place/sirwah": {
+   "cell": 30,
+   "geo": [
+    15.45178,
+    45.01812
+   ],
+   "m": 1490,
+   "square": "N15 E045"
+  },
+  "place/sirwan": {
+   "cell": 30,
+   "geo": [
+    15.88333,
+    44.35
+   ],
+   "m": 2160,
+   "square": "N15 E044"
+  },
+  "place/steroh": {
+   "cell": 30,
+   "geo": [
+    12.3431,
+    53.9167
+   ],
+   "m": 30,
+   "square": "N12 E053"
+  },
+  "place/subar": {
+   "cell": 30,
+   "geo": [
+    13,
+    44.9167
+   ],
+   "m": 70,
+   "square": "N12 E044"
+  },
+  "place/subaykh": {
+   "cell": 30,
+   "geo": [
+    15.2333,
+    48.3667
+   ],
+   "m": 1030,
+   "square": "N15 E048"
+  },
+  "place/sudan-settlement": {
+   "cell": 30,
+   "geo": [
+    15.9333,
+    44.1
+   ],
+   "m": 2040,
+   "square": "N15 E044"
+  },
+  "place/sudum": {
+   "cell": 30,
+   "geo": [
+    15.1167,
+    44.4667
+   ],
+   "m": 2260,
+   "square": "N15 E044"
+  },
+  "place/sumayr": {
+   "cell": 30,
+   "geo": [
+    15.7,
+    44.0833
+   ],
+   "m": 2560,
+   "square": "N15 E044"
+  },
+  "place/suq": {
+   "cell": 30,
+   "geo": [
+    12.66583,
+    54.06
+   ],
+   "m": 10,
+   "square": "N12 E054"
+  },
+  "place/suq-bayt-naam": {
+   "cell": 30,
+   "geo": [
+    15.41667,
+    44.08333
+   ],
+   "m": 2460,
+   "square": "N15 E044"
+  },
+  "place/suq-buan": {
+   "cell": 30,
+   "geo": [
+    15.23333,
+    44
+   ],
+   "m": 2750,
+   "square": "N15 E044"
+  },
+  "place/suryan": {
+   "cell": 30,
+   "geo": [
+    15.1667,
+    44.3333
+   ],
+   "m": 2480,
+   "square": "N15 E044"
+  },
+  "place/suut": {
+   "cell": 30,
+   "geo": [
+    15.0333,
+    43.7833
+   ],
+   "m": 2300,
+   "square": "N15 E043"
+  },
+  "place/tabalah": {
+   "cell": 30,
+   "geo": [
+    14.8167,
+    49.5833
+   ],
+   "m": 50,
+   "square": "N14 E049"
+  },
+  "place/tafilah": {
+   "cell": 30,
+   "geo": [
+    15.25,
+    48.3333
+   ],
+   "m": 1100,
+   "square": "N15 E048"
+  },
+  "place/tanam-yemen": {
+   "cell": 30,
+   "geo": [
+    15.385,
+    44.42167
+   ],
+   "m": 2560,
+   "square": "N15 E044"
+  },
+  "place/taribah": {
+   "cell": 30,
+   "geo": [
+    15.981,
+    48.9253
+   ],
+   "m": 630,
+   "square": "N15 E048"
+  },
+  "place/tarim": {
+   "cell": 30,
+   "geo": [
+    16.05,
+    49
+   ],
+   "m": 610,
+   "square": "N16 E049"
+  },
+  "place/taris": {
+   "cell": 30,
+   "geo": [
+    15.9333,
+    48.75
+   ],
+   "m": 650,
+   "square": "N15 E048"
+  },
+  "place/tawban": {
+   "cell": 30,
+   "geo": [
+    14.9333,
+    50
+   ],
+   "m": 110,
+   "square": "N14 E050"
+  },
+  "place/tawlabah": {
+   "cell": 30,
+   "geo": [
+    15.2,
+    48.4
+   ],
+   "m": 1120,
+   "square": "N15 E048"
+  },
+  "place/taybah": {
+   "cell": 30,
+   "geo": [
+    15.441,
+    44.116
+   ],
+   "m": 2380,
+   "square": "N15 E044"
+  },
+  "place/thalsa": {
+   "cell": 30,
+   "geo": [
+    15.6167,
+    43.8167
+   ],
+   "m": 3080,
+   "square": "N15 E043"
+  },
+  "place/thamud": {
+   "cell": 30,
+   "geo": [
+    17.3,
+    49.9167
+   ],
+   "m": 660,
+   "square": "N17 E049"
+  },
+  "place/thaub": {
+   "cell": 30,
+   "geo": [
+    16.05,
+    43.8833
+   ],
+   "m": 2030,
+   "square": "N16 E043"
+  },
+  "place/thialemath": {
+   "cell": 30,
+   "geo": [
+    15.04866,
+    50.52766
+   ],
+   "m": 10,
+   "square": "N15 E050"
+  },
+  "place/thila": {
+   "cell": 30,
+   "geo": [
+    15.58333,
+    43.9
+   ],
+   "m": 2680,
+   "square": "N15 E043"
+  },
+  "place/thirah": {
+   "cell": 30,
+   "geo": [
+    13.8833,
+    45.8
+   ],
+   "m": 1160,
+   "square": "N13 E045"
+  },
+  "place/thula": {
+   "cell": 30,
+   "geo": [
+    15.57583,
+    43.90306
+   ],
+   "m": 2760,
+   "square": "N15 E043"
+  },
+  "place/timna": {
+   "cell": 30,
+   "geo": [
+    15.00167,
+    45.81583
+   ],
+   "m": 1040,
+   "square": "N15 E045"
+  },
+  "place/tubr": {
+   "cell": 30,
+   "geo": [
+    15.9,
+    43.9
+   ],
+   "m": 2550,
+   "square": "N15 E043"
+  },
+  "place/tuzan": {
+   "cell": 30,
+   "geo": [
+    15.5,
+    44.0833
+   ],
+   "m": 2290,
+   "square": "N15 E044"
+  },
+  "place/uqran": {
+   "cell": 30,
+   "geo": [
+    15.8667,
+    48.5667
+   ],
+   "m": 670,
+   "square": "N15 E048"
+  },
+  "place/uraymah": {
+   "cell": 30,
+   "geo": [
+    16.8114,
+    43.42296
+   ],
+   "m": 2330,
+   "square": "N16 E043"
+  },
+  "place/urum": {
+   "cell": 30,
+   "geo": [
+    14.95,
+    48.15
+   ],
+   "m": 1470,
+   "square": "N14 E048"
+  },
+  "place/uwayrah": {
+   "cell": 30,
+   "geo": [
+    15.5167,
+    44.3333
+   ],
+   "m": 2230,
+   "square": "N15 E044"
+  },
+  "place/wadi-al-jar": {
+   "cell": 30,
+   "geo": [
+    15,
+    44.18333
+   ],
+   "m": 1600,
+   "square": "N14 E044"
+  },
+  "place/wadi-dawan": {
+   "cell": 30,
+   "geo": [
+    15.2642,
+    48.3408
+   ],
+   "m": 1130,
+   "square": "N15 E048"
+  },
+  "place/wadi-har": {
+   "cell": 30,
+   "geo": [
+    15.03333,
+    43.58333
+   ],
+   "m": 620,
+   "square": "N15 E043"
+  },
+  "place/wahidi-azzan": {
+   "cell": 30,
+   "geo": [
+    14.31667,
+    47.45
+   ],
+   "m": 530,
+   "square": "N14 E047"
+  },
+  "place/wala": {
+   "cell": 30,
+   "geo": [
+    15.7833,
+    44.05
+   ],
+   "m": 2190,
+   "square": "N15 E044"
+  },
+  "place/waqash": {
+   "cell": 30,
+   "geo": [
+    15.1667,
+    44.0833
+   ],
+   "m": 2690,
+   "square": "N15 E044"
+  },
+  "place/wasl": {
+   "cell": 30,
+   "geo": [
+    15.05,
+    43.6667
+   ],
+   "m": 1450,
+   "square": "N15 E043"
+  },
+  "place/yafa": {
+   "cell": 30,
+   "geo": [
+    13.65,
+    45.21667
+   ],
+   "m": 1200,
+   "square": "N13 E045"
+  },
+  "place/yarim": {
+   "cell": 30,
+   "geo": [
+    14.29778,
+    44.37778
+   ],
+   "m": 2630,
+   "square": "N14 E044"
+  },
+  "place/yashi": {
+   "cell": 30,
+   "geo": [
+    15.8833,
+    43.9167
+   ],
+   "m": 2610,
+   "square": "N15 E043"
+  },
+  "place/yifrus": {
+   "cell": 30,
+   "geo": [
+    13.45417,
+    43.94639
+   ],
+   "m": 1250,
+   "square": "N13 E043"
+  },
+  "place/yuwan": {
+   "cell": 30,
+   "geo": [
+    14.6333,
+    48.4667
+   ],
+   "m": 840,
+   "square": "N14 E048"
+  },
+  "place/zafar": {
+   "cell": 30,
+   "geo": [
+    14.2139,
+    44.40287
+   ],
+   "m": 2740,
+   "square": "N14 E044"
+  },
+  "place/zi-safal": {
+   "cell": 30,
+   "geo": [
+    13.85,
+    44.12
+   ],
+   "m": 2090,
+   "square": "N13 E044"
+  },
+  "place/zijan": {
+   "cell": 30,
+   "geo": [
+    15.5386,
+    44.3506
+   ],
+   "m": 2210,
+   "square": "N15 E044"
+  },
+  "place/zinjibar": {
+   "cell": 30,
+   "geo": [
+    13.12833,
+    45.38028
+   ],
+   "m": 20,
+   "square": "N13 E045"
+  },
+  "place/zubayd": {
+   "cell": 30,
+   "geo": [
+    16.53528,
+    44.25333
+   ],
+   "m": 1370,
+   "square": "N16 E044"
+  },
+  "place/zubayd-settlement": {
+   "cell": 30,
+   "geo": [
+    16.56028,
+    44.23611
+   ],
+   "m": 1390,
+   "square": "N16 E044"
+  },
+  "place/zukaykah": {
+   "cell": 30,
+   "geo": [
+    15.8833,
+    48.45
+   ],
+   "m": 680,
+   "square": "N15 E048"
+  },
+  "place/zulumah": {
+   "cell": 30,
+   "geo": [
+    14.3167,
+    48.9333
+   ],
+   "m": 10,
+   "square": "N14 E048"
+  }
+ },
+ "v": 1
+}

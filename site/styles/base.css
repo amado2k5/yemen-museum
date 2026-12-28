@@ -1,0 +1,268 @@
+/* The Terraces: the frame of a page, the terraces and what stands on them. Every colour is a token of tokens.css. */
+* { box-sizing: border-box; }
+html { background: var(--ground); color: var(--ink); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--reading); font-size: var(--s0); line-height: 1.55; overflow-wrap: break-word; }
+:lang(he) { font-family: "Noto Sans Hebrew", "Alegreya", "Libertinus Serif", serif; }
+:lang(ar) { font-family: "Markazi Text", "Terraces Arabic", "Alegreya", "Libertinus Serif", "Alegreya fallback", serif; }
+:lang(ar) { font-size: 1.2em; line-height: 1.2; }
+a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+/* The control with the focus lies on top of its neighbours, so that nothing covers its ring. */
+a:focus-visible, button:focus-visible, input:focus-visible { position: relative; z-index: 2; }
+main:focus { outline: none; }
+h1, h2, h3, h4 { font-family: var(--reading); font-weight: 700; line-height: 1.2; margin: 0 0 16px; }
+h1 { font-size: var(--s3); }
+h2 { font-size: var(--s2); }
+h3 { font-size: var(--s1); }
+h4 { font-size: var(--s0); }
+p, ul, ol, dl, table, figure { margin: 0 0 16px; }
+ul, ol { padding-inline-start: 24px; }
+img, svg { max-width: 100%; height: auto; }
+i:lang(ar-Latn), i[lang] { font-style: italic; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The skip link is the first element of the page. */
+.skip { position: absolute; inset-inline-start: 8px; top: -96px; z-index: 2; padding: 12px 16px; background: var(--ground); color: var(--link); font-family: var(--interface); border: 2px solid var(--rule); border-radius: 6px 6px 0 0; }
+.skip:focus { top: 8px; }
+
+/* The words of the museum itself: labels, figures, the header and the footer. */
+.site-head, .site-foot, .standing, .meta, .count, .next, .moves, .status, .letters, .pager, .m-derived, .m-written, .m-loc, .m-credit, label, button, input, th, dt, .kicker, .hint, .scale, .held, .m-cite { font-family: var(--interface); }
+.count, .meta, td, .facts dd, .standing, .years { font-variant-numeric: tabular-nums; }
+
+/* The header: one block of brick, with white words and white line work. */
+.site-head { background: var(--accent); color: var(--on-accent); }
+.site-head .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; max-width: calc(var(--column) + 12rem); margin: 0 auto; padding: 8px 16px; }
+.site-head a { color: var(--on-accent); }
+.site-head :focus-visible, .page-head :focus-visible { outline-color: var(--focus-on-accent); }
+.site-head .home { font-family: var(--reading); font-weight: 700; font-size: var(--s1); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+/* The emblem stands before the name; the three ways to take part stand at the end of the first row. */
+.emblem { flex: none; display: block; }
+.site-head .home { gap: 8px; }
+.site-head .home .emblem { width: 28px; height: 28px; }
+/* From here the three ways always stand beside the name, also before the typefaces have come: the name takes the room that is left. */
+@media (min-width: 23.75em) and (max-width: 47.99em) { .site-head .bar { column-gap: 12px; } .site-head .home { flex: 1 1 0; line-height: 1.15; } .site-head .part { margin-inline-start: auto; } }
+.site-head .part a { font-size: var(--s-1); }
+.site-head nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 4px; margin: 0 0 0 -6px; padding: 0; }
+.site-head nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 6px; font-size: var(--s0); text-decoration: none; border-bottom: 2px solid var(--accent); }
+.site-head nav a:hover { border-bottom-color: var(--on-accent); }
+.site-head nav a[aria-current] { border-bottom-color: var(--on-accent); font-weight: 700; }
+.find { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0; }
+.find label { font-size: var(--s-1); flex-basis: 100%; }
+.find input { flex: 1 1 12rem; min-width: 0; }
+input[type="search"], input[type="text"] { min-height: 44px; padding: 4px 12px; font-size: var(--s0); color: var(--ink); background: var(--ground); border: 2px solid var(--rule); border-radius: 6px 6px 0 0; }
+button, .button { min-height: 44px; min-width: 44px; padding: 4px 16px; font-size: var(--s0); font-weight: 700; color: var(--ink); background: var(--ground2); border: 2px solid var(--rule); border-radius: 6px 6px 0 0; cursor: pointer; }
+.site-head .hint { color: var(--on-accent); }
+.site-head .find-link { display: none; }
+.site-head .find-link a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+/* The home page and the page of the results have the field in their own text. */
+body[data-page="home"] .site-head .find, body[data-page="search"] .site-head .find { display: none; }
+/* The name takes what the three ways leave, so the six words begin the second row. */
+@media (min-width: 768px) { .site-head .home .emblem { width: 36px; height: 36px; } .site-head .home { flex: 1 0 calc(100% - 16rem); } .site-head .find { margin-inline-start: auto; } .find label { flex-basis: auto; } }
+/* From a laptop up the field stands in the second row, after the six words. */
+@media (min-width: 1024px) { .site-head .find { flex: 1 1 22rem; } .site-head .words { align-self: flex-start; } }
+/* In the text of a page the label and the hint have a row of their own at every width: a letter that comes late changes no row. */
+main .find label, main .find .hint { flex-basis: 100%; }
+/* A phone on its side has little height: one row, and the field is a link. */
+@media (orientation: landscape) and (max-height: 480px) {
+  .site-head .bar { flex-wrap: nowrap; padding-block: 0; gap: 0 16px; }
+  .site-head nav ul { flex-wrap: nowrap; gap: 0 2px; }
+  .site-head nav a { font-size: var(--s-1); }
+  .site-head .home { flex: none; font-size: var(--s0); white-space: nowrap; }
+  .site-head .home .emblem { width: 24px; height: 24px; }
+  .site-head .find-link { margin-block: 0; }
+  .site-head .find { display: none; }
+  .site-head .find-link { display: block; margin-inline-start: auto; }
+  body[data-page="home"] .site-head .find-link, body[data-page="search"] .site-head .find-link { display: none; }
+}
+/* The narrowest of them: the row keeps every word, with less room between them. */
+@media (orientation: landscape) and (max-height: 480px) and (max-width: 839px) { .site-head .bar { padding-inline: 8px; gap: 0 8px; } .site-head nav a { padding: 0 4px; } }
+
+/* The head of a page: the brick block goes on under the header, and a white line closes it. */
+.page-head { background: var(--accent); color: var(--on-accent); }
+.page-head .in { max-width: calc(var(--column) + 12rem); margin: 0 auto; padding: 16px 16px 24px; }
+.page-head .in::after { content: ""; display: block; height: 2px; margin-top: 16px; background: var(--on-accent); }
+/* The emblem of the three pages on the museum itself, on its own tile. */
+.page-head .emblem { float: inline-end; width: 5.5rem; height: 5.5rem; margin: 0 0 8px 16px; }
+.page-head .in::after { clear: both; }
+.page-head a { color: var(--on-accent); }
+.page-head h1 { margin-bottom: 8px; }
+.page-head p { margin: 0 0 8px; max-width: 64ch; }
+/* On the brick block every word is white: the small lines too. */
+.page-head .meta, .page-head .count, .page-head .hint, .page-head .desc, .page-head .years { color: inherit; }
+.page-head .lede { font-size: var(--s1); line-height: 1.35; }
+.standing ul { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; margin: 0 0 8px; padding: 0; font-size: var(--s-1); }
+.standing li + li::before { content: "·"; margin-inline-end: 8px; }
+.standing a { display: inline-flex; align-items: center; min-height: 44px; }
+.forms { font-size: var(--s1); }
+@media (min-width: 768px) { .page-head .emblem { width: 8rem; height: 8rem; margin-inline-start: 32px; } .page-head h1 { font-size: var(--s4); } body[data-page="home"] .page-head h1 { font-size: var(--s5); } }
+@media (orientation: landscape) and (max-height: 480px) { .page-head .in { padding-top: 4px; } .page-head h1 { font-size: var(--s2); } .standing a { min-height: 24px; } }
+
+/* A framed page of painful history is quiet: the heading stands on the reading ground, and no craft closes a terrace. */
+main[data-tone="quiet"]:not([data-look="ordinary"]) .page-head { background: var(--ground); color: var(--ink); }
+main[data-tone="quiet"]:not([data-look="ordinary"]) .page-head a { color: var(--link); }
+main[data-tone="quiet"]:not([data-look="ordinary"]) .page-head .in::after { background: var(--rule); }
+main[data-tone="quiet"]:not([data-look="ordinary"]) .page-head :focus-visible { outline-color: var(--focus); }
+
+/* The terraces: each block steps in from the one above, to four steps at the most, and a line closes it. */
+.terraces { max-width: calc(var(--column) + 12rem); margin: 0 auto; padding: 0 16px 48px; }
+.terrace { padding: 24px 0 16px; border-bottom: 2px solid var(--rule); }
+.terrace > * { max-width: min(64ch, var(--column)); }
+.terrace > .wide { max-width: none; }
+.terraces > .terrace:nth-child(2) { margin-inline-start: var(--step); }
+.terraces > .terrace:nth-child(3) { margin-inline-start: calc(var(--step) * 2); }
+.terraces > .terrace:nth-child(4) { margin-inline-start: calc(var(--step) * 3); }
+.terraces > .terrace:nth-child(n+5) { margin-inline-start: calc(var(--step) * 4); }
+/* The craft of each land closes the terraces of its own pages only. The Tihama: the carved brick and plaster of Zabid. */
+body[data-craft="tihama"] .terrace { border-bottom: 0; }
+body[data-craft="tihama"] .terrace::after { content: ""; display: block; height: 16px; margin-top: 16px; max-width: none;
+  background: linear-gradient(var(--accent), var(--accent)) 0 0 / 100% 2px no-repeat, linear-gradient(var(--accent), var(--accent)) 0 100% / 100% 2px no-repeat, repeating-linear-gradient(90deg, var(--accent) 0 8px, var(--ground) 8px 16px) 0 4px / 100% 8px no-repeat, var(--ground); }
+/* The highlands: the zigzag of brick and plaster, 6 px high. */
+body[data-craft="highlands"] .terrace { border-bottom: 0; }
+body[data-craft="highlands"] .terrace::after { content: ""; display: block; height: 6px; margin-top: 16px; max-width: none;
+  background: linear-gradient(135deg, var(--ground) 33.3%, var(--rule) 33.3%, var(--rule) 66.6%, var(--ground) 66.6%) 0 0 / 12px 6px repeat-x; }
+/* Hadramawt: three courses of mud brick, as lines of 1 px. */
+body[data-craft="hadramawt"] .terrace { border-bottom: 0; }
+body[data-craft="hadramawt"] .terrace::after { content: ""; display: block; height: 24px; margin-top: 16px; max-width: none;
+  background: repeating-linear-gradient(var(--rule) 0 1px, var(--ground) 1px 8px); }
+main[data-tone="quiet"]:not([data-look="ordinary"]) .terrace { border-bottom: 2px solid var(--rule); margin-inline-start: 0; }
+main[data-tone="quiet"]:not([data-look="ordinary"]) .terrace::after { content: none; }
+.accounts .terrace, .account { margin-inline-start: 0; }
+
+.lede { font-size: var(--s1); line-height: 1.4; }
+.kept { font-family: var(--interface); }
+.m-derived, .m-written, .hint, .meta, .desc, .m-credit, .m-loc { color: var(--ink2); }
+.m-written, .m-derived, .hint { font-size: var(--s-1); }
+.m-cite { font-size: .7em; line-height: 0; }
+.m-cite a { padding: 0 2px; }
+.m-notice { padding: 16px; background: var(--ground2); border-inline-start: 4px solid var(--rule); }
+.facts div { display: grid; grid-template-columns: minmax(8rem, 30%) 1fr; gap: 0 16px; padding: 8px 0; border-top: 1px solid var(--rule); }
+.facts dt { font-weight: 700; font-size: var(--s-1); }
+.facts dd { margin: 0; }
+.m-table { overflow-x: auto; max-width: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: start; padding: 8px 12px 8px 0; border-top: 1px solid var(--rule); vertical-align: top; }
+th { font-size: var(--s-1); }
+.sources { padding-inline-start: 32px; }
+.sources li { margin-bottom: 8px; }
+
+/* Lists of records: the name in the reading face, the museum's own words beside it. */
+.rows { list-style: none; padding: 0; }
+.rows li { padding: 8px 0; border-top: 1px solid var(--rule); }
+.rows a, .rows .plain { font-size: var(--s1); font-weight: 700; }
+.meta, .desc { display: block; }
+.meta { font-size: var(--s-1); }
+.count { font-size: var(--s-1); font-weight: 400; color: var(--ink2); }
+h2 .count, h3 .count { margin-inline-start: 8px; }
+.letters ul, .pager ul, .pages ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 12px; padding: 0; }
+.letters a, .pager a, .pages a, .next a, .moves a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+
+/* The marks of coloured glass stand beside records on the pages of the highlands only, always with their word. */
+body[data-craft="highlands"] .rows li[data-glass]::before { content: ""; display: inline-block; width: 12px; height: 12px; margin-inline-end: 8px; border-radius: 6px 6px 0 0; background: var(--rule); }
+body[data-craft="highlands"] .rows li[data-glass="teal"]::before { background: var(--glass-teal); }
+body[data-craft="highlands"] .rows li[data-glass="amber"]::before { background: var(--glass-amber); }
+body[data-craft="highlands"] .rows li[data-glass="blue"]::before { background: var(--glass-blue); }
+body[data-craft="highlands"] .rows li[data-glass="red"]::before { background: var(--glass-red); }
+
+/* The profile: the heights from west to east, as steps. On an upright phone they are rows with a bar. */
+.profile { list-style: none; padding: 0; display: grid; gap: 8px; max-width: none; }
+.profile li { display: grid; grid-template-columns: 16px 1fr; gap: 0 12px; align-items: stretch; }
+.profile li::before { content: ""; background: var(--accent); align-self: end; height: 25%; min-height: 8px; }
+.profile li[data-level="1"]::before { height: 40%; }
+.profile li[data-level="2"]::before { height: 60%; }
+.profile li[data-level="3"]::before { height: 80%; }
+.profile li[data-level="4"]::before { height: 100%; }
+.profile li[data-level="none"]::before { background: var(--rule); }
+.profile .step { padding: 8px 0; border-bottom: 2px solid var(--rule); }
+.profile a { font-size: var(--s1); font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; }
+.profile .held { font-weight: 700; }
+@media (min-width: 740px) {
+  .profile { grid-template-columns: repeat(4, 1fr); gap: 16px 8px; align-items: end; }
+  .profile li { grid-template-columns: 1fr; grid-template-rows: auto; align-content: end; border-bottom: 2px solid var(--rule); }
+  .profile li::before { order: 2; height: 16px; width: 100%; min-height: 0; }
+  .profile li[data-level="1"]::before { height: 32px; }
+  .profile li[data-level="2"]::before { height: 64px; }
+  .profile li[data-level="3"]::before { height: 96px; }
+  .profile li[data-level="4"]::before { height: 128px; }
+  .profile .step { border-bottom: 0; }
+}
+/* Eight steps side by side: 24 px part two names, so that a long name does not run into the next one. */
+@media (min-width: 1280px) { .profile { grid-template-columns: repeat(8, 1fr); column-gap: 24px; } }
+
+/* The ploughed line: one column on an upright phone, rows that turn at their end on wider screens. */
+.line { list-style: none; padding: 0; display: grid; gap: 0; max-width: none; }
+.line li { padding: 12px 16px 12px 0; border-top: 2px solid var(--rule); }
+.line a, .line .plain { font-size: var(--s1); font-weight: 700; }
+@media (min-width: 740px) {
+  .line { grid-template-columns: repeat(3, 1fr); grid-auto-flow: row dense; }
+  .line li:nth-child(6n+4) { grid-column: 3; }
+  .line li:nth-child(6n+5) { grid-column: 2; }
+  .line li:nth-child(6n+6) { grid-column: 1; }
+  .line li:nth-child(6n+3) { border-inline-end: 2px solid var(--rule); border-radius: 0 16px 0 0; }
+  .line li:nth-child(6n+6) { border-inline-start: 2px solid var(--rule); border-radius: 16px 0 0 0; padding-inline-start: 16px; }
+}
+
+/* The next step, and the two move words. */
+.next ul, .moves ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.moves a, .next a.move { padding: 4px 16px; font-weight: 700; text-decoration: none; color: var(--ink); background: var(--ground2); border: 2px solid var(--rule); border-radius: 6px 6px 0 0; }
+.moves a:visited, .next a.move:visited { color: var(--ink); }
+.moves p, .next p { margin: 0; }
+@media (min-width: 1920px) { .moves a, .next a.move { font-size: var(--s1); padding: 8px 24px; } }
+
+/* The scale of heights stands at the right edge of a laptop and of every wider screen. */
+.scale { display: none; }
+@media (min-width: 1280px) {
+  .with-scale { display: grid; grid-template-columns: minmax(0, 1fr) 11rem; gap: 0 32px; max-width: calc(var(--column) + 12rem); margin: 0 auto; }
+  .with-scale .terraces { margin: 0; max-width: none; }
+  .scale { display: block; padding: 24px 16px 0 0; font-size: var(--s-1); }
+  .scale ol { list-style: none; padding: 0; border-inline-start: 2px solid var(--rule); }
+  .scale li { padding-inline-start: 12px; }
+  .scale a { display: inline-flex; align-items: center; min-height: 44px; }
+  .scale [aria-current] { font-weight: 700; }
+  .scale li:has([aria-current]) { border-inline-start: 6px solid var(--accent); margin-inline-start: -4px; padding-inline-start: 10px; }
+}
+
+/* The parts that a script fills keep their room. */
+.status { min-height: 1.6em; }
+#find-results:empty { display: none; }
+/* A page that was opened with words to look for keeps the room of the answer from the first paint, so that nothing below it moves. */
+html[data-js][data-asked]:not([data-broken]) #find-results { display: block; min-height: 100vh; }
+/* The stair keeps the room of a short answer. */
+#stair-answer { min-height: 16rem; }
+html:not([data-js]) #stair-answer { display: none; }
+.map-box { aspect-ratio: 27 / 16; max-width: none; background: var(--ground2); border: 2px solid var(--rule); display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.map-box svg { align-self: stretch; flex: 1 1 0; height: 0; min-height: 0; display: block; }
+.map-box .map-view { margin: 0; padding: 4px 8px; align-self: stretch; }
+.map-box .graticule { stroke: var(--rule); stroke-width: 1; fill: none; }
+.map-box .mark { fill: var(--accent); stroke: var(--ground); stroke-width: 2; }
+.map-box text { fill: var(--ink); font-family: var(--interface); font-size: 14px; }
+.map-box a:focus-visible .mark, .map-box .over .mark { stroke: var(--focus); stroke-width: 4; }
+.map-box .over { pointer-events: none; }
+.map-box a:focus-visible { outline: none; }
+.map-box .ring { display: none; fill: var(--ground2); stroke: var(--focus); stroke-width: 3; }
+.map-box a:focus-visible .ring, .map-box .over .ring { display: inline; }
+.map-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+html:not([data-js]) .map-box, html:not([data-js]) .map-tools, html:not([data-js]) .needs-script, html[data-broken] .map-tools { display: none; }
+.stair-form { display: grid; gap: 8px 16px; }
+.stair-form div { display: grid; gap: 4px; }
+@media (min-width: 768px) { .stair-form { grid-template-columns: 1fr 1fr auto; align-items: end; } }
+.ties { padding-inline-start: 32px; }
+.ties li { padding: 8px 0; }
+
+/* The footer stands on the second ground. */
+.site-foot { background: var(--ground2); border-top: 2px solid var(--rule); font-size: var(--s-1); }
+.site-foot .bar { max-width: calc(var(--column) + 12rem); margin: 0 auto; padding: 24px 16px 48px; }
+.site-foot h2 { font-family: var(--interface); font-size: var(--s0); margin: 16px 0 4px; }
+.site-foot ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0 0 16px; padding: 0; }
+.site-foot .mark { margin: 0 0 8px; }
+.site-foot .mark a { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-family: var(--reading); font-weight: 700; font-size: var(--s1); }
+.site-foot nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.site-foot p { margin: 16px 0 0; max-width: 64ch; }
+
+/* The one movement of the museum: the page goes to the next height in four steps. */
+@keyframes climb { from { transform: translateY(0); } to { transform: translateY(-96px); } }
+@keyframes descend { from { transform: translateY(0); } to { transform: translateY(96px); } }
+html[data-move="climb"] main { animation: climb 280ms steps(4, end) both; }
+html[data-move="down"] main { animation: descend 280ms steps(4, end) both; }
+@media (prefers-reduced-motion: reduce) { html[data-move] main { animation: none; } }

@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "floor": "A",
+ "max_records": 20000,
+ "nature_wikipedias": 5,
+ "pleiades_only": true,
+ "join_km": {
+  "pleiades": 25,
+  "thurayya": 10,
+  "same_name": 3
+ },
+ "units": null,
+ "name_languages": {
+  "en": [
+   "Latn"
+  ],
+  "ar": [
+   "Arab"
+  ],
+  "xsa": [
+   "Sarb"
+  ],
+  "gez": [
+   "Ethi"
+  ],
+  "he": [
+   "Hebr"
+  ],
+  "gdq": [
+   "Arab",
+   "Latn"
+  ],
+  "sqt": [
+   "Arab",
+   "Latn"
+  ]
+ },
+ "hold_types": [],
+ "contested": [],
+ "keep": [],
+ "leave_out": [],
+ "expect": {
+  "records": 3210,
+  "within": 0.15
+ },
+ "hold_points": [
+  [
+   "Q32130189",
+   "The governorate shares the point of the capital."
+  ],
+  [
+   "Q388291",
+   "The governorate shares the point of the capital."
+  ]
+ ]
+}

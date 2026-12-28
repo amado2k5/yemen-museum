@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "about": "What The Terraces promises its visitors, for the smoke test of a deploy. It has no atlas of tiles (its map is drawn from one small file of the build) and no media yet. The stair asks the graph service.",
+ "families": {
+  "height": "/height/",
+  "era": "/era/",
+  "place": "/place/",
+  "person": "/person/",
+  "state": "/state/",
+  "object": "/object/",
+  "work": "/work/",
+  "holder": "/holder/",
+  "source": "/source/",
+  "walk": "/story/",
+  "names": "/register/"
+ },
+ "search": ["/search/index.json", "/search/guides.json", "/search/map.json"],
+ "atlas": false,
+ "media": false,
+ "texts": {"index": "/search/text/index.json", "word": "colleges"},
+ "graph": {"record": "place/zabid"}
+}

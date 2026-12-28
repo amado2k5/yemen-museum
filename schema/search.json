@@ -1,0 +1,23 @@
+{
+ "about": "The spellings that count as one in the names of this land (docs/engineering/03-information-architecture.md, section 2.25): the forms of alif and hamza, ta marbuta and ha, alif maqsura and ya; the signs for ayn and hamza in Latin letters, which the engine leaves out of every name by itself; and the common English spellings of one sound, so that Zabid, Zebid and Zabeed, or Ta'izz and Taiz, are one name. The article is left out in Arabic letters and as al- or el-. The list grows from the names in the data.",
+ "folds": [
+  ["ا", "أ", "إ", "آ", "ٱ"],
+  ["ء", ""],
+  ["ؤ", "و"],
+  ["ئ", "ي", "ى"],
+  ["ة", "ه"],
+  ["ك", "ک"],
+  ["kh", "x"],
+  ["sh", "ch"],
+  ["gh"],
+  ["dh", "d"],
+  ["th", "t"],
+  ["g", "j", "q", "k"],
+  ["z", "s"],
+  ["zz", "z"],
+  ["a", "e", "i", "o", "u", "y", "w", ""],
+  ["h$", ""]
+ ],
+ "article": {"word": "ال", "after": "وبك"},
+ "words": ["en", "ar"]
+}

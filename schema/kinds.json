@@ -1,0 +1,9 @@
+{
+ "about": "The kinds that this museum adds to the engine's: the units of government of Yemen.",
+ "kinds": {
+  "place": {
+   "governorate": ["governorate", "governorates"],
+   "district": ["district", "districts"]
+  }
+ }
+}

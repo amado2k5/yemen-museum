@@ -1,0 +1,99 @@
+{
+ "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
+ "museum": "yemen",
+ "rev": "39269bdc224053ed",
+ "limits": {
+  "nodes": 200000,
+  "relationships": 400000,
+  "share": 0.85
+ },
+ "budget": {
+  "nodes": 170000,
+  "relationships": 340000
+ },
+ "records": 3633,
+ "nodes": 3510,
+ "relationships": 3262,
+ "used_percent": {
+  "nodes": 1.76,
+  "relationships": 0.82
+ },
+ "labels": {
+  "Area": 8,
+  "Event": 1,
+  "Holder": 14,
+  "Monument": 2,
+  "Object": 4,
+  "Period": 13,
+  "Person": 115,
+  "Place": 3344,
+  "State": 1,
+  "Topic": 2,
+  "Work": 6
+ },
+ "types": {
+  "ABOUT": 16,
+  "BORN_IN": 14,
+  "BURIED_IN": 1,
+  "CHILD_OF": 15,
+  "DIED_IN": 17,
+  "FOLLOWS": 12,
+  "HELD_BY": 4,
+  "IN_REIGN_OF": 3,
+  "LIVED_IN": 18,
+  "LOCATED_IN": 3113,
+  "MEMBER_OF": 13,
+  "PART_OF": 10,
+  "REACHED": 2,
+  "RELATED_TO": 1,
+  "RULER_OF": 18,
+  "SEAT_AT": 2,
+  "SIBLING_OF": 1,
+  "TRAVELLED_TO": 1,
+  "WRITTEN_BY": 1
+ },
+ "steps": [
+  {
+   "name": "first rank",
+   "records": 491,
+   "loaded": 491,
+   "left_out": 0
+  },
+  {
+   "name": "states, people, texts, subjects",
+   "records": 113,
+   "loaded": 113,
+   "left_out": 0
+  },
+  {
+   "name": "things",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  },
+  {
+   "name": "places",
+   "records": 2906,
+   "loaded": 2906,
+   "left_out": 0
+  },
+  {
+   "name": "roads",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  }
+ ],
+ "left_out": {
+  "never": {
+   "source": 123
+  },
+  "no_step": 0,
+  "cut": 0,
+  "cut_by": null,
+  "relationships": 0
+ },
+ "properties": {
+  "in_area": 3133
+ }
+}

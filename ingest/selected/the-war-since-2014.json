@@ -1,0 +1,160 @@
+{
+ "v": 1,
+ "about": "The records of order Y-52a that the page on the old city of Sana'a needs: the page, the city, and the Great Mosque, where the page leads.",
+ "by": "Claude Opus 5.6",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "place/sanaa",
+   "kind": "city",
+   "label": "Sana'a",
+   "names": [
+    {
+     "t": "صنعاء",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A city in a mountain valley, 2,200 metres above the sea. Its old city is on the World Heritage List.",
+   "geo": [
+    15.35,
+    44.2
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/highlands",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "imp": 1,
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": {
+      "wikidata": 0
+     }
+    },
+    "unit": "sanaa-city"
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2471",
+     "url": "https://www.wikidata.org/wiki/Q2471"
+    },
+    {
+     "id": "source/whc-sanaa-385",
+     "loc": "the brief synthesis",
+     "url": "https://whc.unesco.org/en/list/385"
+    },
+    {
+     "id": "source/yemen-museum",
+     "loc": "the heights of the museum",
+     "note": "The step on which a place stands is a choice of the museum."
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q2471",
+     "line": "wikidata/Q2471.json"
+    }
+   }
+  },
+  {
+   "id": "monument/great-mosque-of-sanaa",
+   "kind": "mosque",
+   "label": "Great Mosque of Sana'a",
+   "names": [
+    {
+     "t": "الجامع الكبير",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The old mosque of Sana'a, said to have been built while the Prophet was still living.",
+   "geo": [
+    15.353089,
+    44.214928
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/sanaa",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "imp": 2,
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2548705",
+     "url": "https://www.wikidata.org/wiki/Q2548705"
+    },
+    {
+     "id": "source/whc-sanaa-385",
+     "loc": "the brief synthesis",
+     "url": "https://whc.unesco.org/en/list/385"
+    }
+   ]
+  },
+  {
+   "id": "topic/the-old-city-of-sanaa-since-2015",
+   "kind": "history",
+   "label": "The old city of Sana'a since 2015",
+   "desc": "The old city of Sana'a in the war since 2015.",
+   "rel": [
+    [
+     "about",
+     "place/sanaa",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "about",
+     "monument/great-mosque-of-sanaa",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "imp": 2,
+   "flags": [
+    "contested"
+   ],
+   "x": {
+    "frame": "war-since-2014",
+    "s": {
+     "desc": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/unesco-sanaa-houses-2020",
+     "loc": "the first paragraph"
+    },
+    {
+     "id": "source/khalidi-destruction-2017",
+     "loc": "the paragraph on Sana'a's old city"
+    },
+    {
+     "id": "source/whc-sanaa-385",
+     "loc": "the brief synthesis",
+     "url": "https://whc.unesco.org/en/list/385"
+    }
+   ]
+  }
+ ]
+}

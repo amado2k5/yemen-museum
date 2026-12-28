@@ -1,0 +1,38 @@
+{
+ "about": "The steps of the import of The Terraces, in their order (the engine's docs/engineering/03-data-and-ingest.md, section 6). The harvest of Yemen has not started: the one list holds records written from single pages, whose lines stand in ingest/own-manifest.jsonl.",
+ "steps": [
+  {
+   "name": "base",
+   "run": "base",
+   "stage": "base"
+  },
+  {
+   "name": "places",
+   "run": "places",
+   "stage": "places"
+  },
+  {
+   "name": "im",
+   "run": "im",
+   "stage": "im"
+  },
+  {
+   "name": "first-records",
+   "run": "selected",
+   "stage": "objects",
+   "list": "first"
+  },
+  {
+   "name": "the-war-since-2014",
+   "run": "selected",
+   "stage": "library",
+   "list": "the-war-since-2014"
+  },
+  {
+   "name": "borders-and-islands",
+   "run": "selected",
+   "stage": "library",
+   "list": "borders-and-islands"
+  }
+ ]
+}

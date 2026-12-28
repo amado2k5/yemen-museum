@@ -1,0 +1,1337 @@
+{
+ "v": 1,
+ "about": "The first records of The Terraces: Zabid, its governorate, Ta'izz, the Rasulid sultans and their rulers, four objects made for them or by one of them, their chronicle and its writer. Each was written from single pages that were opened to cite a fact; the harvest of Yemen has not started.",
+ "by": "Claude Fable 5.2",
+ "model": "claude-fable-5-2",
+ "records": [
+  {
+   "id": "place/zabid",
+   "kind": "town",
+   "label": "Zabid",
+   "imp": 1,
+   "names": [
+    {
+     "t": "زبيد",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Zebid",
+     "lang": "en",
+     "s": 1
+    },
+    {
+     "t": "Zabeed",
+     "lang": "en",
+     "s": 1
+    }
+   ],
+   "desc": "A town on the coastal plain of the Red Sea. The Rasulid sultans kept their winter residence here, and its mosques were places of learning.",
+   "geo": [
+    14.2,
+    43.3167
+   ],
+   "facts": [
+    {
+     "k": "elevation",
+     "v": 114,
+     "u": "m",
+     "s": 0
+    },
+    {
+     "k": "World Heritage number",
+     "v": "611",
+     "s": 0
+    },
+    {
+     "k": "on the World Heritage List since",
+     "v": "1993",
+     "s": 1
+    },
+    {
+     "k": "the town of today was founded",
+     "v": "about 820, by Muhammad ibn Abdallah ibn Ziyad",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/tihama",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "located_in",
+     "place/al-hudaydah-governorate",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q138986",
+     "line": "wikidata/Q138986.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q138986.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Zabid.html",
+     "loc": "the article Zabid, revision 1386754883"
+    },
+    {
+     "id": "source/yemen-museum",
+     "loc": "the heights of the museum",
+     "note": "The step on which a place stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "place/al-hudaydah-governorate",
+   "kind": "governorate",
+   "label": "Al Hudaydah Governorate",
+   "imp": 2,
+   "names": [
+    {
+     "t": "محافظة الحديدة",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A governorate of Yemen. Zabid lies in it.",
+   "ext": {
+    "wikidata": {
+     "id": "Q275755",
+     "line": "wikidata/Q275755.json"
+    }
+   },
+   "x": {
+    "unit": "hudaydah",
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q275755.json"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q138986.json"
+    }
+   ]
+  },
+  {
+   "id": "place/taizz",
+   "kind": "city",
+   "label": "Ta'izz",
+   "imp": 1,
+   "names": [
+    {
+     "t": "تعز",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A city in the mountains. Under the sultan al-Muzaffar Yusuf I it became the base of the house of Rasul, together with Zabid.",
+   "geo": [
+    13.5789,
+    44.0219
+   ],
+   "facts": [
+    {
+     "k": "elevation",
+     "v": 1400,
+     "u": "m",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/highlands",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q466216",
+     "line": "wikidata/Q466216.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q466216.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    },
+    {
+     "id": "source/yemen-museum",
+     "loc": "the heights of the museum",
+     "note": "The step on which a place stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "state/rasulids",
+   "kind": "sultanate",
+   "label": "Rasulids",
+   "imp": 1,
+   "names": [
+    {
+     "t": "بنو رسول",
+     "lang": "ar",
+     "tr": "Banū Rasūl",
+     "s": 1
+    },
+    {
+     "t": "الدولة الرسولية",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A house of sultans that ruled the plain of the Tihama and the southern highlands of Yemen from 1229 to 1454.",
+   "start": {
+    "y": 1229,
+    "s": 0
+   },
+   "end": {
+    "y": 1454,
+    "s": 0
+   },
+   "rel": [
+    [
+     "seat_at",
+     "place/zabid",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "seat_at",
+     "place/taizz",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "reached",
+     "area/tihama",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "reached",
+     "area/highlands",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q2132267",
+     "line": "wikidata/Q2132267.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q2132267.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-mansur-umar-i",
+   "kind": "person",
+   "label": "al-Mansur Umar I",
+   "imp": 2,
+   "desc": "The first sultan of the house of Rasul, son of Ali ibn Rasul. He ruled from 1229 to 1250.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1229,
+      "to": 1250,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    },
+    {
+     "id": "source/redhouse-pearl-strings-1906",
+     "line": "ia/ThePearlStringsAHistoryOfTheResuliyyDynastyOfYemenVolI_djvu.txt",
+     "loc": "volume 1, pages 118 and 119"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "facts": [
+    {
+     "k": "colleges at Zabid",
+     "v": "three, known together as the Mansuriyyat: one for the law of the school of al-Shafiʿi, one for that of the school of Abu Hanifa, one for the traditions of the Prophet",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "person/al-muzaffar-yusuf-i",
+   "kind": "person",
+   "label": "al-Muzaffar Yusuf I",
+   "imp": 2,
+   "desc": "The second sultan of the house of Rasul, son of al-Mansur Umar I. He ruled from 1250 to 1295. Under him Ta'izz became the base of the house, together with Zabid.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1250,
+      "to": 1295,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-mansur-umar-i",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/taizz",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-ashraf-umar-ii",
+   "kind": "person",
+   "label": "al-Ashraf Umar II",
+   "imp": 2,
+   "desc": "The third sultan of the house of Rasul, son of al-Muzaffar Yusuf I. He ruled from 1295 to 1296.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1295,
+      "to": 1296,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-muzaffar-yusuf-i",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    },
+    {
+     "id": "source/met",
+     "line": "met/444408.json"
+    }
+   ],
+   "facts": [
+    {
+     "k": "made",
+     "v": "an astrolabe of brass, dated 690 of the Hijra, 1291 CE",
+     "s": 1
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   }
+  },
+  {
+   "id": "person/al-muayyad-dawud",
+   "kind": "person",
+   "label": "al-Mu'ayyad Dawud",
+   "imp": 2,
+   "desc": "The fourth sultan of the house of Rasul, son of al-Muzaffar Yusuf I. He ruled from 1296 to 1321.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1296,
+      "to": 1321,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-muzaffar-yusuf-i",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-mujahid-ali",
+   "kind": "person",
+   "label": "al-Mujahid Ali",
+   "imp": 2,
+   "desc": "The fifth sultan of the house of Rasul, son of al-Mu'ayyad Dawud. He ruled from 1321 to 1363.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1321,
+      "to": 1363,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-muayyad-dawud",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-afdal-al-abbas",
+   "kind": "person",
+   "label": "al-Afdal al-Abbas",
+   "imp": 3,
+   "desc": "The sixth sultan of the house of Rasul, son of al-Mujahid Ali. He ruled from 1363 to 1377.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1363,
+      "to": 1377,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-mujahid-ali",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-ashraf-ismail-i",
+   "kind": "person",
+   "label": "al-Ashraf Isma'il I",
+   "imp": 3,
+   "desc": "The seventh sultan of the house of Rasul, son of al-Afdal al-Abbas. He ruled from 1377 to 1400.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1377,
+      "to": 1400,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-afdal-al-abbas",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-nasir-ahmad",
+   "kind": "person",
+   "label": "al-Nasir Ahmad",
+   "imp": 3,
+   "desc": "The eighth sultan of the house of Rasul, son of al-Ashraf Isma'il I. He ruled from 1400 to 1424.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1400,
+      "to": 1424,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-ashraf-ismail-i",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-mansur-abdallah",
+   "kind": "person",
+   "label": "al-Mansur Abdallah",
+   "imp": 3,
+   "desc": "The ninth sultan of the house of Rasul, son of al-Nasir Ahmad. He ruled from 1424 to 1427.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1424,
+      "to": 1427,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-nasir-ahmad",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-ashraf-ismail-ii",
+   "kind": "person",
+   "label": "al-Ashraf Isma'il II",
+   "imp": 3,
+   "desc": "The tenth sultan of the house of Rasul, son of al-Mansur Abdallah. He ruled from 1427 to 1428.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1427,
+      "to": 1428,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-mansur-abdallah",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-zahir-yahya",
+   "kind": "person",
+   "label": "al-Zahir Yahya",
+   "imp": 3,
+   "desc": "The eleventh sultan of the house of Rasul, son of al-Ashraf Isma'il II. He ruled from 1428 to 1439.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1428,
+      "to": 1439,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-ashraf-ismail-ii",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-ashraf-ismail-iii",
+   "kind": "person",
+   "label": "al-Ashraf Isma'il III",
+   "imp": 3,
+   "desc": "The twelfth sultan of the house of Rasul, son of al-Zahir Yahya. He ruled from 1439 to 1442.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1439,
+      "to": 1442,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/al-zahir-yahya",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "person/al-muzaffar-yusuf-ii",
+   "kind": "person",
+   "label": "al-Muzaffar Yusuf II",
+   "imp": 3,
+   "desc": "The thirteenth and last sultan of the house of Rasul, son of Umar ibn Yahya. He ruled from 1442 to 1454.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rasulids",
+     {
+      "from": 1442,
+      "to": 1454,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ]
+  },
+  {
+   "id": "object/astrolabe-of-umar-ibn-yusuf",
+   "kind": "astrolabe",
+   "label": "Astrolabe of Umar ibn Yusuf",
+   "imp": 2,
+   "desc": "An astrolabe of brass, inlaid with silver. A prince of the house of Rasul made it in 1291, and four years later he was sultan.",
+   "names": [
+    {
+     "t": "Astrolabe of ‘Umar ibn Yusuf ibn ‘Umar ibn ‘Ali ibn Rasul al-Muzaffari",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "person/al-ashraf-umar-ii",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "91.1.535a–h",
+     "s": 0
+    },
+    {
+     "k": "maker",
+     "v": "ʿUmar ibn Yusuf ibn ʿUmar ibn ʿAli ibn Rasul al-Muzaffari, who ruled in 1295 and 1296",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "brass; cast and hammered, pierced, chased, inlaid with silver",
+     "s": 0
+    },
+    {
+     "k": "made in",
+     "v": "Yemen",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+     "s": 0
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met/444408.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ],
+   "start": {
+    "y": 1291,
+    "note": "dated 690 of the Hijra",
+    "s": 0
+   }
+  },
+  {
+   "id": "object/brazier-of-al-muzaffar-yusuf",
+   "kind": "metalwork",
+   "label": "Brazier of al-Muzaffar Yusuf",
+   "imp": 2,
+   "desc": "A brazier of brass that carries the name of the sultan al-Muzaffar Yusuf. Its holder thinks that it was probably made in Egypt.",
+   "names": [
+    {
+     "t": "Brazier of Rasulid Sultan al-Malik al-Muzaffar Shams al-Din Yusuf ibn 'Umar",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_reign_of",
+     "person/al-muzaffar-yusuf-i",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "91.1.540",
+     "s": 0
+    },
+    {
+     "k": "date of the holder",
+     "v": "second half of the 13th century",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "brass; cast, chased, and inlaid with silver and black compound",
+     "s": 0
+    },
+    {
+     "k": "made in",
+     "v": "probably Egypt",
+     "s": 0
+    },
+    {
+     "k": "height",
+     "v": 35.2,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+     "s": 0
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met/444540.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ],
+   "start": {
+    "y": 1250,
+    "p": "circa",
+    "s": 0
+   },
+   "end": {
+    "y": 1299,
+    "p": "circa",
+    "s": 0
+   }
+  },
+  {
+   "id": "object/basin-of-al-mujahid-ali",
+   "kind": "vessel",
+   "label": "Basin of al-Mujahid Ali",
+   "imp": 2,
+   "desc": "A basin of brass for washing before prayer, made for the sultan al-Mujahid Ali. Its holder gives it to Egypt or Syria.",
+   "names": [
+    {
+     "t": "Ablutions Basin of Yemeni Sultan al-Mujahid Sayf al-Din 'Ali",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_reign_of",
+     "person/al-mujahid-ali",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "91.1.589",
+     "s": 0
+    },
+    {
+     "k": "date of the holder",
+     "v": "about 1321 to 1363",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "brass; engraved and inlaid with silver and black compound",
+     "s": 0
+    },
+    {
+     "k": "made in",
+     "v": "Egypt or Syria, as the holder attributes it",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+     "s": 0
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met/444589.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ],
+   "start": {
+    "y": 1321,
+    "p": "circa",
+    "s": 0
+   },
+   "end": {
+    "y": 1363,
+    "p": "circa",
+    "s": 0
+   }
+  },
+  {
+   "id": "object/tray-of-al-muayyad-dawud",
+   "kind": "metalwork",
+   "label": "Tray of al-Mu'ayyad Dawud",
+   "imp": 2,
+   "desc": "A wide tray of brass, made for the sultan al-Mu'ayyad Dawud. Its holder gives it to Cairo.",
+   "names": [
+    {
+     "t": "Tray Made for the Rasulid Sultan al-Mu'ayyad Da'ud ibn Yusuf",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_reign_of",
+     "person/al-muayyad-dawud",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "91.1.605",
+     "s": 0
+    },
+    {
+     "k": "date of the holder",
+     "v": "early 14th century",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "brass; engraved and inlaid with silver and black compound",
+     "s": 0
+    },
+    {
+     "k": "made in",
+     "v": "Cairo, as the holder attributes it",
+     "s": 0
+    },
+    {
+     "k": "diameter",
+     "v": 71.1,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+     "s": 0
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met/444605.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rasulid_dynasty.html",
+     "loc": "the article Rasulid dynasty, revision 1388466759"
+    }
+   ],
+   "start": {
+    "y": 1300,
+    "p": "circa",
+    "s": 0
+   },
+   "end": {
+    "y": 1325,
+    "p": "circa",
+    "s": 0
+   }
+  },
+  {
+   "id": "person/ali-ibn-al-hasan-al-khazraji",
+   "kind": "person",
+   "label": "Ali ibn al-Hasan al-Khazraji",
+   "imp": 2,
+   "names": [
+    {
+     "t": "علي بن الحسن الخزرجي",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "ʿAlī ibn al-Ḥasan al-Khazrajī",
+     "lang": "ar-Latn",
+     "type": "variant",
+     "s": 1
+    }
+   ],
+   "desc": "A historian of Zabid who worked for the Rasulid sultans and wrote their chronicle.",
+   "start": {
+    "y": 1331,
+    "s": 0
+   },
+   "end": {
+    "y": 1410,
+    "s": 0
+   },
+   "rel": [
+    [
+     "lived_in",
+     "place/zabid",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q16162366",
+     "line": "wikidata/Q16162366.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q16162366.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Ali_ibn_al-Hasan_al-Khazraji.html",
+     "loc": "the article ʿAlī ibn al-Ḥasan al-Khazrajī, revision 1280383250"
+    }
+   ]
+  },
+  {
+   "id": "work/the-pearl-strings",
+   "kind": "chronicle",
+   "label": "The Pearl Strings",
+   "imp": 2,
+   "names": [
+    {
+     "t": "al-ʿUqūd al-luʾluʾiyya fī taʾrīkh al-dawla al-Rasūliyya",
+     "lang": "ar-Latn",
+     "s": 0
+    }
+   ],
+   "desc": "The chronicle of the Rasulid sultans, year by year, written by a historian of Zabid who worked for them.",
+   "rel": [
+    [
+     "written_by",
+     "person/ali-ibn-al-hasan-al-khazraji",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "about",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "language",
+     "v": "Arabic",
+     "s": 1
+    },
+    {
+     "k": "English translation",
+     "v": "by Sir James W. Redhouse, printed from 1906 for the E. J. W. Gibb Memorial",
+     "s": 1
+    },
+    {
+     "k": "Arabic edition",
+     "v": "by Muḥammad ʿAsal, in the same series",
+     "s": 0
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Ali_ibn_al-Hasan_al-Khazraji.html",
+     "loc": "the article ʿAlī ibn al-Ḥasan al-Khazrajī, revision 1280383250"
+    },
+    {
+     "id": "source/redhouse-pearl-strings-1906",
+     "line": "ia/ThePearlStringsAHistoryOfTheResuliyyDynastyOfYemenVolI.metadata.json",
+     "loc": "volume 1, the title page"
+    }
+   ]
+  },
+  {
+   "id": "topic/rasulid-sultans-and-the-schools-of-zabid",
+   "kind": "history",
+   "label": "The Rasulid sultans and the schools of Zabid",
+   "imp": 2,
+   "desc": "What the chronicle of the sultans and the work of historians say about the colleges that the house of Rasul built at Zabid.",
+   "rel": [
+    [
+     "about",
+     "state/rasulids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "about",
+     "place/zabid",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "frame": "schools-of-zabid",
+    "tensions": [
+     "origin-of-the-house-of-rasul"
+    ],
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/redhouse-pearl-strings-1906",
+     "line": "ia/ThePearlStringsAHistoryOfTheResuliyyDynastyOfYemenVolI_djvu.txt",
+     "loc": "volume 1, pages 118 and 119"
+    },
+    {
+     "id": "source/kuriyama-zabid-1994",
+     "line": "jstage/jorient1962-37-2-53.html"
+    },
+    {
+     "id": "source/kuriyama-ulama-1999",
+     "line": "jstage/jorient1962-42-1-67.html"
+    },
+    {
+     "id": "source/seifeddin-waqf-zabid-2016",
+     "line": "ostour/issue004-art05.html"
+    }
+   ]
+  }
+ ]
+}

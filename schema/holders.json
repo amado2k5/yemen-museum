@@ -1,0 +1,144 @@
+{
+ "about": "The holders of The Terraces: the museums whose things, or inscriptions of this land, the museum shows or names.",
+ "holders": [
+  {
+   "id": "holder/metropolitan-museum-of-art",
+   "label": "The Metropolitan Museum of Art",
+   "short": "Metropolitan Museum of Art",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.metmuseum.org/",
+   "wikidata": "Q160236",
+   "source": "source/met"
+  },
+  {
+   "id": "holder/walters-art-museum",
+   "label": "The Walters Art Museum",
+   "short": "Walters Art Museum",
+   "city": "Baltimore",
+   "country": "United States",
+   "url": "https://thewalters.org/",
+   "wikidata": "Q210081",
+   "source": "source/walters"
+  },
+  {
+   "id": "holder/cleveland-museum-of-art",
+   "label": "The Cleveland Museum of Art",
+   "short": "Cleveland Museum of Art",
+   "city": "Cleveland",
+   "country": "United States",
+   "url": "https://www.clevelandart.org/",
+   "wikidata": "Q657415",
+   "source": "source/cleveland"
+  },
+  {
+   "id": "holder/art-institute-of-chicago",
+   "label": "Art Institute of Chicago",
+   "short": "Art Institute of Chicago",
+   "city": "Chicago",
+   "country": "United States",
+   "url": "https://www.artic.edu",
+   "wikidata": "Q239303",
+   "source": "source/aic"
+  },
+  {
+   "id": "holder/minneapolis-institute-of-art",
+   "label": "Minneapolis Institute of Art",
+   "short": "Minneapolis Institute of Art",
+   "city": "Minneapolis",
+   "country": "United States",
+   "url": "http://www.artsmia.org/",
+   "wikidata": "Q1700481",
+   "source": "source/mia"
+  },
+  {
+   "id": "holder/cooper-hewitt",
+   "label": "Cooper Hewitt, Smithsonian Design Museum",
+   "short": "Cooper Hewitt",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.cooperhewitt.org/",
+   "wikidata": "Q1129820",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/smithsonian-american-art-museum",
+   "label": "Smithsonian American Art Museum",
+   "short": "Smithsonian American Art Museum",
+   "city": "Washington",
+   "country": "United States",
+   "url": "http://americanart.si.edu/",
+   "wikidata": "Q1192305",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/national-museum-of-asian-art",
+   "label": "National Museum of Asian Art",
+   "short": "National Museum of Asian Art",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://asia.si.edu/",
+   "wikidata": "Q105749808",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/wellcome-collection",
+   "label": "Wellcome Collection",
+   "short": "Wellcome Collection",
+   "city": "London",
+   "country": "United Kingdom",
+   "url": "http://www.wellcomecollection.org",
+   "wikidata": "Q7981191",
+   "source": "source/wellcome"
+  },
+  {
+   "id": "holder/penn-museum",
+   "label": "Penn Museum",
+   "short": "Penn Museum",
+   "city": "Philadelphia",
+   "country": "United States",
+   "url": "http://www.penn.museum",
+   "wikidata": "Q1285902",
+   "source": "source/penn-museum"
+  },
+  {
+   "id": "holder/national-museum-of-yemen",
+   "label": "National Museum of Yemen",
+   "short": "National Museum of Yemen",
+   "city": "Sana'a",
+   "country": "Yemen",
+   "wikidata": "Q1837324",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/british-museum",
+   "label": "The British Museum",
+   "short": "British Museum",
+   "city": "London",
+   "country": "United Kingdom",
+   "url": "https://www.britishmuseum.org/",
+   "wikidata": "Q6373",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/louvre",
+   "label": "Musée du Louvre",
+   "short": "Louvre",
+   "city": "Paris",
+   "country": "France",
+   "url": "https://www.louvre.fr/",
+   "wikidata": "Q19675",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/kunsthistorisches-museum",
+   "label": "Kunsthistorisches Museum",
+   "short": "Kunsthistorisches Museum",
+   "city": "Vienna",
+   "country": "Austria",
+   "url": "https://www.khm.at/",
+   "wikidata": "Q95569",
+   "source": "source/wikidata"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "v": 1,
+ "about": "For each class, how many records have no date, no place, no picture, no licence and no second source. Written by \"museum ingest\".",
+ "classes": {
+  "area": {
+   "records": 8,
+   "no_date": 8,
+   "no_place": 8,
+   "no_picture": 8,
+   "no_licence": 0,
+   "no_second_source": 8
+  },
+  "event": {
+   "records": 1,
+   "no_date": 0,
+   "no_place": 1,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "holder": {
+   "records": 14,
+   "no_date": 14,
+   "no_place": 14,
+   "no_picture": 14,
+   "no_licence": 0,
+   "no_second_source": 14
+  },
+  "monument": {
+   "records": 2,
+   "no_date": 2,
+   "no_place": 0,
+   "no_picture": 2,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "object": {
+   "records": 4,
+   "no_date": 0,
+   "no_place": 4,
+   "no_picture": 4,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "period": {
+   "records": 13,
+   "no_date": 0,
+   "no_place": 13,
+   "no_picture": 13,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "person": {
+   "records": 115,
+   "no_date": 44,
+   "no_place": 80,
+   "no_picture": 115,
+   "no_licence": 0,
+   "no_second_source": 12
+  },
+  "place": {
+   "records": 3344,
+   "no_date": 3307,
+   "no_place": 45,
+   "no_picture": 3344,
+   "no_licence": 0,
+   "no_second_source": 2517
+  },
+  "source": {
+   "records": 123,
+   "no_date": 123,
+   "no_place": 123,
+   "no_picture": 123,
+   "no_licence": 0,
+   "no_second_source": 123
+  },
+  "state": {
+   "records": 1,
+   "no_date": 0,
+   "no_place": 0,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "topic": {
+   "records": 2,
+   "no_date": 2,
+   "no_place": 0,
+   "no_picture": 2,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "work": {
+   "records": 6,
+   "no_date": 6,
+   "no_place": 1,
+   "no_picture": 6,
+   "no_licence": 0,
+   "no_second_source": 2
+  }
+ }
+}

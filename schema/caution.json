@@ -1,0 +1,7 @@
+{
+ "about": "This museum leaves no person and no event out by the words of a description. “(?!)” matches nothing.",
+ "keep": [],
+ "person_desc": "(?!)",
+ "person_occupation": "(?!)",
+ "event_desc": "(?!)"
+}

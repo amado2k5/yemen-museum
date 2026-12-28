@@ -1,0 +1,179 @@
+{
+ "about": "The Terraces, the museum of Yemen in the family of islam.museum. This is the thin slice: Zabid, the Tihama and the Rasulid sultans.",
+ "country": {
+  "slug": "yemen",
+  "name": "Yemen",
+  "wikidata": "Q805",
+  "iso": "YE"
+ },
+ "engine": {
+  "ref": "c40e75fd82a3d5ce8883aa8ad4526878caec548b",
+  "sha": "c40e75fd82a3d5ce8883aa8ad4526878caec548b"
+ },
+ "opening": {
+  "state": "filling",
+  "since": "2026-12-27",
+  "decided_by": "the founder",
+  "robots": "open"
+ },
+ "lang": "en",
+ "title": "The Terraces",
+ "short_title": "The Terraces",
+ "tagline": "The history of Yemen, entered by height.",
+ "themes": {
+  "dark": "Basalt",
+  "light": "Plaster"
+ },
+ "scripts": [
+  {
+   "id": "arab",
+   "lang": "ar",
+   "font": "Markazi Text"
+  },
+  {
+   "id": "hebr",
+   "lang": "he",
+   "font": "Noto Sans Hebrew"
+  },
+  {
+   "id": "latn",
+   "lang": "en",
+   "font": "Libertinus Serif"
+  }
+ ],
+ "map": {
+  "frame": [
+   41.5,
+   11.5,
+   55,
+   19.5
+  ],
+  "known": {
+   "north_of": [
+    "place/zabid",
+    "place/taizz"
+   ],
+   "east_of": [
+    "place/taizz",
+    "place/zabid"
+   ]
+  },
+  "outside": [
+   "place/abu-dhabi",
+   "place/ahmedabad",
+   "place/al-salihiyah",
+   "place/al-sawafir-al-shamaliyya",
+   "place/alexandria",
+   "place/amman",
+   "place/ar-rass",
+   "place/arabia-felix",
+   "place/arabian-peninsula",
+   "place/athens",
+   "place/atlanta",
+   "place/atlit",
+   "place/baghdad",
+   "place/basra",
+   "place/batavia",
+   "place/beirut",
+   "place/bengal",
+   "place/bordeaux",
+   "place/cairo",
+   "place/chichester",
+   "place/colombo",
+   "place/cultra",
+   "place/damascus",
+   "place/debre-berhan",
+   "place/denver",
+   "place/doha",
+   "place/dubai",
+   "place/dublin",
+   "place/dumbarton",
+   "place/edinburgh",
+   "place/el-fustat",
+   "place/el-mahalla-el-kubra",
+   "place/frankfurt",
+   "place/gaza-city",
+   "place/geneva",
+   "place/hama",
+   "place/hargeisa",
+   "place/hebron",
+   "place/hejaz",
+   "place/helsinki",
+   "place/holon",
+   "place/homs",
+   "place/istanbul",
+   "place/jeddah",
+   "place/jerusalem",
+   "place/johor-bahru",
+   "place/kafr-ad-dik",
+   "place/kahatowita",
+   "place/karbala",
+   "place/kashgar",
+   "place/khan-yunis",
+   "place/khartoum",
+   "place/kufa",
+   "place/kuwait-city",
+   "place/kyzylorda",
+   "place/leiden",
+   "place/london",
+   "place/mambaram",
+   "place/mecca",
+   "place/medina",
+   "place/moscow",
+   "place/mosul",
+   "place/muzdalifah",
+   "place/mytilene",
+   "place/nador",
+   "place/naham",
+   "place/new-york-city",
+   "place/nimes",
+   "place/nouakchott",
+   "place/offenbach-am-main",
+   "place/panvel",
+   "place/paris",
+   "place/petah-tikva",
+   "place/poznan",
+   "place/qurtubah",
+   "place/rahmaniya",
+   "place/ray",
+   "place/red-sea",
+   "place/riyadh",
+   "place/rosh-haayin",
+   "place/silat-al-harithiya",
+   "place/singapore",
+   "place/south-buffalo",
+   "place/stockholm",
+   "place/tabuk",
+   "place/taftanaz",
+   "place/taif",
+   "place/tel-aviv",
+   "place/tirana",
+   "place/tripoli",
+   "place/tulkarm",
+   "place/uppsala",
+   "place/vatakara",
+   "place/vester-skerninge",
+   "place/warsaw"
+  ]
+ },
+ "floors": {
+  "connections": 2,
+  "same_point": 3,
+  "chapter_words": 300,
+  "chapter_citations": 5,
+  "chapter_pages": 20,
+  "cornerstone_accounts": 1,
+  "major_accounts": 0.5,
+  "stories": 20,
+  "guides": 50,
+  "start_people": 40,
+  "typed_queries": 12,
+  "min_nodes": 26,
+  "min_pages": 60,
+  "max_writes": 2000
+ },
+ "budgets": {
+  "scripts": 60000,
+  "fonts": 260000
+ }
+}

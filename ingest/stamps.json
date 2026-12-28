@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "about": "The inputs on which each step of ingest/order.json last ran. Written by \"museum ingest\"; never by hand.",
+ "steps": [
+  {
+   "name": "base",
+   "inputs": "5ef48a49927d9f182261e78f6028422100ee3615a9688d181769f0b701ab082d",
+   "after": ""
+  },
+  {
+   "name": "places",
+   "inputs": "e469c7adfe9405ab53d596074e28dea7cc2d3aae5a997769fed2a7b002bc5e15",
+   "after": "453677bf5cbe4c474733dc192c9f90fd4e2ae0e4953733449a9337d196483130"
+  },
+  {
+   "name": "im",
+   "inputs": "cf44beed49be7d23e4e331b9922c7d5f97d6b0d258f6d577c54724848e7a1de9",
+   "after": "559713b76847563be4e5787c0ff07648424242687db9fbd31330271ba2156277"
+  },
+  {
+   "name": "first-records",
+   "inputs": "131d4edf71e7e51a9fc64e7b2ef8ab136dac251f77bcb6a6eca756c0ebc26440",
+   "after": "7b561169c97b9f2781cdec7bf0180673ab4c4a272b7e29272bde6423e08a6550"
+  },
+  {
+   "name": "the-war-since-2014",
+   "inputs": "4aa2639fbb2217c8f0c22594f90d33ca68387017a2da7ed8eafd0b85e3787af4",
+   "after": "733f07b88a1883ee734c9735f9c6b2835661ae72982d2f73bbc36e271ff80e04"
+  },
+  {
+   "name": "borders-and-islands",
+   "inputs": "55c6aad4b7006cb687a01c0a73a1a33ed4d653294aceadf86befda3efad3e662",
+   "after": "73b96da7bc1d748cff4f3db1b62d567c210af484c2948085532744608d932aa6"
+  }
+ ]
+}

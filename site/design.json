@@ -1,0 +1,236 @@
+{
+  "museum": "yemen",
+  "name": "The Terraces",
+  "title": "<page> · The Terraces",
+  "header": [
+    "Heights",
+    "Eras",
+    "Peoples",
+    "Inscriptions",
+    "Builders",
+    "Trade"
+  ],
+  "moves": [
+    "Climb",
+    "Go down"
+  ],
+  "own": [
+    "/height/<slug>/",
+    "/era/<slug>/"
+  ],
+  "standsFor": {
+    "period": "/era/<slug>/",
+    "area": "/height/<slug>/"
+  },
+  "lists": "/register/",
+  "graph": "/stair/",
+  "field": "Find a town or a village",
+  "words": {
+    "kept": "In <holder>, <city>",
+    "footer": [
+      "About The Terraces",
+      "Sources and licences",
+      "Open data"
+    ],
+    "made": [
+      "How we know",
+      "/about/method/"
+    ]
+  },
+  "map": {
+    "borders": "none until the map data is in"
+  },
+  "faces": {
+    "reading": "Alegreya",
+    "interface": "Alegreya Sans",
+    "arabic": [
+      "Markazi Text"
+    ],
+    "sign": {
+      "what": "The sign after the Prophet's name",
+      "family": "Scheherazade New",
+      "weight": 400,
+      "range": "U+FDFA",
+      "use": "this one sign and nothing else, behind Markazi Text"
+    }
+  },
+  "type": {
+    "base": 19,
+    "scale": 1.25,
+    "measure": 64,
+    "leading": 1.55,
+    "interfaceSize": 15,
+    "headingWeight": 700,
+    "steps": {
+      "1600": 20.5,
+      "1920": 22,
+      "2560": 31,
+      "3840": 44
+    }
+  },
+  "radius": {
+    "control": "6px 6px 0 0",
+    "panel": 0,
+    "figure": "a half circle on top"
+  },
+  "layout": {
+    "kind": "terraces",
+    "column": 44,
+    "margin": "none; each section is a terrace, closed by one plain line"
+  },
+  "texture": [
+    "one plain line 2 px high closes a terrace, on the home page and wherever no craft is named below",
+    "on the pages of the highlands and their towns only: a zigzag rule 6 px high closes a terrace, as the brick bands of a tower house, and the marks of coloured glass stand beside records",
+    "on the pages of Hadramawt only: a band 24 px high of three courses of mud brick, as lines of 1 px in `rule`, closes a terrace",
+    "on the pages of the Tihama only: the carved brick and plaster of Zabid closes a terrace, as a band 16 px high of squares in `accent` on `ground`",
+    "on the pages of Mahra and of the islands: the plain line and no craft"
+  ],
+  "motion": {
+    "climb": {
+      "ms": 280,
+      "easing": "steps(4, end)",
+      "what": "the page moves to the next height in four steps"
+    }
+  },
+  "reducedMotion": "every movement is replaced by an immediate change",
+  "themes": {
+    "light": {
+      "ground": "#F7E8E0",
+      "link": "#32671F",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#F7E8E0",
+          "text": [
+            "#2B1E16",
+            "#5E4C40",
+            "#32671F",
+            "#5A5520",
+            "#855408",
+            "#1F5FAE",
+            "#B3261E",
+            "#17705E"
+          ],
+          "ui": [
+            "#8A7767",
+            "#1F5FAE",
+            "#7B4B33"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#F2DFD3",
+          "text": [
+            "#2B1E16",
+            "#5E4C40",
+            "#32671F",
+            "#5A5520",
+            "#855408",
+            "#1F5FAE",
+            "#B3261E",
+            "#17705E"
+          ],
+          "ui": [
+            "#1F5FAE"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#7B4B33",
+          "text": [
+            "#FFFFFF"
+          ],
+          "ui": [
+            "#F7E8E0"
+          ]
+        }
+      ],
+      "tokens": {
+        "ground": "#F7E8E0",
+        "ground2": "#F2DFD3",
+        "ink": "#2B1E16",
+        "ink2": "#5E4C40",
+        "rule": "#8A7767",
+        "link": "#32671F",
+        "visited": "#5A5520",
+        "accent": "#7B4B33",
+        "onAccent": "#FFFFFF",
+        "focus": "#1F5FAE",
+        "glassAmber": "#855408",
+        "glassBlue": "#1F5FAE",
+        "glassRed": "#B3261E",
+        "glassTeal": "#17705E",
+        "focus_on_accent": "#F7E8E0"
+      }
+    },
+    "dark": {
+      "ground": "#1C191F",
+      "link": "#A9D27C",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#1C191F",
+          "text": [
+            "#F1E9DC",
+            "#C2B5A4",
+            "#A9D27C",
+            "#CFC98A",
+            "#E8A93C",
+            "#82B5F2",
+            "#F28B81",
+            "#66C9B4"
+          ],
+          "ui": [
+            "#8C7868",
+            "#82B5F2",
+            "#94593D"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#33201A",
+          "text": [
+            "#F1E9DC",
+            "#C2B5A4",
+            "#A9D27C",
+            "#CFC98A",
+            "#E8A93C",
+            "#82B5F2",
+            "#F28B81",
+            "#66C9B4"
+          ],
+          "ui": [
+            "#82B5F2"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#94593D",
+          "text": [
+            "#FFFFFF"
+          ],
+          "ui": [
+            "#F1E9DC"
+          ]
+        }
+      ],
+      "tokens": {
+        "ground": "#1C191F",
+        "ground2": "#33201A",
+        "ink": "#F1E9DC",
+        "ink2": "#C2B5A4",
+        "rule": "#8C7868",
+        "link": "#A9D27C",
+        "visited": "#CFC98A",
+        "accent": "#94593D",
+        "onAccent": "#FFFFFF",
+        "focus": "#82B5F2",
+        "glassAmber": "#E8A93C",
+        "glassBlue": "#82B5F2",
+        "glassRed": "#F28B81",
+        "glassTeal": "#66C9B4",
+        "focus_on_accent": "#F1E9DC"
+      }
+    }
+  }
+}

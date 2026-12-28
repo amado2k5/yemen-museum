@@ -1,0 +1,610 @@
+# Places without a published name in Latin letters
+
+Written by the importer of places (contracts/places.md, section 3.8). Each place passes the floor and has no record, because no source of the harvest gives it a name in Latin letters. After the first line each row is one line of JSON, for a tool. Cities come first, then units.
+
+- 605 places
+- {"wikidata":"Q5678181","names":{},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q5702292","names":{},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q5704657","names":{},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q5713256","names":{},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q5727866","names":{},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12185451","names":{"ar":"الجديدة، مأرب"},"kind":"city","geo":[15.07512,45.29962],"must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12186298","names":{"ar":"الحرف، عمران"},"kind":"city","geo":[16.37,44.08],"must_not_miss":true,"rules":["b","d","e"]}
+- {"wikidata":"Q12186493","names":{"ar":"الحصين، الضالع"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12186928","names":{"ar":"الخراب، الجوف"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12187525","names":{"ar":"الدير، حجة"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12187714","names":{"ar":"الرجم، المحويت"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12187916","names":{"ar":"الروض، الجوف"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12188030","names":{"ar":"الزاهر"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12189023","names":{"ar":"الشغادره، حجة","he":"שגאדרה"},"kind":"city","geo":[15.62058,43.52663],"must_not_miss":true,"rules":["b","d","e"]}
+- {"wikidata":"Q12189422","names":{"ar":"الصعيد"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12189449","names":{"ar":"الصفقين، المحويت"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12189530","names":{"ar":"الصومعة"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12189776","names":{"ar":"الطلح، صعدة"},"kind":"city","geo":[17.015,43.685],"must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12190071","names":{"ar":"العدين"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12190227","names":{"ar":"العشة، عمران"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12190515","names":{"ar":"العنان، الجوف"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12190542","names":{"ar":"العوابل"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12190793","names":{"ar":"الغيل، الجوف"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12191415","names":{"ar":"القفلة، عمران"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12191447","names":{"ar":"القلعه، صعدة"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12192260","names":{"ar":"المتون، الجوف"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12192403","names":{"ar":"المحابشه، حجة"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12192449","names":{"ar":"المحجل، الجوف"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12192588","names":{"ar":"المدان، عمران"},"kind":"city","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q12192860","names":{"ar":"المرواح، المحويت"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12193261","names":{"ar":"المصلوب، الجوف"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12193560","names":{"ar":"المغربه، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12193589","names":{"ar":"المفتاح، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12193707","names":{"ar":"الملاحيط، صعدة"},"kind":"city","geo":[16.769,43.276],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12194422","names":{"ar":"النظير، صعدة"},"kind":"city","geo":[16.90889,43.25857],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12194637","names":{"ar":"الهجره، صعدة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12195127","names":{"ar":"امرباط، شبوة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12195788","names":{"ar":"باقم، صعدة"},"kind":"city","geo":[17.3979,43.478],"must_not_miss":false,"rules":["b","e"]}
+- {"wikidata":"Q12204956","names":{"ar":"جبن، الضالع"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12207016","names":{"ar":"حبابة، عمران"},"kind":"city","geo":[15.53,43.88],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12207042","names":{"ar":"حبور، عمران"},"kind":"city","geo":[16.05,43.7],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12207477","names":{"ar":"حرض، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209190","names":{"ar":"حي ال جلال"},"kind":"city","geo":[15.92006,44.78174],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209192","names":{"ar":"حي ال يزيد"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209238","names":{"ar":"حي الجبين"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209250","names":{"ar":"حي الجمعه"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209309","names":{"ar":"حي الزاهر"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209342","names":{"ar":"حي السوادية"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209345","names":{"ar":"حي السوق الجديدة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209384","names":{"ar":"حي الطور"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209423","names":{"ar":"حي القريشية"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209474","names":{"ar":"حي المنقطع"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209477","names":{"ar":"حي الميفعه"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209556","names":{"ar":"حي حريب"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209560","names":{"ar":"حي حصن بني سعد"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209578","names":{"ar":"حي رحبة"},"kind":"city","geo":[14.96454,45.08848],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209579","names":{"ar":"حي رجوزة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209582","names":{"ar":"حي رصد"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209603","names":{"ar":"حي سوق الخميس"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209635","names":{"ar":"حي ظبة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209705","names":{"ar":"حي مسروح"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209711","names":{"ar":"حي مكيراس"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209712","names":{"ar":"حي ملاح"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209727","names":{"ar":"حي وضره جبل النصيري"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12209764","names":{"ar":"حيدان، صعدة"},"kind":"city","must_not_miss":false,"rules":["b","e"]}
+- {"wikidata":"Q12213476","names":{"ar":"رضوم، شبوة"},"kind":"city","geo":[14.05,47.65],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12214074","names":{"ar":"ريضه، عمران"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12214318","names":{"ar":"زراجة، ذمار"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12215069","names":{"ar":"ساقين، صعدة"},"kind":"city","geo":[16.88,43.43],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12218941","names":{"ar":"شفر، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12219186","names":{"ar":"شهارة، عمران"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12220631","names":{"ar":"ضوران، الضالع"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12224236","names":{"ar":"عبس، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12227171","names":{"ar":"عسيلان، شبوة"},"kind":"city","geo":[15.03,45.83],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12233153","names":{"ar":"قصيعر"},"kind":"city","must_not_miss":false,"rules":["b","e"]}
+- {"wikidata":"Q12234512","names":{"ar":"كتاف، صعدة"},"kind":"city","geo":[17.03,44.12],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12234596","names":{"ar":"كحلان، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12234940","names":{"ar":"كشر، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12234980","names":{"ar":"كعيدنه، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12238566","names":{"ar":"مبين، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12238873","names":{"ar":"مجز، صعدة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12242323","names":{"ar":"مركز مديرية الشاهل، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12246625","names":{"ar":"ميدي، حجة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20382277","names":{"ar":"الطويلة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20382484","names":{"ar":"الحصن"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20404696","names":{"ar":"ظفر"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20413554","names":{"ar":"بني غشيم"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20415747","names":{"ar":"عبر عثمان"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20417588","names":{"ar":"المصلى"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20423389","names":{"ar":"ميفعة"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q20423959","names":{"ar":"مدينة حيس"},"kind":"city","must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q12241768","names":{"ar":"مديرية ضواحي الأمانة سنحان وبني بهلول"},"kind":"district","geo":[15.276,44.245],"must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12241770","names":{"ar":"مديرية ضواحي الأمانة همدان"},"kind":"district","geo":[15.42,44.16],"must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225022","names":{"ar":"عزلة آل غنيم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225023","names":{"ar":"عزلة آل عبد الله وآل هشام"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225040","names":{"ar":"عزلة اسبيل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225052","names":{"ar":"عزلة ال احمد بن كول"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225054","names":{"ar":"عزلة ال الثرياء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225061","names":{"ar":"عزلة ال برمان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225062","names":{"ar":"عزلة ال اليحوي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225063","names":{"ar":"عزلة ال بقش"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225065","names":{"ar":"عزلة ال بلغيث ولمذود"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225072","names":{"ar":"عزلة ال حم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225073","names":{"ar":"عزلة ال دمينة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225074","names":{"ar":"عزلة ال حمران"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225076","names":{"ar":"عزلة ال راشد منيف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225077","names":{"ar":"عزلة ال سالم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225078","names":{"ar":"عزلة ال سعيد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225079","names":{"ar":"عزلة ال سليمان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225081","names":{"ar":"آل شبوان"},"kind":"subdistrict","geo":[15.54535,45.40037],"must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225082","names":{"ar":"عزلة ال صلاح"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225083","names":{"ar":"عزلة ال عامر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225084","names":{"ar":"عزلة ال عبدالله"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225085","names":{"ar":"عزلة ال عامر حوران"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225087","names":{"ar":"عزلة ال عبيد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225105","names":{"ar":"عزلة ال مقبل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225107","names":{"ar":"عزلة ال مقنع وطارق ويحى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225109","names":{"ar":"عزلة ال منصور"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225110","names":{"ar":"عزلة ال منصور الملاجم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225111","names":{"ar":"عزلة ال هادي بني وهب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225112","names":{"ar":"عزلة ال منصور بني وهب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225114","names":{"ar":"عزلة ال هياش"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225120","names":{"ar":"عزلة الأحجول"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225131","names":{"ar":"عزلة الاثلاء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225148","names":{"ar":"عزلة الادبعة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225150","names":{"ar":"عزلة الازقول"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225158","names":{"ar":"عزلة الاشاهبة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225185","names":{"ar":"عزلة الاغوال العلياء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225186","names":{"ar":"عزلة الاغوال السفلى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225208","names":{"ar":"عزلة البحباحة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225214","names":{"ar":"عزلة البديع"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225222","names":{"ar":"عزلة البطين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225234","names":{"ar":"عزلة البيضان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225235","names":{"ar":"عزلة الة الافخاذ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225236","names":{"ar":"عزلة الة الغمر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225242","names":{"ar":"عزلة التحيتا"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225269","names":{"ar":"عزلة الجحبة العليا"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225270","names":{"ar":"عزلة الجحبةالسفلى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225278","names":{"ar":"عزلة الجدير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225290","names":{"ar":"عزلة الجرو"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225295","names":{"ar":"عزلة الجزر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225298","names":{"ar":"عزلة الجعافره الشرقى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225318","names":{"ar":"عزلة الجوان والقطابية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225323","names":{"ar":"عزلة الحامي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225324","names":{"ar":"عزلة الحبج"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225335","names":{"ar":"عزلة الحراتيك"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225339","names":{"ar":"عزلة الحريبة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225341","names":{"ar":"عزلة الحساء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225347","names":{"ar":"عزلة الحماء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225353","names":{"ar":"عزلة الحميدات"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225359","names":{"ar":"عزلة الحواذل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225370","names":{"ar":"عزلة الحيكل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225375","names":{"ar":"عزلة الخراب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225377","names":{"ar":"عزلة الخربة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225379","names":{"ar":"عزلة الخشعة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225387","names":{"ar":"عزلة الخوالد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225389","names":{"ar":"عزلة الخوبة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225394","names":{"ar":"عزلة الدانعى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225396","names":{"ar":"عزلة الدحابشة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225399","names":{"ar":"عزلة الدريعأ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225402","names":{"ar":"عزلة الدعيمة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225404","names":{"ar":"عزلة الدمانية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225416","names":{"ar":"عزلة الذيبة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225421","names":{"ar":"عزلة الرباط"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225436","names":{"ar":"عزلة الرحبة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225449","names":{"ar":"عزلة الروض"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225455","names":{"ar":"عزلة الريان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225458","names":{"ar":"عزلة الزاهر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225461","names":{"ar":"عزلة الزاهر (الجوف)"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225488","names":{"ar":"عزلة الساحة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225489","names":{"ar":"عزلة الساددة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225498","names":{"ar":"عزلة السعموم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225499","names":{"ar":"عزلة السعيدية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225509","names":{"ar":"عزلة السنتين والغيل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225517","names":{"ar":"عزلة السوالمة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225526","names":{"ar":"عزلة السيل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225541","names":{"ar":"عزلة الشرفى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225547","names":{"ar":"عزلة الشركاء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225563","names":{"ar":"عزلة الشعاوروالشماعة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225566","names":{"ar":"عزلة الشعراء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225567","names":{"ar":"عزلة الشعف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225573","names":{"ar":"عزلة الشقر وظلمان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225595","names":{"ar":"عزلة الصلل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225603","names":{"ar":"عزلة الصومعة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225610","names":{"ar":"عزلة الضحاكي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225615","names":{"ar":"عزلة الطاهرية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225616","names":{"ar":"عزلة الطرثور"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225628","names":{"ar":"عزلة الظفرين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225637","names":{"ar":"عزلة العارة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225644","names":{"ar":"عزلة العامريه والدحلي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225649","names":{"ar":"عزلة العبدين غراز"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225651","names":{"ar":"عزلة العبيسة والعبادلة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225663","names":{"ar":"عزلة العرش"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225666","names":{"ar":"عزلة العرضية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225669","names":{"ar":"عزلة العروين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225675","names":{"ar":"عزلة العسوس"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225682","names":{"ar":"عزلة العفيرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225685","names":{"ar":"عزلة العقدة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225688","names":{"ar":"عزلة العلاً"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225697","names":{"ar":"عزلة العمريين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225703","names":{"ar":"عزلة العنين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225706","names":{"ar":"عزلة العول"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225708","names":{"ar":"عزلة العيوف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225712","names":{"ar":"عزلة الغربى والفجرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225714","names":{"ar":"عزلة الغربي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225719","names":{"ar":"عزلة الغربي والطفن"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225726","names":{"ar":"عزلة الغيلة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225734","names":{"ar":"عزلة الفروي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225778","names":{"ar":"عزلة القطينات"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225783","names":{"ar":"عزلة القهابة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225792","names":{"ar":"عزلة القويم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225793","names":{"ar":"عزلة القيسين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225797","names":{"ar":"عزلة الكتابيه والوعارية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225799","names":{"ar":"عزلة الكرابدة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225800","names":{"ar":"عزلة الكرابه العليا"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225805","names":{"ar":"عزلة الكلبين الجنوبي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225812","names":{"ar":"عزلة اللخف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225813","names":{"ar":"عزلة اللمعان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225814","names":{"ar":"عزلة المبني"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225815","names":{"ar":"عزلة المتون"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225831","names":{"ar":"عزلة المجعلة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225839","names":{"ar":"عزلة المحرث"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225844","names":{"ar":"عزلة المحمدين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225847","names":{"ar":"عزلة المخاء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225851","names":{"ar":"عزلة المذاحج"},"kind":"subdistrict","geo":[13.24746,44.15816],"must_not_miss":false,"rules":["a"],"geonames":"8735930"}
+- {"wikidata":"Q12225857","names":{"ar":"عزلة المرانة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225861","names":{"ar":"عزلة المرحاض"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225866","names":{"ar":"عزلة المريه بني مر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225871","names":{"ar":"عزلة المساحرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225882","names":{"ar":"عزلة المشاعرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225898","names":{"ar":"عزلة المضاربة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225901","names":{"ar":"عزلة المعاريف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225906","names":{"ar":"عزلة المعاطرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225923","names":{"ar":"عزلة المغالسة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225928","names":{"ar":"عزلة المفلحي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225933","names":{"ar":"عزلة المقباب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225940","names":{"ar":"عزلة الملحاء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225947","names":{"ar":"عزلة المنقطع"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225956","names":{"ar":"عزلة الناصفة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225963","names":{"ar":"عزلة النظير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225981","names":{"ar":"عزلة الواغرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225989","names":{"ar":"عزلة الوسط"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12225998","names":{"ar":"عزلة اليتمة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226016","names":{"ar":"عزلة اهلابا لحسين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226024","names":{"ar":"عزلة بارماد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226036","names":{"ar":"عزلة بقره الشرقيه والوسطى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226045","names":{"ar":"عزلة بلاد السلامة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226056","names":{"ar":"عزلة بلاداليوبي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226058","names":{"ar":"عزلة بن شهاب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226059","names":{"ar":"عزلة بني أبو هادي والعباد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226066","names":{"ar":"عزلة بني احمدالسافل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226068","names":{"ar":"عزلة بني احمدالعالي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226085","names":{"ar":"عزلة بني الجلبي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226088","names":{"ar":"عزلة بني الحارث"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226103","names":{"ar":"عزلة بني الرون"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226119","names":{"ar":"عزلة بني العزب والاسالمة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226121","names":{"ar":"عزلة بني العصيفري"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226123","names":{"ar":"عزلة بني الغذيفي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226128","names":{"ar":"عزلة بني القحوي العتم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226131","names":{"ar":"عزلة بني القم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226136","names":{"ar":"عزلة بني المهدى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226159","names":{"ar":"عزلة بني جديلة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226161","names":{"ar":"عزلة بني جرموز"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226180","names":{"ar":"عزلة بني حطام"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226181","names":{"ar":"عزلة بني حفيظ والمكارمة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226184","names":{"ar":"عزلة بني حمادي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226186","names":{"ar":"عزلة بني حملة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226195","names":{"ar":"عزلة بني خولي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226242","names":{"ar":"عزلة بني شديد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226269","names":{"ar":"عزلة بني عبدالصمد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226271","names":{"ar":"عزلة بني عبدالعزيز"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226318","names":{"ar":"عزلة بني غيلان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226361","names":{"ar":"عزلة بني معوض"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226367","names":{"ar":"عزلة بني مكار"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226381","names":{"ar":"عزلة بني موسى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226393","names":{"ar":"عزلة بني هنان والبدو"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226404","names":{"ar":"عزلة بني يعمر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226420","names":{"ar":"عزلة بيت الحيي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226424","names":{"ar":"عزلة بيت العنسي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226430","names":{"ar":"عزلة بيحان الدولة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226437","names":{"ar":"عزلة ثلاء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226441","names":{"ar":"عزلة ثمن الرياشية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226442","names":{"ar":"عزلة ثمنان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226450","names":{"ar":"عزلة جانب الشام"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226458","names":{"ar":"عزلة جبل الشغادرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226528","names":{"ar":"عزلة حصون ال شنان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226529","names":{"ar":"عزلة حصن بني سعد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226530","names":{"ar":"عزلة حصير الجار"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226535","names":{"ar":"عزلة حلبه والمعشار"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226536","names":{"ar":"عزلة حلمة وبني ايوب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226553","names":{"ar":"عزلة حيس"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226560","names":{"ar":"عزلة خدير البريهى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"],"at_wikidata":{"id":"Uzlah Khudair al-Buraihi"}}
+- {"wikidata":"Q12226574","names":{"ar":"عزلة خميس ابوذيبة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226582","names":{"ar":"عزلة خميس قهال"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226591","names":{"ar":"عزلة داهم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226596","names":{"ar":"عزلة دثران ال علوي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226598","names":{"ar":"عزلة دحية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226599","names":{"ar":"عزلة دعقين والحناك"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226602","names":{"ar":"عزلة دماج"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226613","names":{"ar":"عزلة ذاهبة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226618","names":{"ar":"عزلة ذمجير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226620","names":{"ar":"عزلة ذمسنومة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226623","names":{"ar":"عزلة ذو زيد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226631","names":{"ar":"عزلة ذو موسى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226632","names":{"ar":"عزلة ذوعيد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226637","names":{"ar":"عزلة ذي الحسين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226660","names":{"ar":"عزلة ربع المغارم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226662","names":{"ar":"عزلة ربع الهجن"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226671","names":{"ar":"عزلة رجوزة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226672","names":{"ar":"عزلة رحوب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226675","names":{"ar":"عزلة رداع"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226676","names":{"ar":"عزلة ردمان آل عوض"},"kind":"subdistrict","must_not_miss":false,"rules":["a","e"]}
+- {"wikidata":"Q12226695","names":{"ar":"عزلة زربة بني عبدالله"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226703","names":{"ar":"عزلة سائله قراضة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226705","names":{"ar":"عزلة ساحة ولد عمر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226709","names":{"ar":"عزلة سجير المحاوير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226710","names":{"ar":"عزلة سبن والرقعي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226713","names":{"ar":"عزلة سدس الحدود"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226722","names":{"ar":"عزلة سوق ادعام"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226737","names":{"ar":"عزلة شرس الاعلى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226742","names":{"ar":"عزلة شرف عريمة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226759","names":{"ar":"عزلة شعيان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226763","names":{"ar":"عزلة شمات"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226765","names":{"ar":"عزلة شمرين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226780","names":{"ar":"عزلة صنة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226796","names":{"ar":"عزلة طياب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226809","names":{"ar":"عزلة عبس"},"kind":"subdistrict","geo":[15.68506,43.57451],"must_not_miss":false,"rules":["a"],"geonames":"8736131","at_wikidata":{"ceb":"‘Abs"}}
+- {"wikidata":"Q12226838","names":{"ar":"عزلة عقبى وقرة عامر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226840","names":{"ar":"عزلة عقلة بني عامر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226859","names":{"ar":"عزلة عوين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226880","names":{"ar":"عزلة غول سليمان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226885","names":{"ar":"عزلة فاقع ال عوض"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226888","names":{"ar":"عزلة قارة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226893","names":{"ar":"عزلة قانية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226895","names":{"ar":"عزلة قبلة خديف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226902","names":{"ar":"عزلة قربة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226906","names":{"ar":"عزلة قرن المسجد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226923","names":{"ar":"عزلة قلنسيه وعبد الكوري"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226925","names":{"ar":"عزلة قهربني الحارث"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226933","names":{"ar":"عزلة قيهمة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226934","names":{"ar":"عزلة كاله والاحيام"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226950","names":{"ar":"عزلة لكمه بني الجيشي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226965","names":{"ar":"عزلة مداجر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226967","names":{"ar":"عزلة مديخة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226969","names":{"ar":"عزلة مدينة حجة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226973","names":{"ar":"عزلة مران ولد يحى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226984","names":{"ar":"عزلة مسور ال دباش"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226986","names":{"ar":"عزلة مسورة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12226992","names":{"ar":"عزلة معبر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"],"at_wikidata":{"id":"Uzlah Ma'bar"}}
+- {"wikidata":"Q12226998","names":{"ar":"عزلة مفرح وطفيان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227002","names":{"ar":"عزلة منقذة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227004","names":{"ar":"عزلة مور وربع الوادي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227008","names":{"ar":"عزلة موسطه بني قشب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227011","names":{"ar":"عزلة مومج"},"kind":"subdistrict","must_not_miss":false,"rules":["a"],"at_wikidata":{"id":"Uzlah Mumaj"}}
+- {"wikidata":"Q12227020","names":{"ar":"عزلة نعمان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227029","names":{"ar":"عزلة نونى ووادي خير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227038","names":{"ar":"عزلة همدان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227040","names":{"ar":"عزلة همل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227043","names":{"ar":"عزلة هيجان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227051","names":{"ar":"عزلة وادي ال ابوجبارة"},"kind":"subdistrict","must_not_miss":false,"rules":["a","e"]}
+- {"wikidata":"Q12227060","names":{"ar":"عزلة وادي بني نوف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227063","names":{"ar":"عزلة وادي جوفان وحباشة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227065","names":{"ar":"عزلة وادي خب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227074","names":{"ar":"عزلة وادي عيال علي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227080","names":{"ar":"عزلة وحلان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227083","names":{"ar":"عزلة وعري وعمري"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227085","names":{"ar":"عزلة وعله آل رقاب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227096","names":{"ar":"عزلة يتار"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q12227101","names":{"ar":"عزلة يسنم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q16120995","names":{"ar":"عزلة الردماني"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q16121074","names":{"ar":"عزلة حجراء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q25932234","names":{"ar":"عزلة يهر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q25932270","names":{"ar":"عزلة حبيل جبر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q25932274","names":{"ar":"عزلة طور الباحة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q25932352","names":{"ar":"عزلة المكلا"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170035","names":{"ar":"عزلة مدينة المكلا"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170036","names":{"ar":"عزلة الروضة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170037","names":{"ar":"عزلة ذمار"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170038","names":{"ar":"عزلة قدم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170039","names":{"ar":"عزلة الاشراف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170040","names":{"ar":"عزلة ضواحي الأمانة سنحان وبني بهلول"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170041","names":{"ar":"عزلة ضواحي الأمانة همدان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170042","names":{"ar":"عزلة المحويت"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170043","names":{"ar":"عزلة صنعاء القديمة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170044","names":{"ar":"عزلة البريقة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170045","names":{"ar":"عزلة كمران (جزيرة كمران)"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170046","names":{"ar":"عزلة ولد مسعود"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170048","names":{"ar":"عزلة الضالع"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170051","names":{"ar":"عزلة حبان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170053","names":{"ar":"عزلة سائلة زبيد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170056","names":{"ar":"عزلة المنصورة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170057","names":{"ar":"عزلة المعلا"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170060","names":{"ar":"عزلة ثمود"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170062","names":{"ar":"عزلة آزال"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170063","names":{"ar":"عزلة شعوب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170064","names":{"ar":"عزلة التحرير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170065","names":{"ar":"عزلة السلف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170066","names":{"ar":"عزلة بني سويد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170067","names":{"ar":"عزلة الثورة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170068","names":{"ar":"عزلة الصافية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170069","names":{"ar":"عزلة الغيل"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170070","names":{"ar":"عزلة الازارق"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170072","names":{"ar":"عزلة الشعيب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170073","names":{"ar":"عزلة المصلوب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170074","names":{"ar":"عزلة الحصين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170075","names":{"ar":"عزلة الوحدة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170076","names":{"ar":"عزلة غربى الخميسين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170078","names":{"ar":"عزلة السبعين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170079","names":{"ar":"عزلة معين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170081","names":{"ar":"عزلة جحاف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170082","names":{"ar":"عزلة الوضيع"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170084","names":{"ar":"عزلة سباح"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170085","names":{"ar":"عزلة الحد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170086","names":{"ar":"عزلة جيشان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170087","names":{"ar":"عزلة الثلث"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170088","names":{"ar":"عزلة العجيرات"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170089","names":{"ar":"عزلة الاشراف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170091","names":{"ar":"عزلة ساة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170092","names":{"ar":"عزلة سرار"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170093","names":{"ar":"عزلة أحور"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170095","names":{"ar":"عزلة غيل باوزير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170096","names":{"ar":"عزلة شبام"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170097","names":{"ar":"عزلة رخية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170098","names":{"ar":"عزلة مودية"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170099","names":{"ar":"عزلة سيئون"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170100","names":{"ar":"عزلة عمد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170101","names":{"ar":"عزلة دار سعد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170103","names":{"ar":"عزلة المحفد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170104","names":{"ar":"عزلة البطنة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170106","names":{"ar":"عزلة مدغل الجدعان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170108","names":{"ar":"عزلة الحوطة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170109","names":{"ar":"عزلة الحوك"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170111","names":{"ar":"عزلة السوم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170112","names":{"ar":"عزلة رغوان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170113","names":{"ar":"عزلة يبعث"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170114","names":{"ar":"عزلة الحديدة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170115","names":{"ar":"عزلة المظفر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170116","names":{"ar":"عزلة بني شرعب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170117","names":{"ar":"عزلة جبل مراد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170118","names":{"ar":"عزلة القاهرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170119","names":{"ar":"عزلة ربع الحضرمي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170120","names":{"ar":"عزلة الحديدة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170121","names":{"ar":"عزلة رماة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170123","names":{"ar":"عزلة العبر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170125","names":{"ar":"عزلة زمنح ومنوخ"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170126","names":{"ar":"عزلة حجر الصيعر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170128","names":{"ar":"عزلة منعر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170129","names":{"ar":"عزلة الضليعة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170131","names":{"ar":"عزلة حصوين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170132","names":{"ar":"عزلة القف"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170133","names":{"ar":"عزلة الطلح"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170134","names":{"ar":"عزلة عسيلان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170135","names":{"ar":"عزلة الديس"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170137","names":{"ar":"عزلة المعشار"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170138","names":{"ar":"عزلة غيل بن يمين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170140","names":{"ar":"عزلة حات"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170141","names":{"ar":"عزلة صباح"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170152","names":{"ar":"عزلة حطيب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170153","names":{"ar":"عزلة عين"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170154","names":{"ar":"عزلة حوامرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170156","names":{"ar":"عزلة آل سودان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170158","names":{"ar":"عزلة رضوم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170160","names":{"ar":"عزلة نصاب"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170161","names":{"ar":"عزلة صالة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170162","names":{"ar":"عزلة ميفعة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170163","names":{"ar":"عزلة تريم"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170165","names":{"ar":"عزلة الموسطة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170166","names":{"ar":"عزلة حريضة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170167","names":{"ar":"عزلة مكيراس"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170168","names":{"ar":"عزلة العيص"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170169","names":{"ar":"عزلة المسيلة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170170","names":{"ar":"عزلة حمير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170171","names":{"ar":"عزلة الحوج القبلي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170172","names":{"ar":"عزلة عتق"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170173","names":{"ar":"عزلة مرخه السفلى"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170174","names":{"ar":"عزلة الصعيد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170175","names":{"ar":"عزلة جردان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170176","names":{"ar":"عزلة السواد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170178","names":{"ar":"عزلة البيضاء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170179","names":{"ar":"عزلة المسيمير"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170180","names":{"ar":"عزلة ربع الشام"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170181","names":{"ar":"عزلة عرماء"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170185","names":{"ar":"عزلة الشيخ عثمان"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170192","names":{"ar":"عزلة التواهي"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170193","names":{"ar":"عزلة بني محمد"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170195","names":{"ar":"عزلة دهر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170196","names":{"ar":"عزلة حديبو"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170197","names":{"ar":"عزلة زنجبار"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170215","names":{"ar":"عزلة خور مكسر"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170216","names":{"ar":"عزلة جبع"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q125170218","names":{"ar":"عزلة صيرة"},"kind":"subdistrict","must_not_miss":false,"rules":["a"]}
+- {"wikidata":"Q5673995","names":{"ar":"جبل ظلملم"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q5700508","names":{"ar":"أبيات حسين"},"kind":"village","must_not_miss":true,"rules":["d","e"]}
+- {"wikidata":"Q7440528","names":{"ar":"السدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12183128","names":{"ar":"اعتام، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12183499","names":{"ar":"الأعبوس"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12184098","names":{"ar":"الاكمه، ريمة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12184372","names":{"ar":"البردون، ذمار"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q12184544","names":{"ar":"منفذ البقع"},"kind":"settlement","geo":[17.43154,44.70306],"must_not_miss":true,"rules":["d"],"geonames":"34743","at_wikidata":{"sh":"Al Buq‘, Kitaf wa Al Boqe'e"}}
+- {"wikidata":"Q12184750","names":{"ar":"البير، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12184877","names":{"ar":"التحيتا، الحديدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12184927","names":{"ar":"التريبة، الحديدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12185386","names":{"ar":"الجبانه"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12185463","names":{"ar":"الجراحي"},"kind":"settlement","geo":[14.13242,43.3886],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12185507","names":{"ar":"الجريبات، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12185761","names":{"ar":"الجند، تعز"},"kind":"settlement","geo":[13.66806,44.16694],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186058","names":{"ar":"الحازة، صعدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186163","names":{"ar":"الحتارش، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186199","names":{"ar":"الحجله، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186296","names":{"ar":"الحرف، ريمة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186331","names":{"ar":"الحروره، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186477","names":{"ar":"الحصن الابيض، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186483","names":{"ar":"الحصن، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186485","names":{"ar":"الحصنين، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186505","names":{"ar":"الحضن، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186787","names":{"ar":"الحنكه، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186921","names":{"ar":"الخدور، حجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186944","names":{"ar":"الخربه، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186987","names":{"ar":"الخسمه، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187127","names":{"ar":"الخوبة، الحديدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187186","names":{"ar":"الدار البيضاء، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187194","names":{"ar":"الدار، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187366","names":{"ar":"الدمنة، تعز"},"kind":"settlement","geo":[13.45389,44.18167],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187558","names":{"ar":"الديوان، لحج"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187624","names":{"ar":"الراحه، لحج"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187680","names":{"ar":"الربوع، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187751","names":{"ar":"الرد، حجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187797","names":{"ar":"الرضائي"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187799","names":{"ar":"الرضمة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187953","names":{"ar":"الرونه، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187954","names":{"ar":"الرونه، تعز"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12188088","names":{"ar":"الزريبه، الحديدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12188319","names":{"ar":"السخنه، الحديدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12188610","names":{"ar":"السوداء، البيضاء"},"kind":"settlement","geo":[13.98528,45.52667],"must_not_miss":true,"rules":["d"],"geonames":"408553","at_wikidata":{"de":"as-Sūdā'"}}
+- {"wikidata":"Q12188674","names":{"ar":"السياني"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12188869","names":{"ar":"الشرق، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12188974","names":{"ar":"الشريه، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12188987","names":{"ar":"الشعاب، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12189556","names":{"ar":"الضبرتين، حجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12189601","names":{"ar":"الضيق، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12189868","names":{"ar":"الظفير، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12189878","names":{"ar":"الظهرة، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12189883","names":{"ar":"الظهره، ريمة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190000","names":{"ar":"العبر، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190078","names":{"ar":"العر، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190237","names":{"ar":"العشه، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190338","names":{"ar":"العقله، حجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190468","names":{"ar":"العماقي، تعز"},"kind":"settlement","geo":[13.70694,44.12222],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190547","names":{"ar":"العواسجه، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190631","names":{"ar":"العين، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190696","names":{"ar":"الغرزة، حجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190910","names":{"ar":"الفرس، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190915","names":{"ar":"الفرش، حجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191282","names":{"ar":"القرية، تعز"},"kind":"settlement","geo":[13.18722,44.30833],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191320","names":{"ar":"القص، حجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191343","names":{"ar":"القصر، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191358","names":{"ar":"القصير، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191400","names":{"ar":"القطيع، الحديدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191414","names":{"ar":"القفل، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191422","names":{"ar":"القلاض، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191480","names":{"ar":"القناوص، الحديدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12191689","names":{"ar":"الكدن، الحديدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12192404","names":{"ar":"المحاجر، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12192543","names":{"ar":"المخادر"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12192676","names":{"ar":"المديد، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12192696","names":{"ar":"المذاب، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12192719","names":{"ar":"المراحضه، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12192728","names":{"ar":"المراصب، صنعاء"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12193281","names":{"ar":"المصينعه، شبوة"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q12209534","names":{"ar":"حي بير العزب","he":"ביר אל-עזב"},"kind":"quarter","geo":[15.35387,44.2047],"must_not_miss":false,"rules":["e"],"at_wikidata":{"sv":"Bir al-Azab"}}
+- {"wikidata":"Q12209714","names":{"ar":"حي موزع"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q12209799","names":{"ar":"حيفان، تعز"},"kind":"settlement","geo":[13.31611,44.27389],"must_not_miss":true,"rules":["d"],"at_wikidata":{"fi":"Haifan"}}
+- {"wikidata":"Q12211900","names":{"ar":"دمت"},"kind":"settlement","geo":[13.96667,44.75],"must_not_miss":true,"rules":["d"],"at_wikidata":{"pl":"Damt"}}
+- {"wikidata":"Q12232505","names":{"ar":"قرن الاسد، البيضاء"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q12233434","names":{"ar":"قلعة سمارة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q16118876","names":{"ar":"المضو"},"kind":"village","geo":[13.85656,44.81816],"must_not_miss":false,"rules":["e"],"geonames":"79015"}
+- {"wikidata":"Q20381610","names":{"ar":"المقالح"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20382305","names":{"ar":"عبول"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20383441","names":{"ar":"الظهبي"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20386895","names":{"ar":"الروق"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20388541","names":{"ar":"الحوزة"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20396697","names":{"ar":"الشاهل"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20398430","names":{"ar":"حصن فلوقة"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20398995","names":{"ar":"بيت الرويشان"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20400487","names":{"ar":"بيت السيد"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20403628","names":{"ar":"الرباط باعشن"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20404068","names":{"ar":"بيت العشبي"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20404729","names":{"ar":"قويرة المحضار"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20407626","names":{"ar":"الرشيد"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20407681","names":{"ar":"الشقيف"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20409804","names":{"ar":"الشوير"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20410064","names":{"ar":"الجبيل"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20413656","names":{"ar":"الهجر"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20415469","names":{"ar":"جبل شقروف"},"kind":"settlement","geo":[15.53944,43.78111],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20417059","names":{"ar":"الفرعة"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20418853","names":{"ar":"الدرجاج"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20419283","names":{"ar":"الفيوش"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20421329","names":{"ar":"اسناف"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20423018","names":{"ar":"مشطة"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20424561","names":{"ar":"مقبل"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q20425732","names":{"ar":"هران"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q22928764","names":{"ar":"وادى بيت جبير"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q22931351","names":{"ar":"ويخان"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q57900937","names":{"ar":"المحلام"},"kind":"village","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q137943228","names":{"ar":"الخريبة (الضالع، اليمن)"},"kind":"village","geo":[13.70279,44.77887],"must_not_miss":false,"rules":["e"]}

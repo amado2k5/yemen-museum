@@ -1,0 +1,180 @@
+{
+ "about": "The units of government: the 21 governorates and the capital city, each with its item in Wikidata and the id of its place record. The districts follow with the import of places.",
+ "unit_key": "unit",
+ "levels": [
+  {
+   "kind": "country",
+   "rank": 5
+  },
+  {
+   "kind": "governorate",
+   "rank": 4,
+   "words": [
+    "Governorate"
+   ]
+  },
+  {
+   "kind": "district",
+   "rank": 3,
+   "words": [
+    "District"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "unit": "hudaydah",
+   "kind": "governorate",
+   "name": "Al Hudaydah Governorate",
+   "item": "Q275755",
+   "record": "place/al-hudaydah-governorate"
+  },
+  {
+   "unit": "hajjah",
+   "kind": "governorate",
+   "name": "Hajjah Governorate",
+   "item": "Q328158",
+   "record": "place/hajjah-governorate"
+  },
+  {
+   "unit": "mahwit",
+   "kind": "governorate",
+   "name": "Al Mahwit Governorate",
+   "item": "Q388280",
+   "record": "place/al-mahwit-governorate"
+  },
+  {
+   "unit": "raymah",
+   "kind": "governorate",
+   "name": "Raymah Governorate",
+   "item": "Q475033",
+   "record": "place/raymah-governorate"
+  },
+  {
+   "unit": "saada",
+   "kind": "governorate",
+   "name": "Sa'da Governorate",
+   "item": "Q275732",
+   "record": "place/saada-governorate"
+  },
+  {
+   "unit": "amran",
+   "kind": "governorate",
+   "name": "'Amran Governorate",
+   "item": "Q275720",
+   "record": "place/amran-governorate"
+  },
+  {
+   "unit": "sanaa",
+   "kind": "governorate",
+   "name": "Sana'a Governorate",
+   "item": "Q388291",
+   "record": "place/sanaa-governorate"
+  },
+  {
+   "unit": "sanaa-city",
+   "kind": "city",
+   "name": "the city of Sana'a",
+   "item": "Q2471",
+   "record": "place/sanaa"
+  },
+  {
+   "unit": "dhamar",
+   "kind": "governorate",
+   "name": "Dhamar Governorate",
+   "item": "Q328193",
+   "record": "place/dhamar-governorate"
+  },
+  {
+   "unit": "ibb",
+   "kind": "governorate",
+   "name": "Ibb Governorate",
+   "item": "Q388274",
+   "record": "place/ibb-governorate"
+  },
+  {
+   "unit": "taizz",
+   "kind": "governorate",
+   "name": "Ta'izz Governorate",
+   "item": "Q388330",
+   "record": "place/taizz-governorate"
+  },
+  {
+   "unit": "bayda",
+   "kind": "governorate",
+   "name": "Al Bayda Governorate",
+   "item": "Q221212",
+   "record": "place/al-bayda-governorate"
+  },
+  {
+   "unit": "dali",
+   "kind": "governorate",
+   "name": "Al Dali' Governorate",
+   "item": "Q328187",
+   "record": "place/dhale-governorate"
+  },
+  {
+   "unit": "aden",
+   "kind": "governorate",
+   "name": "Aden Governorate",
+   "item": "Q275729",
+   "record": "place/aden-governorate"
+  },
+  {
+   "unit": "lahij",
+   "kind": "governorate",
+   "name": "Lahij Governorate",
+   "item": "Q388318",
+   "record": "place/lahij-governorate"
+  },
+  {
+   "unit": "abyan",
+   "kind": "governorate",
+   "name": "Abyan Governorate",
+   "item": "Q241774",
+   "record": "place/abyan-governorate"
+  },
+  {
+   "unit": "marib",
+   "kind": "governorate",
+   "name": "Marib Governorate",
+   "item": "Q498465",
+   "record": "place/marib-governorate"
+  },
+  {
+   "unit": "jawf",
+   "kind": "governorate",
+   "name": "Al-Jawf Governorate",
+   "item": "Q328128",
+   "record": "place/al-jawf-governorate"
+  },
+  {
+   "unit": "shabwa",
+   "kind": "governorate",
+   "name": "Shabwa Governorate",
+   "item": "Q328180",
+   "record": "place/shabwah-governorate"
+  },
+  {
+   "unit": "hadramawt",
+   "kind": "governorate",
+   "name": "Hadramawt Governorate",
+   "item": "Q241135",
+   "record": "place/hadhramaut-governorate"
+  },
+  {
+   "unit": "mahra",
+   "kind": "governorate",
+   "name": "Al Mahra Governorate",
+   "item": "Q275752",
+   "record": "place/al-mahrah-governorate"
+  },
+  {
+   "unit": "socotra",
+   "kind": "governorate",
+   "name": "Socotra Governorate",
+   "item": "Q15728745",
+   "record": "place/socotra-archipelago-governorate"
+  }
+ ]
+}
