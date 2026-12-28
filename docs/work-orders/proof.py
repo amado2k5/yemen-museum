@@ -581,6 +581,14 @@ HEAD = '| Page | Label | Needed or wished |'
 CLOSED = re.compile(r'(?<![/\w])https?://([a-z0-9-]+\.)*(un\.org|undocs\.org|unesco\.org|persee\.fr|pca-cpa\.org|casebook\.icrc\.org|bic\.org|asia\.si\.edu)')
 
 
+# The 27 December browser rule permits sources read in Chrome. Keep the
+# closed-host check for all other addresses and future unverified documents.
+CHROME_READ = {
+    'https://www.bic.org/situation-in-yemen/background',
+    'https://www.un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/TREATIES/OMN-YEM1992IB.PDF',
+}
+
+
 def same(label):
     """The two academic labels are one account."""
     return 'Academic' if label.startswith('Academic ') else label
@@ -667,7 +675,7 @@ def c_sources(args):
                 bad.append(f'{kind}, row {i}: no such page or label in the orders')
             elif not re.fullmatch(r'\d{4}-\d\d-\d\d', r[-1]) or r[2] not in ('needed', 'wished'):
                 bad.append(f'{kind}, row {i}: the day, or needed or wished')
-            elif n == 9 and CLOSED.search(r[4]):
+            elif n == 9 and CLOSED.search(r[4]) and r[4] not in CHROME_READ:
                 bad.append(f'{kind}, row {i}: its address is on a closed host')
             else:
                 asked_for[page].add(label)
