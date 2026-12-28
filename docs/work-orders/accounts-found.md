@@ -4,7 +4,9 @@ Each entry identifies the account, the document and the passage examined.
 
 Before: 47 pages; 2 have every needed account in hand; 5 have one gap; 40 would wait.
 
-After: 47 pages; 3 have every needed account in hand; 7 have one gap; 37 would wait.
+After: 47 pages; 5 have every needed account in hand; 7 have one gap; 35 would wait.
+
+These are the checker’s counts. The research on the Muhamasheen still needs academic corroboration. A single study does not establish a consensus.
 
 ## Found
 
@@ -22,6 +24,9 @@ After: 47 pages; 3 have every needed account in hand; 7 have one gap; 37 would w
 | `group/jews-of-yemen` | `Academic debate` | needed | Kerstin Hünefeld, Niẓām al-Yahūd, Cahiers du Centre français de recherche de la péninsule Arabique 16 (2013) | https://journals.openedition.org/cmy/2012?lang=ar | All rights reserved | Hünefeld edits and translates a manuscript of 1905. | Paragraph 1 and the document. Hünefeld examines a written undertaking by Imam Yahya concerning the security of the Jewish population of Sanaa. | 2026-12-28 |
 | `group/bahais-of-yemen` | `The Baha'is' own account` | needed | Bahá’í International Community, Background to Persecution of Baha’is in Yemen, August 2024 | https://www.bic.org/situation-in-yemen/background | © 2026, read and cited, no copy | Yes. The organisation identifies itself and describes its Yemeni community in the first paragraph. | First two paragraphs. The community describes its origins, its presence in towns and rural districts and the harassment it reports from 2008 onward. | 2026-12-28 |
 | `person/queen-of-saba` | `Academic debate` | needed | Daniele Mascitelli, The wedding of al-Hadhād and al-Ḥarūrā: Glimpses of paganism in Arabia, Folia Orientalia 55 (2018) | articles/wydawnictwo.pan.pl/wedding-hadhad.pdf | https://creativecommons.org/licenses/by/4.0 (link on the article's page) | Mascitelli, University of Pisa, compares versions of a story in the Yemeni literary tradition. | PDF pages 1–3. The study compares accounts of the parentage of Bilqis and traces the transmission of the tale through later editions and translations. | 2026-12-28 |
+| `group/jews-of-yemen` | `The Jews of Yemen's own account` | needed | Saddam Al-Ashmori, An insight into the life of a Yemeni Jew, Yemen Times 1055, 31 May 2007 | https://yementimes.com/an-insight-into-the-life-of-a-yemeni-jew-archives2007-1055-reportage/ | no licence printed: read and cited, no copy | Yes. The introduction identifies Daoud Suleiman Marji, the interviewee, as a Yemeni Jew. | Opening questions. Marji describes the families living in Amran and Saada and his household’s journey to Sanaa. | 2026-12-28 |
+| `group/muhamasheen` | `The Muhamasheen's own account` | needed | Mustafa al-Hamdani, interview with Numan al-Hudhaifi on the National Dialogue and the rights of the Muhamasheen, Bahr al-Arab, 26 December 2026 | https://arabiansea.co.uk/ar/cat/reports/news13599.html | All rights reserved | Yes. In the interview the speaker describes his own experience and participation in the National Dialogue. | Introduction and interview. The speaker describes his participation in the dialogue and the difficulty of securing representation for women and young people. | 2026-12-28 |
+| `group/muhamasheen` | `Academic debate` | needed | Aisha Al-Warraq, The Historic and Systematic Marginalization of Yemen’s Muhamasheen Community, Sana’a Center for Strategic Studies, 4 June 2019 | https://sanaacenter.org/publications/policy-research/7490 | no licence printed: read and cited, no copy | A researcher reports interviews conducted across Yemen. This is a policy study, with further academic work still needed. | Introduction. The author examines the exclusion that interviewees describe and the consequences for their access to services. | 2026-12-28 |
 
 ## Searched for and not found
 
