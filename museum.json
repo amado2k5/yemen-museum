@@ -7,8 +7,8 @@
   "iso": "YE"
  },
  "engine": {
-  "ref": "v0.1.8",
-  "sha": "add8358468b90c8e2ef9468c1e9e2886413ed806"
+  "ref": "a9af56e071b6bae2b363364e2ade5f6a51e04bb2",
+  "sha": "a9af56e071b6bae2b363364e2ade5f6a51e04bb2"
  },
  "opening": {
   "state": "filling",
@@ -29,6 +29,16 @@
    "id": "arab",
    "lang": "ar",
    "font": "Markazi Text"
+  },
+  {
+   "id": "hebr",
+   "lang": "he",
+   "font": "Noto Sans Hebrew"
+  },
+  {
+   "id": "latn",
+   "lang": "en",
+   "font": "Libertinus Serif"
   }
  ],
  "map": {
@@ -47,7 +57,104 @@
     "place/taizz",
     "place/zabid"
    ]
-  }
+  },
+  "outside": [
+   "place/abu-dhabi",
+   "place/ahmedabad",
+   "place/al-salihiyah",
+   "place/al-sawafir-al-shamaliyya",
+   "place/alexandria",
+   "place/amman",
+   "place/ar-rass",
+   "place/arabia-felix",
+   "place/arabian-peninsula",
+   "place/athens",
+   "place/atlanta",
+   "place/atlit",
+   "place/baghdad",
+   "place/basra",
+   "place/batavia",
+   "place/beirut",
+   "place/bengal",
+   "place/bordeaux",
+   "place/cairo",
+   "place/chichester",
+   "place/colombo",
+   "place/cultra",
+   "place/damascus",
+   "place/debre-berhan",
+   "place/denver",
+   "place/doha",
+   "place/dubai",
+   "place/dublin",
+   "place/dumbarton",
+   "place/edinburgh",
+   "place/el-fustat",
+   "place/el-mahalla-el-kubra",
+   "place/frankfurt",
+   "place/gaza-city",
+   "place/geneva",
+   "place/hama",
+   "place/hargeisa",
+   "place/hebron",
+   "place/hejaz",
+   "place/helsinki",
+   "place/holon",
+   "place/homs",
+   "place/istanbul",
+   "place/jeddah",
+   "place/jerusalem",
+   "place/johor-bahru",
+   "place/kafr-ad-dik",
+   "place/kahatowita",
+   "place/karbala",
+   "place/kashgar",
+   "place/khan-yunis",
+   "place/khartoum",
+   "place/kufa",
+   "place/kuwait-city",
+   "place/kyzylorda",
+   "place/leiden",
+   "place/london",
+   "place/mambaram",
+   "place/mecca",
+   "place/medina",
+   "place/moscow",
+   "place/mosul",
+   "place/muzdalifah",
+   "place/mytilene",
+   "place/nador",
+   "place/naham",
+   "place/new-york-city",
+   "place/nimes",
+   "place/nouakchott",
+   "place/offenbach-am-main",
+   "place/panvel",
+   "place/paris",
+   "place/petah-tikva",
+   "place/poznan",
+   "place/qurtubah",
+   "place/rahmaniya",
+   "place/ray",
+   "place/red-sea",
+   "place/riyadh",
+   "place/rosh-haayin",
+   "place/silat-al-harithiya",
+   "place/singapore",
+   "place/south-buffalo",
+   "place/stockholm",
+   "place/tabuk",
+   "place/taftanaz",
+   "place/taif",
+   "place/tel-aviv",
+   "place/tirana",
+   "place/tripoli",
+   "place/tulkarm",
+   "place/uppsala",
+   "place/vatakara",
+   "place/vester-skerninge",
+   "place/warsaw"
+  ]
  },
  "floors": {
   "connections": 2,
@@ -67,6 +174,6 @@
  },
  "budgets": {
   "scripts": 60000,
-  "fonts": 256000
+  "fonts": 260000
  }
 }

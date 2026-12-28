@@ -1,0 +1,29 @@
+{
+ "about": "The types of Yemeni places.",
+ "map": [
+  [
+   "Q331130",
+   "governorate of Yemen",
+   "place",
+   "governorate"
+  ],
+  [
+   "Q6617100",
+   "district of Yemen",
+   "place",
+   "district"
+  ],
+  [
+   "Q12225020",
+   "uzlah",
+   "place",
+   "subdistrict"
+  ],
+  [
+   "Q28371991",
+   "village of Yemen",
+   "place",
+   "village"
+  ]
+ ]
+}

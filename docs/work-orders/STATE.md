@@ -5,7 +5,7 @@ One line for each order. The agent that does the order changes its own line in i
 | Order | State | Pull request | Numbers |
 |---|---|---|---|
 | Y-01 | in review | #35 | 13 eras, 22 units, 14 holders, 45 sources, 20 of 20 own files, 0 faults; check 40 of 40, check:built 21 of 21, tests 7 of 7, 13 era pages |
-| Y-02 | open | | |
+| Y-02 | taken by ChatGPT, 28 December 2026 | | 3,329 places, 22 units, 100 checks. The area test is open for 201 places. |
 | Y-03 | open | | |
 | Y-04 | open | | |
 | Y-05 | open | | |

@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "yemen",
- "rev": "2bd362af9a233fc8",
+ "rev": "ed5fa6b65dcce5c3",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,12 +11,12 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 108,
- "nodes": 63,
- "relationships": 71,
+ "records": 3437,
+ "nodes": 3392,
+ "relationships": 3190,
  "used_percent": {
-  "nodes": 0.03,
-  "relationships": 0.02
+  "nodes": 1.7,
+  "relationships": 0.8
  },
  "labels": {
   "Area": 8,
@@ -26,7 +26,7 @@
   "Object": 4,
   "Period": 13,
   "Person": 14,
-  "Place": 4,
+  "Place": 3333,
   "State": 1,
   "Topic": 2,
   "Work": 1
@@ -38,8 +38,9 @@
   "HELD_BY": 4,
   "IN_REIGN_OF": 3,
   "LIVED_IN": 2,
-  "LOCATED_IN": 2,
+  "LOCATED_IN": 3111,
   "MEMBER_OF": 13,
+  "PART_OF": 10,
   "REACHED": 2,
   "RELATED_TO": 1,
   "RULER_OF": 13,
@@ -49,8 +50,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 55,
-   "loaded": 55,
+   "records": 485,
+   "loaded": 485,
    "left_out": 0
   },
   {
@@ -67,8 +68,8 @@
   },
   {
    "name": "places",
-   "records": 0,
-   "loaded": 0,
+   "records": 2899,
+   "loaded": 2899,
    "left_out": 0
   },
   {
@@ -88,6 +89,6 @@
   "relationships": 0
  },
  "properties": {
-  "in_area": 3
+  "in_area": 3131
  }
 }

@@ -1,22 +1,68 @@
 {
  "about": "The questions that the search of The Terraces must answer, each with the page that must stand first (docs/engineering/03-information-architecture.md, section 2.25). They prove the spellings of schema/search.json on the names of the thin slice. The museum has no subject guide and no list of people to start with yet.",
  "guides": [],
- "first": [],
+ "first": [
+  {
+   "words": [
+    "Taiz"
+   ],
+   "to": [
+    "place/taizz",
+    "place/old-city-of-taiz"
+   ]
+  }
+ ],
  "start": {
   "people": {}
  },
  "typed": [
-  ["Zabid", "/place/zabid/"],
-  ["Zebid", "/place/zabid/"],
-  ["Zabeed", "/place/zabid/"],
-  ["زبيد", "/place/zabid/"],
-  ["Ta'izz", "/place/taizz/"],
-  ["Taiz", "/place/taizz/"],
-  ["Taʿizz", "/place/taizz/"],
-  ["تعز", "/place/taizz/"],
-  ["Rasulids", "/state/rasulids/"],
-  ["بنو رسول", "/state/rasulids/"],
-  ["al-Khazraji", "/person/ali-ibn-al-hasan-al-khazraji/"],
-  ["Pearl Strings", "/work/the-pearl-strings/"]
+  [
+   "Zabid",
+   "/place/zabid/"
+  ],
+  [
+   "Zebid",
+   "/place/zabid/"
+  ],
+  [
+   "Zabeed",
+   "/place/zabid/"
+  ],
+  [
+   "زبيد",
+   "/place/zabid/"
+  ],
+  [
+   "Ta'izz",
+   "/place/taizz/"
+  ],
+  [
+   "Taiz",
+   "/place/taizz/"
+  ],
+  [
+   "Taʿizz",
+   "/place/taizz/"
+  ],
+  [
+   "تعز",
+   "/place/taizz/"
+  ],
+  [
+   "Rasulids",
+   "/state/rasulids/"
+  ],
+  [
+   "بنو رسول",
+   "/state/rasulids/"
+  ],
+  [
+   "al-Khazraji",
+   "/person/ali-ibn-al-hasan-al-khazraji/"
+  ],
+  [
+   "Pearl Strings",
+   "/work/the-pearl-strings/"
+  ]
  ]
 }

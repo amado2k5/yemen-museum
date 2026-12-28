@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   deploy:
-    uses: amado2k5/museum-engine/.github/workflows/deploy.yml@v0.1.8
+    uses: amado2k5/museum-engine/.github/workflows/deploy.yml@a9af56e071b6bae2b363364e2ade5f6a51e04bb2
     with:
       plan_only: ${{ inputs.plan_only }}
       max_writes: ${{ inputs.max_writes }}
