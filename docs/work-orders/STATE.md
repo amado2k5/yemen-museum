@@ -7,7 +7,7 @@ One line for each order. The agent that does the order changes its own line in i
 | Y-01 | in review | #35 | 13 eras, 22 units, 14 holders, 45 sources, 20 of 20 own files, 0 faults; check 40 of 40, check:built 21 of 21, tests 7 of 7, 13 era pages |
 | Y-02 | taken by ChatGPT, 28 December 2026 | | 3,329 places, 22 units, 100 checks. The area test is open for 201 places. |
 | Y-03 | taken by ChatGPT, 28 December 2026 | | 109 copies and one join. Ten public records checked. The area test of Y-02 is open. |
-| Y-04 | open | | |
+| Y-04 | in progress, ChatGPT, 1 January 2027 | | Seven candidates for thirteen Rasulid sultans. Six unresolved. Two dates require review. See proof/Y-04-rasulids.md. |
 | Y-05 | open | | |
 | Y-06 | open | | |
 | Y-07 | open | | |
